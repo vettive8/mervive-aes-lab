@@ -2800,5 +2800,191 @@
   },
   "seconds. Determine its average velocity between the second and sixth seconds. Explain why the position–time graph is not a straight line.": "Sekundy. Określ jego średnią prędkość między sekundą a szóstą. Wyjaśnij, dlaczego wykres położenia czasu nie jest prostą linią.",
   "slidetodoc.com": "slidetodoc.com",
-  "w wykres funkcji": "w wykresie funkcii"
+  "w wykres funkcji": "w wykresie funkcii",
+  ", dla których funkcja ma dwa różne miejsca zerowe tego samego znaku, spełniające dodatkowy warunek:": {
+    "pl": ", dla których funkcja ma dwa różne miejsca zerowe tego samego znaku, spełniające dodatkowy warunek:",
+    "en": ", for which the function has two different zeros of the same mark, fulfilling the additional condition:"
+  },
+  "0.5: Wysokość (m) 11.3": "0. 5: Wydajność (m) 11. 3",
+  "0: Wysokość (m) 5": "0: Wydajność (m) 5",
+  "1.5: Wysokość (m) 16.3": "1.5: Wydajność (m) 16,3",
+  "10 pts": "10 ptów",
+  "1: Wysokość (m) 15": "1: Wydajność (m) 15",
+  "2.5: Wysokość (m) 11.3": "2.5: Wysoczność (m) 11.3",
+  "2: Wysokość (m) 15": "2: Wydajność (m) 15",
+  "3 pts": "3 pts",
+  "3.3: Wysokość (m) 0.1": "3.3: Wysoczność (m) 0,1",
+  "3: Wysokość (m) 5": "3: Wydajność (m) 5",
+  "AES — Lesson 9/170": "AES Superior Lesson 9 / 170",
+  "Absorbancja": "Absorbancja",
+  "Chemical calibration curves": "Krzywe kalibracji chemicznej",
+  "Chemical equilibrium and concentration models": "Równowaga chemiczna i modele koncentracji",
+  "Ciało rozpoczyna ruch prostoliniowy ze stanu spoczynku. Jego przyspieszenie w kolejnych przedziałach czasu wynosi:": {
+    "pl": "Ciało rozpoczyna ruch prostoliniowy ze stanu spoczynku. Jego przyspieszenie w kolejnych przedziałach czasu wynosi:",
+    "en": "The body starts the rectifier movement from the resting state. Its acceleration in the following time periods is:"
+  },
+  "Ciało rzucono pionowo w górę z wysokości 5 m z szybkością początkową 15 m/s.": {
+    "pl": "Ciało rzucono pionowo w górę z wysokości 5 m z szybkością początkową 15 m/s.",
+    "en": "The body was thrown vertically from 5 m high at an initial speed of 15 m/s."
+  },
+  "Convert x² − 6x + 5 to vertex form.": "Przelicz x ² -6x + 5 do formy wierzchołkowej.",
+  "Dana jest funkcja kwadratowa:": {
+    "pl": "Dana jest funkcja kwadratowa:",
+    "en": "Dana is a square function:"
+  },
+  "Derivation of vertex coordinates": "Wydobywanie współrzędnych wierzchołkowych",
+  "Discriminant and zeros": "Dyskryminator i zera",
+  "Dla wydłużenia 4 cm wartość siły wynosi 8 N.": {
+    "pl": "Dla wydłużenia 4 cm wartość siły wynosi 8 N.",
+    "en": "For an extension of 4 cm, the force value is 8 N."
+  },
+  "Enzyme saturation, receptor binding and biological models": "Zasycenie enzymatyczne, wiązanie z receptorami i modele biologiczne",
+  "Equation of a line through two points": "Równanie linii przez dwa punkty",
+  "Extrema on restricted intervals": "Ekstrema w ograniczonych odstępach czasu",
+  "Factored form": "Forma faktoryzowana",
+  "Factorize x² − 6x + 5.": "Faktorize x ² -6x + 5.",
+  "Find m such that x² − 2mx + 16 has two distinct positive zeros.": "Znajdź m takie, że x ² -2mx + 16 ma dwa różne dodatnie zera.",
+  "Find the line parallel to y = 3x + 2 through (1, 7).": "Znajdź linię równoległą do y = 3x + 2 przez (1, 7).",
+  "Find the line perpendicular to y = 2x through (2, 5).": "Znajdź linię prostopadłą do y = 2x przez (2, 5).",
+  "Find the maximum height for h(t) = 30t − 5t².": "Znajdź maksymalną wysokość dla h (t) = 30t -5t ².",
+  "Find the maximum of x(30 − x).": "Znajdź maksimum x (30 − x).",
+  "Find the range of f(x) = −2x² + 8x − 3.": "Znajdź zakres f (x) = -2x ² + 8x − 3.",
+  "Find the slope through (2, 4) and (5, 13).": "Znajdź nachylenie przez (2, 4) i (5, 13).",
+  "Find the vertex of f(x) = −2x² + 8x − 3.": "Znajdź wierzchołek f (x) = -2x ² + 8x − 3.",
+  "Find the zero of f(x) = 4x − 12.": "Znajdź zero f (x) = 4x -12.",
+  "Formuła 2015, poziom rozszerzony. The following three examination tasks were checked against archived papers and solutions.": {
+    "pl": "Formuła 2015, poziom rozszerzony. The following three examination tasks were checked against archived papers and solutions.",
+    "en": "Formula 2015, the level extended. The following three exams were checked against archived papers and solutions."
+  },
+  "General form of a quadratic function": "Ogólna forma funkcji kwadratowej",
+  "Given A = 0.15c, find c when A = 0.6.": "Biorąc pod uwagę A = 0,15c, znaleźć c kiedy A = 0.6.",
+  "Inverse-square laws and rational physical relationships": "Prawa inwersacyjnego kwadratu i racjonalne relacje fizyczne",
+  "Lesson 9 competencies": "Lekcja 9 kompetencji",
+  "Linear functions and their properties": "Funkcje liniowe i ich właściwości",
+  "Linear regression (advanced)": "Regresja liniowa (zaawansowana)",
+  "Model obowiązuje wyłącznie dla temperatur od 30°C do 44°C.": {
+    "pl": "Model obowiązuje wyłącznie dla temperatur od 30°C do 44°C.",
+    "en": "The model is valid only for temperatures from 30°C to 44°C."
+  },
+  "Next lesson — Lesson 10/170": "Następna lekcja Lekcja 10 / 170",
+  "Oblicz prędkość w chwilach": {
+    "pl": "Oblicz prędkość w chwilach",
+    "en": "Calculate speed in moments"
+  },
+  "Oblicz współczynnik sprężystości, wartość siły przy wydłużeniu 10 cm oraz energię potencjalną sprężystości dla tego wydłużenia.": {
+    "pl": "Oblicz współczynnik sprężystości, wartość siły przy wydłużeniu 10 cm oraz energię potencjalną sprężystości dla tego wydłużenia.",
+    "en": "Calculate the coefficient of elasticity, the force value at 10 cm extension and the potential energy of the flexibility for this extension."
+  },
+  "Oczekiwaną częstość heterozygot opisuje funkcja:": "Okręgowa część heterozygotowanej opisy funkcji:",
+  "Określ temperaturę optymalną oraz przedział temperatur, dla których aktywność wynosi co najmniej 84 jednostki.": {
+    "pl": "Określ temperaturę optymalną oraz przedział temperatur, dla których aktywność wynosi co najmniej 84 jednostki.",
+    "en": "Specify the optimal temperature and the temperature range for which the activity is at least 84 units."
+  },
+  "Original examination — June 2019, task 1": "Egzamin pierwotny w czerwcu 2019 r., zadanie 1",
+  "Original six-point question and marking criteria": "Oryginalne sześć punktów pytania i kryteriów znakowania",
+  "Parallel and perpendicular lines": "Linie równoległe i prostopadłe",
+  "Parameter problems and Viète's formulas": "Problemy z parametrem i formuły Viète",
+  "Początkowa masa soli w roztworze wynosi 15 g. W każdej minucie dodaje się 5 g soli.": {
+    "pl": "Początkowa masa soli w roztworze wynosi 15 g. W każdej minucie dodaje się 5 g soli.",
+    "en": "The initial weight of salt in the solution is 15 g. In each minute 5 g of salt is added."
+  },
+  "Podaj miejsce zerowe tej funkcji.": {
+    "pl": "Podaj miejsce zerowe tej funkcji.",
+    "en": "Enter the zero location of this function."
+  },
+  "Polynomial approximation and numerical modelling": "Wzorcowanie wielomianowe i modelowanie numeryczne",
+  "Polynomial division, Horner's method, Bézout's theorem": "Podział wielonomiczny, metoda Hornera, teoria Bézout 'a",
+  "Pomiń opór powietrza.": "powiat miejski.",
+  "Population genetics optimization": "Optymalizacja genetyki populacji",
+  "Position–time and velocity–time functions": "Położenie Czas i prędkość Czas funkcji",
+  "Projectile motion": "Ruch projektywny",
+  "Prostokąt posiada obwód 60 cm.": "Prostokt o powierzchni 60 cm.",
+  "Przedstaw ją w postaci kanonicznej i iloczynowej. Wyznacz współrzędne wierzchołka oraz zbiór wartości.": {
+    "pl": "Przedstaw ją w postaci kanonicznej i iloczynowej. Wyznacz współrzędne wierzchołka oraz zbiór wartości.",
+    "en": "Present it in the form of canonical and product form. Specify the coordinates of the top and the set of values."
+  },
+  "Przyspieszenie": "Przyspieszenie",
+  "Quadratic energy relationships": "Równoważne relacje energetyczne",
+  "Quadratic graph interpretation": "Wykładnia wykresu kwadratowego",
+  "Quadratic optimization": "Optymalizacja kwadratowa",
+  "Range and monotonicity": "Zakres i monotoniczność",
+  "Rational functions, asymptotes and graph transformations": "Funkcje rasowe, asymptoty i transformacje wykresów",
+  "Reveal solution and scoring structure": "Roztwory i struktura punktowa",
+  "Root multiplicity, polynomial equations and parameters": "Wielorakość korzeniowa, wielomianowe równania i parametry",
+  "Siła potrzebna do rozciągnięcia idealnej sprężyny wzrasta liniowo wraz z wydłużeniem.": {
+    "pl": "Siła potrzebna do rozciągnięcia idealnej sprężyny wzrasta liniowo wraz z wydłużeniem.",
+    "en": "The force needed to stretch the ideal spring increases linearly with an extension."
+  },
+  "Slope and intercept calculations": "Obliczenia zmienności i przechwytywania",
+  "Solve independently before revealing the answers.": "Rozwiąż to niezależnie przed ujawnieniem odpowiedzi.",
+  "Stężenie (mmol/dm³)": "Stążenie (mmol / dm ³)",
+  "This is a full-difficulty extended Matura problem integrating Lessons 5–9.": "Jest to problem z maturą, który w pełni rozszerza trudność9.",
+  "Three historical mathematics and physics tasks were verified. Chemistry and biology exercises are original. The calibration and enzyme datasets are hypothetical, while regression and the Beer–Lambert law extend beyond the core material. The complete official CKE requirement mapping remains outstanding.": "Zweryfikowano trzy historyczne zadania matematyczne i fizyczne. Ćwiczenia z chemii i biologii są oryginalne. Zestawy danych kalibracyjnych i enzymatycznych są hipotetyczne, podczas gdy regresja i prawo Beer BrittleLambert wykracza poza materiał podstawowy. Kompletne oficjalne mapowanie wymagań CKE pozostaje niespotykane.",
+  "Today we develop two of the most important mathematical models in science. Linear functions describe constant rates of change, while quadratic functions describe accelerated motion, energy relationships, geometric scaling and optimization problems.": "Obecnie opracowujemy dwa z najważniejszych modeli matematycznych w nauce. Funkcje liniowe opisują stałe tempo zmian, podczas gdy funkcje kwadratowe opisują przyspieszony ruch, relacje energetyczne, skalowanie geometryczne i problemy z optymalizacją.",
+  "Verified historical practice in this lesson": "Zweryfikowana praktyka historyczna w tej lekcji",
+  "Vertex form": "Postać wierzchołkowa",
+  "W hipotetycznym doświadczeniu aktywność enzymu w pobliżu optimum opisano funkcją:": "W hipotetycznym dodatku aktywnosc enzymu w poblizu optymalne opisano funkci:",
+  "W hipotetycznym doświadczeniu otrzymano następujące dane kalibracyjne.": {
+    "pl": "W hipotetycznym doświadczeniu otrzymano następujące dane kalibracyjne.",
+    "en": "In hypothetical experience, the following calibration data were obtained."
+  },
+  "W populacji znajdującej się w równowadze Hardy'ego–Weinberga występują dwa allele genu, A oraz a.": {
+    "pl": "W populacji znajdującej się w równowadze Hardy'ego–Weinberga występują dwa allele genu, A oraz a.",
+    "en": "In the population found in Hardy-Weinberg's balance there are two gene alleles, A and a."
+  },
+  "W temperaturze ustalonej do wody stopniowo dodawano sól. Przyjmij, że cały dodawany solut ulega rozpuszczeniu.": {
+    "pl": "W temperaturze ustalonej do wody stopniowo dodawano sól. Przyjmij, że cały dodawany solut ulega rozpuszczeniu.",
+    "en": "The salt was gradually added at a temperature fixed to the water. Take the assumption that all added salt is dissolved."
+  },
+  "We will learn to analyse more complex functions and the mathematical relationships governing nonlinear systems.": "Nauczymy się analizować bardziej złożone funkcje i matematyczne relacje rządzące systemami nielinearnymi.",
+  "Wykaż algebraicznie, że maksymalna częstość heterozygot wynosi 50%. Określ częstości obu alleli i pozostałych genotypów w tym przypadku.": {
+    "pl": "Wykaż algebraicznie, że maksymalna częstość heterozygot wynosi 50%. Określ częstości obu alleli i pozostałych genotypów w tym przypadku.",
+    "en": "Prove that the maximum heterozygot rate is 50%. Specify the frequency of both alleles and other genotypes in this case."
+  },
+  "Wyznacz funkcję wysokości od czasu, maksymalną wysokość oraz czas jej osiągnięcia.": {
+    "pl": "Wyznacz funkcję wysokości od czasu, maksymalną wysokość oraz czas jej osiągnięcia.",
+    "en": "Specify the height function from time, maximum height and time of its achievement."
+  },
+  "Wyznacz wymiary prostokąta o największym możliwym polu. Zapisz odpowiednią funkcję kwadratową i uzasadnij wynik.": {
+    "pl": "Wyznacz wymiary prostokąta o największym możliwym polu. Zapisz odpowiednią funkcję kwadratową i uzasadnij wynik.",
+    "en": "Set the size of the rectangle with the largest possible field. Save the corresponding square function and justify the result."
+  },
+  "Wyznacz wzór funkcji liniowej, której wykres przechodzi przez punkty:": {
+    "pl": "Wyznacz wzór funkcji liniowej, której wykres przechodzi przez punkty:",
+    "en": "Set a linear function pattern whose graph passes through the points:"
+  },
+  "Wyznacz zbiór argumentów, dla których funkcja:": {
+    "pl": "Wyznacz zbiór argumentów, dla których funkcja:",
+    "en": "Set a set of arguments for which the function:"
+  },
+  "Zadanie 1 — Matematyka, maj 2025, zadanie 2 [1 pkt]": {
+    "pl": "Zadanie 1 — Matematyka, maj 2025, zadanie 2 [1 pkt]",
+    "en": "Task 1 — Math, May 2025, Task 2 [1 point]"
+  },
+  "Zadanie 2 — Fizyka, czerwiec 2019, zadanie 1.1 [3 pkt]": {
+    "pl": "Zadanie 2 — Fizyka, czerwiec 2019, zadanie 1.1 [3 pkt]",
+    "en": "Task 2 — Physics, June 2019, Task 1.1 [3 points]"
+  },
+  "Zadanie 3 — Matematyka, maj 2025, zadanie 14 [6 pkt]": {
+    "pl": "Zadanie 3 — Matematyka, maj 2025, zadanie 14 [6 pkt]",
+    "en": "Task 3 — Math, May 2025, Task 14 [6 points]"
+  },
+  "Zadanie 9. Biologia [2 pkt]": {
+    "pl": "Zadanie 9. Biologia [2 pkt]",
+    "en": "Task 9. Biology [2 point]"
+  },
+  "Zakładając zależność liniową, wyznacz równanie krzywej kalibracyjnej i oblicz stężenie próbki o absorbancji 0,525.": {
+    "pl": "Zakładając zależność liniową, wyznacz równanie krzywej kalibracyjnej i oblicz stężenie próbki o absorbancji 0,525.",
+    "en": "Assuming a linear relationship, determine the calibration curve equation and calculate the sample concentration with absorbance of 0.525."
+  },
+  "Zapisz funkcję masy soli od czasu oraz oblicz, po jakim czasie masa rozpuszczonej soli wyniesie 40 g.": {
+    "pl": "Zapisz funkcję masy soli od czasu oraz oblicz, po jakim czasie masa rozpuszczonej soli wyniesie 40 g.",
+    "en": "Save the salt mass function from time and calculate how long the dissolved salt mass will be 40 g."
+  },
+  "przyjmuje wartości dodatnie.": "Przynosi wartości dodatnie.",
+  "s oraz": {
+    "pl": "s oraz",
+    "en": "s and"
+  },
+  "s. Następnie sporządź wykres zależności prędkości od czasu.": "s. Nastêpnie finansuje wysy ³ ania nale ¿no ¶ ci od czasu."
 }

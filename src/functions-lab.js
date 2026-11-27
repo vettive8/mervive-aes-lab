@@ -4,7 +4,7 @@
  const root=document.querySelector("article");
  const configs={
   8:["g(x) = a(x − h)² + k",["h",-4,4,.5,2],["k",-4,4,.5,1],["a",-3,3,.25,1]],
-  9:["f(x) = a(x − h)² + k",["a",-2,2,.25,1],["h",-3,3,.5,0],["k",-4,4,.5,0]],
+  9:["f(x) = a(x − p)² + q",["a",-3,3,.25,1],["p",-4,4,.5,1],["q",-6,6,.5,-4]],
   10:["f(x) = a/(x − h)",["a",.5,4,.5,1],["h",-3,3,.25,0]],
   11:["f(x) = bˣ",["b",.25,3,.25,2],["x",-3,3,.25,1]],
   12:["xₙ₊₁ = r xₙ(1 − xₙ)",["r",.5,4,.05,3.8],["x₀",.01,.99,.001,.2]],
@@ -13,7 +13,7 @@
   15:["v = (x, y)",["x",-5,5,.5,3],["y",-5,5,.5,4]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/quadratic|kwadrat/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -38,10 +38,10 @@
     const next=node.nextElementSibling;node.remove();node=next;
    }
   }
-  if(model===8){
+  if(model===8 || model===9){
    let snapshot=heading.nextElementSibling;
    while(snapshot && !/^H[1-6]$/.test(snapshot.tagName)){
-    if(snapshot.querySelector("svg.lesson-plot") && snapshot.textContent.includes("g(x)")){
+    if(snapshot.querySelector("svg.lesson-plot") && snapshot.textContent.includes(model===9 ? "f(x)" : "g(x)")){
      snapshot.replaceWith(panel);break;
     }
     snapshot=snapshot.nextElementSibling;
@@ -68,7 +68,18 @@
      result=(c===0?"g(x) = "+format(b):(lang==="pl"?"Wierzchołek":"Vertex")+" ("+format(a)+"; "+format(b)+")")+"   ·   "+(lang==="pl"?"Zbiór wartości":"Range")+" "+range;
      break;
     }
-    case 9:fn=x=>a*(x-b)**2+c;dots=[[b,c]];result=a===0?"f(x) = "+format(c):"a = "+format(a)+"   ·   V = ("+format(b)+"; "+format(c)+")";break;
+    case 9:{
+     fn=x=>a*(x-b)**2+c;
+     const pl=lang==="pl";
+     const roots=a===0 ? [] : c===0 ? [b] : -c/a>0 ? [b-Math.sqrt(-c/a),b+Math.sqrt(-c/a)] : [];
+     dots=a===0 ? [] : [[b,c],...roots.map(x=>[x,0])];
+     xmin=Math.min(-6,...roots.map(x=>x-1));xmax=Math.max(6,...roots.map(x=>x+1));ymin=-8;ymax=8;
+     const zeros=a===0 && c===0 ? (pl?"wszystkie liczby rzeczywiste":"all real numbers") : roots.length ? roots.map(format).join("; ") : (pl?"brak":"none");
+     const range=a===0 ? "{"+format(c)+"}" : a>0 ? "["+format(c)+", +∞)" : "(−∞, "+format(c)+"]";
+     title.textContent="f(x) = "+format(a)+"(x "+(b<0?"+":"−")+" "+format(Math.abs(b))+")² "+(c<0?"−":"+")+" "+format(Math.abs(c));
+     result=(a===0?(pl?"Funkcja stała":"Constant function"):(pl?"Wierzchołek":"Vertex")+" ("+format(b)+"; "+format(c)+")")+"   ·   "+(pl?"Miejsca zerowe":"Zeros")+": "+zeros+"   ·   "+(pl?"Zbiór wartości":"Range")+": "+range;
+     break;
+    }
     case 10:fn=x=>a/(x-b);result="x ≠ "+format(b)+"   ·   f("+format(b+1)+") = "+format(a);break;
     case 11:fn=x=>a**x;dots=[[b,fn(b)]];result=format(a)+" ^ "+format(b)+" = "+format(fn(b));break;
     case 12:{xmin=0;xmax=40;ymin=0;ymax=1;let x=b;for(let i=0;i<=40;i++){dots.push([i,x]);if(i<40)x=a*x*(1-x)}paths=[dots];result="x₄₀ ≈ "+format(x);break}
