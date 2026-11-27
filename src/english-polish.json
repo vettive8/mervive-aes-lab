@@ -3174,5 +3174,230 @@
     "pl": "b) Wyznacz",
     "en": "(b) Designation"
   },
-  "slideshare.net": "slideshare.net"
+  "slideshare.net": "slideshare.net",
+  ", dla którego funkcja:": ", dla którego funkcja:",
+  ", for the 1:1 case": ", w przypadku 1: 1",
+  ", należący do wykresu wielomianu.": ", należy do wykresu wielomianu.",
+  ", stycznej do wykresu funkcji dla": ", styczna do wykresu funkcji dla",
+  ". Podaj równania asymptot.": {
+    "pl": ". Podaj równania asymptot.",
+    "en": "Enter the equations of asymptot."
+  },
+  "22 practice points.": "22 punkty praktyki.",
+  "24 practice points.": "24 punkty praktyki.",
+  "4 points.": "4 punkty.",
+  "8 points.": "8 punktów.",
+  "A function describes the state of a system. Its derivative describes how rapidly that state changes.": "Funkcja opisuje stan systemu. Jego pochodna opisuje jak szybko zmienia się stan.",
+  "AES — Lesson 17/170": "AES Superior Lesson 17 / 170",
+  "AES — Lesson 18/170": "AES Superior Lesson 18 / 170",
+  "Acceleration": "Przyspieszenie",
+  "Advanced extrema and optimization problems": "Zaawansowane problemy z ekstremalnością i optymalizacją",
+  "Biological trade-offs and resource allocation": "Biologiczny handel i przydział zasobów",
+  "Chain rule": "Reguła łańcuchowa",
+  "Classify those stationary points.": "Utajnić te punkty stacjonarne.",
+  "Constrained optimization and variational principles": "Ograniczona optymalizacja i zasady wariancyjne",
+  "Continuity condition": "Stan ciągłości",
+  "Czas wyrażono w minutach, a stężenie w mol/dm³.": {
+    "pl": "Czas wyrażono w minutach, a stężenie w mol/dm³.",
+    "en": "The time is expressed in minutes and the concentration in mol/dm3."
+  },
+  "Dany jest model aktywności enzymatycznej:": {
+    "pl": "Dany jest model aktywności enzymatycznej:",
+    "en": "The enzyme activity model is given:"
+  },
+  "Definition of derivative": "Definicja instrumentu pochodnego",
+  "Derivative definition": "Definicja pochodna",
+  "Derivative definition and differentiation rules": "Zasady definiowania i różnicowania instrumentów pochodnych",
+  "Derivatives allow us to calculate how rapidly a system changes at any given moment. They form the mathematical foundation of differential equations, modern physics, computational biology and machine learning.": "Pochodne pozwalają nam obliczyć, jak szybko zmienia się system w danym momencie. Tworzą one matematyczną podstawę równań różniczkowych, nowoczesnej fizyki, biologii obliczeniowej i uczenia się maszyn.",
+  "Derivatives and instantaneous rates of change": "Pochodne i chwilowe współczynniki zmian",
+  "Derivatives connect position with velocity, velocity with acceleration, chemical concentration with reaction rate, population size with growth rate and mathematical models with optimization.": "Pochodne łączą pozycję z prędkością, prędkością z przyspieszeniem, stężenie chemiczne z szybkością reakcji, wielkość populacji z szybkością wzrostu i modele matematyczne z optymalizacją.",
+  "Differentiate (2x + 1)⁴.": "Zróżnicowanie (2x + 1)",
+  "Differentiate (x + 1)/(x − 1).": "Zróżnicowanie (x + 1) / (x − 1).",
+  "Differentiate (x² + 3)(x − 1).": "Zróżnicowanie (x ² + 3) (x − 1).",
+  "Differentiate 4/x.": "Zróżnicować 4 / x.",
+  "Differentiate 5x⁴ − 3x² + 8.": "Zróżnicować 5x RR- 3x ² + 8.",
+  "Differentiate e⁻³ˣ.": "Zróżnicowanie e ³ u.",
+  "Differentiate ln(2x + 1).": "Zróżnicować ln (2x + 1).",
+  "Differentiate sin(3x).": "Zróżnicowanie grzechu (3x).",
+  "Differentiate x⁷.": "Zróżnicować x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+  "Differentiate √x.": "Differentiate √ x.",
+  "Direct proof, contradiction, algebraic and geometric proofs": "Bezpośrednie dowody, sprzeczności, algebraiczne i geometryczne dowody",
+  "Dla funkcji:": "Dla funkcii:",
+  "Energy minimization and physical equilibrium": "Minimalizacja energii i równowaga fizyczna",
+  "Enzyme saturation limit": "Granica nasycenia enzymy",
+  "Exponential population growth": "Dodatkowy wzrost liczby ludności",
+  "Expression": "Wyrażenie",
+  "Find the gradient of F(x,y) = 3x² + y².": "Znajdź gradient F (x, y) = 3x ² + y ².",
+  "Find the second derivative of x⁴ − 3x².": "Znajdź drugą pochodną x ^ 3 x ².",
+  "Find the stationary points of x³ − 12x.": "Znajdź punkty stacjonarne x ³ − 12x.",
+  "Find the tangent to y = x² at x = 2.": "Znajdź tangens do y = x ² przy x = 2.",
+  "Find velocity and acceleration if x(t) = 4t² + 2t.": "Znajdź prędkość i przyspieszenie, jeśli x (t) = 4t ² + 2t.",
+  "Formula": "Wzór",
+  "Formuła 2015, mathematics, extended level. The following three problems were verified against published examination archives.": {
+    "pl": "Formuła 2015, mathematics, extended level. The following three problems were verified against published examination archives.",
+    "en": "Formula 2015, mathematics, extended level. The following three problems were verified against published exam archives."
+  },
+  "Formuła 2015, mathematics, extended level. Three questions verified against published examination archives and paraphrased below.": {
+    "pl": "Formuła 2015, mathematics, extended level. Three questions verified against published examination archives and paraphrased below.",
+    "en": "Formula 2015, mathematicals, extended level. Three questions verified against published exam archives and paraphrased below."
+  },
+  "Gradient descent": "Schodzenie gradientu",
+  "Graphical limitation: the first English illustration contains a misplaced horizontal guide, and the secant illustration in Section 12 is schematic rather than geometrically exact. Use the mathematical formulas and worked calculations as authoritative. The full official CKE requirement mapping remains outstanding.": "Ograniczenie graficzne: pierwsza angielska ilustracja zawiera błędny przewodnik poziomy, a secant ilustracja w sekcji 12 jest schematyczna, a nie geometrycznie dokładna. Użyj wzorów matematycznych i przerobione obliczenia jako autorytatywne. Pełne oficjalne mapowanie wymagań CKE pozostaje niezmienione.",
+  "Historical examination archive — tasks 1 and 2": "Historyczne archiwum egzaminacyjne zadań1 i 2",
+  "Korzystając z definicji pochodnej, wykaż, że:": "Korzystający z definicji podej, wypisz, że:",
+  "Korzystając z definicji prędkości chwilowej, oblicz prędkość ciała w chwili": {
+    "pl": "Korzystając z definicji prędkości chwilowej, oblicz prędkość ciała w chwili",
+    "en": "Using the definition of instantaneous speed, calculate the speed of the body at the moment"
+  },
+  "Liczba −2 jest jego pierwiastkiem. Styczna do wykresu w punkcie": {
+    "pl": "Liczba −2 jest jego pierwiastkiem. Styczna do wykresu w punkcie",
+    "en": "The number −2 is its element. The tangent to the graph at the point"
+  },
+  "Liczebność hipotetycznej populacji opisuje model:": "Licencja hipotetyczna populacja opisuje model:",
+  "Limit": "Limit",
+  "Limits allow us to describe what happens as a quantity approaches a particular value, becomes arbitrarily large or undergoes increasingly small changes.": "Granice pozwalają nam opisać, co się dzieje, gdy ilość zbliża się do konkretnej wartości, staje się arbitralnie duża lub przechodzi coraz mniejsze zmiany.",
+  "Logistic growth limit": "Granica wzrostu logistycznego",
+  "Logistic population growth": "Wzrost populacji logistycznej",
+  "Maximum score:": "Maksymalny wynik:",
+  "Next lesson — Lesson 18/170": "Następna lekcja Lekcja 18 / 170",
+  "Next lesson — Lesson 19/170": "Następna lekcja Lekcja 19 / 170",
+  "Oblicz granicę:": {
+    "pl": "Oblicz granicę:",
+    "en": "Calculate the limit:"
+  },
+  "Oblicz jej pochodną względem stężenia substratu. Wykaż, że szybkość reakcji rośnie, ale jej przyrosty dla jednakowych przyrostów stężenia stają się coraz mniejsze.": {
+    "pl": "Oblicz jej pochodną względem stężenia substratu. Wykaż, że szybkość reakcji rośnie, ale jej przyrosty dla jednakowych przyrostów stężenia stają się coraz mniejsze.",
+    "en": "Calculate its derivative relative to the concentration of the substrate. Show that the rate of response is increasing, but its increments for the same increments of the concentration are becoming smaller."
+  },
+  "Oblicz wartość graniczną szybkości reakcji oraz szybkość dla stężenia substratu 5 mmol/dm³. Wyjaśnij biologiczne znaczenie wartości granicznej.": {
+    "pl": "Oblicz wartość graniczną szybkości reakcji oraz szybkość dla stężenia substratu 5 mmol/dm³. Wyjaśnij biologiczne znaczenie wartości granicznej.",
+    "en": "Calculate the response limit and the rate for substrate concentration of 5 mmol/dm3. Explain the biological significance of the limit."
+  },
+  "Only two lessons remain in our initial mathematical foundation. After Lesson 20, we begin the systematic physics curriculum, followed by general chemistry, organic chemistry, molecular biology and human physiology.": "Po lekcjach 20, rozpoczynamy systematyczną naukę fizyki, a następnie ogólną chemię, chemię organiczną, biologię molekularną i fizjologię ludzką.",
+  "Original examination — June 2024": "Egzamin pierwotny czerwiec 2024",
+  "Original examination — June 2025, task 11": "Egzamin pierwotny Czerwiec 2025, zadanie 11",
+  "Original examination — May 2024, task 9": "Egzamin pierwotny: maj 2024, zadanie 9",
+  "Original exercises combining all four disciplines.": "Oryginalne ćwiczenia łączące wszystkie cztery dyscypliny.",
+  "Original task — June 2024, Formuła 2015": {
+    "pl": "Original task — June 2024, Formuła 2015",
+    "en": "Original Task — June 2024, Formula 2015"
+  },
+  "Partial derivatives, gradients and gradient descent": "Pochodne cząstkowe, gradienty i gradienty",
+  "Population growth rates and physiological models": "Wskaźniki wzrostu populacji i modele fizjologiczne",
+  "Power": "Moc",
+  "Power rule": "Reguła mocy",
+  "Położenie ciała opisuje funkcja:": {
+    "pl": "Położenie ciała opisuje funkcja:",
+    "en": "The position of the body describes the function:"
+  },
+  "Product rule": "Reguła produktu",
+  "Quotient rule": "Zasada kwotowania",
+  "Reaction rate": "Wskaźnik reakcji",
+  "Reaction rates and concentration derivatives": "Wskaźniki reakcji i pochodne stężenia",
+  "Stationary point": "Punkt stacjonarny",
+  "Stężenie produktu w hipotetycznej reakcji odwracalnej opisuje funkcja:": "Istnienie produktu w hipotetycznej pracy odwrotnej opisy funkcji:",
+  "Stężenie substratu w modelowej reakcji pierwszego rzędu opisuje funkcja:": "Istnienie substratu w modelowej postaci twórczości pierwszego wiersza opisuje funkcję:",
+  "Szybkość reakcji enzymatycznej opisuje funkcja:": "Szybkowa reakcja enzymatyczna opisy funkcji:",
+  "Tangent equation": "Równanie tangens",
+  "Tangent equations, monotonicity and extrema": "Równania tangensowe, monotoniczność i ekstrema",
+  "Tempo wzrostu hipotetycznej populacji opisuje funkcja:": "Tempo wzrostu liczby ludności opisuje wyniki:",
+  "The three historical questions were verified against secondary archives of CKE examinations. The integrated science exercises are original. Partial derivatives, gradient descent and detailed differential kinetic models are supplementary. The initial secant–tangent drawings are schematic and contain misplaced line segments; use the exact derivative calculations and tangent equation in Section 6 instead. Complete official CKE requirement mapping remains outstanding.": "Trzy historyczne pytania zostały zweryfikowane w odniesieniu do wtórnych archiwów egzaminów CKE. Zintegrowane ćwiczenia naukowe są oryginalne. Pochodne cząstkowe, nachylenie i szczegółowe modele kinetyczne różnicowe są uzupełniające. Wstępne rysunki secant contingent są schematyczne i zawierają błędnie umieszczone segmenty linii; zamiast tego użyj dokładnych obliczeń pochodnych i równania tangens w sekcji 6.",
+  "The three historical questions were verified against secondary examination archives. All integrated exercises and scientific model datasets are original. Formal epsilon–delta analysis and detailed kinetic models are supplementary knowledge.": "Trzy historyczne pytania zostały zweryfikowane w oparciu o archiwa wtórne badań. Wszystkie zintegrowane ćwiczenia i zestawy danych modeli naukowych są oryginalne. Formalna analiza epsilon distindelta i szczegółowe modele kinetyczne są uzupełniającą wiedzą.",
+  "They are the foundation of differential calculus, integral calculus, instantaneous velocity, chemical equilibrium models, biological saturation and numerical simulations.": "Są one podstawą różniczkowych obliczeń, całkowych obliczeń, chwilowej prędkości, modeli równowagi chemicznej, nasycenia biologicznego i symulacji numerycznych.",
+  "This is the foundation of differential calculus.": "To jest podstawa różniczkowych obliczeń.",
+  "Velocity": "Prędkość",
+  "Velocity, acceleration, power and instantaneous changes": "Prędkość, przyspieszenie, moc i chwilowe zmiany",
+  "W modelu ruchu ciała z oporem:": {
+    "pl": "W modelu ruchu ciała z oporem:",
+    "en": "In the body movement model with resistance:"
+  },
+  "W ruchu harmonicznym:": "W ruchu harmonicznym:",
+  "Wyznacz funkcje prędkości i przyspieszenia oraz oblicz ich wartości po trzech sekundach.": {
+    "pl": "Wyznacz funkcje prędkości i przyspieszenia oraz oblicz ich wartości po trzech sekundach.",
+    "en": "Determine the speed and acceleration functions and calculate their values after three seconds."
+  },
+  "Wyznacz funkcję prędkości oraz maksymalną wartość szybkości.": {
+    "pl": "Wyznacz funkcję prędkości oraz maksymalną wartość szybkości.",
+    "en": "Specify the speed function and the maximum speed value."
+  },
+  "Wyznacz funkcję szybkości reakcji oraz szybkość początkową. Wyjaśnij, dlaczego szybkość maleje w czasie.": {
+    "pl": "Wyznacz funkcję szybkości reakcji oraz szybkość początkową. Wyjaśnij, dlaczego szybkość maleje w czasie.",
+    "en": "Determine the function of the reaction rate and the initial speed. Explain why the speed is decreasing over time."
+  },
+  "Wyznacz liczebność początkową i graniczną. Podaj jeden czynnik środowiskowy mogący wpływać na pojemność środowiska.": {
+    "pl": "Wyznacz liczebność początkową i graniczną. Podaj jeden czynnik środowiskowy mogący wpływać na pojemność środowiska.",
+    "en": "Specify the initial and limit number. Specify one environmental factor that can affect the environmental capacity."
+  },
+  "Wyznacz liczebność, dla której tempo wzrostu jest największe, oraz wartość tego tempa.": {
+    "pl": "Wyznacz liczebność, dla której tempo wzrostu jest największe, oraz wartość tego tempa.",
+    "en": "Determine the number for which the growth rate is highest, and the value of this rate."
+  },
+  "Wyznacz obie granice jednostronne funkcji:": {
+    "pl": "Wyznacz obie granice jednostronne funkcji:",
+    "en": "Set both one-sided limits for functions:"
+  },
+  "Wyznacz prędkość początkową oraz graniczną. Wyjaśnij fizyczne znaczenie drugiej wartości.": {
+    "pl": "Wyznacz prędkość początkową oraz graniczną. Wyjaśnij fizyczne znaczenie drugiej wartości.",
+    "en": "Set the initial and limit speed. Explain the physical meaning of the second value."
+  },
+  "Wyznacz równanie stycznej do wykresu funkcji:": {
+    "pl": "Wyznacz równanie stycznej do wykresu funkcji:",
+    "en": "Set the tangential equation to the function graph:"
+  },
+  "Wyznacz stężenie początkowe i graniczne. Wyjaśnij, dlaczego ustalenie się stężenia nie oznacza ustania reakcji w stanie równowagi.": {
+    "pl": "Wyznacz stężenie początkowe i graniczne. Wyjaśnij, dlaczego ustalenie się stężenia nie oznacza ustania reakcji w stanie równowagi.",
+    "en": "Determine the initial and limit concentration. Explain why concentration setting does not mean a steady state reaction to stop."
+  },
+  "Wyznacz współczynnik kierunkowy stycznej do jej wykresu w punkcie": {
+    "pl": "Wyznacz współczynnik kierunkowy stycznej do jej wykresu w punkcie",
+    "en": "Determine the tangential to its graph at the point"
+  },
+  "Yield, efficiency and thermodynamic constraints": "Ograniczenia w zakresie pozyskiwania, wydajności i termodynamiki",
+  "Zadanie 1 — Czerwiec 2024, zadanie 4 (1 pkt)": {
+    "pl": "Zadanie 1 — Czerwiec 2024, zadanie 4 (1 pkt)",
+    "en": "Task 1 — June 2024, Task 4 (1 point)"
+  },
+  "Zadanie 1 — Matematyka, maj 2025, zadanie 4 (1 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, maj 2025, zadanie 4 (1 pkt)",
+    "en": "Task 1 — Math, May 2025, Task 4 (1 point)"
+  },
+  "Zadanie 2 — Maj 2024, zadanie 9 (3 pkt)": {
+    "pl": "Zadanie 2 — Maj 2024, zadanie 9 (3 pkt)",
+    "en": "Task 2 — May 2024, Task 9 (3 points)"
+  },
+  "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 4 (1 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 4 (1 pkt)",
+    "en": "Task 2 — Math, June 2025, Task 4 (1 point)"
+  },
+  "Zadanie 3 — Czerwiec 2025, zadanie 11 (4 pkt)": {
+    "pl": "Zadanie 3 — Czerwiec 2025, zadanie 11 (4 pkt)",
+    "en": "Task 3 — June 2025, Task 11 (4 points)"
+  },
+  "Zadanie 3 — Matematyka, czerwiec 2024, zadanie 5 (2 pkt)": {
+    "pl": "Zadanie 3 — Matematyka, czerwiec 2024, zadanie 5 (2 pkt)",
+    "en": "Task 3 — Mathematics, June 2024, Task 5 (2 points)"
+  },
+  "Zapisz cyfrę jedności oraz pierwsze dwie cyfry po przecinku otrzymanego wyniku.": {
+    "pl": "Zapisz cyfrę jedności oraz pierwsze dwie cyfry po przecinku otrzymanego wyniku.",
+    "en": "Write the unity digit and the first two digits after the decimal point of the result."
+  },
+  "jest ciągła w punkcie": {
+    "pl": "jest ciągła w punkcie",
+    "en": "is continuous at the point"
+  },
+  "oraz granicę przy": {
+    "pl": "oraz granicę przy",
+    "en": "and the border at"
+  },
+  "prostej": "prostej",
+  "przechodzi również przez punkt": "Przewoźnicy inni przez punkt",
+  "w punkcie": "w punkt",
+  "w punkcie o pierwszej współrzędnej 3.": {
+    "pl": "w punkcie o pierwszej współrzędnej 3.",
+    "en": "at a point at first coordinate 3."
+  },
+  "wyznacz pochodną, przedziały monotoniczności oraz wszystkie ekstrema lokalne.": {
+    "pl": "wyznacz pochodną, przedziały monotoniczności oraz wszystkie ekstrema lokalne.",
+    "en": "determine the derivative, the monotony ranges and all local extremes."
+  }
 }

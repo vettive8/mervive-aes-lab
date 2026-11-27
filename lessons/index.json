@@ -106,5 +106,17 @@
     "pl": "Lekcja 16 · Geometria przestrzenna i stereometria",
     "en": "Lesson 16 · Spatial geometry and stereometry",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-17",
+    "pl": "Lekcja 17 · Granice, ciągłość i nieskończoność",
+    "en": "Lesson 17 · Limits, continuity and infinity",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-18",
+    "pl": "Lekcja 18 · Pochodne i chwilowe tempo zmian",
+    "en": "Lesson 18 · Derivatives and instantaneous rates of change",
+    "prompt": "n"
   }
 ]
