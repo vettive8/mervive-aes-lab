@@ -27,10 +27,12 @@
   29:["F(r) / F(r₀) = (r₀/r)²",["r / r₀",1,5,.1,2]],
   30:["Δp = ρgh",["h (m)",0,10,.25,2],["ρ (kg/m³)",700,1300,10,1000]],
   31:["⟨Eₖ⟩ = (3/2) kʙ T",["T (K)",100,600,10,300]],
+  32:["pV = nRT",["V (L)",5,50,.5,25],["T (K)",200,500,5,300]],
+  33:["ΔU = Q − W",["Q (J)",-500,500,10,300],["W (J)",-500,500,10,100]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -49,6 +51,8 @@
     28:[["Kąt między wektorem położenia a siłą","Odległość od osi"],["Angle between position and force","Distance from axis"]],
     29:[["Odległość w jednostkach r₀"],["Distance in units of r₀"]],
     30:[["Głębokość","Gęstość płynu"],["Depth","Fluid density"]],
+    32:[["Objętość","Temperatura"],["Volume","Temperature"]],
+    33:[["Ciepło dostarczone do układu","Praca wykonana przez układ"],["Heat added to the system","Work done by the system"]],
     31:[["Temperatura gazu doskonałego"],["Ideal gas temperature"]],
     27:[["Szybkość","Promień"],["Speed","Radius"]]
    };
@@ -199,6 +203,14 @@
      xmin=0;xmax=600;ymin=0;ymax=13;fn=t=>1.5*.01380649*t;dots=[[a,fn(a)]];
      result="⟨Eₖ⟩ ≈ "+format(fn(a))+" × 10⁻²¹ J";
      break;
+    case 32:
+     xmin=0;xmax=50;ymin=0;ymax=850;fn=volume=>volume>=5?8.314462618*b/volume:NaN;dots=[[a,fn(a)]];
+     result="n = 1 mol   ·   p ≈ "+format(fn(a))+" kPa";
+     break;
+    case 33:
+     xmin=-500;xmax=500;ymin=-1000;ymax=1000;fn=heat=>heat-b;dots=[[a,fn(a)]];
+     result="ΔU = "+format(fn(a))+" J";
+     break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -227,7 +239,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);

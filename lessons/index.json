@@ -196,5 +196,17 @@
     "pl": "Lekcja 31 · Temperatura, ruch cieplny i energia wewnętrzna",
     "en": "Lesson 31 · Temperature, thermal motion and internal energy",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-32",
+    "pl": "Lekcja 32 · Prawa gazowe i teoria kinetyczno-molekularna",
+    "en": "Lesson 32 · Gas laws and molecular kinetic theory",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-33",
+    "pl": "Lekcja 33 · Termodynamika — energia, entropia i kierunek przemian",
+    "en": "Lesson 33 · Thermodynamics — energy, entropy and the direction of physical processes",
+    "prompt": "n"
   }
 ]

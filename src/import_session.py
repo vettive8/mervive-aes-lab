@@ -22,6 +22,8 @@ names.update({
  28:('Dynamika ruchu obrotowego','Rotational dynamics'),
  29:('Grawitacja i mechanika orbitalna','Gravitation and orbital mechanics'),
  30:('Mechanika płynów, ciśnienie i siła wyporu','Fluid mechanics, pressure and buoyancy'),
+ 32:('Prawa gazowe i teoria kinetyczno-molekularna','Gas laws and molecular kinetic theory'),
+ 33:('Termodynamika — energia, entropia i kierunek przemian','Thermodynamics — energy, entropy and the direction of physical processes'),
  31:('Temperatura, ruch cieplny i energia wewnętrzna','Temperature, thermal motion and internal energy'),
  27:('Ruch po okręgu','Circular motion — the physics of rotation'),
  23:('Zasady dynamiki Newtona','Newton’s laws and dynamics'),

@@ -5493,5 +5493,346 @@
     "pl": "— masa umieszczonego w nim piasku.",
     "en": "— the mass of sand contained therein."
   },
-  "— objętość zanurzonej części pojemnika.": "Podjęcie decyzji dotyczącej części pojemniki."
+  "— objętość zanurzonej części pojemnika.": "Podjęcie decyzji dotyczącej części pojemniki.",
+  ", zakładając stałość entalpii i entropii reakcji.": {
+    "pl": ", zakładając stałość entalpii i entropii reakcji.",
+    "en": ", assuming a constancy of entalpy and entropy of reaction."
+  },
+  "0,4 MPa": "0,4 MPa",
+  "0,6 MPa": "0,6 MPa",
+  "1. A gas absorbs 500 J and performs 200 J of work. Find ΔU.": "1. Gaz pochłania 500 J i wykonuje 200 J pracy. Znajdź ΔU.",
+  "1. How many moles are contained in 88 g of CO₂?": "1. Ile moli jest zawartych w 88 g CO",
+  "10. A gas expands by 0.02 m³ against a constant pressure of 100 kPa. Find its work.": "10. Gaz rozszerza się o 0,02 m ³ przy stałym ciśnieniu 100 kPa. Znajdź jego pracę.",
+  "10. Can a cyclic heat engine operating solely between 600 K and 300 K achieve 75% efficiency?": "10. Czy cykliczny silnik cieplny pracujący wyłącznie pomiędzy 600 K a 300 K może osiągnąć 75% wydajności?",
+  "11. A refrigerator extracts 600 J using 200 J of work. Find its COP.": "11. Lodówka wyciąga 600 J przy użyciu 200 J pracy. Znajdź jej COP.",
+  "11. Find the expansion work performed during an isochoric process.": "11. Znajdź prace ekspansji przeprowadzone podczas procesu izochrystycznego.",
+  "11.67% of the full 60-point paper.": "11.67% pełnego 60-punktowego papieru.",
+  "12. A gas mixture contains 30 mol% oxygen at 200 kPa. Find oxygen partial pressure.": "12. Mieszanina gazów zawiera 30 mol% tlenu przy 200 kPa. Znajdź ciśnienie częściowe tlenu.",
+  "12. An equilibrium isothermal reversible process absorbs 900 J at 300 K. Find the system's entropy change.": "12. Równowaga izotermalny odwracalny proces absorbuje 900 J przy 300 K. Znajdź zmiany entropii systemu.",
+  "13. An exothermic reaction has ΔH = −80 kJ/mol. What is the heat exchanged at constant pressure for one mole of reaction, assuming only pressure–volume work?": "13. Reakcja egzotermiczna ma ΔH = -80 kJ / mol. Jakie ciepło jest wymieniane przy stałym ciśnieniu dla jednego mola reakcji, przy założeniu, że tylko ciśnienie ciśnienie pracy objętości?",
+  "13. Compare the densities of CO₂ and N₂ at equal pressure and temperature.": "13. Porównaj gęstość CO",
+  "14. For ΔH = 30 kJ/mol, ΔS = 0.1 kJ/(mol·K) and T = 400 K, calculate ΔG.": "14. Dla ΔH = 30 kJ / mol, ΔS = 0,1 kJ / (mol · K) i T = 400 K, obliczyć ΔG.",
+  "14. Why does oxygen availability decrease at high altitude?": "14. Dlaczego dostępność tlenu zmniejsza się na wysokich wysokościach?",
+  "15. At what conditions do real gases typically deviate most from ideal behaviour?": "15. W jakich warunkach rzeczywiste gazy zazwyczaj odbiegają od idealnego zachowania?",
+  "15. Do living organisms violate the second law by building ordered structures?": "15. Czy żywe organizmy naruszają drugie prawo budując uporządkowane struktury?",
+  "2. A gas releases 100 J of heat while 250 J of work is performed on it. Find ΔU.": "2. Gaz uwalnia 100 J ciepła, podczas gdy 250 J pracy jest wykonywana na nim. Znajdź ΔU.",
+  "2. How many molecules are contained in 2 mol of gas?": "2. Ile cząsteczek zawiera się w 2 mol gazu?",
+  "26.1 J useful work": "26.1 J użyteczna praca",
+  "3. A gas absorbs 400 J during isochoric heating. Find its change in internal energy.": "3. Gaz absorbuje 400 J podczas ogrzewania izochrycznego. Znajdź jego zmianę w energii wewnętrznej.",
+  "3. Convert 300 cm³ into cubic metres.": "3. Przelicz 300 cm ³ na metry sześcienne.",
+  "38.7 J rejected heat": "38,7 J odrzucono ciepło",
+  "4. An ideal gas expands isothermally and performs 300 J of work. How much heat does it absorb?": "4. Idealny gaz rozszerza się izothermalnie i wykonuje 300 J pracy. Ile ciepła pochłania?",
+  "4. Convert 2.5 MPa into pascals.": "4. Przelicz 2,5 MPa na pascale.",
+  "5. A gas is compressed to one-quarter of its volume isothermally. What happens to pressure?": "5. Gaz jest sprężony do jednej czwartej jego objętości izothermatycznie. Co dzieje się z ciśnieniem?",
+  "5. A gas performs 200 J of work during adiabatic expansion. Find ΔU.": "5. Gaz wykonuje 200 J pracy podczas ekspansji adiabetycznej. Znajdź ΔU.",
+  "6. Find the change in internal energy after a complete thermodynamic cycle.": "6. Znajdź zmiany w energii wewnętrznej po kompletnym cyklu termodynamicznym.",
+  "6. The absolute temperature of a gas doubles at constant pressure. What happens to volume?": "6. Temperatura bezwzględna gazu podwaja się pod stałym ciśnieniem. Co się dzieje z objętością?",
+  "61.3 J useful work": "61.3 J użyteczna praca",
+  "7. An engine absorbs 800 J and rejects 500 J. Find useful work.": "7. Silnik absorbuje 800 J i odrzuca 500 J. Znajdź użyteczną pracę.",
+  "7. The absolute temperature increases by 50% at constant volume. What happens to pressure?": "7. Temperatura bezwzględna wzrasta o 50% przy stałej objętości. Co się dzieje z ciśnieniem?",
+  "73.9 J rejected heat": "73.9 J odrzucił ciepło",
+  "8. A gas occupies 4 L at 200 kPa. Find its volume at 100 kPa at constant temperature.": "8. Gaz zajmuje 4 l przy 200 kPa. Ustalić jego objętość przy 100 kPa w stałej temperaturze.",
+  "8. Find that engine's efficiency.": "8. Znajdź sprawność silnika.",
+  "9. Calculate the approximate volume of 3 mol of ideal gas under conventional normal conditions.": "9. Obliczyć przybliżoną objętość 3 mol idealnego gazu w normalnych warunkach konwencjonalnych.",
+  "9. Find Carnot efficiency between 800 K and 400 K.": "9. Znajdź wydajność Carnot między 800 K i 400 K.",
+  "AES — Lesson 32/170": "AES Superior Lesson 32 / 170",
+  "AES — Lesson 33/170": "AES Superior Lesson 33 / 170",
+  "Adiabatic processes, heat engines and refrigerators": "Procesy adiabetyczne, silniki cieplne i chłodziarko-zamrażarki",
+  "Alternative sign convention": "Alternatywna konwencja znaków",
+  "Amount of substance": "Ilość substancji",
+  "Biological rhythms and physiological oscillations": "Rytmy biologiczne i oscylacje fizjologiczne",
+  "Carnot efficiency": "Sprawność wózka",
+  "Ciepło molowe azotu przy stałej objętości wynosi około 21 J/(mol·K).": {
+    "pl": "Ciepło molowe azotu przy stałej objętości wynosi około 21 J/(mol·K).",
+    "en": "The nitrogen mole heat at constant volume is approximately 21 J/(mol·K)."
+  },
+  "Ciśnienie": "Ciśnienie",
+  "Combined gas law": "Prawo dotyczące gazu kombinowanego",
+  "Complete cycle": "Cykl całkowity",
+  "Compressibility factor [ADV]": "Współczynnik kompresji [ADV]",
+  "Damping, forced oscillations and resonance": "Tłumienie, wymuszone oscylacje i rezonans",
+  "Differential equations and nonlinear oscillators": "Równania różnicowe i nieliniowe oscylatory",
+  "Dla silnika S₂:": "Dla silnika S Ř:",
+  "Dwa mole gazu ogrzano izobarycznie od 300 K do 450 K.": "Dwa mole gazu ogrzano izobarycznie od 300 K do 450 K",
+  "Energia wewnętrzna gazu wzrosła.": {
+    "pl": "Energia wewnętrzna gazu wzrosła.",
+    "en": "The internal energy of the gas has increased."
+  },
+  "Energy balance of both engines": "Bilans energetyczny obu silników",
+  "Energy is conserved, yet physical processes have a preferred direction.": "Energia jest zachowana, ale procesy fizyczne mają preferowany kierunek.",
+  "Engine S₁ — maximum theoretical efficiency": "Silnik S jest maksymalną sprawnością teoretyczną",
+  "Engine S₂ — lower efficiency": "Silnik S ′ jest mniej sprawny",
+  "Enthalpy": "Entalpia",
+  "Enthalpy, entropy and Gibbs free energy": "Energia wolna od entalpii, entropii i Gibbsa",
+  "First and second laws of thermodynamics": "Pierwsze i drugie prawo termodynamiki",
+  "Fizyka — 18 maja 2020, Formuła 2015, zadania 6.1–6.3 (6 pkt)": {
+    "pl": "Fizyka — 18 maja 2020, Formuła 2015, zadania 6.1–6.3 (6 pkt)",
+    "en": "Physics — May 18, 2020, Formula 2015, tasks 6.1–6.3 (6 points)"
+  },
+  "Fizyka — 18 maja 2021, Formuła 2015, zadania 7.1–7.5 (7 pkt)": {
+    "pl": "Fizyka — 18 maja 2021, Formuła 2015, zadania 7.1–7.5 (7 pkt)",
+    "en": "Physics — May 18, 2021, Formula 2015, Tasks 7.1–7.5 (7 points)"
+  },
+  "Gas density": "Gęstość gazu",
+  "Gas laws establish the mathematical relationships between pressure, volume, temperature and the quantity of matter.": "Prawo gazowe określa matematyczne zależności między ciśnieniem, objętością, temperaturą i ilością materii.",
+  "Gaz pobiera 1200 J ciepła i wykonuje pracę 450 J.": {
+    "pl": "Gaz pobiera 1200 J ciepła i wykonuje pracę 450 J.",
+    "en": "The gas takes 1200 J heat and performs 450 J."
+  },
+  "Gaz pobrał ciepło.": {
+    "pl": "Gaz pobrał ciepło.",
+    "en": "The gas's taken heat."
+  },
+  "Gaz wykonał pracę objętościową.": {
+    "pl": "Gaz wykonał pracę objętościową.",
+    "en": "Gas did the volumetric work."
+  },
+  "Gaz zajmuje objętość 12 dm³ pod ciśnieniem 150 kPa. Został sprężony izotermicznie do objętości 4 dm³.": {
+    "pl": "Gaz zajmuje objętość 12 dm³ pod ciśnieniem 150 kPa. Został sprężony izotermicznie do objętości 4 dm³.",
+    "en": "The gas occupies a volume of 12 dm3 at 150 kPa. It was compressed isothermally to a volume of 4 dm3."
+  },
+  "Gaz znajdujący się w sztywnym zbiorniku ma temperaturę 27°C i ciśnienie 200 kPa.": "Gaz zmodernizowany znajduje się w warunkach zbytu ma temperaturę 27 ° C i 200 kPa.",
+  "Gibbs free energy [ADV]": "Energia wolna od Gibbs [ADV]",
+  "Heat engine": "Silnik cieplny",
+  "Heat pump COP": "Pompa ciepła COP",
+  "Hess's law": "Prawo Hessa",
+  "Hipotetyczna reakcja charakteryzuje się:": "Hipotetyczna recepcja czarteruje się:",
+  "Hot objects cool down. Gases expand into available space. Chemical reactions approach equilibrium. Living organisms maintain their internal organization by continuously exchanging energy and matter with their surroundings.": "Gorące obiekty ostygły. Gazy rozszerzają się w dostępną przestrzeń. Reakcje chemiczne zbliżają się do równowagi. Żywe organizmy utrzymują swoją wewnętrzną organizację przez ciągłą wymianę energii i materii z ich otoczenia.",
+  "I verified the question, numerical data and point allocations directly against screenshots of pages 10–11 of the original examination paper.": "Zweryfikowałem pytanie, dane liczbowe i przydziały punktów bezpośrednio na zrzuty ekranu na stronach 10 i 11 oryginalnego dokumentu egzaminacyjnego.",
+  "I verified this complete task, including its graph and point allocations, against pages 14–15 of the original examination paper.": "Zweryfikowałem to pełne zadanie, łącznie z jego wykresem i przydziałem punktów, na stronach 14 i 15 oryginalnego dokumentu egzaminacyjnego.",
+  "Isobaric heating": "Ogrzewanie izoburtowe",
+  "Isobaric process": "Proces izobaryczny",
+  "Isobaric work": "Roboty izobaryczne",
+  "Isochoric heating": "Ogrzewanie izochryczne",
+  "Isochoric process": "Proces isochoryczny",
+  "Isothermal process": "Proces izoglukozy",
+  "Każdy silnik pobiera 100 J ciepła w jednym cyklu.": {
+    "pl": "Każdy silnik pobiera 100 J ciepła w jednym cyklu.",
+    "en": "Each engine takes 100 J heat in one cycle."
+  },
+  "Kinetic theory pressure": "Ciśnienie teorii kinetycznej",
+  "Mayer's relation": "Relacja Mayer 'a",
+  "Microscopic gas equation": "Mikroskopijne równanie gazowe",
+  "Mieszanina zawiera 3 mole azotu i 2 mole tlenu. Ciśnienie całkowite wynosi 250 kPa.": {
+    "pl": "Mieszanina zawiera 3 mole azotu i 2 mole tlenu. Ciśnienie całkowite wynosi 250 kPa.",
+    "en": "The mixture contains 3 moles of nitrogen and 2 moles of oxygen. Total pressure is 250 kPa."
+  },
+  "Molar volume": "Objętość molowa",
+  "Molecular vibrations": "Wibracje molekularne",
+  "Monatomic ideal gas": "Gaz monatomowy idealny",
+  "Next lesson — Lesson 33/170": "Następna lekcja Lekcja 33 / 170",
+  "Next lesson — Lesson 34/170": "Następna lekcja Lekcja 34 / 170",
+  "Number of molecules": "Liczba cząsteczek",
+  "Oblicz całkowitą zmianę energii swobodnej, określ termodynamiczny kierunek procesu oraz wyjaśnij znaczenie sprzężenia energetycznego dla metabolizmu.": {
+    "pl": "Oblicz całkowitą zmianę energii swobodnej, określ termodynamiczny kierunek procesu oraz wyjaśnij znaczenie sprzężenia energetycznego dla metabolizmu.",
+    "en": "Calculate the total change in free energy, define the thermodynamic direction of the process and explain the importance of energy coupling for metabolism."
+  },
+  "Oblicz ciepło pobrane podczas ogrzewania gazu.": {
+    "pl": "Oblicz ciepło pobrane podczas ogrzewania gazu.",
+    "en": "Calculate the heat collected during the heating of the gas."
+  },
+  "Oblicz ciśnienie gazu, liczbę cząsteczek oraz średnią energię kinetyczną ruchu postępowego pojedynczej cząsteczki.": {
+    "pl": "Oblicz ciśnienie gazu, liczbę cząsteczek oraz średnią energię kinetyczną ruchu postępowego pojedynczej cząsteczki.",
+    "en": "Calculate the gas pressure, the number of molecules and the average kinetic energy of the progressive motion of a single molecule."
+  },
+  "Oblicz ciśnienie końcowe, stosunek ciśnień końcowego i początkowego oraz wyjaśnij mikroskopową przyczynę wzrostu ciśnienia.": {
+    "pl": "Oblicz ciśnienie końcowe, stosunek ciśnień końcowego i początkowego oraz wyjaśnij mikroskopową przyczynę wzrostu ciśnienia.",
+    "en": "Calculate the final pressure, the ratio of the final and initial pressures and explain the microscopic cause of the increase in pressure."
+  },
+  "Oblicz ilość ciepła dostarczonego do ogrzewanego pomieszczenia oraz współczynniki wydajności chłodniczej i grzewczej.": {
+    "pl": "Oblicz ilość ciepła dostarczonego do ogrzewanego pomieszczenia oraz współczynniki wydajności chłodniczej i grzewczej.",
+    "en": "Calculate the amount of heat delivered to the heated room and the cooling and heating performance factors."
+  },
+  "Oblicz ilość ciepła oddawanego przez silnik S₂ podczas jednego cyklu.": {
+    "pl": "Oblicz ilość ciepła oddawanego przez silnik S₂ podczas jednego cyklu.",
+    "en": "Calculate the amount of heat given by the S2 engine during one cycle."
+  },
+  "Oblicz końcowe ciśnienie i procentowy wzrost jego wartości. Wyznacz pracę objętościową.": {
+    "pl": "Oblicz końcowe ciśnienie i procentowy wzrost jego wartości. Wyznacz pracę objętościową.",
+    "en": "Calculate the final pressure and the percentage increase in its value."
+  },
+  "Oblicz maksymalną teoretyczną sprawność, maksymalną pracę użyteczną oraz minimalną ilość ciepła oddawanego do chłodnicy.": {
+    "pl": "Oblicz maksymalną teoretyczną sprawność, maksymalną pracę użyteczną oraz minimalną ilość ciepła oddawanego do chłodnicy.",
+    "en": "Calculate the maximum theoretical efficiency, maximum useful work and the minimum amount of heat released into the radiator."
+  },
+  "Oblicz objętość gazu w stanie B.": {
+    "pl": "Oblicz objętość gazu w stanie B.",
+    "en": "Calculate the gas volume in state B."
+  },
+  "Oblicz objętość końcową, ciśnienie gazu oraz pracę wykonaną podczas rozszerzania.": {
+    "pl": "Oblicz objętość końcową, ciśnienie gazu oraz pracę wykonaną podczas rozszerzania.",
+    "en": "Calculate the final volume, gas pressure and work performed during expansion."
+  },
+  "Oblicz pracę użyteczną, ciepło oddawane do chłodnicy i sprawność silnika.": {
+    "pl": "Oblicz pracę użyteczną, ciepło oddawane do chłodnicy i sprawność silnika.",
+    "en": "Calculate the useful work, heat delivered to the radiator and engine efficiency."
+  },
+  "Oblicz również liczbę moli metanu, jeżeli jego objętość zmierzono w warunkach normalnych.": {
+    "pl": "Oblicz również liczbę moli metanu, jeżeli jego objętość zmierzono w warunkach normalnych.",
+    "en": "Calculate also the number of moles of methane if its volume has been measured under normal conditions."
+  },
+  "Oblicz ułamki molowe obu gazów oraz ich ciśnienia cząstkowe. Sprawdź prawo Daltona.": {
+    "pl": "Oblicz ułamki molowe obu gazów oraz ich ciśnienia cząstkowe. Sprawdź prawo Daltona.",
+    "en": "Calculate the molar fractions of both gases and their partial pressures."
+  },
+  "Oblicz zmianę energii swobodnej Gibbsa w temperaturze 300 K i 500 K. Wyznacz temperaturę, przy której": {
+    "pl": "Oblicz zmianę energii swobodnej Gibbsa w temperaturze 300 K i 500 K. Wyznacz temperaturę, przy której",
+    "en": "Calculate the change in Gibbs free energy at 300 K and 500 K. Determine the temperature at which"
+  },
+  "Oblicz zmianę energii wewnętrznej, ilość pobranego ciepła i pracę objętościową.": {
+    "pl": "Oblicz zmianę energii wewnętrznej, ilość pobranego ciepła i pracę objętościową.",
+    "en": "Calculate the change in internal energy, the amount of heat collected and volumetric work."
+  },
+  "Oblicz zmianę jego energii wewnętrznej. Następnie oblicz zmianę energii wewnętrznej podczas drugiego procesu, w którym gaz oddaje 200 J ciepła, a nad gazem wykonano pracę 500 J.": {
+    "pl": "Oblicz zmianę jego energii wewnętrznej. Następnie oblicz zmianę energii wewnętrznej podczas drugiego procesu, w którym gaz oddaje 200 J ciepła, a nad gazem wykonano pracę 500 J.",
+    "en": "Calculate the change in its internal energy. Then calculate the change in internal energy during the second process, in which the gas returns 200 J heat, and 500 J work was done over the gas."
+  },
+  "Oceń prawdziwość stwierdzeń dotyczących przemiany:": "Ocenę prawa do świadczenia usług związanych z przemysłem:",
+  "Ogrzano go do temperatury 127°C. Przyjmij": "Ogrzano go do temperatur 127 ° C. Przyjmij",
+  "Open systems, metabolism and cellular organization": "Otwarte systemy, metabolizm i organizacja komórkowa",
+  "Opisz mechanizm spokojnego wdechu, uwzględniając pracę przepony, zmianę objętości klatki piersiowej oraz różnicę ciśnień umożliwiającą napływ powietrza.": {
+    "pl": "Opisz mechanizm spokojnego wdechu, uwzględniając pracę przepony, zmianę objętości klatki piersiowej oraz różnicę ciśnień umożliwiającą napływ powietrza.",
+    "en": "Describe the mechanism of a calm breath, taking into account the work of the diaphragm, the change in the volume of the chest and the difference in pressures allowing the air to flow."
+  },
+  "Original CKE examination — May 2020, pages 10–11": "Oryginalne badanie CKE w maju 2020 r., strony 10 w tygodniu 11",
+  "Original CKE examination — May 2021, pages 14–15": "Oryginalne badanie CKE z maja 2021 r., s. 14 z 15",
+  "Partial pressure": "Ciśnienie częściowe",
+  "Początkowa objętość wynosiła 0,024 m³.": {
+    "pl": "Początkowa objętość wynosiła 0,024 m³.",
+    "en": "The initial volume was 0.024 m3."
+  },
+  "Pompa ciepła pobiera 600 J energii cieplnej z chłodnego otoczenia i zużywa 200 J pracy.": {
+    "pl": "Pompa ciepła pobiera 600 J energii cieplnej z chłodnego otoczenia i zużywa 200 J pracy.",
+    "en": "The heat pump collects 600 J of heat energy from a cool environment and consumes 200 J of work."
+  },
+  "Poniżej odtworzono zależność ciśnienia od temperatury na podstawie wykresu z arkusza.": "Począwszy od daty przystąpienia od temperatur na podstawie wyciągu z arkusy.",
+  "Przyjmij": "Przyjmij",
+  "Reakcja biosyntezy posiada zmianę energii swobodnej równą +18 kJ/mol. Jest sprzężona z reakcją o zmianie energii swobodnej −32 kJ/mol.": {
+    "pl": "Reakcja biosyntezy posiada zmianę energii swobodnej równą +18 kJ/mol. Jest sprzężona z reakcją o zmianie energii swobodnej −32 kJ/mol.",
+    "en": "The biosynthesis reaction has a free energy change of +18 kJ/mol. It is coupled with a free energy change reaction of −32 kJ/mol."
+  },
+  "Refrigerator COP": "Chłodziarka COP",
+  "Reveal answers": "Ujawnij odpowiedzi",
+  "Reversible adiabatic process": "Odwracalny proces adiabetyczny",
+  "Rozpatrujemy dwa silniki cieplne, S₁ oraz S₂, pracujące pomiędzy zbiornikami cieplnymi o temperaturach:": {
+    "pl": "Rozpatrujemy dwa silniki cieplne, S₁ oraz S₂, pracujące pomiędzy zbiornikami cieplnymi o temperaturach:",
+    "en": "We consider two heat engines, S1 and S2, operating between heat tanks with temperatures:"
+  },
+  "Rozprężanie gazu": "Rozporządzenie gazu",
+  "Silnik S₁ osiąga maksymalną sprawność dopuszczalną przez drugą zasadę termodynamiki.": "Silnik S Johannessija maksymalnej rozprawy dopuszczalnej przez inną osobę zachodzącą terminamiki.",
+  "Silnik cieplny wykonuje cykl przedstawiony poniżej.": "Silnik cielny wychodzi cykl przedłożył poniż.",
+  "Silnik pracuje pomiędzy źródłem ciepła o temperaturze 727°C a chłodnicą o temperaturze 27°C. Pobiera 1000 J ciepła w jednym cyklu.": {
+    "pl": "Silnik pracuje pomiędzy źródłem ciepła o temperaturze 727°C a chłodnicą o temperaturze 27°C. Pobiera 1000 J ciepła w jednym cyklu.",
+    "en": "The engine works between a heat source at 727°C and a 27°C radiator. It collects 1000 J of heat in one cycle."
+  },
+  "Simple harmonic motion and restoring forces": "Prosty ruch harmoniczny i przywracanie sił",
+  "Sinusoidal functions, phase and periodicity": "Funkcje sinusoidalne, faza i okresowość",
+  "Spalono całkowicie 8 dm³ metanu zgodnie z równaniem:": {
+    "pl": "Spalono całkowicie 8 dm³ metanu zgodnie z równaniem:",
+    "en": "8 dm3 methane has been completely burnt according to the equation:"
+  },
+  "Springs, pendulums and oscillatory energy": "Sprężyny, wahadła i energia oscylacyjna",
+  "Sprężanie gazu": "Sprężanie gazu",
+  "Stan": "Stan",
+  "Statistical entropy [ADV]": "Entropia statystyczna [ADV]",
+  "Statistical entropy and irreversible processes": "Entropia statystyczna i procesy nieodwracalne",
+  "Temperatura": "Temperatura",
+  "The next lesson will address one of the deepest questions in science: why energy is conserved while physical processes nevertheless have a preferred direction in time.": "Następna lekcja będzie dotyczyć jednego z najgłębszych pytań w nauce: dlaczego energia jest zachowana, podczas gdy procesy fizyczne mają jednak preferowany kierunek w czasie.",
+  "The original graph gives approximately:": "Oryginalny wykres daje w przybliżeniu:",
+  "Thermal efficiency": "Efektywność cieplna",
+  "Thermodynamic cycles and efficiency": "Cykle termodynamiczne i efektywność",
+  "Thermodynamics explains these phenomena through a small number of fundamental principles.": "Termodynamika wyjaśnia te zjawiska poprzez niewielką liczbę podstawowych zasad.",
+  "Thermodynamics — energy, entropy and the direction of physical processes": "Termodynamika Energia, entropia i kierunek procesów fizycznych",
+  "They explain atmospheric phenomena, gas expansion, chemical stoichiometry, lung ventilation, respiratory gas exchange and the operation of thermodynamic engines.": "Wyjaśniają one zjawiska atmosferyczne, ekspansję gazu, chemiczną stechiometrię, wentylację płuc, wymianę gazów oddechowych i pracę silników termodynamicznych.",
+  "This problem combines linear functions, unit conversions, gas laws, pressure, heat capacity and thermodynamics.": "Problem ten łączy funkcje liniowe, konwersje jednostek, prawa gazowe, ciśnienie, pojemność cieplna i termodynamikę.",
+  "Trzy mole jednoatomowego gazu doskonałego ogrzano przy stałej objętości od 300 K do 400 K.": {
+    "pl": "Trzy mole jednoatomowego gazu doskonałego ogrzano przy stałej objętości od 300 K do 400 K.",
+    "en": "Three moles of one-atomic perfect gas were heated at a constant volume of 300 K to 400 K."
+  },
+  "Uwzględnij charakter organizmu jako układu otwartego, wymianę energii z otoczeniem oraz całkowity bilans entropii.": {
+    "pl": "Uwzględnij charakter organizmu jako układu otwartego, wymianę energii z otoczeniem oraz całkowity bilans entropii.",
+    "en": "Take into account the body's character as an open system, energy exchange with the environment and the overall balance of entropy."
+  },
+  "Uwzględnij ciśnienie atmosferyczne, ciśnienie cząstkowe tlenu i dyfuzję.": "Upowszechnianie klimatu, częściowo holu i dyfuzji.",
+  "Verification and limitations: historical task 6 was verified against the May 2020 CKE paper, including both relevant page images. Its solutions were independently calculated; the official marking scheme was not separately checked. The remaining exercises are original. Entropy, Gibbs free energy and detailed reversible adiabatic relationships include supplementary material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 6 zostało zweryfikowane w oparciu o dokument CKE z maja 2020 r., w tym oba istotne obrazy stron. Rozwiązania zostały obliczone niezależnie; oficjalny system znakowania nie został oddzielnie sprawdzony. Pozostałe ćwiczenia są oryginalne. Entropia, bezemisyjna energia Gibbsa i szczegółowe odwracalne relacje adiabetyczne zawierają materiał uzupełniający. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical task 7 was checked against screenshots of the original CKE paper. Its graph was independently reconstructed and the solutions independently calculated. The remaining exercises are original. Physiological values are illustrative, and real-gas equations are supplementary. The official requirement-by-requirement CKE audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 7 zostało sprawdzone pod kątem zrzutów ekranu oryginalnego papieru CKE. Jego wykres został niezależnie zrekonstruowany i niezależnie obliczone rozwiązania. Pozostałe ćwiczenia są oryginalne. Wartości fizjologiczne są ilustracyjne, a równania real- gas są uzupełniające. Oficjalny wymóg-by-requirement CKE audyt pozostaje nierozstrzygnięty.",
+  "W jednym cyklu gaz pobiera 2000 J ciepła.": {
+    "pl": "W jednym cyklu gaz pobiera 2000 J ciepła.",
+    "en": "In one cycle, the gas takes 2000 J heat."
+  },
+  "W zamkniętym zbiorniku ogrzewano azot traktowany jako gaz doskonały.": {
+    "pl": "W zamkniętym zbiorniku ogrzewano azot traktowany jako gaz doskonały.",
+    "en": "In a closed tank, nitrogen treated as perfect gas was heated."
+  },
+  "W zbiorniku o objętości 0,04 m³ znajduje się 5 moli gazu doskonałego o temperaturze 350 K.": {
+    "pl": "W zbiorniku o objętości 0,04 m³ znajduje się 5 moli gazu doskonałego o temperaturze 350 K.",
+    "en": "There are 5 moles of excellent gas at 350 K in a 0,04 m3 tank."
+  },
+  "Wartość pracy": "Wartość pracy",
+  "We have completed our initial thermal physics foundation. Oscillations will now establish the mathematical and physical basis for waves, acoustics, electromagnetic radiation and spectroscopy.": "Ukończyliśmy początkową fundację fizyki termicznej. Oscylacje stworzą teraz matematyczną i fizyczną podstawę dla fal, akustyki, promieniowania elektromagnetycznego i spektroskopii.",
+  "Wyjaśnij, dlaczego na dużej wysokości nad poziomem morza do krwi może przenikać mniej tlenu, mimo że udział procentowy tlenu w atmosferze pozostaje w przybliżeniu niezmieniony.": {
+    "pl": "Wyjaśnij, dlaczego na dużej wysokości nad poziomem morza do krwi może przenikać mniej tlenu, mimo że udział procentowy tlenu w atmosferze pozostaje w przybliżeniu niezmieniony.",
+    "en": "Explain why at a high altitude above sea level, less oxygen can pass into the blood, even though the percentage of oxygen in the atmosphere remains roughly unchanged."
+  },
+  "Wyjaśnij, dlaczego synteza złożonych struktur komórkowych oraz utrzymywanie organizacji żywego organizmu nie naruszają drugiej zasady termodynamiki.": {
+    "pl": "Wyjaśnij, dlaczego synteza złożonych struktur komórkowych oraz utrzymywanie organizacji żywego organizmu nie naruszają drugiej zasady termodynamiki.",
+    "en": "Explain why the synthesis of complex cellular structures and the maintenance of the organization of the living organism do not violate the second principle of thermodynamics."
+  },
+  "Wykaż na podstawie wykresu, że ogrzewanie gazu przebiegało przy stałej objętości.": {
+    "pl": "Wykaż na podstawie wykresu, że ogrzewanie gazu przebiegało przy stałej objętości.",
+    "en": "Show from the graph that the gas heating was at constant volume."
+  },
+  "Wyznacz objętość zużytego tlenu oraz powstałego dwutlenku węgla w jednakowych warunkach temperatury i ciśnienia.": {
+    "pl": "Wyznacz objętość zużytego tlenu oraz powstałego dwutlenku węgla w jednakowych warunkach temperatury i ciśnienia.",
+    "en": "Determine the volume of oxygen used and the carbon dioxide produced at the same temperature and pressure conditions."
+  },
+  "Wyznacz sprawność silnika S₂.": {
+    "pl": "Wyznacz sprawność silnika S₂.",
+    "en": "Determine the efficiency of the S2 engine."
+  },
+  "Wyznacz wartość siły parcia gazu w stanie A na fragment ścianki o powierzchni 1 cm².": {
+    "pl": "Wyznacz wartość siły parcia gazu w stanie A na fragment ścianki o powierzchni 1 cm².",
+    "en": "Determine the value of the pressure force of the gas in state A to a section of a wall of 1 cm2."
+  },
+  "Zadanie 6.1 — 3 pkt": {
+    "pl": "Zadanie 6.1 — 3 pkt",
+    "en": "Task 6.1 — 3 points"
+  },
+  "Zadanie 6.2 — 2 pkt": {
+    "pl": "Zadanie 6.2 — 2 pkt",
+    "en": "Task 6.2 — 2 points"
+  },
+  "Zadanie 6.3 — 1 pkt": {
+    "pl": "Zadanie 6.3 — 1 pkt",
+    "en": "Task 6.3 — 1 point"
+  },
+  "Zadanie 7.1 — 2 pkt": {
+    "pl": "Zadanie 7.1 — 2 pkt",
+    "en": "Task 7.1 — 2 points"
+  },
+  "Zadanie 7.2 — 1 pkt": {
+    "pl": "Zadanie 7.2 — 1 pkt",
+    "en": "Task 7.2 — 1 point"
+  },
+  "Zadanie 7.3 — 2 pkt": {
+    "pl": "Zadanie 7.3 — 2 pkt",
+    "en": "Task 7.3 — 2 points"
+  },
+  "Zadanie 7.4 — 1 pkt": {
+    "pl": "Zadanie 7.4 — 1 pkt",
+    "en": "Task 7.4 — 1 point"
+  },
+  "Zadanie 7.5 — 1 pkt": {
+    "pl": "Zadanie 7.5 — 1 pkt",
+    "en": "Task 7.5 — 1 point"
+  },
+  "a) Oblicz ilość ciepła oddawanego przez silnik S₁ do chłodnicy.": {
+    "pl": "a) Oblicz ilość ciepła oddawanego przez silnik S₁ do chłodnicy.",
+    "en": "(a) Calculate the amount of heat given by the S1 engine to the radiator."
+  },
+  "b) Uzasadnij, dlaczego ta ilość ciepła nie może być mniejsza.": {
+    "pl": "b) Uzasadnij, dlaczego ta ilość ciepła nie może być mniejsza.",
+    "en": "(b) Explain why this amount of heat cannot be reduced."
+  },
+  "pressbooks.oer.hawaii.edu": "pressbooks.oer.hawayi.edu"
 }
