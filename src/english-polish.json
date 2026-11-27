@@ -5834,5 +5834,815 @@
     "pl": "b) Uzasadnij, dlaczego ta ilość ciepła nie może być mniejsza.",
     "en": "(b) Explain why this amount of heat cannot be reduced."
   },
-  "pressbooks.oer.hawaii.edu": "pressbooks.oer.hawayi.edu"
+  "pressbooks.oer.hawaii.edu": "pressbooks.oer.hawayi.edu",
+  ", odd": ", dziwne",
+  ". Masa molowa drugiego gazu jest czterokrotnie większa.": {
+    "pl": ". Masa molowa drugiego gazu jest czterokrotnie większa.",
+    "en": "The molar mass of the second gas is four times higher."
+  },
+  "1. A charge of 2 µC experiences a force of 0.4 N. Find electric field strength.": "1. Ładunek 2 µC doświadcza siły 0,4 N. Znajdź siłę pola elektrycznego.",
+  "1. A sound wave has frequency 170 Hz and speed 340 m/s. Find wavelength.": "1. Fala dźwiękowa ma częstotliwość 170 Hz i prędkość 340 m / s. Znajdź długość fali.",
+  "1. A wave has frequency 20 Hz and wavelength 3 m. Find propagation speed.": "1. Fala ma częstotliwość 20 Hz i długość fali 3 m. Znajdź prędkość propagacji.",
+  "1. An oscillator completes 20 cycles in 5 s. Find its frequency and period.": "1. Oscylator kończy 20 cykli w 5 s. Znajdź jego częstotliwość i okres.",
+  "1. Częstotliwość odbierana jest mniejsza od emitowanej.": {
+    "pl": "1. Częstotliwość odbierana jest mniejsza od emitowanej.",
+    "en": "1. The frequency received is less than the frequency emitted."
+  },
+  "1. What is the charge of a proton?": "1. Jaki jest zarzut protonu?",
+  "10. A string is 0.6 m long and wave speed is 120 m/s. Find its fundamental frequency.": "10. Łańcuch ma długość 0,6 m, a prędkość fali 120 m / s. Znajdź jego podstawową częstotliwość.",
+  "10. Capacitor plate area doubles at fixed separation. What happens to capacitance?": "10. Powierzchnia tablicy Capacitor podwaja się przy stałym oddzieleniu. Co się dzieje z pojemnością?",
+  "10. Find the fundamental frequency if one end is closed.": "10. Znajdź podstawową częstotliwość, jeśli jeden koniec jest zamknięty.",
+  "10. Two perpendicular electrostatic forces have magnitudes 3 N and 4 N. Find their resultant magnitude.": "10. Dwie prostopadłe siły elektrostatyczne mają wielkości 3 N i 4 N. Znajdź ich wynikającą z tego wielkość.",
+  "10. Where does kinetic energy reach its maximum?": "10. Gdzie energia kinetyczna osiąga maksimum?",
+  "11. At what displacement magnitudes are kinetic and potential energies equal?": "11. W jakich przemieszczenie magnitude są kinetyczne i potencjalne energie równe?",
+  "11. Can a charged body attract a neutral body?": "11. Czy naładowane ciało może przyciągać neutralne ciało?",
+  "11. Find its third harmonic frequency.": "11. Znajdź jego trzecią częstotliwość harmoniczną.",
+  "11. Plate separation triples at fixed area. What happens to capacitance?": "11. Oddzielanie talerzy troje na stałym obszarze. Co dzieje się z pojemnością?",
+  "11. Which harmonics occur in an ideal pipe closed at one end?": "11. Która harmonia występuje w idealnej rurze zamkniętej na jednym końcu?",
+  "12. String tension increases fourfold with linear density unchanged. How does wave speed change?": "12. Napięcie smyczkowe wzrasta czterokrotnie z niezmienioną gęstością liniową. Jak zmienia się prędkość fali?",
+  "12. The amplitude doubles while stiffness remains constant. How does mechanical energy change?": "12. Amplituda podwaja się, podczas gdy sztywność pozostaje stała. Jak zmienia się energia mechaniczna?",
+  "12. Two identical capacitors of capacitance C are connected in series. Find equivalent capacitance.": "12. Dwa identyczne kondensatory kondensacji C są połączone szeregiem. Znajdź równoważną kondensację.",
+  "12. Which three bones transmit vibrations through the middle ear?": "12. Które trzy kości przenoszą wibracje przez ucho środkowe?",
+  "12. Why is water polar but carbon dioxide nonpolar?": "12. Dlaczego woda jest polarna, ale dwutlenek węgla nie polarny?",
+  "13. Distance from an isotropic point source triples. How does intensity change?": "13. Odległość od źródła izotropowego potrójnego. Jak zmienia się intensywność?",
+  "13. Find their equivalent capacitance in parallel.": "13. Znajdź ich równoważną pojemność równolegle.",
+  "13. The length of a simple pendulum increases fourfold. What happens to its period?": "13. Długość prostego wahadła wzrasta czterokrotnie. Co się dzieje z jego okresem?",
+  "13. Which region of the cochlea responds maximally to higher frequencies?": "13. Który region Cochlea reaguje maksymalnie na wyższe częstotliwości?",
+  "13. Why can an electrolyte conduct electricity?": "13. Dlaczego elektrolit może przewodzić prąd?",
+  "14. Does zero electric potential necessarily imply zero electric field?": "14. Czy zerowy potencjał elektryczny oznacza zerowe pole elektryczne?",
+  "14. Two identical springs of stiffness k are connected in series. Find equivalent stiffness.": "14. Dwa identyczne źródła sztywności k są połączone szeregiem. Znajdź równoważną sztywność.",
+  "14. What is the electric field inside conducting material at electrostatic equilibrium?": "14. Czym jest pole elektryczne wewnątrz przewodzące materiał w równowadze elektrostatycznej?",
+  "14. Why do higher-frequency ultrasound waves have shorter wavelengths in the same medium?": "14. Dlaczego fale ultradźwiękowe o wysokiej częstotliwości mają krótsze długości fal w tym samym medium?",
+  "14. Why does ultrasound gel improve acoustic transmission?": "14. Dlaczego żel ultradźwiękowy poprawia transmisję akustyczną?",
+  "15. Why can a small membrane voltage produce a large electric field?": "15. Dlaczego małe napięcie membranowe może wytwarzać duże pole elektryczne?",
+  "15. Why does damping reduce oscillation amplitude?": "15. Dlaczego tłumienie zmniejsza amplitudę oscylacji?",
+  "1: Harmonic frequency 225 Hz": "1: Harmoniczna częstotliwość 225 Hz",
+  "2. A neutral atom loses two electrons. What is its charge?": "2. Atom neutralny traci dwa elektrony. Jaki jest jego ładunek?",
+  "2. Find the angular frequency of an oscillator with period 2 s.": "2. Znajdź częstotliwość kątową oscylatora z okresem 2 s.",
+  "2. Find the force magnitude on a 3 µC charge in a field of 5000 N/C.": "2. Znajdź wielkość siły na 3 µC ładunku w polu 5000 N / C.",
+  "2. Find the period of a 50 Hz wave.": "2. Znajdź okres fali 50 Hz.",
+  "2. Find the period of a 500 Hz sound wave.": "2. Znajdź okres fali dźwiękowej 500 Hz.",
+  "2. Podczas zwalniania źródła odbierana częstotliwość maleje.": {
+    "pl": "2. Podczas zwalniania źródła odbierana częstotliwość maleje.",
+    "en": "2. During the release of the source, the frequency received decreases."
+  },
+  "25% mechanical energy": "25% energii mechanicznej",
+  "27 points.": "27 punktów.",
+  "28 points.": "28 punktów.",
+  "2: Harmonic frequency 450 Hz": "2: Częstotliwość harmoniczna 450 Hz",
+  "3. A negative charge is placed in an electric field. Which direction does its force have?": "3. Ładunek ujemny jest umieszczony w polu elektrycznym. W którym kierunku znajduje się jego siła?",
+  "3. A neutral object gains 10¹³ electrons. Find its net charge.": "3. Neutralny obiekt zyskuje 10 ³ elektronów. Znajdź jego ładunek netto.",
+  "3. A wave travels at 200 m/s with frequency 400 Hz. Find wavelength.": "3. Fala porusza się z prędkością 200 m / s z częstotliwością 400 Hz. Znajdź długość fali.",
+  "3. Podczas zwalniania źródła odbierana długość fali maleje.": {
+    "pl": "3. Podczas zwalniania źródła odbierana długość fali maleje.",
+    "en": "3. During the release of the source, the received wavelength decreases."
+  },
+  "3. Sound intensity increases tenfold. Find the change in intensity level.": "3. Intensywność dźwięku wzrasta dziesięciokrotnie. Znajdź zmianę poziomu intensywności.",
+  "3. The distance between two extreme positions is 16 cm. Find amplitude.": "3. Odległość między dwoma skrajnymi pozycjami wynosi 16 cm. Znajdź amplitudę.",
+  "30 points.": "30 punktów.",
+  "33 points.": "33 punktów.",
+  "3: Harmonic frequency 675 Hz": "3: Harmoniczna częstotliwość 675 Hz",
+  "4. Convert 450 nC into coulombs.": "4. Konwertuj 450 nC w coulombs.",
+  "4. Distance from a point charge doubles. How does field strength change?": "4. Odległość od punktu ładowania podwaja. Jak zmienia się siła pola?",
+  "4. Find the period of a 1 kg mass on a spring with stiffness 100 N/m.": "4. Znajdź okres 1 kg masy na sprężynie ze sztywnością 100 N / m.",
+  "4. Sound intensity increases one hundredfold. Find the change in intensity level.": "4. Intensywność dźwięku zwiększa się o jedną setkę. Znajdź zmianę poziomu intensywności.",
+  "4. The wave speed doubles when entering another stationary medium. What happens to frequency and wavelength?": "4. Prędkość fali podwaja się przy wejściu do innego stacjonarnego medium. Co się dzieje z częstotliwością i długością fali?",
+  "4: Harmonic frequency 900 Hz": "4: Częstotliwość harmoniczna 900 Hz",
+  "5. A calcium ion has 20 protons and 18 electrons. What is its charge?": "5. Jon wapniowy ma 20 protonów i 18 elektronów. Jaki jest jego ładunek?",
+  "5. How does electric potential magnitude change at twice the distance?": "5. Jak zmienia się potencjalna wielkość energii elektrycznej z dwukrotną odległością?",
+  "5. The attached mass increases fourfold. What happens to period?": "5. Przymocowana masa zwiększa się czterokrotnie. Co się dzieje z okresem?",
+  "5. Two equal waves arrive in phase. Find their resultant amplitude.": "5. Dwie równe fale przybywają w fazie. Znajdź ich wynikającą amplitudę.",
+  "5. Two sound levels differ by 30 dB. Find their intensity ratio.": "5. Dwa poziomy dźwięku różnią się o 30 dB. Znajdź ich współczynnik intensywności.",
+  "5: Harmonic frequency 1.1K Hz": "5: Częstotliwość harmoniczna 1.1K Hz",
+  "6. A positive charge of 5 µC moves through a potential drop of 100 V. Find work performed by the field.": "6. Dodatni ładunek 5 µC przenosi się przez potencjalną kroplę 100 V. Znajdź pracę wykonywaną przez pole.",
+  "6. Distance from an ideal point source doubles. What happens to intensity?": "6. Odległość od idealnego źródła punktów podwaja się. Co się dzieje z intensywnością?",
+  "6. Spring stiffness increases ninefold. What happens to frequency?": "6. Sztywność wiosny zwiększa dziewięciokrotnie. Co się dzieje z częstotliwością?",
+  "6. Two equal waves arrive with phase difference π. Find resultant displacement.": "6. Dwie równe fale przybywają z różnicą fazową ∞. Znajdź wynikowe przesunięcie.",
+  "6. Two positive charges are separated by a distance r. Do they attract or repel?": "6. Dwa ładunki dodatnie są oddzielone odległością r. Czy przyciągają czy odpychają?",
+  "6: Harmonic frequency 1.4K Hz": "6: Częstotliwość harmoniczna 1.4K Hz",
+  "7. Find field strength between plates separated by 0.01 m with voltage 200 V.": "7. Znajdź wytrzymałość pola między płytami oddzielonymi o 0,01 m napięciem 200 V.",
+  "7. Find the maximum speed for A = 0.05 m and ω = 20 rad/s.": "7. Znajdź maksymalną prędkość dla A = 0,05 m i ω = 20 rad / s.",
+  "7. The distance between two point charges triples. How does their force change?": "7. Odległość między dwoma punktami ładuje trzy. Jak zmienia się ich siła?",
+  "7. Two in-phase sources have a path difference of 2.5λ. What type of interference occurs?": "7. Dwa źródła w fazie mają różnicę ścieżki 2.5λ. jaki rodzaj zakłóceń występuje?",
+  "7. Two tuning forks have frequencies 256 Hz and 260 Hz. Find the beat frequency.": "7. Dwa tuningowe widły mają częstotliwości 256 Hz i 260 Hz. Znajdź częstotliwość beat.",
+  "75% converted": "75% przeliczane",
+  "7: Harmonic frequency 1.6K Hz": "7: Częstotliwość harmoniczna 1.6K Hz",
+  "8. A 20 µF capacitor is charged to 10 V. Find its charge.": "8. Kondensator 20 µF jest ładowany do 10 V. Znajdź jego ładunek.",
+  "8. A source approaches a stationary observer. Is observed frequency higher or lower than emitted frequency?": "8. Źródło zbliża się do obserwatora stacjonarnego. Czy zaobserwowana częstotliwość jest wyższa lub niższa niż częstotliwość emitowana?",
+  "8. Both charges double at fixed separation. How does force change?": "8. Oba ładunki dwukrotnie przy stałej separacji. W jaki sposób zmienia się siła?",
+  "8. Find the distance between adjacent standing-wave nodes when λ = 0.8 m.": "8. Znajdź odległość między sąsiadującymi węzłami stojącymi, gdy λ = 0,8 m.",
+  "8. Find the maximum acceleration for the same oscillator.": "8. Znajdź maksymalne przyspieszenie dla tego samego oscylatora.",
+  "9. Find its stored energy.": "9. Znajdź jego przechowywaną energię.",
+  "9. Find the distance from a node to its nearest antinode.": "9. Znajdź odległość od węzła do jego najbliższego antynodu.",
+  "9. Find the fundamental frequency of a 0.5 m pipe open at both ends. Take v = 340 m/s.": "9. Znajdź podstawową częstotliwość otwarcia rury 0,5 m na obu końcach. Weź v = 340 m / s.",
+  "9. Two identical conducting spheres carry +10 nC and −4 nC. Find the charge of each after symmetric contact and separation.": "9. Dwie identyczne kule przewodzące noszą + 10 nC i -4 nC. Po symetrycznym kontakcie i oddzieleniu można znaleźć ładunek każdego.",
+  "9. Where is the restoring force zero?": "9. Gdzie jest przywracająca siła zero?",
+  "AES — Lesson 34/170": "AES Superior Lesson 34 / 170",
+  "AES — Lesson 35/170": "AES Superior Lesson 35 / 170",
+  "AES — Lesson 36/170": "AES Superior Lesson 36 / 170",
+  "AES — Lesson 37/170": "AES Superior Lesson 37 / 170",
+  "AES — Lesson 38/170": "AES Superior Lesson 38 / 170",
+  "According to the secondary examination archive, candidates obtained an average of only 22% of the available points for this task. Subquestion 10.2 was answered correctly by approximately 7% of candidates.": "Według archiwum egzaminacyjnego, kandydaci uzyskali średnio 22% dostępnych punktów do tego zadania. Podpytanie 10.2 zostało prawidłowo odebrane przez około 7% kandydatów.",
+  "Acoustic impedance [ADV]": "Impedancja akustyczna [ADV]",
+  "Acoustic impedance and frequency analysis": "Impedancja akustyczna i analiza częstotliwości",
+  "Acoustics, sound and hearing": "Akustyka, dźwięk i słuch",
+  "Adapted schematic of the perfectly inelastic collision that initiates the oscillation.": "Dostosowany schemat idealnie nieelastycznego zderzenia, który inicjuje oscylację.",
+  "Adapted schematic of the three experimental stages.": "Dostosowany schemat trzech etapów eksperymentalnych.",
+  "An oscillation describes a repeated change at a particular location. A wave describes how a disturbance propagates through space and time, transferring energy and potentially information.": "Oscylacja opisuje powtarzającą się zmianę w danym miejscu. Fala opisuje jak zakłócenia rozprzestrzeniają się w przestrzeni i czasie, przenosząc energię i potencjalnie informacje.",
+  "An oscillation describes motion at one location. A wave describes how oscillations propagate through space, transferring energy and information.": "Oscylacja opisuje ruch w jednym miejscu. Fala opisuje jak oscylacje rozprzestrzeniają się w przestrzeni, przenosząc energię i informacje.",
+  "Anatomy and physiology of hearing": "Anatomia i fizjologia słuchu",
+  "Approaching source": "Zbliżające się źródło",
+  "Beat frequency": "Częstotliwość uderzeń",
+  "Both tasks and their scoring have been verified against pages 8–9 of the original examination and pages 7–8 of the official CKE marking scheme.": "Zarówno zadania, jak i ich punktacja zostały zweryfikowane na stronach 8 i 9 pierwotnego badania oraz na stronach 7 i 8 oficjalnego systemu znakowania CKE.",
+  "Bragg's law [ADV]": "Prawo Bragga [ADV]",
+  "Błona komórkowa o grubości 6 nm posiada różnicę potencjałów o wartości bezwzględnej 60 mV. Jej pojemność wynosi 20 pF.": {
+    "pl": "Błona komórkowa o grubości 6 nm posiada różnicę potencjałów o wartości bezwzględnej 60 mV. Jej pojemność wynosi 20 pF.",
+    "en": "The 6 nm cell membrane has a potential difference of 60 mV absolute. Its capacity is 20 pF."
+  },
+  "Capacitance": "Capacitance",
+  "Capacitors, capacitance and stored energy": "Kondensatory, kondensatory i magazynowana energia",
+  "Change the phase difference between two waves of equal amplitude. Observe their resultant amplitude.": "Zmień różnicę fazową pomiędzy dwoma falami równej amplitudy. Obserwuj ich wynikającą amplitudę.",
+  "Charge conservation": "Zabezpieczenie ładunku",
+  "Charge quantization": "Obliczanie wysokości opłat",
+  "Charged particle acceleration": "Ładowane przyspieszenie cząstek stałych",
+  "Ciało o masie 0,5 kg wykonuje drgania na sprężynie o współczynniku sprężystości 200 N/m. Amplituda wynosi 4 cm.": {
+    "pl": "Ciało o masie 0,5 kg wykonuje drgania na sprężynie o współczynniku sprężystości 200 N/m. Amplituda wynosi 4 cm.",
+    "en": "The body weighing 0.5 kg performs vibrations on a spring with a coefficient of springs of 200 N/m. Amplitude is 4 cm."
+  },
+  "Ciało początkowo obojętne elektrycznie utraciło": {
+    "pl": "Ciało początkowo obojętne elektrycznie utraciło",
+    "en": "Body initially electrically lost"
+  },
+  "Ciężarek zawieszony na pionowej sprężynie wykonuje drgania. Jego masa wynosi 0,2 kg, okres drgań 2,5 s, a odległość pomiędzy skrajnymi położeniami 12 cm.": {
+    "pl": "Ciężarek zawieszony na pionowej sprężynie wykonuje drgania. Jego masa wynosi 0,2 kg, okres drgań 2,5 s, a odległość pomiędzy skrajnymi położeniami 12 cm.",
+    "en": "The weight suspended on a vertical spring makes vibrations. Its weight is 0.2 kg, the vibration period 2.5 s, and the distance between extreme positions 12 cm."
+  },
+  "Closed–open pipe harmonics": "Harmonizacja rur zamkniętych",
+  "Cochlear hair cells and auditory signal transduction": "Komórki ślimakowe włosów i przewód sygnału słuchowego",
+  "Constructive interference": "Zakłócenia konstrukcyjne",
+  "Coulomb's law": "Prawo Coulomba",
+  "Coulomb's law, attraction and repulsion": "Prawo Coulomba, przyciąganie i odpychanie",
+  "Current, resistance and Ohm's law": "Obecny, opór i prawo Ohm",
+  "Czas wyrażono w godzinach.": {
+    "pl": "Czas wyrażono w godzinach.",
+    "en": "Time is expressed in hours."
+  },
+  "Destructive interference": "Zakłócenia niszczące",
+  "Dipole torque": "Moment obrotowy dipole",
+  "Do nieruchomego klocka przymocowanego do poziomej, początkowo nieodkształconej sprężyny dociera kulka z plasteliny. Kulka przykleja się do klocka. Powstały układ wykonuje drgania harmoniczne. Pomijamy tarcie, masę sprężyny i czas trwania zderzenia.": {
+    "pl": "Do nieruchomego klocka przymocowanego do poziomej, początkowo nieodkształconej sprężyny dociera kulka z plasteliny. Kulka przykleja się do klocka. Powstały układ wykonuje drgania harmoniczne. Pomijamy tarcie, masę sprężyny i czas trwania zderzenia.",
+    "en": "The ball sticks to the block. The resulting system performs harmonic vibrations. We avoid friction, the mass of the spring and the duration of the collision."
+  },
+  "Doppler effect, beats and acoustic resonance": "Efekt dopplerowski, uderzenia i rezonans akustyczny",
+  "Doppler ultrasound [ADV]": "USG Dopplera [ADV]",
+  "Double-slit fringe spacing": "Odstęp między frędzlami podwójnoszczelnymi",
+  "Dwa dodatnie ładunki źródłowe znajdują się w odległości 0,3 m od dodatniego ładunku próbnego wynoszącego 1 µC. Kierunki oddziaływań są prostopadłe.": {
+    "pl": "Dwa dodatnie ładunki źródłowe znajdują się w odległości 0,3 m od dodatniego ładunku próbnego wynoszącego 1 µC. Kierunki oddziaływań są prostopadłe.",
+    "en": "The two positive source charges are 0.3 m away from the positive test charge of 1 μC. The direction of the impacts is perpendicular."
+  },
+  "Dwa gazy doskonałe mają jednakową temperaturę oraz jednakową wartość": {
+    "pl": "Dwa gazy doskonałe mają jednakową temperaturę oraz jednakową wartość",
+    "en": "Two excellent gases have the same temperature and the same value"
+  },
+  "Dwa spójne sygnały akustyczne mają jednakowe amplitudy oraz częstotliwości 500 Hz i 506 Hz.": {
+    "pl": "Dwa spójne sygnały akustyczne mają jednakowe amplitudy oraz częstotliwości 500 Hz i 506 Hz.",
+    "en": "Two consistent acoustic signals have the same amplitudes and 500 Hz and 506 Hz frequencies."
+  },
+  "Dwa spójne źródła drgające w zgodnych fazach wytwarzają fale o długości 0,3 m.": {
+    "pl": "Dwa spójne źródła drgające w zgodnych fazach wytwarzają fale o długości 0,3 m.",
+    "en": "Two coherent vibration sources in compatible phases produce waves of 0.3 m in length."
+  },
+  "Dwa ładunki": {
+    "pl": "Dwa ładunki",
+    "en": "Two charges"
+  },
+  "Dwa ładunki punktowe": {
+    "pl": "Dwa ładunki punktowe",
+    "en": "Two point charges"
+  },
+  "Dwie identyczne przewodzące kule posiadają ładunki +30 nC i −10 nC.": {
+    "pl": "Dwie identyczne przewodzące kule posiadają ładunki +30 nC i −10 nC.",
+    "en": "Two identical conductive balls have loads +30 nC and −10 nC."
+  },
+  "Dwie identyczne sprężyny o współczynniku sprężystości 80 N/m połączono szeregowo. Na końcu układu zawieszono ciężarek o masie 0,4 kg.": {
+    "pl": "Dwie identyczne sprężyny o współczynniku sprężystości 80 N/m połączono szeregowo. Na końcu układu zawieszono ciężarek o masie 0,4 kg.",
+    "en": "Two identical springs with a coefficient of 80 N/m are connected in series. At the end of the system, a weight of 0,4 kg was suspended."
+  },
+  "Dwie kolejne dozwolone częstotliwości drgań struny wynoszą 450 Hz i 675 Hz.": "Die kolejne dozwolone niektóre rodzaje energii elektrycznej wychodzące 450 Hz i 675 Hz.",
+  "Electric charge produces an electric field. Electric fields exert forces on charged particles, and differences in electric potential enable energy transfer.": "Ładunek elektryczny wytwarza pole elektryczne. Pola elektryczne oddziałują na naładowane cząstki, a różnice w potencjale elektrycznym umożliwiają transfer energii.",
+  "Electric charge, conservation and quantization": "Ładunek elektryczny, konserwacja i kwantyzacja",
+  "Electric current, resistance and electrical circuits": "Obwody prądu elektrycznego, rezystancji i elektryczne",
+  "Electric dipole moment": "Cyfrowy moment elektryczny",
+  "Electric field": "Pole elektryczne",
+  "Electric field strength and field lines": "Wytrzymałość pola elektrycznego i linie pola",
+  "Electric fields, electric potential and capacitors": "Pola elektryczne, potencjał elektryczny i kondensatory",
+  "Electric force": "Siła elektryczna",
+  "Electric potential": "Potencjał elektryczny",
+  "Electric potential, voltage and potential energy": "Potencjał elektryczny, napięcie i energia potencjalna",
+  "Electrical interactions in biological membranes": "Interakcje elektryczne w membranach biologicznych",
+  "Electrical power and Joule heating": "Energia elektryczna i ogrzewanie Joule 'a",
+  "Electrical work": "Roboty elektryczne",
+  "Electromagnetic interactions determine much of the structure and behaviour of ordinary matter.": "Interakcje elektromagnetyczne określają znaczną część struktury i zachowania materii zwykłej.",
+  "Electromagnetism and fundamental interactions": "Elektromagnetyzm i podstawowe interakcje",
+  "Electronic and ionic conductivity": "Przewodność elektroniczna i jonowa",
+  "Electrostatic constant": "Stała elektrostatyczna",
+  "Electrostatics — electric charge and Coulomb's law": "Elektrostatyka, ładunek elektryczny i prawo Coulomb",
+  "Elektron początkowo spoczywa. Następnie zostaje przyspieszony przez pole elektryczne, przemieszczając się do punktu o potencjale wyższym o 500 V.": "Elektron począbrowy spoczywa. Nastêpnie zosta ³ przys ³ aszony przez pole elektroenergetyczne, przechodząc do punktu o potencji wyj ± tkowej o 500 V.",
+  "Elektron porusza się pomiędzy naładowanymi okładkami kondensatora. Górna okładka jest ujemna, a dolna dodatnia.": {
+    "pl": "Elektron porusza się pomiędzy naładowanymi okładkami kondensatora. Górna okładka jest ujemna, a dolna dodatnia.",
+    "en": "The electron moves between the charged capacitor covers. The top cover is negative and the bottom one is positive."
+  },
+  "Elementary charge": "Opłata podstawowa",
+  "Energy after the inelastic collision": "Energia po nieelastycznym zderzeniu",
+  "Exam 1 — 15 June 2021, Formuła 2015, tasks 7.1–7.2 (7 points)": {
+    "pl": "Exam 1 — 15 June 2021, Formuła 2015, tasks 7.1–7.2 (7 points)",
+    "en": "Exam 1 — 15 June 2021, Formula 2015, Tasks 7.1–7.2 (7 points)"
+  },
+  "Exam 1 — 19 May 2023, Formuła 2015, tasks 4.1–4.3 (6 points)": {
+    "pl": "Exam 1 — 19 May 2023, Formuła 2015, tasks 4.1–4.3 (6 points)",
+    "en": "Exam 1 — 19 May 2023, Formula 2015, Tasks 4.1–4.3 (6 points)"
+  },
+  "Exam 2 — 11 June 2018, Formuła 2015, tasks 10.1–10.2 (3 points)": {
+    "pl": "Exam 2 — 11 June 2018, Formuła 2015, tasks 10.1–10.2 (3 points)",
+    "en": "Exam 2 — 11 June 2018, Formula 2015, Tasks 10.1–10.2 (3 points)"
+  },
+  "Exam 2 — 13 June 2024, Formuła 2015, task 5 (2 points)": {
+    "pl": "Exam 2 — 13 June 2024, Formuła 2015, task 5 (2 points)",
+    "en": "Exam 2 — 13 June 2024, Formula 2015, Task 5 (2 points)"
+  },
+  "Fala mechaniczna rozchodzi się z szybkością 240 m/s, a jej częstotliwość wynosi 80 Hz.": {
+    "pl": "Fala mechaniczna rozchodzi się z szybkością 240 m/s, a jej częstotliwość wynosi 80 Hz.",
+    "en": "The mechanical wave spreads at 240 m/s and its frequency is 80 Hz."
+  },
+  "Fala przechodzi przez nieruchomą granicę dwóch ośrodków. Jej szybkość maleje z 600 m/s do 400 m/s. Częstotliwość wynosi 200 Hz.": {
+    "pl": "Fala przechodzi przez nieruchomą granicę dwóch ośrodków. Jej szybkość maleje z 600 m/s do 400 m/s. Częstotliwość wynosi 200 Hz.",
+    "en": "The wave passes through the stationary border of two centres. Its speed decreases from 600 m/s to 400 m/s. The frequency is 200 Hz."
+  },
+  "Falę opisuje równanie:": "Fałszywa opisacja równina:",
+  "Faraday constant": "Stała Faradaya",
+  "Fizyka — 11 maja 2015, Formuła 2015, zadania 8–9 (3 pkt)": {
+    "pl": "Fizyka — 11 maja 2015, Formuła 2015, zadania 8–9 (3 pkt)",
+    "en": "Physics — May 11, 2015, Formula 2015, Tasks 8–9 (3 points)"
+  },
+  "Fizyka — 14 maja 2018, Formuła 2015, zadania 12.1–12.3 (4 pkt)": {
+    "pl": "Fizyka — 14 maja 2018, Formuła 2015, zadania 12.1–12.3 (4 pkt)",
+    "en": "Physics — May 14, 2018, Formula 2015, Tasks 12.1–12.3 (4 points)"
+  },
+  "Fizyka — 19 maja 2023, Formuła 2015, zadania 10.1–10.3 (5 pkt)": {
+    "pl": "Fizyka — 19 maja 2023, Formuła 2015, zadania 10.1–10.3 (5 pkt)",
+    "en": "Physics — 19 May 2023, Formula 2015, Tasks 10.1–10.3 (5 points)"
+  },
+  "Force in a dielectric": "Siła w dielektryku",
+  "Grating maxima": "Maksymalne pułapy grantów",
+  "Głowica ultrasonograficzna emituje falę o częstotliwości 5 MHz. Krew porusza się z szybkością 0,3 m/s równolegle do wiązki, a szybkość dźwięku wynosi 1540 m/s.": {
+    "pl": "Głowica ultrasonograficzna emituje falę o częstotliwości 5 MHz. Krew porusza się z szybkością 0,3 m/s równolegle do wiązki, a szybkość dźwięku wynosi 1540 m/s.",
+    "en": "The ultrasound head emits a 5 MHz wave. The blood moves at a rate of 0.3 m/s parallel to the beam, and the sound speed is 1540 m/s."
+  },
+  "Głośnik zbliża się do nieruchomego obserwatora, stopniowo zmniejszając szybkość. Częstotliwość emitowana pozostaje stała.": {
+    "pl": "Głośnik zbliża się do nieruchomego obserwatora, stopniowo zmniejszając szybkość. Częstotliwość emitowana pozostaje stała.",
+    "en": "The speaker approaches the motionless observer, gradually reducing the speed. The frequency emitted remains constant."
+  },
+  "Harmonic displacement": "Wyporność harmoniczna",
+  "Hipotetyczne zmiany pewnego parametru fizjologicznego opisuje funkcja:": "Hipotetyczne zmiany pewnego parametru fizjologicznego opisuje funkcja:",
+  "I verified this problem against page 15 of the original examination paper. It combines standing waves, harmonic frequencies and arithmetic sequences from Lesson 12.": "Zweryfikowałem ten problem na stronie 15 oryginalnego papieru egzaminacyjnego. Łączy on fale stojące, częstotliwości harmoniczne i sekwencje arytmetyczne z lekcji 12.",
+  "Ideal sinusoidal waves of identical wavelength and frequency, with equal individual amplitudes.": "Idealne fale sinusoidalne o identycznej długości fali i częstotliwości, o równych amplitudach indywidualnych.",
+  "Identical conducting spheres": "Identyczne kule przewodzące",
+  "Impuls ultradźwiękowy powraca do głowicy ultrasonograficznej po 160 µs.": {
+    "pl": "Impuls ultradźwiękowy powraca do głowicy ultrasonograficznej po 160 µs.",
+    "en": "The ultrasound pulse returns to the ultrasound head after 160 μs."
+  },
+  "Individual amplitude / Amplituda": "Amplituda indywidualna / Amplituda",
+  "Initial kinetic energy: 100%": "Początkowa energia kinetyczna: 100%",
+  "Intensity": "Intensywność",
+  "Intensity level": "Poziom intensywności",
+  "Interference": "Zakłócenia",
+  "Ion movement in electric fields": "Ruch jonów w polach elektrycznych",
+  "Ions, atomic interactions and polarization": "Jony, interakcje atomowe i polaryzacja",
+  "Kirchhoff's laws and electrical circuits": "Prawa Kirchhoffa i obwody elektryczne",
+  "Kondensator": "Kondensator",
+  "Kondensator o pojemności 200 µF naładowano do napięcia 12 V.": {
+    "pl": "Kondensator o pojemności 200 µF naładowano do napięcia 12 V.",
+    "en": "The 200 μF capacitor was charged to a 12 V voltage."
+  },
+  "Kondensatory o pojemnościach 4 µF i 12 µF połączono szeregowo ze źródłem napięcia 24 V.": {
+    "pl": "Kondensatory o pojemnościach 4 µF i 12 µF połączono szeregowo ze źródłem napięcia 24 V.",
+    "en": "Condensers with 4 μF and 12 μF capacities are connected in series to a 24 V voltage source."
+  },
+  "Korzystając z prawa Bragga, wyznacz odległość pomiędzy płaszczyznami krystalograficznymi. Wyjaśnij, dlaczego zastosowanie fal o długości porównywalnej z odległościami międzyatomowymi umożliwia badanie struktury kryształów.": {
+    "pl": "Korzystając z prawa Bragga, wyznacz odległość pomiędzy płaszczyznami krystalograficznymi. Wyjaśnij, dlaczego zastosowanie fal o długości porównywalnej z odległościami międzyatomowymi umożliwia badanie struktury kryształów.",
+    "en": "Using Bragg's law, determine the distance between the crystallographic planes. Explain why using waves comparable to the interatomic distances allows to study the structure of crystals."
+  },
+  "Kule zetknięto, a następnie rozdzielono w symetrycznym układzie izolowanym elektrycznie.": {
+    "pl": "Kule zetknięto, a następnie rozdzielono w symetrycznym układzie izolowanym elektrycznie.",
+    "en": "Bullets were affected and separated in a symmetrical electrically isolated system."
+  },
+  "Liczba warstw papieru": "Liczba warstw paparu",
+  "Logarithmic decibel scale": "Skala decybel logarytmiczny",
+  "Maximum acceleration": "Maksymalne przyspieszenie",
+  "Maximum reinforcement": "Maksymalne wzmocnienie",
+  "Maximum speed": "Maksymalna prędkość",
+  "Membrane capacitance and neuronal electrical properties": "Kondensacja membranowa i właściwości elektryczne neuronów",
+  "Molecular vibration [ADV]": "Drgania molekularne [ADV]",
+  "Narysuj wektor przyspieszenia elektronu w punkcie A.": "Narysuj wektor przyspieszania elektronu w punkcie A.",
+  "Natężenie dźwięku wynosi": {
+    "pl": "Natężenie dźwięku wynosi",
+    "en": "Sound intensity is"
+  },
+  "Naładowany kondensator odłączono od źródła napięcia. Następnie przestrzeń pomiędzy okładkami całkowicie wypełniono dielektrykiem o względnej przenikalności elektrycznej równej 4.": {
+    "pl": "Naładowany kondensator odłączono od źródła napięcia. Następnie przestrzeń pomiędzy okładkami całkowicie wypełniono dielektrykiem o względnej przenikalności elektrycznej równej 4.",
+    "en": "The charged capacitor was disconnected from the voltage source. The space between the covers was then completely filled with dielectric with a relative electrical permeability of 4."
+  },
+  "Nernst equation [ADV]": "Równanie Nernst [ADV]",
+  "Nernst equation and electrochemical potential": "Równanie Nernst i potencjał elektrochemiczny",
+  "Neuronal electrical circuits and membrane resistance": "Neuronalne obwody elektryczne i odporność membrany",
+  "Next lesson — Lesson 35/170": "Następna lekcja Lekcja 35 / 170",
+  "Next lesson — Lesson 36/170": "Następna lekcja Lekcja 36 / 170",
+  "Next lesson — Lesson 37/170": "Następna lekcja Lekcja 37 / 170",
+  "Next lesson — Lesson 38/170": "Następna lekcja Lekcja 38 / 170",
+  "Next lesson — Lesson 39/170": "Następna lekcja Lekcja 39 / 170",
+  "Oblicz całkowity ładunek układu, końcowy ładunek każdej kuli oraz liczbę elektronów odpowiadającą wartości ładunku jednej kuli.": {
+    "pl": "Oblicz całkowity ładunek układu, końcowy ładunek każdej kuli oraz liczbę elektronów odpowiadającą wartości ładunku jednej kuli.",
+    "en": "Calculate the total charge of the system, the final charge of each sphere and the number of electrons corresponding to the value of the charge of one sphere."
+  },
+  "Oblicz całkowitą energię mechaniczną oraz energie kinetyczną i potencjalną przy wychyleniu 0,1 m.": {
+    "pl": "Oblicz całkowitą energię mechaniczną oraz energie kinetyczną i potencjalną przy wychyleniu 0,1 m.",
+    "en": "Calculate total mechanical energy and kinetic and potential energies at 0.1 m tilt."
+  },
+  "Oblicz częstotliwość odbieraną podczas zbliżania i oddalania źródła oraz różnicę tych częstotliwości.": {
+    "pl": "Oblicz częstotliwość odbieraną podczas zbliżania i oddalania źródła oraz różnicę tych częstotliwości.",
+    "en": "Calculate the frequency received when the source is approached and distanced and the difference in those frequencies."
+  },
+  "Oblicz częstotliwość podstawową, częstotliwość czwartej harmonicznej oraz długość fali odpowiadającej czwartej harmonicznej.": {
+    "pl": "Oblicz częstotliwość podstawową, częstotliwość czwartej harmonicznej oraz długość fali odpowiadającej czwartej harmonicznej.",
+    "en": "Calculate the base frequency, frequency of the fourth harmonic and wavelength corresponding to the fourth harmonic."
+  },
+  "Oblicz częstość kołową, okres drgań i maksymalną szybkość.": {
+    "pl": "Oblicz częstość kołową, okres drgań i maksymalną szybkość.",
+    "en": "Calculate wheel rate, vibration period and maximum speed."
+  },
+  "Oblicz długości fali w obu ośrodkach. Wyznacz kąt załamania, jeżeli kąt padania wynosi 30°.": {
+    "pl": "Oblicz długości fali w obu ośrodkach. Wyznacz kąt załamania, jeżeli kąt padania wynosi 30°.",
+    "en": "Calculate the wavelength in both centres. Determine the angle of collapse if the angle of falling is 30°."
+  },
+  "Oblicz długość fali, okres oraz drogę przebytą przez falę w ciągu 15 okresów.": {
+    "pl": "Oblicz długość fali, okres oraz drogę przebytą przez falę w ciągu 15 okresów.",
+    "en": "Calculate the wavelength, period and path of the wave over 15 periods."
+  },
+  "Oblicz głębokość struktury odbijającej. Uzasadnij konieczność podzielenia drogi przez dwa i wyjaśnij jeden powód ograniczający stosowanie bardzo wysokich częstotliwości w obrazowaniu głęboko położonych tkanek.": {
+    "pl": "Oblicz głębokość struktury odbijającej. Uzasadnij konieczność podzielenia drogi przez dwa i wyjaśnij jeden powód ograniczający stosowanie bardzo wysokich częstotliwości w obrazowaniu głęboko położonych tkanek.",
+    "en": "Calculate the depth of the reflecting structure. Explain the need to divide the road by two and explain one reason limiting the use of very high frequencies in imaging deep tissue."
+  },
+  "Oblicz ich okresy. Wskaż składową wykonującą największą liczbę drgań w ciągu sekundy i wyjaśnij, dlaczego analiza częstotliwości może dostarczać informacji niedostrzegalnych bezpośrednio na złożonym wykresie sygnału.": {
+    "pl": "Oblicz ich okresy. Wskaż składową wykonującą największą liczbę drgań w ciągu sekundy i wyjaśnij, dlaczego analiza częstotliwości może dostarczać informacji niedostrzegalnych bezpośrednio na złożonym wykresie sygnału.",
+    "en": "Calculate their periods. Show the component performing the highest number of vibrations in a second and explain why frequency analysis can provide undetected information directly on a complex signal chart."
+  },
+  "Oblicz jego ładunek w kulombach i mikrokulombach oraz określ znak ładunku.": {
+    "pl": "Oblicz jego ładunek w kulombach i mikrokulombach oraz określ znak ładunku.",
+    "en": "Calculate its load in coumbs and microcumbs and specify the sign of the cargo."
+  },
+  "Oblicz maksymalną energię kinetyczną ciężarka.": {
+    "pl": "Oblicz maksymalną energię kinetyczną ciężarka.",
+    "en": "Calculate the maximum kinetic energy of the weight."
+  },
+  "Oblicz najkrótszy czas przejścia ze skrajnego położenia do położenia, w którym energia kinetyczna jest największa.": {
+    "pl": "Oblicz najkrótszy czas przejścia ze skrajnego położenia do położenia, w którym energia kinetyczna jest największa.",
+    "en": "Calculate the shortest transition time from extreme position to the position where the kinetic energy is greatest."
+  },
+  "Oblicz największą możliwą długość fali stojącej na tej strunie.": {
+    "pl": "Oblicz największą możliwą długość fali stojącej na tej strunie.",
+    "en": "Calculate the largest possible wavelength of the wave standing on this string."
+  },
+  "Oblicz natężenie pola elektrycznego i potencjał w odległości 0,2 m od ładunku oraz wartość siły działającej na umieszczony w tym punkcie ładunek próbny −2 µC.": {
+    "pl": "Oblicz natężenie pola elektrycznego i potencjał w odległości 0,2 m od ładunku oraz wartość siły działającej na umieszczony w tym punkcie ładunek próbny −2 µC.",
+    "en": "Calculate the electrical field strength and potential at a distance of 0,2 m from the load and the value of the force acting on the test load placed at that point −2 μC."
+  },
+  "Oblicz obie siły elektrostatyczne, wartość siły wypadkowej i kąt pomiędzy wypadkową a pierwszą siłą.": {
+    "pl": "Oblicz obie siły elektrostatyczne, wartość siły wypadkowej i kąt pomiędzy wypadkową a pierwszą siłą.",
+    "en": "Calculate both electrostatic forces, the value of the accident force and the angle between the accident and the first force."
+  },
+  "Oblicz okres drgań oraz określ, jak zmieni się okres po przeniesieniu wahadła na planetę o czterokrotnie mniejszym przyspieszeniu grawitacyjnym.": {
+    "pl": "Oblicz okres drgań oraz określ, jak zmieni się okres po przeniesieniu wahadła na planetę o czterokrotnie mniejszym przyspieszeniu grawitacyjnym.",
+    "en": "Calculate the vibration period and determine how the period after the pendulum is transferred to the planet by four times the gravitational acceleration."
+  },
+  "Oblicz początkowy ładunek drugiej piłeczki.": {
+    "pl": "Oblicz początkowy ładunek drugiej piłeczki.",
+    "en": "Calculate the initial charge of the second ball."
+  },
+  "Oblicz pojemność zastępczą, wartość ładunku zgromadzonego na każdym kondensatorze oraz napięcie na każdym z nich.": {
+    "pl": "Oblicz pojemność zastępczą, wartość ładunku zgromadzonego na każdym kondensatorze oraz napięcie na każdym z nich.",
+    "en": "Calculate the replacement capacity, the value of the charge collected on each capacitor and the voltage on each of them."
+  },
+  "Oblicz potencjał oraz wartość i zwrot natężenia pola elektrycznego w połowie odległości pomiędzy nimi.": {
+    "pl": "Oblicz potencjał oraz wartość i zwrot natężenia pola elektrycznego w połowie odległości pomiędzy nimi.",
+    "en": "Calculate the potential and value and return of the electrical field intensity at half the distance between them."
+  },
+  "Oblicz poziom natężenia dźwięku. Następnie wyznacz nowy poziom po stukrotnym zwiększeniu natężenia oraz różnicę poziomów.": {
+    "pl": "Oblicz poziom natężenia dźwięku. Następnie wyznacz nowy poziom po stukrotnym zwiększeniu natężenia oraz różnicę poziomów.",
+    "en": "Calculate the sound intensity level. Then set a new level after a hundred times the intensity increase and the level difference."
+  },
+  "Oblicz przybliżone średnie natężenie pola elektrycznego oraz wartość rozdzielonego ładunku. Wyznacz liczbę odpowiadających mu ładunków elementarnych.": {
+    "pl": "Oblicz przybliżone średnie natężenie pola elektrycznego oraz wartość rozdzielonego ładunku. Wyznacz liczbę odpowiadających mu ładunków elementarnych.",
+    "en": "Calculate the approximate average electrical field strength and the value of the allocated load. Determine the number of corresponding elementary loads."
+  },
+  "Oblicz różnicę dróg, różnicę faz i określ rodzaj interferencji.": {
+    "pl": "Oblicz różnicę dróg, różnicę faz i określ rodzaj interferencji.",
+    "en": "Calculate the road difference, the phase difference and specify the type of interference."
+  },
+  "Oblicz różnicę między największą a najmniejszą częstotliwością rejestrowanego dźwięku.": {
+    "pl": "Oblicz różnicę między największą a najmniejszą częstotliwością rejestrowanego dźwięku.",
+    "en": "Calculate the difference between the largest and the smallest frequency of recorded sound."
+  },
+  "Oblicz siłę nacisku dolnej piłeczki na dno rurki w stanie równowagi. Wynik podaj z dokładnością do dwóch cyfr znaczących.": {
+    "pl": "Oblicz siłę nacisku dolnej piłeczki na dno rurki w stanie równowagi. Wynik podaj z dokładnością do dwóch cyfr znaczących.",
+    "en": "Calculate the pressure of the lower ball to the bottom of the tube at equilibrium. Give the result to two significant digits."
+  },
+  "Oblicz stosunek ich pojemności": {
+    "pl": "Oblicz stosunek ich pojemności",
+    "en": "Calculate the ratio of their capacity"
+  },
+  "Oblicz wartość przesunięcia dopplerowskiego. Określ, co stanie się z jego wartością po zmianie kąta na 60° i 90°.": {
+    "pl": "Oblicz wartość przesunięcia dopplerowskiego. Określ, co stanie się z jego wartością po zmianie kąta na 60° i 90°.",
+    "en": "Calculate the value of the doppler shift. Specify what will happen to its value after changing the angle to 60° and 90°."
+  },
+  "Oblicz wartość siły elektrostatycznej, określ charakter oddziaływania i wyznacz nową wartość siły po dwukrotnym zwiększeniu odległości.": {
+    "pl": "Oblicz wartość siły elektrostatycznej, określ charakter oddziaływania i wyznacz nową wartość siły po dwukrotnym zwiększeniu odległości.",
+    "en": "Calculate the value of the electrostatic force, determine the nature of the impact and determine the new force value after twice the distance."
+  },
+  "Oblicz zgromadzony ładunek i energię. Określ, jak zmieni się energia po dwukrotnym zwiększeniu napięcia przy stałej pojemności.": {
+    "pl": "Oblicz zgromadzony ładunek i energię. Określ, jak zmieni się energia po dwukrotnym zwiększeniu napięcia przy stałej pojemności.",
+    "en": "Calculate the accumulated charge and energy. Specify how the energy will change after twice the voltage increase at constant capacity."
+  },
+  "Oblicz zmianę jego energii potencjalnej, uzyskaną energię kinetyczną w elektronowoltach oraz końcową szybkość.": {
+    "pl": "Oblicz zmianę jego energii potencjalnej, uzyskaną energię kinetyczną w elektronowoltach oraz końcową szybkość.",
+    "en": "Calculate the change in its potential energy, the obtained kinetic energy in the electron volts and the final speed."
+  },
+  "Observe how the frequency changes nonlinearly as the source approaches or recedes.": "Obserwować, jak częstotliwość zmienia się nieliniowo, gdy źródło zbliża się lub cofa.",
+  "Oceń prawdziwość stwierdzeń przedstawionych poniżej w postaci skróconej.": "Ocenienie prawa pierwokupu przedłożonego po zakończeniu postępowania.",
+  "Official marking scheme — pages 7–8": "Oficjalny system znakowania strony 7",
+  "Określ rolę białek transportujących oraz znaczenie kontrolowanego rozmieszczenia jonów dla funkcjonowania komórki.": {
+    "pl": "Określ rolę białek transportujących oraz znaczenie kontrolowanego rozmieszczenia jonów dla funkcjonowania komórki.",
+    "en": "Specify the role of transport proteins and the importance of controlled ion distribution for cell function."
+  },
+  "Open pipe harmonics": "Harmonijki z otwartym przewodem",
+  "Original CKE examination — May 2015, pages 8–9": "Oryginalne badanie CKE maj 2015, strona 8",
+  "Original CKE examination — May 2018, page 15": "Oryginalne badanie CKE maj 2018 r., strona 15",
+  "Original CKE paper — June 2021, pages 14–15": "Oryginalny papier CKE z czerwca 2021 r., strony 14 z 15",
+  "Original CKE paper — June 2024, page 13": "Oryginalny papier CKE June 2024, strona 13",
+  "Original CKE paper — May 2023, pages 24–25": "Oryginalny papier CKE, maj 2023, strony 24, 25",
+  "Original examination — June 2018, page 12": "Egzamin pierwotny czerwiec 2018 r., str. 12",
+  "Original examination — May 2023, pages 11–12": "Badanie pierwotne: maj 2023 r., s. 11.",
+  "Original practice: 24 points. Historical examination practice: 9 points. Combined:": "Oryginalna praktyka: 24 punktów. Historyczna praktyka egzaminacyjna: 9 punktów. Połączone:",
+  "Original practice: 24 points. Historical practice: 3 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 3 punktów. Połączone:",
+  "Original practice: 24 points. Historical practice: 4 points. Combined:": "Pierwotna praktyka: 24 punktów. Praktyka historyczna: 4 punktów. Połączone:",
+  "Original practice: 24 points. Historical practice: 9 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 9 punktów. Połączone:",
+  "Original practice: 25 points. Historical practice: 5 points. Combined:": "Oryginalna praktyka: 25 punktów. Praktyka historyczna: 5 punktów. Połączone:",
+  "Oscillations occur throughout nature, from vibrating atoms and mechanical pendulums to electrical circuits, cardiac rhythms and electromagnetic waves.": "Oscylacje występują w całej przyrodzie, od wibrujących atomów i mechanicznych wahadłów do obwodów elektrycznych, rytmu serca i fal elektromagnetycznych.",
+  "Oscylator ma współczynnik sprężystości 100 N/m i amplitudę 0,2 m.": {
+    "pl": "Oscylator ma współczynnik sprężystości 100 N/m i amplitudę 0,2 m.",
+    "en": "The oscillator has a coefficient of elasticity of 100 N/m and an amplitude of 0.2 m."
+  },
+  "Parallel connection": "Połączenie równoległe",
+  "Parallel springs": "Sprężyny równoległe",
+  "Parallel-plate capacitor": "Kondensator równoległościowy",
+  "Part IV — Actual historical CKE examinations": "Część IV Potwierdzające się historyczne badania CKE",
+  "Part VII — Interactive Doppler laboratory": "Część VII Interaktywne laboratorium Dopplera",
+  "Part VII — Interactive interference laboratory": "Część VII Laboratorium Interaktywnej Inferencji Interaktywnej",
+  "Phase difference / Różnica faz": "Różnica fazowa / Róźnica faz",
+  "Piszczałka o długości 0,68 m jest zamknięta z jednej strony. Szybkość dźwięku wynosi 340 m/s.": {
+    "pl": "Piszczałka o długości 0,68 m jest zamknięta z jednej strony. Szybkość dźwięku wynosi 340 m/s.",
+    "en": "The 0.68 m long pipe is closed on one side. The speed of sound is 340 m/s."
+  },
+  "Po zetknięciu każda piłeczka uzyskuje ładunek +200 nC. Górna piłeczka pozostaje nieruchoma nad dolną. Pomijamy tarcie o ścianki i przyjmujemy": {
+    "pl": "Po zetknięciu każda piłeczka uzyskuje ładunek +200 nC. Górna piłeczka pozostaje nieruchoma nad dolną. Pomijamy tarcie o ścianki i przyjmujemy",
+    "en": "After contact each ball gets a charge of +200 nC. The upper ball remains still above the bottom. We skip the friction against the walls and accept"
+  },
+  "Point-charge field": "Pole ładowania point- charge",
+  "Porównaj ich częstości drgań i wyjaśnij, dlaczego zastępowanie atomów cięższymi izotopami może wpływać na widmo w podczerwieni.": {
+    "pl": "Porównaj ich częstości drgań i wyjaśnij, dlaczego zastępowanie atomów cięższymi izotopami może wpływać na widmo w podczerwieni.",
+    "en": "Compare their vibration rates and explain why replacing atoms with heavier isotopes can affect infrared spectrum."
+  },
+  "Potential energy": "Potencjalna energia",
+  "Przyjmij liczby atomowe: Mg = 12, Al = 13, S = 16.": "Przyjmij liczby atomowe: Mg = 12, Al = 13, S = 16.",
+  "Przyjmij szybkość dźwięku w tkance równą 1540 m/s.": "Przyprawy są dostępne w wysokości 1540 m / s.",
+  "Przyjmując model oddziaływania dwóch ładunków punktowych umieszczonych w środkach piłeczek, oblicz odległość pomiędzy nimi.": {
+    "pl": "Przyjmując model oddziaływania dwóch ładunków punktowych umieszczonych w środkach piłeczek, oblicz odległość pomiędzy nimi.",
+    "en": "When adopting a model of the impact of two point loads placed in the ball measures, calculate the distance between them."
+  },
+  "Pulse-echo imaging": "Obrazowanie pulseechem",
+  "Punkt P znajduje się w odległości 1,2 m od pierwszego źródła i 1,65 m od drugiego.": {
+    "pl": "Punkt P znajduje się w odległości 1,2 m od pierwszego źródła i 1,65 m od drugiego.",
+    "en": "Point P is 1.2 m from the first source and 1.65 m from the second."
+  },
+  "RC time constants and electrophysiological models": "Stałe RC i modele elektrofizjologiczne",
+  "Receding source": "Źródło odbioru",
+  "Reconstructed diagram preserving the geometry and direction of rotation of the original question.": "Odtworzony schemat zachowujący geometrię i kierunek obrotu pytania pierwotnego.",
+  "Reflection, refraction, diffraction and interference": "Reflekcja, załamanie, dyfrakcja i zakłócenia",
+  "Resultant amplitude": "Amplituda rezystancyjna",
+  "Ruch ciała opisuje funkcja:": {
+    "pl": "Ruch ciała opisuje funkcja:",
+    "en": "Body movement describes the function:"
+  },
+  "Series connection": "Przyłącze szeregowe",
+  "Series springs": "Sprężyny szeregowe",
+  "Simple pendulum period": "Prosty okres wahadła",
+  "Sound is a mechanical wave that transfers energy through matter. Hearing is the biological process that converts these mechanical disturbances into electrical signals interpreted by the brain.": "Dźwięk jest falą mechaniczną, która przenosi energię przez materię. Słuchanie jest procesem biologicznym, który przekształca te zakłócenia mechaniczne w sygnały elektryczne interpretowane przez mózg.",
+  "Sound pressure level": "Poziom ciśnienia akustycznego",
+  "Sound propagation and acoustic intensity": "Propagacja dźwięku i natężenie akustyczne",
+  "Sound speed in ideal gas": "Prędkość dźwięku w idealnym gazie",
+  "Spatial phase difference": "Różnica w fazach przestrzennych",
+  "Speed at displacement x": "Prędkość przy przemieszczeniu x",
+  "Spring oscillator period": "Okres oscylatora sprężynowego",
+  "Stalowa struna o długości 90 cm jest zamocowana na obu końcach. Jej długość i naciąg pozostają stałe. Wzbudzano w niej fale stojące o różnych częstotliwościach.": {
+    "pl": "Stalowa struna o długości 90 cm jest zamocowana na obu końcach. Jej długość i naciąg pozostają stałe. Wzbudzano w niej fale stojące o różnych częstotliwościach.",
+    "en": "The 90 cm long steel string is fixed on both ends. Its length and tension remain constant."
+  },
+  "Standing waves and harmonics": "Fale stojące i harmoniczne",
+  "Standing waves in open and closed pipes": "Fale stojące w otwartych i zamkniętych rurach",
+  "Standing-wave wavelength": "Długość fali postojowej",
+  "Stored energy": "Energia składowana",
+  "String harmonics": "Harmonizacja strun",
+  "String wave speed": "Prędkość fali strumieniowej",
+  "Struna zamocowana na obu końcach ma długość 0,75 m. Fala rozchodzi się w niej z szybkością 300 m/s.": {
+    "pl": "Struna zamocowana na obu końcach ma długość 0,75 m. Fala rozchodzi się w niej z szybkością 300 m/s.",
+    "en": "The string mounted on both ends is 0.75 m long. The wave spreads in it at a speed of 300 m/s."
+  },
+  "Superposition": "Nadzór",
+  "Systems of equations and exponential charging": "Systemy równań i ładowania wykładniczego",
+  "Szybkość dźwięku wynosi 340 m/s.": {
+    "pl": "Szybkość dźwięku wynosi 340 m/s.",
+    "en": "The speed of sound is 340 m/s."
+  },
+  "The allowed harmonic frequencies form an arithmetic sequence with common difference 225 Hz.": "Dozwolone częstotliwości harmoniczne tworzą sekwencję arytmetyczną o wspólnej różnicy 225 Hz.",
+  "These principles explain capacitors, electrical circuits, chemical ion transport, membrane potentials and the electrical activity of neurons.": "Zasady te wyjaśniają kondensatory, obwody elektryczne, transport jonów chemicznych, potencjały membranowe oraz aktywność elektryczną neuronów.",
+  "They explain why atoms form molecules, why materials possess different properties, why ions move through biological membranes and how electrical signals propagate through the nervous system.": "Wyjaśniają dlaczego atomy tworzą cząsteczki, dlaczego materiały posiadają różne właściwości, dlaczego jony przemieszczają się przez błony biologiczne i jak sygnały elektryczne rozprzestrzeniają się przez układ nerwowy.",
+  "This establishes the foundation for waves, acoustics, spectroscopy and signal processing.": "Ustanawia to podstawy dla fal, akustyki, spektroskopii i przetwarzania sygnałów.",
+  "This illustrates why combining earlier mechanics with electrostatics matters more than simply memorizing Coulomb's law.": "To ilustruje, dlaczego połączenie wcześniejszej mechaniki z elektrostatyką ma znaczenie nie tylko zapamiętywanie prawa Coulomba.",
+  "This is an excellent cumulative problem because it combines momentum conservation from Lesson 25, energy from Lesson 26 and harmonic motion from today's lesson.": "Jest to doskonały problem skumulowany, ponieważ łączy w sobie zachowanie pędu z lekcji 25, energię z lekcji 26 i ruch harmoniczny z dzisiejszej lekcji.",
+  "This problem combines charge conservation, Newton's laws and Coulomb's law. I checked the numerical data, diagrams and scoring against pages 24–25 of the original CKE examination.": "Problem ten łączy ochronę ładunków, prawa Newtona i prawa Coulomb. Sprawdziłem dane liczbowe, diagramy i punktacji na stronach 24 WKJ 25 oryginalnego badania.",
+  "This problem combines circular motion, geometry, vector projections and the Doppler effect. I checked the original examination's diagram, numerical data and point allocations on pages 14–15.": "Problem ten łączy ruch okrężny, geometrię, projekcje wektorowe i efekt Dopplera. Sprawdziłem schemat badania oryginalnego, dane numeryczne i przydziały punktów na stronach 14 i 15.",
+  "Today we connect wave mechanics, logarithms, molecular motion, resonance and neuroscience.": "Dziś łączymy mechanikę fal, logarytmy, ruch molekularny, rezonans i neurobiologię.",
+  "Today we establish the foundations of electromagnetism.": "Dziś tworzymy fundamenty elektromagnetyzmu.",
+  "Today we investigate how restoring forces produce periodic motion and how mathematical functions describe systems that repeatedly exchange different forms of energy.": "Dziś badamy jak przywracanie sił powoduje ruch okresowy i jak funkcje matematyczne opisują systemy, które wielokrotnie wymieniają różne formy energii.",
+  "Total mechanical energy": "Całkowita energia mechaniczna",
+  "Transverse and longitudinal waves": "Fale poprzeczne i wzdłużne",
+  "Travelling wave": "Fala podróżująca",
+  "Try phase differences of 0°, 90°, 180°, 270° and 360°. Predict the resultant amplitude before moving the slider.": "Spróbuj różnice fazowe 0 °, 90 °, 180 °, 270 ° i 360 °. Przed przesunięciem suwaka należy przewidzieć amplitudę wyjściową.",
+  "Udowodnij, że struna może również drgać z częstotliwością 1575 Hz.": "Udzielając, że struna może również drgać z częściowej 1575 Hz.",
+  "Ultrasound and biological imaging": "USG i obrazowanie biologiczne",
+  "Uniform electric field": "Jednolite pole elektryczne",
+  "Uwzględnij polarność wiązań oraz geometrię cząsteczek.": {
+    "pl": "Uwzględnij polarność wiązań oraz geometrię cząsteczek.",
+    "en": "Consider the polarity of the bonds and the geometry of the molecules."
+  },
+  "Vector addition and inverse-square laws": "Prawo dotyczące dodawania wektorów i inwerse- kwadratowego",
+  "Vector fields and potential gradients": "Pola wektorowe i potencjalne gradienty",
+  "Verification and limitations: both historical questions and their scoring were checked directly against screenshots of the CKE examination and official marking scheme. The remaining exercises are original. Biological membrane parameters are illustrative; the Nernst equation and electrochemical potential extend beyond core school-level material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zarówno pytania historyczne, jak i ich punktacja zostały sprawdzone bezpośrednio na podstawie zrzutów ekranu z badania CKE i oficjalnego systemu znakowania. Pozostałe ćwiczenia są oryginalne. Parametry błony biologicznej są ilustracyjne; równanie Nernst i potencjał elektrochemiczny wykraczają poza podstawowe materiały na poziomie szkolnym. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: both historical questions were checked against images of the original CKE papers, reproduced in an examination archive. The solutions were independently derived; the official marking schemes were not separately checked. The physiological and acoustic examples are approximate educational models. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: oba pytania historyczne zostały sprawdzone pod kątem obrazów oryginalnych dokumentów CKE, które zostały odtworzone w archiwum egzaminacyjnym. Rozwiązania zostały niezależnie uzyskane; oficjalne schematy znakowania nie zostały oddzielnie sprawdzone. Przykłady fizjologiczne i akustyczne są przybliżonymi modelami edukacyjnymi. Kompletny urzędowy audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical task 10 was checked against screenshots of the original May 2023 examination, including its five-point allocation. Solutions were independently calculated. Candidate performance statistics come from a secondary archive. Molecular screening, dielectric approximations and detailed membrane applications include supplementary material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 10 zostało sprawdzone pod kątem zrzutów ekranu z oryginalnego badania z maja 2023 r., w tym jego przydziały pięciu punktów. Rozwiązania zostały obliczone niezależnie. Statystyki wyników kandydatów pochodzą z archiwum wtórnego. Molekularne badania przesiewowe, przybliżone dielektryczne i szczegółowe zastosowania membranowe zawierają materiał uzupełniający. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical task 12 and its four-point allocation were visually verified against the original May 2018 CKE examination paper. The official marking scheme was not separately checked. The remaining exercises are original. One correction to the English wavelength illustration: the indicated horizontal interval represents half a wavelength rather than a full wavelength; the Polish illustration correctly marks one complete wavelength. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 12 i jego czteropunktowy przydział zostały wizualnie zweryfikowane w stosunku do oryginalnego dokumentu egzaminacyjnego CKE z maja 2018 r. Oficjalny schemat znakowania nie został oddzielnie sprawdzony. Pozostałe ćwiczenia są oryginalne. Jedna korekta do angielskiej ilustracji długości fali: wskazany przedział poziomy reprezentuje połowę długości fali, a nie pełną długość fali; polska ilustracja prawidłowo oznacza jedną pełną długość fali. Kompletny urzędowy audyt wymogów CKE pozostaje niezmieniony.",
+  "Verification: both historical examination problems were checked against images of the original CKE papers. Their solutions were independently calculated; the official marking schemes were not separately checked. The resonance curves are illustrative, and quantum oscillators and nonlinear differential equations extend beyond the core Matura material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja: zarówno problemy z badaniem historycznym zostały sprawdzone na podstawie obrazów oryginalnych dokumentów CKE. Ich rozwiązania były obliczane niezależnie; oficjalne schematy znakowania nie były oddzielnie sprawdzane. Krzywe rezonansu są ilustracyjne, a oscylatory kwantowe i nieliniowe równania różnicowe wykraczają poza rdzeń materiału Matura. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verified against page 12 of the published CKE examination paper.": "Zweryfikowany na stronie 12 opublikowanego dokumentu egzaminacyjnego CKE.",
+  "Verified against page 13 of the original examination.": "Zweryfikowane na podstawie strony 13 pierwotnego badania.",
+  "Verified against pages 11–12 of the published CKE examination paper.": "Zweryfikowane na stronach 11 i 12 opublikowanego dokumentu egzaminacyjnego CKE.",
+  "W doświadczeniu wykorzystującym dyfrakcję rentgenowską zaobserwowano maksimum pierwszego rzędu dla kąta Bragga 30°. Długość fali wynosi 0,15 nm.": {
+    "pl": "W doświadczeniu wykorzystującym dyfrakcję rentgenowską zaobserwowano maksimum pierwszego rzędu dla kąta Bragga 30°. Długość fali wynosi 0,15 nm.",
+    "en": "In an experiment using X-ray diffraction, a maximum of first row was observed for the angle of the Bragga 30°. The wavelength is 0.15 nm."
+  },
+  "W hipotetycznym modelu dwóch cząsteczek dwuatomowych sztywność wiązania jest jednakowa, ale masa zredukowana drugiej cząsteczki jest czterokrotnie większa.": {
+    "pl": "W hipotetycznym modelu dwóch cząsteczek dwuatomowych sztywność wiązania jest jednakowa, ale masa zredukowana drugiej cząsteczki jest czterokrotnie większa.",
+    "en": "In a hypothetical model of two diatomic molecules, the rigidity of the bond is equal, but the reduced mass of the second molecule is four times greater."
+  },
+  "W hipotetycznym zapisie EEG zidentyfikowano trzy składowe okresowe o częstotliwościach 5 Hz, 10 Hz i 20 Hz.": {
+    "pl": "W hipotetycznym zapisie EEG zidentyfikowano trzy składowe okresowe o częstotliwościach 5 Hz, 10 Hz i 20 Hz.",
+    "en": "The hypothetical EEG record identifies three periodic components with frequencies of 5 Hz, 10 Hz and 20 Hz."
+  },
+  "W pionowej rurce znajdują się dwie identyczne piłeczki pokryte materiałem przewodzącym. Masa każdej wynosi 3 g. Dolna ma początkowo ładunek −50 nC. Górna posiada nieznany dodatni ładunek": {
+    "pl": "W pionowej rurce znajdują się dwie identyczne piłeczki pokryte materiałem przewodzącym. Masa każdej wynosi 3 g. Dolna ma początkowo ładunek −50 nC. Górna posiada nieznany dodatni ładunek",
+    "en": "In the vertical tube there are two identical balls covered with conductive material. The weight of each is 3 g. The lower one initially has a −50 nC charge. The upper one has an unknown positive charge."
+  },
+  "Wahadło matematyczne o długości 0,9 m wykonuje małe drgania na Ziemi, gdzie przyjmujemy": {
+    "pl": "Wahadło matematyczne o długości 0,9 m wykonuje małe drgania na Ziemi, gdzie przyjmujemy",
+    "en": "The 0.9 m long mathematical pendulum performs a small vibration on Earth, where we accept"
+  },
+  "Wave behaviour and spectroscopy": "Zachowanie się fal i spektroskopia",
+  "Wave equations and Fourier analysis": "Równania fal i analiza Fouriera",
+  "Wave functions, phase and superposition": "Funkcje, faza i superpozycja fali",
+  "Wave mechanics connects sound, light, molecular vibrations, quantum mechanics, medical imaging, telecommunications and signal processing.": "Mechanika falowa łączy dźwięk, światło, wibracje molekularne, mechanika kwantowa, obrazowanie medyczne, telekomunikację i przetwarzanie sygnałów.",
+  "Wave number": "Numer fali",
+  "Wavelength, frequency and propagation speed": "Prędkość fali, częstotliwości i propagacji",
+  "We are moving from mechanics and thermal physics into electromagnetism. This is especially important for understanding chemical bonding, molecular structure, membrane potentials, neuronal signalling and the electrical activity of the brain.": "Przechodzimy od mechaniki i fizyki termicznej do elektromagnetyzmu. Jest to szczególnie ważne dla zrozumienia wiązania chemicznego, struktury molekularnej, potencjału membrany, sygnalizacji neuronowej i aktywności elektrycznej mózgu.",
+  "We will connect static electric charge with its movement through physical and biological systems, including the electrical mechanisms underlying neuronal communication.": "Połączymy statyczny ładunek elektryczny z jego ruchem poprzez systemy fizyczne i biologiczne, w tym mechanizmy elektryczne leżące u podstaw komunikacji neuronów.",
+  "We will establish the physical foundation necessary to understand how neurons, muscles and other excitable cells generate electrical signals.": "Ustanowimy podstawy fizyczne niezbędne do zrozumienia, w jaki sposób neurony, mięśnie i inne wzbudzalne komórki generują sygnały elektryczne.",
+  "We will investigate how mechanical pressure oscillations become electrical signals in the nervous system and ultimately conscious auditory perception.": "Zbadamy, w jaki sposób mechaniczne oscylacje ciśnienia stają się sygnałami elektrycznymi w układzie nerwowym i ostatecznie świadomą percepcją słuchową.",
+  "Wielkości wyrażono w jednostkach SI.": "Wielkości wyliczone w jednym punkcie SI.",
+  "Wskaż, czy źródła o różnych stałych częstotliwościach zachowują stałą różnicę faz. Oblicz częstotliwość dudnień i odstęp czasu między kolejnymi maksimami obwiedni amplitudy.": {
+    "pl": "Wskaż, czy źródła o różnych stałych częstotliwościach zachowują stałą różnicę faz. Oblicz częstotliwość dudnień i odstęp czasu między kolejnymi maksimami obwiedni amplitudy.",
+    "en": "Indicate whether the sources of different fixed frequencies retain a constant phase difference. Calculate the frequency of rolling and the time interval between the next maximum envelopes of the amplitude."
+  },
+  "Wyjaśnij funkcję błony bębenkowej, kosteczek słuchowych oraz komórek rzęsatych w procesie odbierania dźwięków.": {
+    "pl": "Wyjaśnij funkcję błony bębenkowej, kosteczek słuchowych oraz komórek rzęsatych w procesie odbierania dźwięków.",
+    "en": "Explain the function of the eardrum, earbones and lashed cells in the process of receiving sounds."
+  },
+  "Wyjaśnij mechanizm przekształcania odchylenia stereociliów komórki rzęsatej w sygnał przekazywany przez włókno nerwu słuchowego. Uwzględnij kanały jonowe, depolaryzację oraz uwalnianie neuroprzekaźnika.": {
+    "pl": "Wyjaśnij mechanizm przekształcania odchylenia stereociliów komórki rzęsatej w sygnał przekazywany przez włókno nerwu słuchowego. Uwzględnij kanały jonowe, depolaryzację oraz uwalnianie neuroprzekaźnika.",
+    "en": "Explain the mechanism of transforming the stereocil deviation of the eyelash cell into a signal transmitted by the auditory nerve fiber."
+  },
+  "Wyjaśnij różnicę między drganiami swobodnymi, tłumionymi i wymuszonymi. Wyjaśnij również mechanizm rezonansu.": {
+    "pl": "Wyjaśnij różnicę między drganiami swobodnymi, tłumionymi i wymuszonymi. Wyjaśnij również mechanizm rezonansu.",
+    "en": "Explain the difference between free, suppressed and forced vibrations. Also explain the resonance mechanism."
+  },
+  "Wyjaśnij różnicę między gradientem stężenia a gradientem elektrycznym. Uzasadnij, dlaczego transport jonów potasu przez błonę komórkową zależy od obu tych czynników.": {
+    "pl": "Wyjaśnij różnicę między gradientem stężenia a gradientem elektrycznym. Uzasadnij, dlaczego transport jonów potasu przez błonę komórkową zależy od obu tych czynników.",
+    "en": "Explain the difference between the concentration gradient and the electrical gradient. Explain why the transport of potassium ions across the cell membrane depends on both of these factors."
+  },
+  "Wyjaśnij, dlaczego H₂O posiada trwały moment dipolowy, natomiast CO₂ go nie posiada, mimo występowania wiązań polarnych w obu cząsteczkach.": {
+    "pl": "Wyjaśnij, dlaczego H₂O posiada trwały moment dipolowy, natomiast CO₂ go nie posiada, mimo występowania wiązań polarnych w obu cząsteczkach.",
+    "en": "Explain why H2O has a permanent dipole moment, while CO2 does not have it, despite the presence of polar bonds in both molecules."
+  },
+  "Wyjaśnij, dlaczego jony sodu i potasu nie mogą swobodnie przenikać przez hydrofobowe wnętrze dwuwarstwy fosfolipidowej.": "Wyłącznie, zgodnie z prawem sodu i potasu nie może być mowa o przetworzeniu przez hydrofobową wodę wchodzące w skład dwustopniowej fosfolipiny.",
+  "Wymiary okładek": {
+    "pl": "Wymiary okładek",
+    "en": "Cover Dimensions"
+  },
+  "Wyraź amplitudę drgań za pomocą częstotliwości": "Wydanie amplitury drgania za pomocą częściowości",
+  "Wyznacz częstotliwość drgań klocka wraz z przyklejoną kulką.": {
+    "pl": "Wyznacz częstotliwość drgań klocka wraz z przyklejoną kulką.",
+    "en": "Determine the frequency of the lock vibrations with the ball attached."
+  },
+  "Wyznacz częstotliwość podstawową oraz dwie kolejne dozwolone częstotliwości rezonansowe w modelu idealnym.": {
+    "pl": "Wyznacz częstotliwość podstawową oraz dwie kolejne dozwolone częstotliwości rezonansowe w modelu idealnym.",
+    "en": "Determine the base frequency and two consecutive permitted resonance frequencies in the ideal model."
+  },
+  "Wyznacz długość fali, częstotliwość oraz szybkość jej rozchodzenia się.": {
+    "pl": "Wyznacz długość fali, częstotliwość oraz szybkość jej rozchodzenia się.",
+    "en": "Determine the wavelength, frequency and rate of spread."
+  },
+  "Wyznacz funkcje prędkości i przyspieszenia oraz maksymalną wartość przyspieszenia.": {
+    "pl": "Wyznacz funkcje prędkości i przyspieszenia oraz maksymalną wartość przyspieszenia.",
+    "en": "Determine speed and acceleration functions and maximum acceleration value."
+  },
+  "Wyznacz konstrukcyjnie położenia źródła, dla których obserwator odbierze częstotliwość równą emitowanej, największą oraz najmniejszą.": {
+    "pl": "Wyznacz konstrukcyjnie położenia źródła, dla których obserwator odbierze częstotliwość równą emitowanej, największą oraz najmniejszą.",
+    "en": "Designate structurally the location of the source for which the observer will receive a frequency equal to the emitted, the largest and the smallest."
+  },
+  "Wyznacz liczbę protonów i elektronów w jonach Mg²⁺, Al³⁺ oraz S²⁻.": {
+    "pl": "Wyznacz liczbę protonów i elektronów w jonach Mg²⁺, Al³⁺ oraz S²⁻.",
+    "en": "Determine the number of protons and electrons in Mg2+, Al3+ and S2− ions."
+  },
+  "Wyznacz najmniejszą odległość pomiędzy węzłem a strzałką fali stojącej o długości": {
+    "pl": "Wyznacz najmniejszą odległość pomiędzy węzłem a strzałką fali stojącej o długości",
+    "en": "Determine the smallest distance between the node and the standing wave arrow of the length"
+  },
+  "Wyznacz okres, amplitudę oraz zakres wartości parametru.": {
+    "pl": "Wyznacz okres, amplitudę oraz zakres wartości parametru.",
+    "en": "Specify the period, amplitude and range of parameter values."
+  },
+  "Wyznacz położenie punktu pomiędzy nimi, w którym siły elektrostatyczne działające na dodatni ładunek próbny się równoważą.": {
+    "pl": "Wyznacz położenie punktu pomiędzy nimi, w którym siły elektrostatyczne działające na dodatni ładunek próbny się równoważą.",
+    "en": "Determine the position of the point between them at which the electrostatic forces acting on the positive test charge balance."
+  },
+  "Wyznacz stosunek końcowej pojemności, napięcia i energii do odpowiednich wartości początkowych. Początkowo między okładkami była próżnia.": {
+    "pl": "Wyznacz stosunek końcowej pojemności, napięcia i energii do odpowiednich wartości początkowych. Początkowo między okładkami była próżnia.",
+    "en": "Determine the ratio of the final volume, voltage and energy to the corresponding initial values. Initially, there was a vacuum between the covers."
+  },
+  "Wyznacz stosunek maksymalnej energii kinetycznej drgającego układu do jego energii kinetycznej przed zderzeniem.": {
+    "pl": "Wyznacz stosunek maksymalnej energii kinetycznej drgającego układu do jego energii kinetycznej przed zderzeniem.",
+    "en": "Determine the ratio of the maximum kinetic energy of the vibrating system to its kinetic energy before impact."
+  },
+  "Wyznacz zastępczy współczynnik sprężystości, częstość kołową i okres drgań.": {
+    "pl": "Wyznacz zastępczy współczynnik sprężystości, częstość kołową i okres drgań.",
+    "en": "Determine a replacement coefficient of elasticity, wheel frequency and vibration period."
+  },
+  "Zadanie 1. Fizyka i matematyka [3 pkt]": {
+    "pl": "Zadanie 1. Fizyka i matematyka [3 pkt]",
+    "en": "Task 1. Physics and mathematics [3 points]"
+  },
+  "Zadanie 10.1 — 1 pkt": {
+    "pl": "Zadanie 10.1 — 1 pkt",
+    "en": "Task 10.1 — 1 point"
+  },
+  "Zadanie 10.2 — 1 pkt": {
+    "pl": "Zadanie 10.2 — 1 pkt",
+    "en": "Task 10.2 — 1 point"
+  },
+  "Zadanie 10.2 — 2 pkt": {
+    "pl": "Zadanie 10.2 — 2 pkt",
+    "en": "Task 10.2 — 2 points"
+  },
+  "Zadanie 10.3 — 3 pkt": {
+    "pl": "Zadanie 10.3 — 3 pkt",
+    "en": "Task 10.3 — 3 points"
+  },
+  "Zadanie 12.1 — 1 pkt": {
+    "pl": "Zadanie 12.1 — 1 pkt",
+    "en": "Task 12.1 — 1 point"
+  },
+  "Zadanie 12.2 — 1 pkt": {
+    "pl": "Zadanie 12.2 — 1 pkt",
+    "en": "Task 12.2 — 1 point"
+  },
+  "Zadanie 12.3 — 2 pkt": {
+    "pl": "Zadanie 12.3 — 2 pkt",
+    "en": "Task 12.3 — 2 points"
+  },
+  "Zadanie 2. Matematyka i fizyka [3 pkt]": {
+    "pl": "Zadanie 2. Matematyka i fizyka [3 pkt]",
+    "en": "Task 2. Mathematics and Physics [3 pt]"
+  },
+  "Zadanie 4. Matematyka i fizyka [4 pkt]": {
+    "pl": "Zadanie 4. Matematyka i fizyka [4 pkt]",
+    "en": "Task 4. Mathematics and Physics [4 points]"
+  },
+  "Zadanie 4.1 — 1 pkt": {
+    "pl": "Zadanie 4.1 — 1 pkt",
+    "en": "Task 4.1 — 1 point"
+  },
+  "Zadanie 4.3 — 4 pkt": {
+    "pl": "Zadanie 4.3 — 4 pkt",
+    "en": "Task 4.3 — 4 points"
+  },
+  "Zadanie 5. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 5. Chemia i fizyka [3 pkt]",
+    "en": "Task 5. Chemistry and physics [3 pt]"
+  },
+  "Zadanie 6. Fizyka i chemia [3 pkt]": {
+    "pl": "Zadanie 6. Fizyka i chemia [3 pkt]",
+    "en": "Task 6. Physics and chemistry [3 points]"
+  },
+  "Zadanie 7. Biologia i fizyka [3 pkt]": {
+    "pl": "Zadanie 7. Biologia i fizyka [3 pkt]",
+    "en": "Task 7. Biology and Physics [3 pt]"
+  },
+  "Zadanie 7. Chemia [3 pkt]": {
+    "pl": "Zadanie 7. Chemia [3 pkt]",
+    "en": "Task 7. Chemistry [3 point]"
+  },
+  "Zadanie 7.1 — 3 pkt": {
+    "pl": "Zadanie 7.1 — 3 pkt",
+    "en": "Task 7.1 — 3 points"
+  },
+  "Zadanie 7.2 — 4 pkt": {
+    "pl": "Zadanie 7.2 — 4 pkt",
+    "en": "Task 7.2 — 4 points"
+  },
+  "Zadanie 8 — 1 pkt": {
+    "pl": "Zadanie 8 — 1 pkt",
+    "en": "Task 8 — 1 point"
+  },
+  "Zadanie 9 — 2 pkt": {
+    "pl": "Zadanie 9 — 2 pkt",
+    "en": "Task 9 — 2 point"
+  },
+  "Zbudowano dwa kondensatory z aluminiowych okładek i jednakowego papieru.": {
+    "pl": "Zbudowano dwa kondensatory z aluminiowych okładek i jednakowego papieru.",
+    "en": "Two capacitors were built from aluminum covers and equal paper."
+  },
+  "elektronów.": "Elektronów.",
+  "hyperphysics.phy-astr.gsu.edu": "hiperfizykas.phy- astr.gsu.edu",
+  "i szybkości": "i szybkocie",
+  "matura maj 2023 (formuła 2015)": {
+    "pl": "matura maj 2023 (formuła 2015)",
+    "en": "matura May 2023 (formula 2015)"
+  },
+  "porównaj szybkości dźwięku w obu gazach oraz wyjaśnij zależność między masą molową a szybkością propagacji.": {
+    "pl": "porównaj szybkości dźwięku w obu gazach oraz wyjaśnij zależność między masą molową a szybkością propagacji.",
+    "en": "compare the speed of the sound in both gases and explain the relationship between the molar mass and the propagation rate."
+  },
+  "układu bezpośrednio po zderzeniu.": {
+    "pl": "układu bezpośrednio po zderzeniu.",
+    "en": "system immediately after impact."
+  },
+  "znajdują się w odległości 0,4 m od siebie. Każdy posiada wartość bezwzględną 2 µC.": {
+    "pl": "znajdują się w odległości 0,4 m od siebie. Każdy posiada wartość bezwzględną 2 µC.",
+    "en": "are 0.4 m apart. Each has an absolute value of 2 μC."
+  },
+  "znajdują się w odległości 6 m.": {
+    "pl": "znajdują się w odległości 6 m.",
+    "en": "are 6 m away."
+  },
+  "µC oraz": {
+    "pl": "µC oraz",
+    "en": "μC and"
+  },
+  "µC znajduje się w próżni.": "µC zmienia się w przeddzień.",
+  "µC znajdują się w próżni w odległości 0,2 m.": {
+    "pl": "µC znajdują się w próżni w odległości 0,2 m.",
+    "en": "μC is in a vacuum at a distance of 0,2 m."
+  },
+  "Ładunek punktowy": {
+    "pl": "Ładunek punktowy",
+    "en": "Point load"
+  },
+  "Ładunki punktowe": {
+    "pl": "Ładunki punktowe",
+    "en": "Point charges"
+  },
+  "Źródło dźwięku o częstotliwości 1000 Hz porusza się jednostajnie po okręgu o promieniu 1 m, wykonując 30 obiegów na minutę. Nieruchomy obserwator O znajduje się na zewnątrz okręgu. Szybkość dźwięku wynosi 340 m/s.": {
+    "pl": "Źródło dźwięku o częstotliwości 1000 Hz porusza się jednostajnie po okręgu o promieniu 1 m, wykonując 30 obiegów na minutę. Nieruchomy obserwator O znajduje się na zewnątrz okręgu. Szybkość dźwięku wynosi 340 m/s.",
+    "en": "The sound source of 1000 Hz is moving uniformly around a circle with a radius of 1 m, making 30 rounds per minute. The motionless O observer is located outside the circle. The sound speed is 340 m/s."
+  },
+  "Źródło emituje dźwięk o częstotliwości 800 Hz. Porusza się z szybkością 40 m/s wzdłuż prostej przechodzącej przez nieruchomego obserwatora.": {
+    "pl": "Źródło emituje dźwięk o częstotliwości 800 Hz. Porusza się z szybkością 40 m/s wzdłuż prostej przechodzącej przez nieruchomego obserwatora.",
+    "en": "The source emits a sound of 800 Hz. It moves at 40 m/s along a line passing by a motionless observer."
+  }
 }

@@ -208,5 +208,35 @@
     "pl": "Lekcja 33 · Termodynamika — energia, entropia i kierunek przemian",
     "en": "Lesson 33 · Thermodynamics — energy, entropy and the direction of physical processes",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-34",
+    "pl": "Lekcja 34 · Drgania i ruch harmoniczny",
+    "en": "Lesson 34 · Oscillations and harmonic motion",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-35",
+    "pl": "Lekcja 35 · Fale, interferencja i dyfrakcja",
+    "en": "Lesson 35 · Waves, interference and diffraction",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-36",
+    "pl": "Lekcja 36 · Akustyka, dźwięk i słuch",
+    "en": "Lesson 36 · Acoustics, sound and hearing",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-37",
+    "pl": "Lekcja 37 · Elektrostatyka — ładunek elektryczny i prawo Coulomba",
+    "en": "Lesson 37 · Electrostatics — electric charge and Coulomb’s law",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-38",
+    "pl": "Lekcja 38 · Pole elektryczne, potencjał i kondensatory",
+    "en": "Lesson 38 · Electric fields, electric potential and capacitors",
+    "prompt": "n"
   }
 ]
