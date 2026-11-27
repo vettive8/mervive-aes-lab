@@ -3936,5 +3936,323 @@
     "en": "Task 8. Physics [3 pt]"
   },
   "arkusz CKE z odpowiedziami": "Arkusz CKE z departamentami",
-  "motion is always described relative to a reference frame.": "ruch jest zawsze opisywany w stosunku do ramki odniesienia."
+  "motion is always described relative to a reference frame.": "ruch jest zawsze opisywany w stosunku do ramki odniesienia.",
+  "1. A body moves at 8 m/s for 15 s. Find its displacement.": "1. Ciało porusza się w 8 m / s dla 15 s. Znajdź jego przesunięcie.",
+  "1. A resultant force of 60 N acts on a 12 kg body. Find acceleration.": "1. Wynikająca z tego siła 60 N działa na 12 kg ciała. Znajdź przyspieszenie.",
+  "10. A ball is thrown vertically upward at 30 m/s. Find its maximum height.": "10. Piłka jest rzucana pionowo w górę na 30 m / s. Znajdź jej maksymalną wysokość.",
+  "10. Find the acceleration of an ideal Atwood machine with masses 3 kg and 7 kg.": "10. Znajdź przyspieszenie idealnej maszyny Atwood o masie 3 kg i 7 kg.",
+  "11 points": "11 punktów",
+  "11. Find the tension in the same Atwood machine.": "11. Znajdź napięcie w tej samej maszynie Atwood.",
+  "11. Find the time required to return to its original height.": "11. Znajdź czas potrzebny na powrót do pierwotnej wysokości.",
+  "12. A ball is launched horizontally at 10 m/s from a height of 20 m. Find its range.": "12. Piłka jest uruchamiana poziomo w odległości 10 m / s od wysokości 20 m. Znajdź jej zakres.",
+  "12. Do Newton's third-law force pairs cancel on one body?": "12. Czy trzy pary Newtona z prawem jazdy anulują się na jednym ciele?",
+  "13. A projectile is launched at 20 m/s at 45°. Find its range for equal launch and landing heights.": "13. Pocisk wystrzeliwany jest w odległości 20 m / s w temperaturze 45 °. Znajdź jego zakres dla równych wysokości startowych i lądujących.",
+  "13. An astronaut in orbit experiences apparent weightlessness. Is gravitational force necessarily zero?": "13. Astronauta na orbicie doświadcza pozornej nieważkości. Czy siła grawitacyjna musi być zerowa?",
+  "14. A body has negative velocity and negative acceleration. Is its speed increasing?": "14. Ciało ma ujemną prędkość i ujemne przyspieszenie. Czy jego prędkość rośnie?",
+  "14. Find the resultant force required to accelerate an 80 kg person at 2.5 m/s².": "14. Znajdź wynikającą siłę potrzebną do przyspieszenia 80 kg osoby przy 2,5 m / s ².",
+  "15. A body has velocity zero at a turning point. Must its acceleration also be zero?": "15. Ciało ma prędkość zero w punkcie zwrotnym. Czy jego przyspieszenie musi być również zerowe?",
+  "16. By what factor does typical diffusive displacement increase if diffusion time quadruples?": "16. Przez jaki czynnik zwiększa się typowy dyfuzyjny przesunięcie, jeśli dyfuzja czas czterokrotnie?",
+  "2. A 4 kg body accelerates at 3 m/s². Find the resultant force.": "2. 4 kg ciała przyspiesza przy 3 m / s ². Znajdź wynikającą z tego siłę.",
+  "2. A body starts from rest and accelerates at 3 m/s² for 4 s. Find its final speed.": "2. Ciało zaczyna się od odpoczynku i przyspiesza o 3 m / s ² dla 4 s. Znajdź jego ostatnią prędkość.",
+  "2/28 modules": "Moduły 2 / 28",
+  "25 practice points.": "25 punktów praktyki.",
+  "3. A moving body experiences zero resultant force. Describe its motion.": "3. Poruszające się ciało doświadcza zerowej siły wynikowej. Opisz jego ruch.",
+  "3. Find its displacement during those four seconds.": "3. Znajdź jego przemieszczenia w ciągu tych czterech sekund.",
+  "3/28 modules": "Moduły 3 / 28",
+  "4. A body has initial velocity 10 m/s and acceleration 2 m/s². Find its velocity after 5 s.": "4. Ciało ma prędkość początkową 10 m / s i przyspieszenie 2 m / s ². Znajdź jego prędkość po 5 s.",
+  "4. Find the gravitational force on a 75 kg person using g = 10 m/s².": "4. Znaleźć siłę grawitacyjną na 75 kg osoby używając g = 10 m / s ².",
+  "5. A 60 kg person stands in an elevator accelerating upward at 2 m/s². Find the normal force.": "5. 60 kg osoba stoi w windzie przyspiesza w górę o 2 m / s ². Znajdź normalną siłę.",
+  "5. Find its displacement during those five seconds.": "5. Znajdź jego przemieszczenia w ciągu tych pięciu sekund.",
+  "6. A car travelling at 30 m/s brakes at −6 m/s². Find its stopping time.": "6. Samochód poruszający się po hamulcach 30 m / s przy prędkości -6 m / s ².",
+  "6. Find the normal force if the elevator accelerates downward at 2 m/s².": "6. Znajdź normalną siłę, jeśli winda przyspiesza w dół przy 2 m / s ².",
+  "7. Find its braking distance.": "7. Znajdź odległość hamowania.",
+  "7. Find the acceleration of a body on a frictionless 30° slope.": "7. Znajdź przyspieszenie ciała na beztarcicy 30 ° nachylenia.",
+  "8. A body falls freely from 80 m. Take g = 10 m/s². Find its falling time.": "8. Ciało spada swobodnie od 80 m. Weź g = 10 m / s ². Znajdź swój czas spadania.",
+  "8. Two perpendicular forces have magnitudes 6 N and 8 N. Find their resultant magnitude.": "8. Dwie siły prostopadłe mają wielkości 6 N i 8 N. Znajdź ich wynikającą z tego wielkość.",
+  "9. A 25 N force accelerates connected masses of 2 kg and 3 kg on a frictionless surface.": "9. Siła 25 N przyspiesza połączone masy 2 kg i 3 kg na beztartej powierzchni.",
+  "9. Find its impact speed.": "9. Znajdź prędkość uderzenia.",
+  "A genuine historical problem involving Newton's first law, buoyancy and a system of equations, verified against a published examination archive.": "Prawdziwy problem historyczny związany z pierwszą ustawą Newtona, pływalnością i systemem równań, zweryfikowany w oparciu o opublikowane archiwum egzaminacyjne.",
+  "AES — Lesson 22/170": "AES Superior Lesson 22 / 170",
+  "AES — Lesson 23/170": "AES Superior Lesson 23 / 170",
+  "Air resistance, fluid resistance and terminal velocity": "Oporność powietrza, opór płynu i prędkość końcowa",
+  "Apparent weight in elevator": "Widoczna waga w windzie",
+  "Atwood machine acceleration": "Przyspieszenie maszyny Atwood",
+  "Atwood machine tension": "Napięcie maszyny Atwood",
+  "Braking distance": "Odległość hamowania",
+  "Całkowicie zanurzona kulista łódź podwodna o masie 1300 ton porusza się pionowo w dół ze stałą prędkością. Po usunięciu ze zbiorników 4 ton wody łódź zaczyna poruszać się jednostajnie w górę z taką samą szybkością.": {
+    "pl": "Całkowicie zanurzona kulista łódź podwodna o masie 1300 ton porusza się pionowo w dół ze stałą prędkością. Po usunięciu ze zbiorników 4 ton wody łódź zaczyna poruszać się jednostajnie w górę z taką samą szybkością.",
+    "en": "A fully submerged globular submarine with a mass of 1,300 tons moves vertically down at a constant speed. After removing 4 tons of water from the tanks, the boat begins to move steadily up at the same speed."
+  },
+  "Ciało porusza się z prędkością początkową 4 m/s i stałym przyspieszeniem 3 m/s².": {
+    "pl": "Ciało porusza się z prędkością początkową 4 m/s i stałym przyspieszeniem 3 m/s².",
+    "en": "The body is moving at an initial speed of 4 m/s and a constant acceleration of 3 m/s2."
+  },
+  "Ciało rozpoczyna ruch prostoliniowy z zerową prędkością. Zależność jego przyspieszenia od czasu przedstawiono poniżej.": {
+    "pl": "Ciało rozpoczyna ruch prostoliniowy z zerową prędkością. Zależność jego przyspieszenia od czasu przedstawiono poniżej.",
+    "en": "The body begins the rectifier motion at zero speed. The dependence of its acceleration from time is shown below."
+  },
+  "Ciało wyrzucono pionowo w górę z szybkością 40 m/s.": {
+    "pl": "Ciało wyrzucono pionowo w górę z szybkością 40 m/s.",
+    "en": "The body was thrown vertically up at 40 m/s."
+  },
+  "Constant acceleration": "Nieustanne przyspieszenie",
+  "Człowiek o masie 80 kg przyspiesza pionowo w górę z przyspieszeniem 3 m/s² podczas fazy odbicia od podłoża.": {
+    "pl": "Człowiek o masie 80 kg przyspiesza pionowo w górę z przyspieszeniem 3 m/s² podczas fazy odbicia od podłoża.",
+    "en": "A man weighing 80 kg speeds up vertically with acceleration of 3 m/s2 during the reflection phase from the ground."
+  },
+  "Differential equations of motion": "Zróżnicowane równania ruchu",
+  "Droga": "Droga",
+  "Drugi samochód przez pierwszą połowę całkowitego czasu ruchu jednostajnie przyspiesza od spoczynku, a przez drugą połowę jednostajnie hamuje do zatrzymania.": {
+    "pl": "Drugi samochód przez pierwszą połowę całkowitego czasu ruchu jednostajnie przyspiesza od spoczynku, a przez drugą połowę jednostajnie hamuje do zatrzymania.",
+    "en": "The second car for the first half of the total time of movement speeds up from rest uniformly, and for the second half it inhibits to stop."
+  },
+  "Dwa ciężarki o masach 4 kg i 6 kg połączono lekką, nierozciągliwą nicią przechodzącą przez idealny bloczek.": {
+    "pl": "Dwa ciężarki o masach 4 kg i 6 kg połączono lekką, nierozciągliwą nicią przechodzącą przez idealny bloczek.",
+    "en": "Two weights of 4 kg and 6 kg were combined with a light, non-extract thread passing through the perfect block."
+  },
+  "Dwa samochody rozpoczynają ruch jednocześnie i pokonują jednakowe drogi w jednakowym czasie.": "Dwa samo rozpoczynają ruch jednocześni i prowadzą jedne drogi w jednym kawałku.",
+  "Dwa stykające się klocki o masach 4 kg i 6 kg znajdują się na poziomej powierzchni pozbawionej tarcia. Na mniejszy klocek działa pozioma siła 50 N, skierowana w stronę większego.": {
+    "pl": "Dwa stykające się klocki o masach 4 kg i 6 kg znajdują się na poziomej powierzchni pozbawionej tarcia. Na mniejszy klocek działa pozioma siła 50 N, skierowana w stronę większego.",
+    "en": "Two contact blocks of 4 kg and 6 kg are located on a horizontal surface without friction. On a smaller block there is a horizontal force of 50 N, directed towards the larger one."
+  },
+  "Elastic forces and mechanical deformation": "Siły elastyczne i deformacja mechaniczna",
+  "Equivalent to 18.33% of a 60-point Formuła 2015 physics paper.": {
+    "pl": "Equivalent to 18.33% of a 60-point Formuła 2015 physics paper.",
+    "en": "Equivalent is 18.33% of a 60-point Formula 2015 physics paper."
+  },
+  "Essential equation": "Równanie zasadnicze",
+  "Essential relationship": "Zasadniczy związek",
+  "Examination archive — June 2016, task 3": "Archiwum egzaminacyjne Czerwiec 2016, zadanie 3",
+  "First law": "Pierwsze prawo",
+  "Fizyka — czerwiec 2016, Formuła 2015, zadanie 3.1–3.2 (3 pkt)": {
+    "pl": "Fizyka — czerwiec 2016, Formuła 2015, zadanie 3.1–3.2 (3 pkt)",
+    "en": "Physics — June 2016, Formula 2015, Task 3.1–3.2 (3 points)"
+  },
+  "Force inequalities and equilibrium conditions": "Nierówności siły i warunki równowagi",
+  "Formuła 2015, Physics, extended level. I checked the original examination pages for both problems below. The questions are paraphrased, with independently derived solutions.": {
+    "pl": "Formuła 2015, Physics, extended level. I checked the original examination pages for both problems below. The questions are paraphrased, with independently derived solutions.",
+    "en": "Formula 2015, Physics, extended level. I checked the original examination pages for both problems below. The questions are paraphrased, with independently derived solutions."
+  },
+  "Free fall from rest": "Bezpłatny upadek z odpoczynku",
+  "Free-fall speed": "Prędkość spadania",
+  "Friction, resistance and mechanical forces": "Tarcie, odporność i siły mechaniczne",
+  "Frictionless slope acceleration": "Przyspieszenie nachylenia bez tarcia",
+  "Gravitational force": "Siła grawitacyjna",
+  "Harmonic angular frequency": "Harmoniczna częstotliwość kątowa",
+  "Horizontal projection range": "Zakres projekcji poziomej",
+  "Horizontal projection time": "Czas projekcji poziomej",
+  "Inclined-plane force": "Siła w samolotach",
+  "Inertia, mass, weight and resultant forces": "Siły bezwładnościowe, masa, masa i wynikające z nich siły",
+  "Interatomic forces and molecular interactions": "Siły międzyatomowe i interakcje molekularne",
+  "Jednostajne hamowanie do zatrzymania": "Jednostajne hamowanie do zakrzemania",
+  "Joint lubrication, locomotion and microscopic transport": "Smarowanie, ruch i transport mikroskopowy",
+  "Kamień puszczono swobodnie z wysokości 125 m.": "Kamień puszczański swobodnie z wydobycia 125 m.",
+  "Kinematics describes how bodies move without initially investigating the forces responsible for their motion.": "Kinematyka opisuje, jak ciała poruszają się bez wstępnego badania sił odpowiedzialnych za ich ruch.",
+  "Kinematics describes how bodies move. Dynamics explains why their motion changes.": "Kinematyka opisuje jak ciała się poruszają. Dynamika wyjaśnia dlaczego ich ruch się zmienia.",
+  "Kinematics describes how objects move. Dynamics explains why their motion changes.": "Kinematyka opisuje jak obiekty się poruszają. Dynamika wyjaśnia dlaczego ich ruch się zmienia.",
+  "Klocek o masie 12 kg zsuwa się po nieruchomej równi pochyłej nachylonej pod kątem 30°. Pomijamy tarcie.": {
+    "pl": "Klocek o masie 12 kg zsuwa się po nieruchomej równi pochyłej nachylonej pod kątem 30°. Pomijamy tarcie.",
+    "en": "The 12 kg pad slides down a 30° angle of motion. Avoid friction."
+  },
+  "Molecular origins of friction and viscosity": "Pochodzenie molekularne tarcia i lepkości",
+  "Motion": "Wniosek",
+  "Muscular forces and biomechanics": "Siły mięśniowe i biomechanika",
+  "Na ciało o masie 10 kg działają trzy siły:": {
+    "pl": "Na ciało o masie 10 kg działają trzy siły:",
+    "en": "There are three forces on a body weighing 10 kg:"
+  },
+  "Narysuj wykres szybkości pierwszego samochodu.": "Narysuj wykrada szybkocie pierwskiego samochodu.",
+  "Newton's laws connect mass, forces, acceleration and interactions. They explain planetary motion, mechanical systems, molecular vibrations, blood circulation and the movement of living organisms.": "Prawa Newtona łączą masę, siły, przyspieszenie i interakcje, wyjaśniają ruch planetarny, systemy mechaniczne, wibracje molekularne, krążenie krwi i ruch żywych organizmów.",
+  "Newton's three laws": "Trzy prawa Newtona",
+  "Next lesson — Lesson 23/170": "Następna lekcja Lekcja 23 / 170",
+  "Next lesson — Lesson 24/170": "Następna lekcja Lekcja 24 / 170",
+  "Normal force on incline": "Normalna siła na nachyleniu",
+  "Normal forces, tension and free-body diagrams": "Normalne siły, napięcie i diagramy ciała",
+  "Oblicz czas lotu, zasięg rzutu, pionową składową prędkości przy uderzeniu oraz wartość prędkości w chwili uderzenia.": {
+    "pl": "Oblicz czas lotu, zasięg rzutu, pionową składową prędkości przy uderzeniu oraz wartość prędkości w chwili uderzenia.",
+    "en": "Calculate the flight time, the range of the projection, the vertical speed component at impact and the speed value at the time of impact."
+  },
+  "Oblicz czas spadania, szybkość bezpośrednio przed uderzeniem w ziemię oraz drogę przebytą w ostatniej sekundzie spadania.": {
+    "pl": "Oblicz czas spadania, szybkość bezpośrednio przed uderzeniem w ziemię oraz drogę przebytą w ostatniej sekundzie spadania.",
+    "en": "Calculate the fall time, the speed immediately before hitting the ground and the path taken in the last second of falling."
+  },
+  "Oblicz drogę przebytą podczas reakcji kierowcy, drogę hamowania oraz całkowitą drogę zatrzymania.": {
+    "pl": "Oblicz drogę przebytą podczas reakcji kierowcy, drogę hamowania oraz całkowitą drogę zatrzymania.",
+    "en": "Calculate the path taken during the driver's reaction, the braking path and the complete stopping path."
+  },
+  "Oblicz jego drogę oraz maksymalną szybkość drugiego samochodu.": {
+    "pl": "Oblicz jego drogę oraz maksymalną szybkość drugiego samochodu.",
+    "en": "Calculate his path and the maximum speed of the second car."
+  },
+  "Oblicz początkową szybkość pionową oraz czas wznoszenia. Wyjaśnij, dlaczego na podstawie tych danych nie można jednoznacznie obliczyć maksymalnej siły wytwarzanej przez mięśnie podczas odbicia.": {
+    "pl": "Oblicz początkową szybkość pionową oraz czas wznoszenia. Wyjaśnij, dlaczego na podstawie tych danych nie można jednoznacznie obliczyć maksymalnej siły wytwarzanej przez mięśnie podczas odbicia.",
+    "en": "Calculate the initial vertical speed and climb time. Explain why the maximum muscle force produced during rebound cannot be clearly calculated on the basis of these data."
+  },
+  "Oblicz przyspieszenie ciężarków, siłę napięcia nici oraz drogę przebytą przez cięższy ciężarek w ciągu dwóch sekund od rozpoczęcia ruchu ze spoczynku.": {
+    "pl": "Oblicz przyspieszenie ciężarków, siłę napięcia nici oraz drogę przebytą przez cięższy ciężarek w ciągu dwóch sekund od rozpoczęcia ruchu ze spoczynku.",
+    "en": "Calculate the acceleration of the weights, the tension strength of the threads and the path travelled by the heavier weights within two seconds of the beginning of the movement from rest."
+  },
+  "Oblicz prędkość po sześciu sekundach, przemieszczenie oraz średnią prędkość w tym czasie.": {
+    "pl": "Oblicz prędkość po sześciu sekundach, przemieszczenie oraz średnią prędkość w tym czasie.",
+    "en": "Calculate the speed after six seconds, displacement and average speed at that time."
+  },
+  "Oblicz siłę wypadkową, przyspieszenie oraz wartość siły reakcji podłoża.": {
+    "pl": "Oblicz siłę wypadkową, przyspieszenie oraz wartość siły reakcji podłoża.",
+    "en": "Calculate the accident force, acceleration and value of the ground response force."
+  },
+  "Oblicz składowe prędkości początkowej, czas lotu, maksymalną wysokość oraz zasięg.": {
+    "pl": "Oblicz składowe prędkości początkowej, czas lotu, maksymalną wysokość oraz zasięg.",
+    "en": "Calculate the components of the initial speed, flight time, maximum altitude and range."
+  },
+  "Oblicz wartość pionowej siły reakcji podłoża, pomijając pozostałe siły zewnętrzne poza siłą ciężkości.": {
+    "pl": "Oblicz wartość pionowej siły reakcji podłoża, pomijając pozostałe siły zewnętrzne poza siłą ciężkości.",
+    "en": "Calculate the value of the vertical response force of the substrate, excluding the other external forces outside the force of gravity."
+  },
+  "Oblicz wartość siły dla wydłużenia": {
+    "pl": "Oblicz wartość siły dla wydłużenia",
+    "en": "Calculate force value for extension"
+  },
+  "Oblicz wartość siły nacisku podczas przyspieszania windy w górę z przyspieszeniem 1,5 m/s² oraz w dół z przyspieszeniem 2 m/s².": {
+    "pl": "Oblicz wartość siły nacisku podczas przyspieszania windy w górę z przyspieszeniem 1,5 m/s² oraz w dół z przyspieszeniem 2 m/s².",
+    "en": "Calculate the value of the pressure force when accelerating the elevator upwards with acceleration of 1,5 m/s2 and downwards with acceleration of 2 m/s2."
+  },
+  "Oblique projection flight time": "Czas lotu rzutu oblique",
+  "Oblique projection height": "Wysokość projekcji oblężniczej",
+  "Oblique projection range": "Zakres projekcji przestrzennej",
+  "Od spoczynku do 10 m/s ze stałym przyspieszeniem": {
+    "pl": "Od spoczynku do 10 m/s ze stałym przyspieszeniem",
+    "en": "From rest to 10 m/s with constant acceleration"
+  },
+  "Określ, czy szybkość rośnie, czy maleje, oraz oblicz drogę w każdym z podanych przedziałów.": {
+    "pl": "Określ, czy szybkość rośnie, czy maleje, oraz oblicz drogę w każdym z podanych przedziałów.",
+    "en": "Determine whether the speed is increasing or decreasing, and calculate the path in each of the specified intervals."
+  },
+  "Original CKE paper — 14 June 2019, pages 2–3": "Oryginalny papier CKE do 14 czerwca 2019 r., strony 2 do 3",
+  "Original CKE paper — 14 May 2018, page 2": "Oryginalny papier CKE 14 maja 2018 r., strona 2",
+  "Original exercises with proposed scoring. Unless otherwise specified, neglect air resistance and use": "Oryginalne ćwiczenia z proponowanym punktacji. O ile nie określono inaczej, zaniedbywanie oporu powietrza i użytkowania",
+  "Original exercises with proposed scoring. Use": "Oryginalne ćwiczenia z proponowanym punktacji.",
+  "Osoba o masie 80 kg stoi na wadze w windzie.": "Osoba o masie 80 kg stoi na wode w windzie.",
+  "Part IV — Actual historical CKE examination question": "Część IV Rzeczywiste historyczne pytanie egzaminacyjne na CKE",
+  "Part IV — Actual historical CKE examination questions": "Część IV Rzeczywiste historyczne pytania egzaminacyjne CKE",
+  "Pierwszy samochód:": "Pierwszy samochód:",
+  "Piłkę wyrzucono poziomo z szybkością 15 m/s z wysokości 20 m.": {
+    "pl": "Piłkę wyrzucono poziomo z szybkością 15 m/s z wysokości 20 m.",
+    "en": "The ball was thrown horizontally at a speed of 15 m/s from a height of 20 m."
+  },
+  "Pocisk wyrzucono z szybkością 30 m/s pod kątem 30° względem poziomu. Punkt upadku znajduje się na wysokości punktu wyrzutu.": "Pocisk wyjęty z próby 30 m / s pod katem 30 ° wslędem poziomu. Punkt upadku zstępuje na wysokość punktu wyrazu wyrazu.",
+  "Przedział czasu": {
+    "pl": "Przedział czasu",
+    "en": "Time interval"
+  },
+  "RMS diffusion displacement [ADV]": "Przemieszczenie dyfuzyjne RMS [ADV]",
+  "Remember that the simplified oblique projection formulas for total flight time and range assume equal launch and landing heights.": "Pamiętaj, że uproszczone wzory rzutów skośnych dla całkowitego czasu lotu i zasięgu zakładają równe wysokości startu i lądowania.",
+  "Reynolds number, Stokes' law and nonlinear dynamics": "Numer Reynoldsa, prawo Stokesa i dynamika nieliniowa",
+  "Ruch": "Ruch",
+  "Ruch w dół: siły wyporu i oporu są skierowane w górę.": {
+    "pl": "Ruch w dół: siły wyporu i oporu są skierowane w górę.",
+    "en": "Down motion: the forces of displacement and resistance are directed upwards."
+  },
+  "Ruch w górę: siły ciężkości i oporu są skierowane w dół.": {
+    "pl": "Ruch w górę: siły ciężkości i oporu są skierowane w dół.",
+    "en": "Upward movement: the force of gravity and resistance are directed downwards."
+  },
+  "Samochód porusza się z szybkością 108 km/h. Czas reakcji kierowcy wynosi 0,8 s, natomiast wartość opóźnienia podczas hamowania wynosi 6 m/s².": {
+    "pl": "Samochód porusza się z szybkością 108 km/h. Czas reakcji kierowcy wynosi 0,8 s, natomiast wartość opóźnienia podczas hamowania wynosi 6 m/s².",
+    "en": "The Audi A6 is traveling at 108 km/h. The response time of the driver is 0.8 s, while the deceleration during braking is 6 m/s2."
+  },
+  "Schematy kierunków sił; długości wektorów nie są przedstawione w skali.": {
+    "pl": "Schematy kierunków sił; długości wektorów nie są przedstawione w skali.",
+    "en": "Force direction diagrams; vector lengths are not presented on a scale."
+  },
+  "Second law": "Drugie prawo",
+  "Static friction, kinetic friction and rolling resistance": "Tarcie statyczne, tarcie kinetyczne i opór toczenia",
+  "Stała szybkość 10 m/s": {
+    "pl": "Stała szybkość 10 m/s",
+    "en": "Fixed speed 10 m/s"
+  },
+  "Systems of vector equations": "Systemy równań wektorowych",
+  "Szybkość": "Szybkość",
+  "The historical examination question was checked against a secondary archive. All other exercises are original. Pulley, incline and molecular models use idealized assumptions. Differential equations and molecular potential-energy models are supplementary material. Complete official CKE requirement mapping remains outstanding.": "Zapytanie historyczne zostało sprawdzone pod kątem archiwum wtórnego. Wszystkie inne ćwiczenia są oryginalne. Modele Pulley, nachylenie i molekularne wykorzystują wyidealizowane założenia. Zróżnicowane równania i modele molekularne potencjałowo-energetyczne są materiałem uzupełniającym.",
+  "The two historical examination problems were verified against copies of the original CKE papers. Their solutions and all remaining exercises were developed here. The projectile diagrams are schematic, numerical integration and diffusion equations are supplementary, and the complete official CKE requirement audit remains outstanding.": "Dwa problemy z badaniem historycznym zostały zweryfikowane w oparciu o kopie oryginalnych dokumentów CKE. Ich rozwiązania i wszystkie pozostałe ćwiczenia zostały opracowane tutaj. Schematy pocisków są schematyczne, integracji numerycznej i równań dyfuzji są dodatkowe, a kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Third law": "Trzecie prawo",
+  "Time-independent equation": "Równanie niezależne od czasu",
+  "Today we derive the equations of motion rather than simply memorize them.": "Dziś czerpiemy równania ruchu, zamiast po prostu je zapamiętywać.",
+  "Treść w parafrazie:": "Treść w parafrazie:",
+  "Uniform motion": "Jednolity wniosek",
+  "Using position, velocity, acceleration and time, we can predict trajectories, calculate falling times, analyse collisions before contact and model the movement of particles, organisms and physical systems.": "Korzystając z pozycji, prędkości, przyspieszenia i czasu, możemy przewidzieć trajektorie, obliczyć czasy upadku, przeanalizować kolizje przed kontaktem i modelować ruch cząstek, organizmów i systemów fizycznych.",
+  "Verified historical examination practice": "Zweryfikowana praktyka badania historycznego",
+  "Vertical projection height": "Wysokość rzutu pionowego",
+  "W modelu drgań wiązania chemicznego przyjęto:": "W modelu drgań więdnie chemicznego przybycia:",
+  "W modelu dyfuzji:": "W modelu dyfuzji:",
+  "We will move from idealized frictionless systems to the mechanical behaviour of real materials and organisms.": "Przejdziemy od wyidealizowanych systemów bezszczelinowych do mechanicznego zachowania prawdziwych materiałów i organizmów.",
+  "Wyjaśnij działanie trzeciej zasady dynamiki Newtona podczas pływania ryby. Wskaż dwa wzajemnie oddziałujące obiekty i określ, dlaczego siły akcji i reakcji nie znoszą się w równaniu ruchu ryby.": {
+    "pl": "Wyjaśnij działanie trzeciej zasady dynamiki Newtona podczas pływania ryby. Wskaż dwa wzajemnie oddziałujące obiekty i określ, dlaczego siły akcji i reakcji nie znoszą się w równaniu ruchu ryby.",
+    "en": "Explain Newton's third principle of dynamics when swimming a fish. Point out two mutually interacting objects and determine why action and reaction forces do not stand in the equation of fish movement."
+  },
+  "Wyjaśnij, dlaczego masa osoby pozostaje niezmieniona.": {
+    "pl": "Wyjaśnij, dlaczego masa osoby pozostaje niezmieniona.",
+    "en": "Explain why the weight of the person remains unchanged."
+  },
+  "Wyjaśnij, dlaczego siła reakcji podłoża jest większa od siły ciężkości.": {
+    "pl": "Wyjaśnij, dlaczego siła reakcji podłoża jest większa od siły ciężkości.",
+    "en": "Explain why the force of the substrate reaction is greater than the force of gravity."
+  },
+  "Wyjaśnij, ile razy należy zwiększyć czas dyfuzji, aby typowe przemieszczenie cząsteczek zwiększyło się dziesięciokrotnie.": {
+    "pl": "Wyjaśnij, ile razy należy zwiększyć czas dyfuzji, aby typowe przemieszczenie cząsteczek zwiększyło się dziesięciokrotnie.",
+    "en": "Explain how many times the diffusion time should be increased to increase the typical particle displacement ten times."
+  },
+  "Wyznacz czas wznoszenia, maksymalną wysokość względem punktu wyrzutu oraz chwile, w których ciało znajduje się 60 m powyżej punktu wyrzutu.": {
+    "pl": "Wyznacz czas wznoszenia, maksymalną wysokość względem punktu wyrzutu oraz chwile, w których ciało znajduje się 60 m powyżej punktu wyrzutu.",
+    "en": "Determine the climb time, maximum height relative to the ejection point and the moments in which the body is 60 m above the ejection point."
+  },
+  "Wyznacz przyspieszenie układu oraz wartość sił wzajemnego oddziaływania klocków. Uzasadnij równość wartości tych sił.": {
+    "pl": "Wyznacz przyspieszenie układu oraz wartość sił wzajemnego oddziaływania klocków. Uzasadnij równość wartości tych sił.",
+    "en": "Determine the acceleration of the system and the value of the interaction forces of blocks. Justify the equality of the values of these forces."
+  },
+  "Wyznacz prędkości po 5 s oraz 12 s i narysuj wykres": {
+    "pl": "Wyznacz prędkości po 5 s oraz 12 s i narysuj wykres",
+    "en": "Set speeds of 5 s and 12 s and draw a graph"
+  },
+  "Wyznacz wektor siły wypadkowej, jego wartość oraz wektor przyspieszenia.": {
+    "pl": "Wyznacz wektor siły wypadkowej, jego wartość oraz wektor przyspieszenia.",
+    "en": "Determine the accident force vector, its value and acceleration vector."
+  },
+  "Zadanie 1 — Maj 2018, zadania 1.1–1.2 (5 pkt)": {
+    "pl": "Zadanie 1 — Maj 2018, zadania 1.1–1.2 (5 pkt)",
+    "en": "Task 1 — May 2018, tasks 1.1–1.2 (5 points)"
+  },
+  "Zadanie 2 — Czerwiec 2019, zadania 1.1–1.2 (6 pkt)": {
+    "pl": "Zadanie 2 — Czerwiec 2019, zadania 1.1–1.2 (6 pkt)",
+    "en": "Task 2 — June 2019, tasks 1.1–1.2 (6 points)"
+  },
+  "Zadanie 5. Fizyka [4 pkt]": {
+    "pl": "Zadanie 5. Fizyka [4 pkt]",
+    "en": "Task 5. Physics [4 pt]"
+  },
+  "Zadanie 6. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 6. Chemia i fizyka [3 pkt]",
+    "en": "Task 6. Chemistry and Physics [3 pt]"
+  },
+  "Zadanie 6. Matematyka i fizyka [4 pkt]": {
+    "pl": "Zadanie 6. Matematyka i fizyka [4 pkt]",
+    "en": "Task 6. Mathematics and Physics [4 points]"
+  },
+  "a) Uzasadnij jednakową wartość siły oporu w obu przypadkach. (1 pkt)": {
+    "pl": "a) Uzasadnij jednakową wartość siły oporu w obu przypadkach. (1 pkt)",
+    "en": "a) Justify the same value of the resistance in both cases. (1 point)"
+  },
+  "b) Oblicz wartość siły oporu wody. (2 pkt)": {
+    "pl": "b) Oblicz wartość siły oporu wody. (2 pkt)",
+    "en": "(b) Calculate the value of the water resistance. (2 points)"
+  },
+  "m. Określ zwrot siły i wyjaśnij znaczenie znaku minus.": {
+    "pl": "m. Określ zwrot siły i wyjaśnij znaczenie znaku minus.",
+    "en": "m. Specify the return of force and explain the meaning of the sign minus."
+  },
+  "physics.stackexchange.com": "physions.stackexchange.com",
+  "unless otherwise stated.": "o ile nie określono inaczej.",
+  "Środek masy człowieka podczas skoku pionowego osiąga wysokość o 0,8 m większą od wysokości w chwili oderwania od podłoża.": {
+    "pl": "Środek masy człowieka podczas skoku pionowego osiąga wysokość o 0,8 m większą od wysokości w chwili oderwania od podłoża.",
+    "en": "The center of human mass during the vertical jump reaches a height of 0.8 m higher than the height at the moment of separation from the ground."
+  }
 }

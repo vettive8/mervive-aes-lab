@@ -136,5 +136,17 @@
     "pl": "Lekcja 21 · Przestrzeń, czas, ruch i układy odniesienia",
     "en": "Lesson 21 · Space, time, motion and reference frames",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-22",
+    "pl": "Lekcja 22 · Kinematyka — matematyczny opis ruchu",
+    "en": "Lesson 22 · Kinematics — the mathematics of motion",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-23",
+    "pl": "Lekcja 23 · Zasady dynamiki Newtona",
+    "en": "Lesson 23 · Newton’s laws and dynamics",
+    "prompt": "n"
   }
 ]

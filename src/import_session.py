@@ -15,6 +15,8 @@ names.update({
  13:('Geometria płaska','Plane geometry'),
  14:('Trygonometria i fale','Trigonometry and waves'),
  17:('Granice, ciągłość i nieskończoność','Limits, continuity and infinity'),
+ 22:('Kinematyka — matematyczny opis ruchu','Kinematics — the mathematics of motion'),
+ 23:('Zasady dynamiki Newtona','Newton’s laws and dynamics'),
  21:('Przestrzeń, czas, ruch i układy odniesienia','Space, time, motion and reference frames'),
  20:('Kombinatoryka, rachunek prawdopodobieństwa i statystyka','Combinatorics, probability and statistics'),
  19:('Optymalizacja i dowody matematyczne','Optimization and mathematical proofs'),
