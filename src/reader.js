@@ -11,6 +11,15 @@ function applyPreferences() {
   root.dataset.theme = localStorage.getItem("aes-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   lang.textContent = root.lang === "pl" ? "EN" : "PL";
   theme.textContent = root.dataset.theme === "dark" ? "☀" : "☾";
+  for (const element of document.querySelectorAll("[aria-label]")) {
+    const label = element.dataset.languages || element.getAttribute("aria-label");
+    if (!label.includes(" / ") || /^\d/.test(label)) continue;
+    element.dataset.languages = label;
+    element.setAttribute("aria-label", label.split(" / ")[root.lang === "pl" ? 0 : 1]);
+  }
+  const current = document.querySelector('#sidebar [aria-current="page"] .' + root.lang);
+  if (current) document.title = current.textContent + " · Mervive AES";
+
 }
 lang.onclick = () => {
   localStorage.setItem("aes-lang", root.lang === "pl" ? "en" : "pl");

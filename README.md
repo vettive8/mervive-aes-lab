@@ -6,7 +6,7 @@ A Windows WebView2 browser and a static lesson reader for students using ChatGPT
 
 ## Read a lesson
 
-Open the four-subject track. Each entry preserves a learner prompt and the corresponding reply. A gallery presents up to three previews. Select one to browse the original sequence and its source links. Equations render with KaTeX. The PL/EN button translates the controls; lesson text stays in the languages in which it was exported. The biology/chemistry and maths/physics tracks have their own directories.
+Open the four-subject track. Each entry preserves a learner prompt and the corresponding reply. A gallery presents up to three previews. Select one to browse the original sequence and its source links. Equations render with KaTeX. The PL/EN button selects the author's language sections and switches shared paragraphs, practice, and tables using src/english-polish.json. The initial translation of shared text used the Argos English–Polish model. Preserve equations and original source credits when reviewing translations. The biology/chemistry and maths/physics tracks have their own directories.
 
 ## Build the browser on Windows
 

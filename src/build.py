@@ -2,6 +2,8 @@
 from pathlib import Path
 from html import escape
 import shutil,json
+from localize import localize, DICTIONARY
+translations=json.loads(DICTIONARY.read_text("utf8"))
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'dist/aes';OUT.mkdir(parents=True,exist_ok=True)
 ROWS=json.loads((ROOT/'lessons/index.json').read_text('utf-8-sig'))
@@ -36,6 +38,7 @@ for path,pl,en in tracks:
     page(path,pl,'<h1>'+bi(pl,en)+'</h1>'+material)
 for i,r in enumerate(ROWS):
     slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
+    content=localize(content,translations)
     nav=''
     for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
         if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl+' · '+ROWS[n]['pl'],en+' · '+ROWS[n]['en'])
