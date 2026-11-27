@@ -1,6 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 out=Path.home()/'Downloads/Mervive AES build experiment'
+out.mkdir(parents=True,exist_ok=True)
 url='https://mervive.com/aes/'
 with sync_playwright() as w:
  b=w.chromium.launch(channel='chrome',headless=False)

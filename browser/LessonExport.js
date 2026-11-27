@@ -43,17 +43,21 @@
     try {
       for(let position=1;;position++) {
         const item=await waitFor(()=>{
-          let root=viewerButton("Close viewer");
-          while(root && root!==document.body && !(root.querySelector('a[href]') && root.querySelector('img'))) root=root.parentElement;
+          const close=viewerButton("Close viewer");
+          let root=close?.closest('[role="dialog"],dialog,[aria-modal=true]') || close;
+          // Some images have no publisher link. Scope by the viewer counter and
+          // photo, rather than walking into unrelated links elsewhere in the chat.
+          while(root && root!==document.body &&
+            !(root.querySelector("img") && /\b\d+\s+(?:of|z)\s+\d+\b/i.test(root.innerText))) root=root.parentElement;
           if(!root||root===document.body) return;
           const counter=root.innerText.match(/\b(\d+)\s+(?:of|z)\s+(\d+)\b/i);
           if(!counter||Number(counter[1])!==position) return;
           const photo=[...root.querySelectorAll('img')].filter(x=>x.getBoundingClientRect().width>80).sort((a,b)=>b.clientWidth-a.clientWidth)[0];
           const source=[...root.querySelectorAll('a[href]')].find(a=>/^https?:/.test(a.href) && a.innerText.trim());
-          if(!photo||!url(photo.currentSrc||photo.src)||!source) return;
+          if(!photo||!url(photo.currentSrc||photo.src)) return;
           const src=photo.currentSrc||photo.src;
           // The viewer counter identifies a slide, even when two slides share an image URL.
-          return {src,source:source.href,title:source.innerText.trim(),total:Number(counter[2])};
+          return {src,source:source?.href || "",title:source?.innerText.trim() || photo.alt || ("Image "+position),total:Number(counter[2])};
         });
         items.push(item);
         if(position===item.total) return items;
@@ -146,8 +150,9 @@
     for(const [section,button] of pending) {
       for(const item of await gallery(button)) {
         const fig=out.createElement("figure"),img=out.createElement("img"),caption=out.createElement("figcaption"),a=out.createElement("a");
-        img.src=item.src;img.alt=item.title;a.href=item.source;a.textContent=item.title;
-        caption.append(a);fig.append(img,caption);section.append(fig);images.push({img,original:item.src});
+        img.src=item.src;img.alt=item.title;
+        if(item.source){a.href=item.source;a.textContent=item.title;caption.append(a);}else{caption.textContent=item.title;}
+        fig.append(img,caption);section.append(fig);images.push({img,original:item.src});
       }
       await pause(180);
     }

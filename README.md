@@ -35,7 +35,7 @@ Open http://localhost:8000/aes/. To add a reply, run `python src/import_lesson.p
 
 ## The export experiment
 
-The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. The experiment does not establish that this caused the learner's original failure. Export start, completion and exceptions are reported in the browser console.
+The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. On the real Lesson 1, a second trace showed the viewer open on the DNA double-helix slide while the old code kept walking up the page in search of a publisher link. The fix scopes the search to the image viewer and makes the publisher link optional. The regression test now also covers a middle slide without a credit. The exact cause of the learner’s earlier, unlogged click cannot be established retrospectively. Export start, completion and exceptions are reported in the browser console.
 
 ```sh
 python experiment/test_gallery.py browser/LessonExport.js

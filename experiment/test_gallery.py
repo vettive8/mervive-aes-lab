@@ -15,7 +15,7 @@ class Fixture(BaseHTTPRequestHandler):
 <div><button aria-label="Open image 1" onclick="slide(1)">Preview</button>
 <button aria-label="Open image 2">Preview</button></div></article>
 <script>function slide(n){document.querySelector('aside')?.remove();let p=document.createElement('aside');
-p.innerHTML='<button aria-label="Close viewer" onclick="this.parentElement.remove()">Close</button><img width="200" src="/same-picture"><a href="/credit/'+n+'">Source '+n+'</a><p>'+n+' of 3</p><button aria-label="Next image" onclick="slide('+(n+1)+')">Next</button>';document.body.append(p)}</script>""")
+p.innerHTML='<button aria-label="Close viewer" onclick="this.parentElement.remove()">Close</button><img width="200" src="/same-picture"><a href="/credit/'+n+'">Source '+n+'</a><p>'+n+' of 3</p><button aria-label="Next image" onclick="slide('+(n+1)+')">Next</button>';if(n===2)p.querySelector('a').remove();document.body.append(p)}</script>""")
     def log_message(self,*args): pass
 
 server=ThreadingHTTPServer(("127.0.0.1",0),Fixture)
@@ -31,9 +31,11 @@ with sync_playwright() as w:
     btn.click()
     page.wait_for_function("!document.querySelector('[data-lesson-tools] button').disabled")
     print(btn.get_attribute("title"),flush=True)
-    assert "Copied" in btn.get_attribute("title"),"Repeated image URL stalled the gallery"
+    assert "Copied" in btn.get_attribute("title"),"Gallery failed to advance or a missing source prevented export"
     dom=BeautifulSoup(page.evaluate("navigator.clipboard.readText()"),"html.parser")
-    assert [a["href"] for a in dom.select("figure a")]==[f"{origin}/credit/{n}" for n in (1,2,3)]
-    print("PASS: all three slides copied with their own source links.")
+    assert [a["href"] for a in dom.select("figure a")]==[f"{origin}/credit/{n}" for n in (1,3)]
+    assert len(dom.select("figure img"))==3
+    assert not dom.select("figure")[1].select_one("a")
+    print("PASS: three images, both available credits, no invented source for slide 2.")
     browser.close()
 server.shutdown()
