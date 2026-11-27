@@ -34,10 +34,16 @@
   36:["λ = v/f",["f (Hz)",100,1000,10,500],["v (m/s)",300,360,1,343]],
   37:["Fᵣ = kq₁q₂/r²",["q₂ (μC)",-2,2,.1,1],["r (m)",.5,2,.1,1]],
   38:["E = ½CU²",["U (V)",0,20,1,10],["C (μF)",1,10,1,2]],
+  39:["I = U/R",["U (V)",0,12,.5,6],["R (Ω)",2,20,1,10]],
+  40:["F = |q|vB sin θ",["θ (°)",0,180,5,90],["B (T)",0,2,.1,1]],
+  41:["ε = −N ΔΦ/Δt",["ΔΦ (mWb)",-10,10,1,5],["Δt (s)",.1,2,.1,1]],
+  42:["λ = c/f",["f (THz)",300,800,10,600]],
+  43:["n₁ sin θ₁ = n₂ sin θ₂",["θ₁ (°)",0,85,1,30],["n₂",1,2,.05,1.5]],
+  44:["Δy ≈ λL/d",["λ (nm)",400,700,10,500],["d (mm)",.1,1,.05,.5]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -61,6 +67,12 @@
     35:[["Różnica faz"],["Phase difference"]],
     36:[["Częstotliwość","Prędkość dźwięku"],["Frequency","Speed of sound"]],
     37:[["Drugi ładunek","Odległość"],["Second charge","Separation"]],
+    39:[["Napięcie","Opór"],["Voltage","Resistance"]],
+    40:[["Kąt między prędkością a polem","Indukcja magnetyczna"],["Angle between velocity and field","Magnetic flux density"]],
+    41:[["Zmiana strumienia na zwój","Czas zmiany"],["Flux change per turn","Time interval"]],
+    42:[["Częstotliwość w próżni"],["Frequency in vacuum"]],
+    43:[["Kąt padania","Współczynnik załamania drugiego ośrodka"],["Angle of incidence","Refractive index of second medium"]],
+    44:[["Długość fali","Odległość między szczelinami"],["Wavelength","Slit separation"]],
     38:[["Napięcie","Pojemność"],["Voltage","Capacitance"]],
     33:[["Ciepło dostarczone do układu","Praca wykonana przez układ"],["Heat added to the system","Work done by the system"]],
     31:[["Temperatura gazu doskonałego"],["Ideal gas temperature"]],
@@ -244,6 +256,30 @@
      xmin=0;xmax=20;ymin=0;ymax=2;fn=u=>.0005*b*u*u;dots=[[a,fn(a)]];
      result="E = "+format(fn(a))+" mJ";
      break;
+    case 39:
+     xmin=0;xmax=12;ymin=0;ymax=6;fn=u=>u/b;dots=[[a,fn(a)]];
+     result="I = "+format(fn(a))+" A";
+     break;
+    case 40:
+     xmin=0;xmax=180;ymin=0;ymax=20;fn=angle=>10*b*Math.sin(angle*Math.PI/180);dots=[[a,fn(a)]];
+     result="|q| = 1 μC   ·   v = 10 m/s   ·   F = "+format(fn(a))+" μN";
+     break;
+    case 41:
+     xmin=-10;xmax=10;ymin=-10;ymax=10;fn=flux=>-.1*flux/b;dots=[[a,fn(a)]];
+     result="N = 100   ·   ε = "+format(fn(a))+" V";
+     break;
+    case 42:
+     xmin=0;xmax=800;ymin=0;ymax=1000;fn=f=>f>=300?299792.458/f:NaN;dots=[[a,fn(a)]];
+     result="λ ≈ "+format(fn(a))+" nm";
+     break;
+    case 43:
+     xmin=0;xmax=85;ymin=0;ymax=90;fn=angle=>Math.asin(Math.sin(angle*Math.PI/180)/b)*180/Math.PI;dots=[[a,fn(a)]];
+     result="n₁ = 1   ·   θ₂ ≈ "+format(fn(a))+"°";
+     break;
+    case 44:
+     xmin=0;xmax=700;ymin=0;ymax=7;fn=nm=>nm >= 400 ? 0.001 * nm / b : NaN;dots=[[a,fn(a)]];
+     result="L = 1 m   ·   Δy ≈ "+format(fn(a))+" mm";
+     break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -272,7 +308,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);

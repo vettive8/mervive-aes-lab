@@ -238,5 +238,41 @@
     "pl": "Lekcja 38 · Pole elektryczne, potencjał i kondensatory",
     "en": "Lesson 38 · Electric fields, electric potential and capacitors",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-39",
+    "pl": "Lekcja 39 · Prąd elektryczny i obwody",
+    "en": "Lesson 39 · Electric current and circuits",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-40",
+    "pl": "Lekcja 40 · Magnetyzm i pole magnetyczne",
+    "en": "Lesson 40 · Magnetism and magnetic fields",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-41",
+    "pl": "Lekcja 41 · Indukcja elektromagnetyczna",
+    "en": "Lesson 41 · Electromagnetic induction",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-42",
+    "pl": "Lekcja 42 · Fale elektromagnetyczne i ich widmo",
+    "en": "Lesson 42 · Electromagnetic waves and the electromagnetic spectrum",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-43",
+    "pl": "Lekcja 43 · Optyka geometryczna, soczewki i wzrok",
+    "en": "Lesson 43 · Geometrical optics, lenses and human vision",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-44",
+    "pl": "Lekcja 44 · Optyka falowa, interferencja i polaryzacja",
+    "en": "Lesson 44 · Wave optics, interference and polarization",
+    "prompt": "n"
   }
 ]

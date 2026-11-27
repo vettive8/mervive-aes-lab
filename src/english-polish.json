@@ -6644,5 +6644,897 @@
   "Źródło emituje dźwięk o częstotliwości 800 Hz. Porusza się z szybkością 40 m/s wzdłuż prostej przechodzącej przez nieruchomego obserwatora.": {
     "pl": "Źródło emituje dźwięk o częstotliwości 800 Hz. Porusza się z szybkością 40 m/s wzdłuż prostej przechodzącej przez nieruchomego obserwatora.",
     "en": "The source emits a sound of 800 Hz. It moves at 40 m/s along a line passing by a motionless observer."
+  },
+  ", correcting the initial typesetting error. MRI physics, Maxwell's equations and quantum magnetic properties are supplementary material. The complete official CKE requirement audit remains outstanding.": ", poprawiając początkowy błąd wpisywania. Fizyka rezonansu magnetycznego, równania Maxwella i kwantowe właściwości magnetyczne są materiałem uzupełniającym.",
+  ", odległość obrazu od soczewki": {
+    "pl": ", odległość obrazu od soczewki",
+    "en": ", the distance of the image from the lens"
+  },
+  ", siłę elektromotoryczną i opór wewnętrzny źródła.": {
+    "pl": ", siłę elektromotoryczną i opór wewnętrzny źródła.",
+    "en": ", electromotor strength and internal resistance of the source."
+  },
+  ", uwzględniając niepewności pomiaru napięcia. Dopasuj prostą do punktów pomiarowych.": {
+    "pl": ", uwzględniając niepewności pomiaru napięcia. Dopasuj prostą do punktów pomiarowych.",
+    "en": ", taking into account the uncertainty of voltage measurement. Match the straight to the measuring points."
+  },
+  ", ładunku": {
+    "pl": ", ładunku",
+    "en": "cargo"
+  },
+  "1. A charge of 60 C passes through a conductor in 12 s. Find current.": "1. Ładunek 60 C przechodzi przez konduktor w 12 s. Znajdź prąd.",
+  "1. A ray strikes a mirror at 35° to the normal. Find its angle of reflection.": "1. Promień uderza w lustro w temperaturze 35 ° do normy. Znajdź jego kąt odbicia.",
+  "1. Can electromagnetic waves propagate through a vacuum?": "1. Czy fale elektromagnetyczne mogą się rozprzestrzeniać przez próżnię?",
+  "1. Długość fali nie ma wpływu na rozkład prążków.": {
+    "pl": "1. Długość fali nie ma wpływu na rozkład prążków.",
+    "en": "1. The wavelength does not affect the distribution of the striations."
+  },
+  "1. Oddalanie się gwiazdy powoduje przesunięcie widma w stronę fioletu.": "1. Oddalenie się do gwieźdzenia powoduje powstanie wigma w polu fioletu.",
+  "1. What is the SI unit of magnetic flux density?": "1. Czym jest jednostka SI o gęstości strumienia magnetycznego?",
+  "1. What physical quantity must change for electromagnetic induction to occur in a coil?": "1. Jaką fizyczną ilość należy zmienić, aby indukcja elektromagnetyczna wystąpiła w cewce?",
+  "1. What wave property does polarization demonstrate?": "1. Jaką właściwość fali wykazuje polaryzacja?",
+  "10. A battery has EMF 12 V and internal resistance 0.5 Ω. It delivers 4 A. Find terminal voltage.": "10. Bateria ma EMF 12 V i opór wewnętrzny 0.5 ∞. Zapewnia 4 A. Znajdź napięcie końcowe.",
+  "10. A velocity selector has E = 6000 V/m and B = 0.02 T. Find the selected speed.": "10. Przełącznik prędkości ma E = 6000 V / m i B = 0.02 T. Znajdź wybraną prędkość.",
+  "10. An ideal transformer has 500 primary and 1000 secondary turns. Find secondary voltage for an input of 20 V.": "10. Idealny transformator posiada 500 obrotów pierwotnych i 1000 obrotów wtórnych. Znajdź napięcie wtórne dla wejścia 20 V.",
+  "10. Describe this image.": "10. Opisz ten obraz.",
+  "10. Find the approximate photon energy of 620 nm light.": "10. Znajdź przybliżoną energię fotonową światła 620 nm.",
+  "10. Which light is diffracted through a larger angle at the same grating order: red or violet?": "10. Które światło jest rozproszone przez większy kąt przy tej samej kolejności rusztowania: czerwony czy fioletowy?",
+  "11. A blackbody's absolute temperature doubles. How does its wavelength of maximum spectral radiance change?": "11. Bezwzględna temperatura ciała czarnego podwaja się. Jak zmienia się jego długość fali maksymalnego promieniowania widmowego?",
+  "11. A device operates at 12 V and draws 3 A. Find power.": "11. Urządzenie działa na 12 V i rysuje 3 A. Znajdź moc.",
+  "11. A wire of length 0.2 m carries 3 A perpendicular to a 0.5 T field. Find the force.": "11. Przewód o długości 0.2 m przenosi 3 A prostopadle do pola 0.5 T. Znajdź siłę.",
+  "11. Find the intensity fraction transmitted by an ideal polarizer at 60° to incident linear polarization.": "11. Znajdź frakcję intensywności transmitowaną przez idealny polaryzator na 60 ° do polaryzacji liniowej.",
+  "11. Find the optical power of a lens with f = 0.2 m.": "11. Znajdź moc optyczną obiektywu z f = 0,2 m.",
+  "11. Transmission voltage doubles at fixed power and line resistance. How do resistive losses change?": "11. Napięcie przesyłowe podwaja się przy stałej mocy i oporze na linie. W jaki sposób zmieniają się straty rezystancyjne?",
+  "12. A 100 W device operates for 2 h. Find its energy consumption.": "12. Urządzenie 100 W działa na 2 h. Znajdź jego zużycie energii.",
+  "12. How does its total emitted power per unit area change?": "12. W jaki sposób zmienia się jego całkowita moc emitowana na jednostkę powierzchni?",
+  "12. Two parallel wires carry currents in opposite directions. Do they attract or repel?": "12. Dwa równoległe przewody przewożą prądy w przeciwnych kierunkach. Czy przyciągają czy odpychają?",
+  "12. Two thin lenses in contact have powers +5 D and −2 D. Find combined power.": "12. Dwa cienkie soczewki w kontakcie mają moc + 5 D i -2 D. Znajdź połączone zasilanie.",
+  "12. What fraction of initially unpolarized light passes through one ideal linear polarizer?": "12. Jaki ułamek początkowo niepolaryzowanego światła przechodzi przez jeden idealny polaryzator liniowy?",
+  "12. Why does an ordinary transformer not continuously operate with steady DC?": "12. Dlaczego zwykły transformator nie działa w sposób ciągły ze stałym DC?",
+  "13. A star moves away from Earth. Does its observed wavelength increase or decrease?": "13. Gwiazda oddala się od Ziemi. Czy obserwowana długość fali wzrasta czy zmniejsza?",
+  "13. An inductor of 2 H carries 3 A. Find stored energy.": "13. Induktor 2 H przenosi 3 A. Znajdź zgromadzoną energię.",
+  "13. Find the time constant for R = 100 kΩ and C = 10 µF.": "13. Znajdź stałą czasową dla R = 100 kmbH i C = 10 µF.",
+  "13. How does moving a Michelson interferometer mirror by 1 µm change the optical path difference in air?": "13. W jaki sposób przesunięcie lusterka interferometru Michelsona o 1 µm zmienia różnicę optyczną drogi w powietrzu?",
+  "13. Which lenses correct myopia?": "13. Które soczewki poprawiają krótkowzroczność?",
+  "13. Why is molecular oxygen paramagnetic?": "13. Dlaczego molekularny tlen jest paramagnetyczny?",
+  "14. Find the approximate hydrogen Larmor frequency at 1.5 T.": "14. Znajdź przybliżoną częstotliwość wodór Larm na 1,5 T",
+  "14. How must an ammeter be connected?": "14. W jaki sposób musi być podłączony miernik?",
+  "14. What happens to lens curvature during accommodation for near vision?": "14. Co się dzieje z krzywizną soczewek podczas zakwaterowania w pobliżu widzenia?",
+  "14. What physical mechanism enables TMS to influence neurons?": "14. Jaki mechanizm fizyczny umożliwia TMS wpływanie na neurony?",
+  "14. Which molecular transitions are commonly investigated using infrared spectroscopy?": "14. Które przejścia molekularne są powszechnie badane przy użyciu spektroskopii podczerwieni?",
+  "14. Why is a racemic mixture optically inactive under ordinary achiral conditions?": "14. Dlaczego mieszanina racemiczna jest optycznie nieaktywna w zwykłych warunkach achiralnych?",
+  "15. Does greater magnification necessarily improve optical resolution?": "15. Czy większe powiększenie musi poprawić rozdzielczość optyczną?",
+  "15. How must a voltmeter be connected?": "15. W jaki sposób musi być podłączony woltomierz?",
+  "15. Why can ultraviolet radiation damage DNA?": "15. Dlaczego promieniowanie ultrafioletowe może uszkodzić DNA?",
+  "2. A current of 2 A flows for 30 s. Find transferred charge.": "2. Prąd 2 A przepływu dla 30 s. Znajdź przesyłane opłaty.",
+  "2. A stationary magnet produces constant magnetic flux through a stationary coil. Find induced EMF.": "2. Magnes stacjonarny wytwarza stały strumień magnetyczny przez stacjonarną cewkę. Znajdź indukowane EMF.",
+  "2. Are electromagnetic waves transverse or longitudinal?": "2. Czy fale elektromagnetyczne są poprzeczne czy wzdłużne?",
+  "2. Do identical magnetic poles attract or repel?": "2. Czy identyczne bieguny magnetyczne przyciągają lub odpychają?",
+  "2. Find the speed of light in a medium with refractive index 2.": "2. Znajdź prędkość światła w medium z indeksem refrakcji 2.",
+  "2. Two coherent light waves arrive in phase. What type of interference occurs?": "2. Dwie spójne fale świetlne pojawiają się w fazie. Jaki rodzaj zakłóceń występuje?",
+  "2. W obrazie interferencyjnym mogą występować jasne i ciemne prążki.": "2. W przypadku interwencji mog ± wyst ± piæ jawne i ciemne przyby ³ y.",
+  "2. Zbliżanie się gwiazdy powoduje zmniejszenie obserwowanych częstotliwości.": "2. Zniesienie się gwieździste powoduje zmniejszenie liczby części.",
+  "29 points.": "29 punktów.",
+  "3. A 4 Ω resistor is connected to 12 V. Find current.": "3. Rezystor 4 ″ jest podłączony do 12 V. Znajdź prąd.",
+  "3. A stationary charge is placed in a static magnetic field. Find the magnetic force.": "3. Ładunek stacjonarny jest umieszczony w statycznym polu magnetycznym. Znajdź siłę magnetyczną.",
+  "3. Light of vacuum wavelength 600 nm enters glass with n = 1.5. Find its wavelength in glass.": "3. Światło o długości fali podciśnienia 600 nm wchodzi do szkła z n = 1.5. Znajdź jego długość fali w szkle.",
+  "3. Magnetic flux changes by 0.02 Wb in 0.1 s through a single loop. Find average EMF magnitude.": "3. Strumień magnetyczny zmienia się o 0.02 Wb w 0.1 s przez pojedynczą pętlę. Znajdź średnią wielkość EMF.",
+  "3. Planeta i gwiazda oddziałują na siebie siłami grawitacyjnymi o jednakowych wartościach.": {
+    "pl": "3. Planeta i gwiazda oddziałują na siebie siłami grawitacyjnymi o jednakowych wartościach.",
+    "en": "3. Planet and star interact with gravitational forces of equal values."
+  },
+  "3. Przesunięcie zwierciadła Z₂ zmienia obraz interferencyjny.": {
+    "pl": "3. Przesunięcie zwierciadła Z₂ zmienia obraz interferencyjny.",
+    "en": "3. Moving the Z2 mirror changes the interference image."
+  },
+  "3. Two equal-amplitude light waves arrive with phase difference π. Find resultant intensity.": "3. Dwie fale świetlne o amplitudzie równowartości docierają z różnicą fazową ∞. Znajdź wynikającą intensywność.",
+  "3. What is the approximate speed of light in vacuum?": "3. Jaka jest przybliżona prędkość światła w próżni?",
+  "35 points.": "35 punktów.",
+  "4. A charge moves parallel to the magnetic field. Find the magnetic force.": "4. Ładunek porusza się równolegle do pola magnetycznego. Znajdź siłę magnetyczną.",
+  "4. A coil has 100 identical turns under those conditions. Find its average EMF magnitude.": "4. Cewka ma 100 identycznych zakrętów w tych warunkach. Znajdź jej średnią wielkość EMF.",
+  "4. Does the frequency change at a stationary interface?": "4. Czy częstotliwość zmienia się na stacjonarnym interfejsie?",
+  "4. Find equivalent resistance of 3 Ω and 6 Ω resistors connected in series.": "4. Znajdź równoważny opór 3 'i 6' liniowych rezystorów połączonych szeregiem.",
+  "4. Find the frequency of radiation with wavelength 300 nm.": "4. Znajdź częstotliwość promieniowania o długości fali 300 nm.",
+  "4. Odsunięcie źródła S zmienia obraz interferencyjny w przedstawionym modelu.": {
+    "pl": "4. Odsunięcie źródła S zmienia obraz interferencyjny w przedstawionym modelu.",
+    "en": "4. The S source offset changes the interference image in the presented model."
+  },
+  "4. Two initially in-phase waves have a path difference of 3λ. What type of interference occurs?": "4. Dwie początkowo w fazie fale mają różnicę ścieżki 3λ. Jaki rodzaj zakłóceń występuje?",
+  "5. At what angle between velocity and magnetic field is magnetic force greatest?": "5. Pod jakim kątem pomiędzy prędkością a polem magnetycznym jest największa siła magnetyczna?",
+  "5. Find the wavelength of a 100 MHz radio wave.": "5. Znajdź długość fali radiowej 100 MHz.",
+  "5. Find their equivalent resistance in parallel.": "5. Znajdź ich równoważny opór równolegle.",
+  "5. Light travels from air into glass. Does it bend toward or away from the normal?": "5. Światło przemieszcza się z powietrza w szkło. Czy pochyla się w kierunku czy z dala od normalności?",
+  "5. The number of coil turns doubles at unchanged flux variation per turn. What happens to induced EMF?": "5. Liczba cewek zmienia się dwukrotnie przy niezmienionej zmienności strumienia na skręcie. Co się dzieje z indukowanym EMF?",
+  "5. What happens for a path difference of 2.5λ?": "5. Co się dzieje z różnicą ścieżki 2.5λ?",
+  "6. A particle's speed doubles at fixed perpendicular magnetic field. How does its orbital radius change?": "6. Prędkość cząstek podwaja się w ustalonym prostopadłym polu magnetycznym. Jak zmienia się promień orbitalny?",
+  "6. Find the critical angle for light travelling from a medium with n = 2 into air.": "6. Znajdź kąt krytyczny dla światła podróżującego z medium z n = 2 w powietrze.",
+  "6. Frequency doubles. What happens to vacuum wavelength?": "6. Częstotliwość podwaja się. Co się dzieje z długością fali podciśnienia?",
+  "6. The double-slit screen distance doubles. What happens to fringe spacing?": "6. Odstęp ekranu dwuszczelinowego podwaja się. Co się dzieje z odstępem od krawędzi?",
+  "6. Three identical resistors of resistance R are connected in parallel. Find equivalent resistance.": "6. Równolegle połączone są trzy identyczne rezystory oporu R. Znajdź równoważny opór.",
+  "6. What principle explains the direction of induced current?": "6. Jaka zasada wyjaśnia kierunek indukowanego prądu?",
+  "7. A 0.5 m rod moves at 4 m/s perpendicular to a 0.2 T field, with mutually perpendicular geometry. Find motional EMF.": "7. Bieg 0,5 m przesuwa się przy 4 m / s prostopadle do pola 0.2 T, z wzajemnie prostopadłą geometrią.",
+  "7. A conductor's length doubles while cross-sectional area remains fixed. What happens to resistance?": "7. Długość dyrygenta podwaja się, podczas gdy obszar przekroju poprzecznego pozostaje nieruchomy. Co się dzieje z oporem?",
+  "7. An object is 2 m in front of a plane mirror. How far is its image from the object?": "7. Obiekt znajduje się 2 m przed lustrem samolotu. Jak daleko jest jego obraz od obiektu?",
+  "7. Frequency doubles. What happens to photon energy?": "7. Częstotliwość podwaja się. Co się dzieje z energią fotonową?",
+  "7. How does its orbital period change in the nonrelativistic model?": "7. Jak zmienia się okres orbitalny w modelu nierelatywistycznym?",
+  "7. Slit separation doubles. What happens to fringe spacing?": "7. Rozdzielanie rozszczepione podwaja się. Co się dzieje z odstępem między frędzlami?",
+  "8. A conductor's diameter doubles while length remains fixed. What happens to resistance?": "8. Średnica dyrygenta podwaja się, podczas gdy długość pozostaje nieruchoma. Co się dzieje z oporem?",
+  "8. A spherical concave mirror has radius of curvature 40 cm. Find focal length.": "8. Kuliste wklęsłe lustro ma promień krzywizny 40 cm. Znajdź ogniskową długość.",
+  "8. At what point of a sinusoidal magnetic-flux cycle is induced EMF magnitude greatest?": "8. W jakim punkcie cyklu magnetycznego sinusoidalnego indukowane jest największe natężenie EMF?",
+  "8. Magnetic field strength doubles at fixed particle speed. How does its orbital radius change?": "8. Siła pola magnetycznego podwaja się przy stałej prędkości cząstek. Jak zmienia się promień orbitalny?",
+  "8. Single-slit width halves. What happens to the central diffraction maximum width?": "8. Pojedyncze cięcie szerokość połówki. Co się dzieje z centralnym dyfrakcji maksymalna szerokość?",
+  "8. Which has greater photon energy: red light or violet light?": "8. Co ma większą energię fotonową: czerwone światło czy fioletowe światło?",
+  "9. A converging lens has f = 10 cm and x = 20 cm. Find image distance.": "9. Zbiegający się obiektyw ma f = 10 cm i x = 20 cm. Znajdź odległość obrazu.",
+  "9. A diffraction grating has 1000 lines/mm. Find its spacing.": "9. Krata dyfrakcyjna ma 1000 linii / mm. Znajdź jej odstępy.",
+  "9. A junction receives currents of 3 A and 5 A. Find total outgoing current.": "9. Połączenie odbiera prądy 3 A i 5 A. Znajdź całkowity prąd wychodzący.",
+  "9. A magnetic force acts perpendicular to particle velocity. Does kinetic energy change?": "9. Siła magnetyczna działa prostopadle do prędkości cząstek. Czy zmienia się energia kinetyczna?",
+  "9. A sinusoidal voltage has amplitude 100√2 V. Find RMS voltage.": "9. Napięcie sinusoidalne ma amplitudę 100 Ö 2 V. Znajdź napięcie RMS.",
+  "9. Which has a longer wavelength: infrared radiation or ultraviolet radiation?": "9. Która ma dłuższą długość fali: promieniowanie podczerwone czy ultrafioletowe?",
+  "A current produces a magnetic field. Under appropriate conditions, changing magnetic flux produces an electromotive force.": "Prąd wytwarza pole magnetyczne. W odpowiednich warunkach zmieniający się strumień magnetyczny wytwarza siłę elektromotywu.",
+  "A diffraction grating and screen are submerged in water without changing their separation. The same laser illuminates the grating.": "Tarcie dyfrakcyjne i ekran są zanurzone w wodzie bez zmiany ich separacji. Ten sam laser oświetla ruszt.",
+  "AES — Lesson 39/170": "AES DEFINICJA 39 / 170",
+  "AES — Lesson 40/170": "AES Superior Lesson 40 / 170",
+  "AES — Lesson 41/170": "AES Superior Lesson 41 / 170",
+  "AES — Lesson 42/170": "AES Perspektywa 42 / 170",
+  "AES — Lesson 43/170": "AES Superior Lesson 43 / 170",
+  "AES — Lesson 44/170": "AES Superior Lesson 44 / 170",
+  "Absorbed dose": "Dawka pochłonięta",
+  "Adapted schematic. S — source, P — beam splitter, Z₁ and Z₂ — mirrors, E — screen.": "Dostosowane schematy. S support source, P support beam splitter, Z support and Z support lusterka, E site.",
+  "Adjust the number of turns, magnetic field and rotation frequency. Observe how the induced EMF changes.": "Dostosuj liczbę obrotów, pola magnetycznego i częstotliwości rotacji. Obserwuj jak zmienia się indukowane EMF.",
+  "Anatomy of the eye and accommodation": "Anatomia oka i zakwaterowania",
+  "Angular resolution [ADV]": "Rozdzielczość kątowa [ADV]",
+  "Aparat MRI wytwarza pole magnetyczne o indukcji 7 T.": "Aparat MRI wytwarza słup magnetyczny o indukcjach 7 T",
+  "Approximate radial Doppler shift": "Przybliżona radialna przesunięcie Dopplera",
+  "Arrangement submerged in water.": "Układ zanurzony w wodzie.",
+  "Average induced EMF": "Średnia indukowana EMF",
+  "Bateria posiada SEM 18 V i opór wewnętrzny 1 Ω. Podłączono do niej odbiornik o oporze 5 Ω.": {
+    "pl": "Bateria posiada SEM 18 V i opór wewnętrzny 1 Ω. Podłączono do niej odbiornik o oporze 5 Ω.",
+    "en": "The battery has SEM 18 V and internal resistance 1 Ω. It is connected to a receiver with a resistance of 5 Ω."
+  },
+  "Biology and physics": "Biologia i fizyka",
+  "Both questions below were verified against the original Formuła 2015 examination papers and their official marking schemes.": {
+    "pl": "Both questions below were verified against the original Formuła 2015 examination papers and their official marking schemes.",
+    "en": "Both questions below were verified against the original Formula 2015 exhibition papers and their official branding schemes."
+  },
+  "Brewster's angle": "Kąt Brewstera",
+  "C porusza się z szybkością 500 m/s w polu magnetycznym o indukcji 0,4 T.": "C porusta się z szybą 500 m / s w polu magnetycznym o przemyśle 0,4 T",
+  "Capacitor discharge [ADV]": "Wyładowanie katalizatora [ADV]",
+  "Całkowity opór zamkniętego obwodu wynosi 2 Ω.": {
+    "pl": "Całkowity opór zamkniętego obwodu wynosi 2 Ω.",
+    "en": "The total resistance of the closed circuit is 2 Ω."
+  },
+  "Central diffraction maximum width": "Maksymalna szerokość dyfrakcji centralnej",
+  "Circular trajectory radius": "Promień toru okrągłego",
+  "Complete Lorentz force": "Całkowita siła Lorentza",
+  "Complete battery circuit": "Kompletny obwód akumulatora",
+  "Compton scattering and quantum measurement": "Rozproszenie Compton i pomiar kwantowy",
+  "Conductivity": "Konduktywność",
+  "Contact lens combination": "Kombinacja soczewek kontaktowych",
+  "Critical angle": "Kąt krytyczny",
+  "Current": "Bieżący",
+  "Cyclotron frequency": "Częstość występowania cyklotronu",
+  "Cyclotron period": "Okres cyklotronu",
+  "Cząstka o ładunku": {
+    "pl": "Cząstka o ładunku",
+    "en": "Particle with a load"
+  },
+  "Dane pomiarowe z arkusza:": {
+    "pl": "Dane pomiarowe z arkusza:",
+    "en": "Measuring data from sheet:"
+  },
+  "Determine how the distance between successive bright spots changes, and explain why.": "Określ, w jaki sposób zmienia się odległość między kolejnymi jasnymi plamami i wyjaśnij dlaczego.",
+  "Diamagnetism, paramagnetism and electron spin": "Diamagnetyzm, paramagnetyzm i spin elektronowy",
+  "Diffraction grating maxima": "Maksima tarcia dyfrakcyjnego",
+  "Diffraction gratings and thin films": "Serwetki i cienkie filmy dyfrakcyjne",
+  "Do całego układu przyłożono napięcie 24 V.": {
+    "pl": "Do całego układu przyłożono napięcie 24 V.",
+    "en": "A voltage of 24 volts was applied to the whole system."
+  },
+  "Einstein's equation and threshold frequency": "Równanie Einsteina i częstotliwość progowa",
+  "Electric and magnetic fields": "Pola elektryczne i magnetyczne",
+  "Electric current powers machines, transmits information, enables electrochemical reactions and participates in the communication between neurons, muscles and organs.": "Elektryczne prądy zasilają maszyny, przekazują informacje, umożliwiają reakcje elektrochemiczne i uczestniczą w komunikacji między neuronami, mięśniami i organami.",
+  "Electrical energy": "Energia elektryczna",
+  "Electrical power": "Energia elektryczna",
+  "Electricity and magnetism are interconnected aspects of electromagnetism. Moving electric charges generate magnetic fields, and magnetic fields exert forces on moving charges.": "Elektryczność i magnetyzm to wzajemnie powiązane aspekty elektromagnetyzmu. Przesuwanie ładunków elektrycznych generuje pola magnetyczne, a pola magnetyczne oddziałują na ładunki ruchome.",
+  "Electromagnetic energy transport and photon interactions": "Elektromagnetyczny transport energii i interakcje fotonów",
+  "Electromagnetic wave speed": "Prędkość fali elektromagnetycznej",
+  "Electromagnetic waves and Maxwell's equations": "Fale elektromagnetyczne i równania Maxwella",
+  "Electromagnetic waves and the electromagnetic spectrum": "Fale elektromagnetyczne i widmo elektromagnetyczne",
+  "Electronic excitation and photoionization": "Elektroniczne pobudzanie i fotojonizacja",
+  "Electrostatics describes electric charges at rest. Electrodynamics investigates moving charges and their interactions.": "Elektrostatyka opisuje ładunki elektryczne w spoczynku. Elektrodynamika bada ładunki ruchome i ich interakcje.",
+  "Enantiomeric excess": "Nadmiar enancjomeru",
+  "Exam 1 — 11 May 2015, task 13 (1 point)": "Egzamin 1 11 maja 2015 r., zadanie 13 (1 punkt)",
+  "Exam 1 — 5 June 2015, Formuła 2015, tasks 3.1–3.5 (8 points)": {
+    "pl": "Exam 1 — 5 June 2015, Formuła 2015, tasks 3.1–3.5 (8 points)",
+    "en": "Exam 1 — 5 June 2015, Formula 2015, Tasks 3.1–3.5 (8 points)"
+  },
+  "Exam 1 — July 2020, Formuła 2015, task 7.2 (2 points)": {
+    "pl": "Exam 1 — July 2020, Formuła 2015, task 7.2 (2 points)",
+    "en": "Exam 1 — July 2020, Formula 2015, Task 7.2 (2 points)"
+  },
+  "Exam 2 — 13 June 2022, Formuła 2015, task 7.3 (3 points)": {
+    "pl": "Exam 2 — 13 June 2022, Formuła 2015, task 7.3 (3 points)",
+    "en": "Exam 2 — 13 June 2022, Formula 2015, Task 7.3 (3 points)"
+  },
+  "Exam 2 — 18 May 2017, tasks 11.1–11.2 (4 points)": "Egzamin 2 PAŹDZIERNIK18 maj 2017, zadania 11.1 PAŹDZIERNIK11.2 (4 punktów)",
+  "Exam 2 — 23 May 2024, Formuła 2015, task 10.2 (2 points)": {
+    "pl": "Exam 2 — 23 May 2024, Formuła 2015, task 10.2 (2 points)",
+    "en": "Exam 2 — 23 May 2024, Formula 2015, Task 10.2 (2 points)"
+  },
+  "Explore how changing the object distance and focal length changes the properties of an image.": "Zbadaj, jak zmiana odległości obiektu i długości ogniskowej zmienia właściwości obrazu.",
+  "External photoelectric effect": "Zewnętrzny efekt fotoelektryczny",
+  "Faraday's law": "Prawo Faradaya",
+  "Faraday's law of electromagnetic induction": "Prawo Faradaya dotyczące indukcji elektromagnetycznej",
+  "Fizyka — 11 czerwca 2018, Formuła 2015, zadania 17.1–17.4 (5 pkt)": {
+    "pl": "Fizyka — 11 czerwca 2018, Formuła 2015, zadania 17.1–17.4 (5 pkt)",
+    "en": "Physics — June 11, 2018, Formula 2015, Tasks 17.1–17.4 (5 points)"
+  },
+  "Fizyka — 13 czerwca 2024, Formuła 2015, zadania 9.1–9.2 (6 pkt)": {
+    "pl": "Fizyka — 13 czerwca 2024, Formuła 2015, zadania 9.1–9.2 (6 pkt)",
+    "en": "Physics — June 13, 2024, Formula 2015, Tasks 9.1–9.2 (6 points)"
+  },
+  "Fizyka — 18 maja 2017, Formuła 2015, zadania 3.1–3.3 (3 pkt)": {
+    "pl": "Fizyka — 18 maja 2017, Formuła 2015, zadania 3.1–3.3 (3 pkt)",
+    "en": "Physics — May 18, 2017, Formula 2015, tasks 3.1–3.3 (3 points)"
+  },
+  "Force on conductor": "Siła na przewodzie",
+  "Frequency, wavelength and energy relationships": "Częstotliwość, długość fali i związki energetyczne",
+  "Generating Thin-lens laboratory / Laboratorium optyczne": "Generowanie laboratorium Thin- obiektyw / Laboratorium optyczne",
+  "Generator peak EMF": "Szczyt generatora EMF",
+  "Generators, transformers and alternating current": "Generatory, transformatory i prądy przemienne",
+  "Geometrical optics describes light using rays. This approximation allows us to predict how light propagates, changes direction, forms images and enables vision.": "Optyka geometryczna opisuje światło za pomocą promieni. To przybliżenie pozwala nam przewidzieć, jak światło propaguje, zmienia kierunek, tworzy obrazy i umożliwia widzenie.",
+  "Geometrical optics explains how light forms images. Wave optics explains phenomena that cannot be described adequately using individual light rays.": "Optyka geometryczna wyjaśnia, w jaki sposób światło tworzy obrazy. Optyka falowa wyjaśnia zjawiska, które nie mogą być opisane odpowiednio przy użyciu indywidualnych promieni świetlnych.",
+  "Geometrical optics, lenses and human vision": "Optyka geometryczna, soczewki i wizja człowieka",
+  "Grating spacing": "Odstęp między kratami",
+  "Hipotetyczne, uproszczone widmo absorpcji barwnika fotosyntetycznego.": "Hipotetyczne, uproszczone widmo absorpci barwnka fotosyntetyczno.",
+  "Hypothetical transit light curve with a three-day orbital period.": "Hipotetyczna krzywa światła tranzytowego z trzydniowym okresem orbitalnym.",
+  "Ideal long solenoid": "Idealny długi telenoid",
+  "Ideal transformer current ratio": "Idealny współczynnik bieżący transformatora",
+  "Ideal transformer voltage ratio": "Idealny stosunek napięcia transformatora",
+  "Image distance": "Odległość obrazu",
+  "Inductive heating and material properties": "Indukcyjne właściwości grzewcze i materiałowe",
+  "Inductor energy [ADV]": "Energia induktora [ADV]",
+  "Initial arrangement in air.": "Wstępny układ w powietrzu.",
+  "Isotropic source intensity": "Intensywność źródła izotropowego",
+  "It provides the physical foundation for microscopes, telescopes, cameras, optical fibres and corrective lenses.": "Zapewnia on podstawy fizyczne mikroskopów, teleskopów, kamer, włókien optycznych i soczewek korekcyjnych.",
+  "Jeżeli czysty pierwszy enancjomer skręca płaszczyznę polaryzacji o +20° w identycznych warunkach, oblicz skręcenie dla mieszaniny. Wyjaśnij, dlaczego racemat nie wykazuje w tych warunkach skręcalności optycznej.": {
+    "pl": "Jeżeli czysty pierwszy enancjomer skręca płaszczyznę polaryzacji o +20° w identycznych warunkach, oblicz skręcenie dla mieszaniny. Wyjaśnij, dlaczego racemat nie wykazuje w tych warunkach skręcalności optycznej.",
+    "en": "If a clean first enantiomer turns the polarization plane at +20° under identical conditions, calculate the twist for the mixture. Explain why the racemat does not show optical rotation under these conditions."
+  },
+  "Kirchhoff's current law": "Obecne prawo Kirchhoffa",
+  "Kirchhoff's voltage law": "Prawo dotyczące napięcia Kirchhoff",
+  "Korzystając z nierelatywistycznego przybliżenia efektu Dopplera, oblicz względną zmianę długości fali i prędkość radialną gwiazdy. Określ, czy gwiazda zbliża się, czy oddala.": {
+    "pl": "Korzystając z nierelatywistycznego przybliżenia efektu Dopplera, oblicz względną zmianę długości fali i prędkość radialną gwiazdy. Określ, czy gwiazda zbliża się, czy oddala.",
+    "en": "Using the nonrelativistic approximation of the Doppler effect, calculate the relative change in wavelength and radial velocity of the star. Specify whether the star is approaching or moving away."
+  },
+  "Korzystając z prawa Wiena i prawa Stefana–Boltzmanna, oblicz początkową oraz końcową długość fali odpowiadającą maksimum widma. Wyznacz stosunek całkowitych mocy emitowanych z jednostki powierzchni.": {
+    "pl": "Korzystając z prawa Wiena i prawa Stefana–Boltzmanna, oblicz początkową oraz końcową długość fali odpowiadającą maksimum widma. Wyznacz stosunek całkowitych mocy emitowanych z jednostki powierzchni.",
+    "en": "Using Wien's law and Stefan-Boltzmann's law, calculate the initial and final wavelength corresponding to the maximum spectrum. Determine the ratio of total power emitted from the unit of the surface."
+  },
+  "Korzystając ze wzoru soczewkowego uwzględniającego względny współczynnik załamania, określ jej właściwości po umieszczeniu kolejno w powietrzu, cieczy o współczynniku załamania 1,5 oraz cieczy o współczynniku załamania 1,6.": {
+    "pl": "Korzystając ze wzoru soczewkowego uwzględniającego względny współczynnik załamania, określ jej właściwości po umieszczeniu kolejno w powietrzu, cieczy o współczynniku załamania 1,5 oraz cieczy o współczynniku załamania 1,6.",
+    "en": "Using a lenticular formula that takes into account the relative break factor, determine its properties after placing successively in the air, the 1,5-refractive factor liquids and the 1.6-refractive factor liquids."
+  },
+  "Larmor frequency [ADV]": "Częstotliwość pancerza [ADV]",
+  "Laser emituje monochromatyczne światło o długości fali 600 nm. Moc promieniowania wynosi 5 mW.": {
+    "pl": "Laser emituje monochromatyczne światło o długości fali 600 nm. Moc promieniowania wynosi 5 mW.",
+    "en": "The laser emits a monochrome light with a wavelength of 600 nm. The radiation power is 5 mW."
+  },
+  "Lens equations, magnification and geometry": "Równania obiektywów, powiększenie i geometria",
+  "Lenz's law and induced current": "Prawo Lenza i indukowane prądem",
+  "Light, radio waves, microwaves, infrared radiation, ultraviolet radiation, X-rays and gamma rays are manifestations of the same fundamental phenomenon: electromagnetic radiation.": "Światło, fale radiowe, mikrofale, promieniowanie podczerwone, promieniowanie ultrafioletowe, promienie rentgenowskie i gamma są przejawami tego samego podstawowego zjawiska: promieniowania elektromagnetycznego.",
+  "Linia widmowa o spoczynkowej długości fali 500 nm została zaobserwowana przy długości 500,1 nm.": {
+    "pl": "Linia widmowa o spoczynkowej długości fali 500 nm została zaobserwowana przy długości 500,1 nm.",
+    "en": "The spectral line with a resting wavelength of 500 nm was observed at a length of 500.1 nm."
+  },
+  "Lorentz force and electrodynamic force": "Siła Lorentz i siła elektrodynamiczna",
+  "MRI, magnetoreception and biomagnetic signals": "Rezonans magnetyczny, odbiór magnetyczny i sygnały biomagnetyczne",
+  "Magnetic Lorentz force": "Magnetyczna siła Lorenz",
+  "Magnetic dipole moment": "Magnetyczny moment dipola",
+  "Magnetic dipoles and electromagnetic field theory": "Dibiegunów magnetycznych i teorii pola elektromagnetycznego",
+  "Magnetic field of straight wire": "Pole magnetyczne drutu prostego",
+  "Magnetic fields and magnetic induction": "Pola magnetyczne i indukcja magnetyczna",
+  "Magnetic fields generated by currents": "Pola magnetyczne generowane przez prądy",
+  "Magnetic flux": "Strumień magnetyczny",
+  "Magnetic flux and rates of change": "Strumień magnetyczny i tempo zmian",
+  "Magnetic torque": "Moment magnetyczny",
+  "Magnetism and magnetic fields": "Magnetyzm i pola magnetyczne",
+  "Malus's law": "Prawo Malusa",
+  "Maxwell's vacuum wave speed [ADV]": "Prędkość fali próżniowej Maxwella [ADV]",
+  "Michelson interferometer": "Interferometr Michelsona",
+  "Microscope resolution [ADV]": "Rozdzielczość mikroskopu [ADV]",
+  "Microscopes, telescopes and optical imaging": "Mikroskopy, teleskopy i obrazowanie optyczne",
+  "Mikroskop optyczny wykorzystuje światło o długości fali 600 nm i posiada aperturę numeryczną równą 1,2.": {
+    "pl": "Mikroskop optyczny wykorzystuje światło o długości fali 600 nm i posiada aperturę numeryczną równą 1,2.",
+    "en": "The optical microscope uses a 600 nm wavelength light and has a 1.2 numerical aperture."
+  },
+  "Molecular absorption and spectroscopy": "Wchłanianie molekularne i spektroskopia",
+  "Monochromatic radiation power": "Moc promieniowania monochromatycznego",
+  "Motional EMF": "EMF mocjonalny",
+  "Moving electric charges generate magnetic fields. We will now investigate how electricity and magnetism form two interconnected aspects of electromagnetism.": "Przenośne ładunki elektryczne generują pola magnetyczne. Zbadamy teraz, w jaki sposób energia elektryczna i magnetyzm tworzą dwa wzajemnie powiązane aspekty elektromagnetyzmu.",
+  "Możliwe kąty między płaszczyzną ramki a liniami pola: 0°, 45°, 90°.": {
+    "pl": "Możliwe kąty między płaszczyzną ramki a liniami pola: 0°, 45°, 90°.",
+    "en": "Possible angles between frame plane and field lines: 0°, 45°, 90°."
+  },
+  "Much of modern electrical infrastructure depends on the principles discovered by Michael Faraday in 1831.": "Duża część nowoczesnej infrastruktury elektrycznej zależy od zasad odkrytych przez Michaela Faradaya w 1831 r.",
+  "Myopia, hyperopia and corrective lenses": "Miopia, nadciśnienie i soczewki korekcyjne",
+  "Na prostej wyznaczonej przez ucznia znajdują się punkty:": "Na zasadzie wyznaczonej przez uczenie się gry jest punkt:",
+  "Napięcie skuteczne na uzwojeniu pierwotnym wynosi 240 V, a natężenie skuteczne prądu wtórnego wynosi 4 A. Odbiornik jest czysto rezystancyjny.": {
+    "pl": "Napięcie skuteczne na uzwojeniu pierwotnym wynosi 240 V, a natężenie skuteczne prądu wtórnego wynosi 4 A. Odbiornik jest czysto rezystancyjny.",
+    "en": "The voltage effective on the primary winding is 240 V, and the effective current of the secondary current is 4 A. The receiver is purely resistive."
+  },
+  "Nazwij wadę refrakcji, określ rodzaj soczewki stosowanej do jej korekcji oraz wyjaśnij mechanizm działania tej soczewki.": {
+    "pl": "Nazwij wadę refrakcji, określ rodzaj soczewki stosowanej do jej korekcji oraz wyjaśnij mechanizm działania tej soczewki.",
+    "en": "Name the refraction defect, define the type of lens used to correct it, and explain the mechanism of operation of this lens."
+  },
+  "Next lesson — Lesson 40/170": "Następna lekcja Lekcja 40 / 170",
+  "Next lesson — Lesson 41/170": "Następna lekcja Wykładanie Lekcji 41 / 170",
+  "Next lesson — Lesson 42/170": "Następna lekcja Lekcja 42 / 170",
+  "Next lesson — Lesson 43/170": "Następna lekcja Lekcja 43 / 170",
+  "Next lesson — Lesson 44/170": "Następna lekcja Lekcja 44 / 170",
+  "Next lesson — Lesson 45/170": "Następna lekcja Lekcja 45 / 170",
+  "Niepewność pomiaru napięcia: ±0,3 V.": {
+    "pl": "Niepewność pomiaru napięcia: ±0,3 V.",
+    "en": "Voltage uncertainty: ±0,3 V."
+  },
+  "Niespolaryzowane światło przechodzi przez dwa idealne polaryzatory, których osie tworzą kąt 30°.": {
+    "pl": "Niespolaryzowane światło przechodzi przez dwa idealne polaryzatory, których osie tworzą kąt 30°.",
+    "en": "Unpolarized light passes through two ideal polarizers, whose axes form an angle of 30°."
+  },
+  "Oblicz SEM indukcji, natężenie prądu i moc wydzielaną w obwodzie.": {
+    "pl": "Oblicz SEM indukcji, natężenie prądu i moc wydzielaną w obwodzie.",
+    "en": "Calculate SEM induction, current and power emitted in the circuit."
+  },
+  "Oblicz całkowity opór układu, całkowite natężenie prądu oraz natężenia prądów przepływających przez równoległe oporniki.": {
+    "pl": "Oblicz całkowity opór układu, całkowite natężenie prądu oraz natężenia prądów przepływających przez równoległe oporniki.",
+    "en": "Calculate the overall resistance of the system, total current and current intensity flowing through parallel resistors."
+  },
+  "Oblicz częstotliwość Larmora jąder wodoru i porównaj ją z częstotliwością dla pola 3,5 T.": {
+    "pl": "Oblicz częstotliwość Larmora jąder wodoru i porównaj ją z częstotliwością dla pola 3,5 T.",
+    "en": "Calculate the frequency of the Larmora hydrogen testicles and compare it with the frequency for the 3,5 T field."
+  },
+  "Oblicz częstotliwość światła wykorzystanego przez Michelsona.": {
+    "pl": "Oblicz częstotliwość światła wykorzystanego przez Michelsona.",
+    "en": "Calculate Michelson's light frequency."
+  },
+  "Oblicz częstotliwość światła, szybkość jego rozchodzenia się w wodzie oraz długość fali w wodzie.": {
+    "pl": "Oblicz częstotliwość światła, szybkość jego rozchodzenia się w wodzie oraz długość fali w wodzie.",
+    "en": "Calculate the frequency of light, the rate of its distribution in water and the wavelength in water."
+  },
+  "Oblicz częstość kołową, amplitudę indukowanej SEM i jej wartość skuteczną.": {
+    "pl": "Oblicz częstość kołową, amplitudę indukowanej SEM i jej wartość skuteczną.",
+    "en": "Calculate the rate, amplitude of induced SEM and its effective value."
+  },
+  "Oblicz część początkowego natężenia światła przepuszczaną przez pierwszy polaryzator oraz cały układ. Określ wynik po ustawieniu osi pod kątem 90°.": {
+    "pl": "Oblicz część początkowego natężenia światła przepuszczaną przez pierwszy polaryzator oraz cały układ. Określ wynik po ustawieniu osi pod kątem 90°.",
+    "en": "Calculate the part of the initial light intensity transmitted by the first polariser and the whole system. Specify the result after the axis is set at 90°."
+  },
+  "Oblicz długość fali w metrach i nanometrach. Określ obszar widma elektromagnetycznego.": {
+    "pl": "Oblicz długość fali w metrach i nanometrach. Określ obszar widma elektromagnetycznego.",
+    "en": "Calculate the wavelength in meters and nanometers. Specify the electromagnetic spectrum area."
+  },
+  "Oblicz energie fotonów światła o długościach fal 400 nm i 800 nm. Wyniki podaj w elektronowoltach.": {
+    "pl": "Oblicz energie fotonów światła o długościach fal 400 nm i 800 nm. Wyniki podaj w elektronowoltach.",
+    "en": "Calculate the energy of photons of light with wavelengths of 400 nm and 800 nm."
+  },
+  "Oblicz energię pojedynczego fotonu, liczbę fotonów emitowanych w ciągu sekundy oraz liczbę fotonów emitowanych w ciągu minuty.": {
+    "pl": "Oblicz energię pojedynczego fotonu, liczbę fotonów emitowanych w ciągu sekundy oraz liczbę fotonów emitowanych w ciągu minuty.",
+    "en": "Calculate the energy of a single photon, the number of photons emitted per second and the number of photons emitted per minute."
+  },
+  "Oblicz indukcję magnetyczną w odległości 0,1 m od przewodnika oraz określ, jak zmieni się jej wartość po dwukrotnym zwiększeniu odległości.": {
+    "pl": "Oblicz indukcję magnetyczną w odległości 0,1 m od przewodnika oraz określ, jak zmieni się jej wartość po dwukrotnym zwiększeniu odległości.",
+    "en": "Calculate the magnetic induction at a distance of 0,1 m from the guide and determine how its value changes after twice the distance increase."
+  },
+  "Oblicz kąt graniczny. Rozstrzygnij, czy nastąpi całkowite wewnętrzne odbicie, oraz uzasadnij odpowiedź.": {
+    "pl": "Oblicz kąt graniczny. Rozstrzygnij, czy nastąpi całkowite wewnętrzne odbicie, oraz uzasadnij odpowiedź.",
+    "en": "Calculate the limit angle. Determine whether there will be a complete internal reflection, and justify the response."
+  },
+  "Oblicz nadmiar enancjomeryczny:": {
+    "pl": "Oblicz nadmiar enancjomeryczny:",
+    "en": "Calculate the enantiomeric excess:"
+  },
+  "Oblicz napięcie wtórne, natężenie prądu pierwotnego i przekazywaną moc.": {
+    "pl": "Oblicz napięcie wtórne, natężenie prądu pierwotnego i przekazywaną moc.",
+    "en": "Calculate secondary voltage, primary current and transmitted power."
+  },
+  "Oblicz natężenie prądu, napięcie na zaciskach baterii oraz moc wydzielaną w jej oporze wewnętrznym.": {
+    "pl": "Oblicz natężenie prądu, napięcie na zaciskach baterii oraz moc wydzielaną w jej oporze wewnętrznym.",
+    "en": "Calculate the current, voltage on the battery terminals and the power emitted in its internal resistance."
+  },
+  "Oblicz natężenie prądu, opór przewodnika oraz moc elektryczną.": {
+    "pl": "Oblicz natężenie prądu, opór przewodnika oraz moc elektryczną.",
+    "en": "Calculate current, guide resistance and electrical power."
+  },
+  "Oblicz odległość obrazu oraz powiększenie. Określ, czy obraz jest rzeczywisty, czy pozorny.": {
+    "pl": "Oblicz odległość obrazu oraz powiększenie. Określ, czy obraz jest rzeczywisty, czy pozorny.",
+    "en": "Calculate the distance of the image and zoom. Specify whether the image is real or apparent."
+  },
+  "Oblicz odległość obrazu, jego wysokość oraz określ właściwości obrazu.": {
+    "pl": "Oblicz odległość obrazu, jego wysokość oraz określ właściwości obrazu.",
+    "en": "Calculate the distance of the image, its height and define the image properties."
+  },
+  "Oblicz odległość przedmiotu od soczewki": {
+    "pl": "Oblicz odległość przedmiotu od soczewki",
+    "en": "Calculate the distance of the object from the lens"
+  },
+  "Oblicz odstęp między jasnymi prążkami oraz odległość maksimum trzeciego rzędu od maksimum centralnego. Określ wpływ dwukrotnego zwiększenia odległości szczelin.": {
+    "pl": "Oblicz odstęp między jasnymi prążkami oraz odległość maksimum trzeciego rzędu od maksimum centralnego. Określ wpływ dwukrotnego zwiększenia odległości szczelin.",
+    "en": "Calculate the gap between the bright striae and the distance of the maximum third row from the central maximum. Specify the impact of the double increase in the gap distance."
+  },
+  "Oblicz opór zastępczy, natężenie prądu oraz napięcia na poszczególnych opornikach.": {
+    "pl": "Oblicz opór zastępczy, natężenie prądu oraz napięcia na poszczególnych opornikach.",
+    "en": "Calculate the replacement resistance, current and voltage on the individual resistance."
+  },
+  "Oblicz promień toru, okres obiegu oraz częstotliwość obiegu.": {
+    "pl": "Oblicz promień toru, okres obiegu oraz częstotliwość obiegu.",
+    "en": "Calculate track radius, circulation period and frequency."
+  },
+  "Oblicz przybliżoną granicę rozdzielczości. Oceń, czy mikroskop może bezpośrednio rozróżnić dwa punkty oddalone o 100 nm. Wyjaśnij różnicę między powiększeniem a rozdzielczością.": {
+    "pl": "Oblicz przybliżoną granicę rozdzielczości. Oceń, czy mikroskop może bezpośrednio rozróżnić dwa punkty oddalone o 100 nm. Wyjaśnij różnicę między powiększeniem a rozdzielczością.",
+    "en": "Calculate the approximate resolution limit. Assess whether the microscope can directly distinguish between two points 100 nm away. Explain the difference between magnification and resolution."
+  },
+  "Oblicz sinus kąta odpowiadającego pierwszemu minimum, przybliżoną szerokość maksimum centralnego oraz nową szerokość maksimum po dwukrotnym zmniejszeniu szerokości szczeliny.": {
+    "pl": "Oblicz sinus kąta odpowiadającego pierwszemu minimum, przybliżoną szerokość maksimum centralnego oraz nową szerokość maksimum po dwukrotnym zmniejszeniu szerokości szczeliny.",
+    "en": "Calculate the sine of the angle corresponding to the first minimum, the approximate width of the central maximum and the new width of the maximum after twice the width of the slot."
+  },
+  "Oblicz sinus kąta załamania oraz sam kąt załamania. Określ, czy promień odchyli się ku normalnej, czy od normalnej.": {
+    "pl": "Oblicz sinus kąta załamania oraz sam kąt załamania. Określ, czy promień odchyli się ku normalnej, czy od normalnej.",
+    "en": "Calculate the sine of the angle of collapse and the angle of collapse itself. Specify whether the radius will turn to normal or normal."
+  },
+  "Oblicz siłę elektromotoryczną baterii oraz jej opór wewnętrzny.": {
+    "pl": "Oblicz siłę elektromotoryczną baterii oraz jej opór wewnętrzny.",
+    "en": "Calculate the electromotor power of the battery and its internal resistance."
+  },
+  "Oblicz stałą czasową błony. Wyznacz nową stałą czasową po dwukrotnym zmniejszeniu oporu przy niezmienionej pojemności.": {
+    "pl": "Oblicz stałą czasową błony. Wyznacz nową stałą czasową po dwukrotnym zmniejszeniu oporu przy niezmienionej pojemności.",
+    "en": "Calculate the time constant of the membrane. Set a new time constant after twice the resistance reduction at unchanged capacity."
+  },
+  "Oblicz stałą siatki, kąt odpowiadający maksimum drugiego rzędu i największy matematycznie możliwy rząd widma.": {
+    "pl": "Oblicz stałą siatki, kąt odpowiadający maksimum drugiego rzędu i największy matematycznie możliwy rząd widma.",
+    "en": "Calculate the constant grid, the angle corresponding to the maximum of the second row and the largest mathematically possible row of spectrum."
+  },
+  "Oblicz strumień magnetyczny dla kątów 0°, 60° i 90° pomiędzy normalną ramki a polem.": {
+    "pl": "Oblicz strumień magnetyczny dla kątów 0°, 60° i 90° pomiędzy normalną ramki a polem.",
+    "en": "Calculate the magnetic flux for 0°, 60° and 90° angles between normal frame and field."
+  },
+  "Oblicz strumień magnetyczny dla kątów 0°, 60° oraz 90° pomiędzy polem i normalną do powierzchni.": {
+    "pl": "Oblicz strumień magnetyczny dla kątów 0°, 60° oraz 90° pomiędzy polem i normalną do powierzchni.",
+    "en": "Calculate the magnetic flux for 0°, 60° and 90° angles between the field and normal to the surface."
+  },
+  "Oblicz szybkość protonów przechodzących bez odchylenia.": {
+    "pl": "Oblicz szybkość protonów przechodzących bez odchylenia.",
+    "en": "Calculate the velocity of the protons passing without deviation."
+  },
+  "Oblicz wartość siły elektrodynamicznej dla kątów 30° i 90°. Określ kąt, dla którego siła wynosi zero.": {
+    "pl": "Oblicz wartość siły elektrodynamicznej dla kątów 30° i 90°. Określ kąt, dla którego siła wynosi zero.",
+    "en": "Calculate the value of the electrodynamic force for angles 30° and 90°. Specify the angle for which the force is zero."
+  },
+  "Oblicz wartość siły magnetycznej dla kątów 0°, 30° oraz 90° między prędkością a polem.": {
+    "pl": "Oblicz wartość siły magnetycznej dla kątów 0°, 30° oraz 90° między prędkością a polem.",
+    "en": "Calculate the magnetic force value for 0°, 30° and 90° angles between speed and field."
+  },
+  "Oblicz zmianę różnicy dróg optycznych, przesunięcie zwierciadła i wyjaśnij występowanie czynnika 2 w równaniu interferometru.": {
+    "pl": "Oblicz zmianę różnicy dróg optycznych, przesunięcie zwierciadła i wyjaśnij występowanie czynnika 2 w równaniu interferometru.",
+    "en": "Calculate the variation in optical pathways, move the mirror and explain the occurrence of factor 2 in the interferometer equation."
+  },
+  "Oblicz średnią wartość bezwzględną SEM indukcji oraz natężenie prądu w obwodzie o oporze 10 Ω, pomijając samoindukcję. Określ, jak zmieni się SEM po dwukrotnym skróceniu czasu przemiany.": {
+    "pl": "Oblicz średnią wartość bezwzględną SEM indukcji oraz natężenie prądu w obwodzie o oporze 10 Ω, pomijając samoindukcję. Określ, jak zmieni się SEM po dwukrotnym skróceniu czasu przemiany.",
+    "en": "Calculate the mean absolute value of SEM induction and current in the 10 Ω resistance circuit, disregarding self-induction. Specify how the SEM will change after twice shortening the transformation time."
+  },
+  "Oceń prawdziwość czterech stwierdzeń, przedstawionych w parafrazie:": "Ocena prawa właściwego wykonania postępowania, przedłożonego w parafrazie:",
+  "Oceń prawdziwość stwierdzeń w uproszczonej wersji:": "Ocenę prawa pierwokupu w odniesieniu do działalności:",
+  "Official marking scheme — pages 14–15": "Oficjalny system znakowania strony 14",
+  "Official marking scheme, page 11": "Oficjalny system znakowania, strona 11",
+  "Official marking scheme, pages 13–14": "Oficjalny system znakowania, s. 13",
+  "Official scoring: two points for all four correct answers; one point for either of the correct pairs (1–2 or 3–4).": "Oficjalne wyniki: dwa punkty dla wszystkich czterech poprawnych odpowiedzi; jeden punkt dla jednej z prawidłowych par (1 lub 3).",
+  "Ohm's law": "Prawo Ohm",
+  "Określ wpływ dodania składowej pola magnetycznego równoległej do prędkości protonów, bez zmiany pozostałych parametrów.": {
+    "pl": "Określ wpływ dodania składowej pola magnetycznego równoległej do prędkości protonów, bez zmiany pozostałych parametrów.",
+    "en": "Specify the effect of adding a component magnetic field parallel to the velocity of protons, without changing the other parameters."
+  },
+  "Oporniki o oporach 4 Ω i 12 Ω połączono równolegle, a następnie szeregowo z opornikiem 5 Ω.": {
+    "pl": "Oporniki o oporach 4 Ω i 12 Ω połączono równolegle, a następnie szeregowo z opornikiem 5 Ω.",
+    "en": "Resistance resistance 4 Ω and 12 Ω were combined in parallel and then serially with the resistance 5 Ω."
+  },
+  "Optical activity and molecular chirality": "Aktywność optyczna i chiralność molekularna",
+  "Optical interference and diffraction": "Zakłócenia optyczne i dyfrakcja",
+  "Optical power": "Moc optyczna",
+  "Optical resolution [ADV]": "Rozdzielczość optyczna [ADV]",
+  "Optical resolution and interferometry": "Rozdzielczość optyczna i interferometria",
+  "Optical rotation [ADV]": "Obrót optyczny [ADV]",
+  "Original CKE examination — June 2018, pages 18–19": "Oryginalne badanie CKE czerwiec 2018, strony 18",
+  "Original CKE examination — June 2024, pages 22–24": "Oryginalne badanie CKE czerwiec 2024, strony 22 września 24",
+  "Original CKE examination — May 2017, page 4": "Oryginalne badanie CKE maj 2017, strona 4",
+  "Original examination — June 2015, pages 5–6": "Badanie pierwotne czerwiec 2015 r., str. 5",
+  "Original examination — June 2022, page 13": "Egzamin pierwotny w czerwcu 2022 r., str. 13",
+  "Original examination — May 2024, page 23": "Egzamin pierwotny w maju 2024 r., strona 23",
+  "Original examination — additional session 2020, page 10": "Egzamin pierwotny w ramach sesji dodatkowej 2020, strona 10",
+  "Original examination, page 10": "Egzamin pierwotny, strona 10",
+  "Original examination, page 14": "Egzamin pierwotny, strona 14",
+  "Original practice: 24 points. Historical practice: 11 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 11 punktów. Połączone:",
+  "Original practice: 24 points. Historical practice: 5 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 5 punktów. Połączone:",
+  "Original practice: 24 points. Historical practice: 6 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 6 punktów. Połączone:",
+  "Parallel resistors": "Rezystory równoległe",
+  "Part VII — Interactive induction laboratory": "Część VII Interaktywne laboratorium indukcyjne",
+  "Part VII — Interactive lens laboratory": "Część VII Interaktywne laboratorium soczewek",
+  "Path differences and fringe geometry": "Różnice w ścieżce i geometria obrzeża",
+  "Period": "Okres",
+  "Phase difference": "Różnica fazowa",
+  "Photochemistry and biological light detection": "Photochemia i biologiczne wykrywanie światła",
+  "Photon energy": "Energia fotonowa",
+  "Photon energy in eV": "Energia fotonowa w eV",
+  "Photon momentum and wave–particle duality": "Pęd fotonowy i fala dualizm cząstek stałych",
+  "Photons and energy quantization": "Fotony i kwantyfikacja energii",
+  "Photons, the photoelectric effect and wave–particle duality": "Fotony, efekt fotoelektryczny i fala dualizm cząstek stałych",
+  "Photosynthesis, vision and radiation-induced DNA damage": "Fotosynteza, zaburzenia widzenia i promieniowania wywołane przez DNA",
+  "Planeta obiegająca gwiazdę powoduje jej ruch wokół wspólnego środka masy. Zmiany prędkości radialnej gwiazdy można wykrywać poprzez analizę przesunięcia linii widmowych. Inną metodą wykrywania planet jest obserwowanie okresowego zmniejszania się jasności gwiazdy podczas tranzytu.": {
+    "pl": "Planeta obiegająca gwiazdę powoduje jej ruch wokół wspólnego środka masy. Zmiany prędkości radialnej gwiazdy można wykrywać poprzez analizę przesunięcia linii widmowych. Inną metodą wykrywania planet jest obserwowanie okresowego zmniejszania się jasności gwiazdy podczas tranzytu.",
+    "en": "A planet orbiting the star causes it to move around the common center of mass. Changes in the radial velocity of the star can be detected by analyzing the shift of spectral lines. Another method of detecting planets is to observe the periodic decrease in star brightness during transit."
+  },
+  "Podaj dwie wielkości, które wraz z szybkością światła umożliwiają wyznaczenie prędkości radialnej źródła. Wyjaśnij ich związek z ruchem gwiazdy.": {
+    "pl": "Podaj dwie wielkości, które wraz z szybkością światła umożliwiają wyznaczenie prędkości radialnej źródła. Wyjaśnij ich związek z ruchem gwiazdy.",
+    "en": "Enter two sizes, which, with the speed of light, allow to determine the radial speed of the source. Explain their relationship to the motion of the star."
+  },
+  "Podczas doświadczenia uzyskano następujące wyniki:": "Podatki związane ze świadczeniem następujących usług:",
+  "Polarization and Malus's law": "Polaryzacja i prawo Malusa",
+  "Polarized-light microscopy and animal vision": "Mikroskopia polaryzowana i widzenie zwierząt",
+  "Porównaj straty mocy podczas przesyłania energii przy napięciach 1000 V i 10 000 V. Przyjmij współczynnik mocy równy 1.": {
+    "pl": "Porównaj straty mocy podczas przesyłania energii przy napięciach 1000 V i 10 000 V. Przyjmij współczynnik mocy równy 1.",
+    "en": "Compare power loss when transferring power at 1000 V and 10,000 V voltages. Take power factor 1."
+  },
+  "Powierzchnia o polu 0,04 m² znajduje się w jednorodnym polu magnetycznym o indukcji 0,5 T.": "Powierzchnia o polu 0,04 m ² łączy się w jednym polu magnetycznym o przemyśle 0,5 T",
+  "Predict the image properties before adjusting the controls.": "Przewidywanie właściwości obrazu przed dostosowaniem sterowania.",
+  "Predict what happens to the maximum voltage when all three adjustable quantities double. The peak EMF increases eightfold.": "Przewiduj, co się dzieje z maksymalnym napięciem, gdy wszystkie trzy regulowane ilości podwoić. Szczyt EMF zwiększa się ośmiokrotnie.",
+  "Promieniowanie elektromagnetyczne posiada częstotliwość": "Zatwierdzenie elektromagnetycznych pozycji częściowej",
+  "Promień świetlny przechodzi z powietrza do szkła o współczynniku załamania 1,5. Kąt padania wynosi 60°.": {
+    "pl": "Promień świetlny przechodzi z powietrza do szkła o współczynniku załamania 1,5. Kąt padania wynosi 60°.",
+    "en": "The light beam passes from air to glass with a break factor of 1.5. The angle of descent is 60°."
+  },
+  "Prostokątną ramkę o wymiarach 5 cm × 10 cm umieszczono w jednorodnym polu magnetycznym o indukcji 0,2 T. Początkowo płaszczyzna ramki jest prostopadła do pola.": {
+    "pl": "Prostokątną ramkę o wymiarach 5 cm × 10 cm umieszczono w jednorodnym polu magnetycznym o indukcji 0,2 T. Początkowo płaszczyzna ramki jest prostopadła do pola.",
+    "en": "A rectangular frame with dimensions of 5 cm × 10 cm is placed in a homogeneous magnetic field with induction of 0.2 T. Initially, the frame plane is perpendicular to the field."
+  },
+  "Prostoliniowy przewodnik przenosi prąd o natężeniu 20 A.": "Prostolijne przepisy wykonawcze dotyczące przywozu o pochodzeniu 20 A.",
+  "Proton porusza się z szybkością": "Proton porusta się z szybkosą",
+  "Protony zastąpiono cząstkami alfa o takiej samej energii kinetycznej. Określ kierunek ich odchylenia.": "Protony zawierają niektóre alfa o takiej samej energii kinetycznej. Określ kierunek ich odchowania.",
+  "Przedmiot o wysokości 4 cm ustawiono w odległości 18 cm od soczewki skupiającej o ogniskowej 12 cm.": {
+    "pl": "Przedmiot o wysokości 4 cm ustawiono w odległości 18 cm od soczewki skupiającej o ogniskowej 12 cm.",
+    "en": "The object with a height of 4 cm is set at a distance of 18 cm from the focus lens with a focal length of 12 cm."
+  },
+  "Przedmiot znajduje się 6 cm przed soczewką skupiającą o ogniskowej 10 cm.": "Przeciętny pada 6 cm przed soccewą skupię się o około 10 cm.",
+  "Przedstaw wyniki na wykresie": "Przedsiębiorstwo wyjazdy na wykresie",
+  "Przewodnik o długości 0,5 m porusza się po szynach z szybkością 8 m/s w polu magnetycznym o indukcji 0,25 T. Przyjmij wzajemną prostopadłość odpowiednich kierunków.": {
+    "pl": "Przewodnik o długości 0,5 m porusza się po szynach z szybkością 8 m/s w polu magnetycznym o indukcji 0,25 T. Przyjmij wzajemną prostopadłość odpowiednich kierunków.",
+    "en": "The 0.5 m long guide moves on the rails at 8 m/s in a magnetic field with an induction of 0.25 T. Take mutual perpendicularity of the respective directions."
+  },
+  "Przez przewodnik o długości 0,5 m płynie prąd 8 A. Przewodnik znajduje się w polu magnetycznym o indukcji 0,3 T.": {
+    "pl": "Przez przewodnik o długości 0,5 m płynie prąd 8 A. Przewodnik znajduje się w polu magnetycznym o indukcji 0,3 T.",
+    "en": "Through a 0.5 m long guide flows current 8 A. The guide is located in a magnetic field with an induction of 0.3 T."
+  },
+  "Przez przewodnik przepłynął ładunek 180 C w ciągu 2 minut. Napięcie pomiędzy jego końcami wynosi 12 V.": {
+    "pl": "Przez przewodnik przepłynął ładunek 180 C w ciągu 2 minut. Napięcie pomiędzy jego końcami wynosi 12 V.",
+    "en": "A 180-C charge has passed through the guide in 2 minutes, and the voltage between its ends is 12 V."
+  },
+  "Próbka zawiera 75% jednego enancjomeru i 25% drugiego.": "Przedka zawiera 75% jednego enancjomeru i 25% drugigo.",
+  "Prądnica posiada 100 zwojów, każdy o powierzchni 0,01 m². Zwoje obracają się w jednorodnym polu magnetycznym o indukcji 0,2 T, z częstotliwością 50 Hz.": "Przednia pozycja 100 zwojów, kaźdy o województwach 0,01 m ². Znosi obróbkę w jednym polu magnetycznym o indukcjach 0,2 T, z częściową 50 Hz.",
+  "RC time constant [ADV]": "Stała czasu RC [ADV]",
+  "RL time constant [ADV]": "Stała czasu świetlnego [ADV]",
+  "Radio waves, microwaves, infrared and visible light": "Fale radiowe, mikrofalówki, podczerwień i światło widzialne",
+  "Ramka o powierzchni 0,02 m² znajduje się w polu magnetycznym o indukcji 0,4 T.": "Ramka o województwach 0,02 m ² znosi się w polu magnetycznym o przemyśle 0,4 T. 3",
+  "Ramka obraca się ze stałą prędkością kątową. Wybierz położenie odpowiadające największej wartości indukowanego napięcia i uzasadnij wybór.": {
+    "pl": "Ramka obraca się ze stałą prędkością kątową. Wybierz położenie odpowiadające największej wartości indukowanego napięcia i uzasadnij wybór.",
+    "en": "The frame rotates at constant angular speed. Select the position corresponding to the highest value of the induced voltage and justify the choice."
+  },
+  "Reflection": "Reflekcja",
+  "Reflection, refraction and Snell's law": "Refleksja, załamanie i prawo Snella",
+  "Refractive index": "Wskaźnik refrakcji",
+  "Resistance": "Oporność",
+  "Resistive power loss": "Rezysyjna utrata mocy",
+  "Reveal complete construction": "Ujawnienie kompletnej konstrukcji",
+  "Reveal graph": "Wykres objawiający",
+  "Reveal official answer and explanation": "Ujawnienie oficjalnej odpowiedzi i wyjaśnienia",
+  "Self-induction [ADV]": "Indukcja self-indukcja [ADV]",
+  "Self-induction, inductance and electromagnetic energy": "Indukcja samolubna, indukcyjność i energia elektromagnetyczna",
+  "Series resistors": "Rezystory szeregowe",
+  "Siatka dyfrakcyjna zawiera 400 rys/mm. Pada na nią prostopadle światło o długości fali 500 nm.": {
+    "pl": "Siatka dyfrakcyjna zawiera 400 rys/mm. Pada na nią prostopadle światło o długości fali 500 nm.",
+    "en": "The diffraction grid contains 400 Figs/mm. It has a perpendicular 500 nm wavelength light."
+  },
+  "Signed magnification": "Podpisane powiększenie",
+  "Single-slit minima": "Minima szczeliny pojedynczej",
+  "Sinusoidal RMS current": "Prąd RMS sinusoidalny",
+  "Sinusoidal RMS voltage": "Napięcie RMS sinusoidalne",
+  "Snell's law": "Prawo Snella",
+  "Soczewka dwuwypukła wykonana jest ze szkła o współczynniku załamania 1,5.": {
+    "pl": "Soczewka dwuwypukła wykonana jest ze szkła o współczynniku załamania 1,5.",
+    "en": "The biconvex lens is made of glass with a break factor of 1.5."
+  },
+  "Soczewka skupiająca tworzy rzeczywisty, odwrócony obraz. Odległość przedmiotu od obrazu wynosi 32 cm. Wysokość przedmiotu wynosi 2 cm, natomiast wysokość obrazu 6 cm.": {
+    "pl": "Soczewka skupiająca tworzy rzeczywisty, odwrócony obraz. Odległość przedmiotu od obrazu wynosi 32 cm. Wysokość przedmiotu wynosi 2 cm, natomiast wysokość obrazu 6 cm.",
+    "en": "The focus lens creates a real, inverted image. The distance of the object from the image is 32 cm. The height of the object is 2 cm, while the height of the image is 6 cm."
+  },
+  "Spherical mirror": "Lusterko sferyczne",
+  "Stefan–Boltzmann law": "Prawo Stefana Gibraltara Boltzmanna",
+  "Telescope magnification": "Powiększenie teleskopu",
+  "Temperatura ciała doskonale czarnego wzrosła z 300 K do 600 K.": {
+    "pl": "Temperatura ciała doskonale czarnego wzrosła z 300 K do 600 K.",
+    "en": "The body temperature of a perfectly black man rose from 300 K to 600 K."
+  },
+  "Terminal voltage": "Napięcie końcowe",
+  "Test these five configurations with a converging lens of focal length 10 cm:": "Przetestuj te pięć konfiguracji za pomocą soczewki o ogniskowej 10 cm:",
+  "The examination describes Michelson's interferometer and a historical measurement in which one metre corresponded to 1,553,163.5 wavelengths of monochromatic light from a cadmium lamp.": "Badanie opisuje interferometr Michelsona i pomiar historyczny, w którym jeden metr odpowiadał 1,553,163,5 długości fali światła monochromatycznego z lampy kadmowej.",
+  "The relationship between changing electric and magnetic fields leads directly to the existence of light. We will now investigate how electromagnetic radiation interacts with matter across the entire spectrum.": "Związek pomiędzy zmieniającymi się polami elektrycznymi i magnetycznymi prowadzi bezpośrednio do istnienia światła. Zbadamy teraz, jak promieniowanie elektromagnetyczne oddziałuje z materią w całym spektrum.",
+  "These include interference patterns, diffraction, polarization, the colours of thin films and the fundamental limits of optical resolution.": "Należą do nich wzory zakłóceń, dyfrakcja, polaryzacja, kolory cienkich folii oraz podstawowe granice rozdzielczości optycznej.",
+  "These interactions explain electric motors, magnetic materials, particle accelerators, Earth's magnetic field, MRI and several biological navigation mechanisms.": "Te interakcje wyjaśniają silniki elektryczne, materiały magnetyczne, akceleratory cząstek, ziemskie pole magnetyczne, MRI i kilka biologicznych mechanizmów nawigacyjnych.",
+  "This examination problem combines stereometry, trigonometry, derivatives and electromagnetic induction. I checked the numerical data, diagrams and point allocations against page 4 of the original examination paper.": "Ten problem badania łączy stereometrię, trygonometrię, pochodne i indukcję elektromagnetyczną. Sprawdziłem dane liczbowe, schematy i przydziały punktów w stosunku do strony 4 oryginalnego papieru badawczego.",
+  "This examination task combines gravitational interactions, electromagnetic radiation, spectroscopy and the Doppler effect. I checked both the original examination and the official CKE marking scheme.": "To zadanie badania łączy w sobie interakcje grawitacyjne, promieniowanie elektromagnetyczne, spektroskopia i efekt Dopplera. Sprawdziłem zarówno oryginalne badanie i oficjalny schemat znakowania CKE.",
+  "This is an actual historical examination problem combining experimental measurements, uncertainty, linear functions, Kirchhoff's law and internal resistance. I checked pages 22–24 of the examination paper.": "Jest to rzeczywisty problem badania historycznego łączący pomiary eksperymentalne, niepewność, funkcje liniowe, prawo Kirchhoff i opór wewnętrzny. Sprawdziłem strony 22 fix24 papieru egzaminacyjnego.",
+  "This is an excellent cumulative problem combining vector mechanics, kinetic energy, gravitation, electric fields and magnetism. I checked the original examination paper, including the diagram and all five point allocations, on pages 5–6.": "Jest to doskonały skumulowany problem łączący mechanikę wektorową, energię kinetyczną, grawitację, pola elektryczne i magnetyzm. Sprawdziłem oryginalny papier egzaminacyjny, w tym diagram i wszystkie pięć przydziałów punktów, na stronach 5 procent6.",
+  "This lesson connects electromagnetism with quantum physics, chemistry, photosynthesis, medical imaging, DNA damage and information transmission.": "Lekcja ta łączy elektromagnetyzm z fizyką kwantową, chemią, fotosyntezą, obrazowaniem medycznym, uszkodzeniem DNA i transmisją informacji.",
+  "This more demanding construction problem involves two separated lenses forming a beam expander.": "Ten bardziej wymagający problem konstrukcyjny obejmuje dwa oddzielne soczewki tworzące ekspander wiązki.",
+  "This problem combines the thin-lens equation, magnification and systems of equations.": "Problem ten łączy równanie cienkowarstwowe, powiększenie i systemy równań.",
+  "This relationship is the physical foundation of electricity generation, transformers, wireless charging, induction heating and magnetic stimulation of the nervous system.": "Związek ten jest fizycznym fundamentem wytwarzania energii elektrycznej, transformatorów, ładowania bezprzewodowego, ogrzewania indukcyjnego i magnetycznej stymulacji układu nerwowego.",
+  "This six-point problem represents 10% of the full 60-point Physics Matura examination.": "Ten sześciopunktowy problem stanowi 10% pełnego 60-punktowego badania Fizyki Matura.",
+  "Today we connect electricity with mathematics, energy conservation, chemistry and neurobiology.": "Dzisiaj łączymy elektryczność z matematyką, ochroną energii, chemią i neurobiologią.",
+  "Today we connect electromagnetism with molecular chirality, microscopy, biological vision and precision measurement.": "Dziś łączymy elektromagnetyzm z chiralnością molekularną, mikroskopią, widzeniem biologicznym i precyzyjnym pomiarem.",
+  "Total internal reflection and optical fibres": "Włókna refleksyjne i optyczne ogółem",
+  "Transcranial magnetic stimulation": "Transkranialna stymulacja magnetyczna",
+  "Transformator idealny posiada 800 zwojów uzwojenia pierwotnego i 200 zwojów uzwojenia wtórnego.": "Transformator ideał pozycji 800 zwojów uznających pierwsze i 200 zwojów uznających wtornego.",
+  "Trzy oporniki o oporach 2 Ω, 4 Ω i 6 Ω połączono szeregowo ze źródłem napięcia 24 V.": {
+    "pl": "Trzy oporniki o oporach 2 Ω, 4 Ω i 6 Ω połączono szeregowo ze źródłem napięcia 24 V.",
+    "en": "Three 2 Ω, 4 Ω and 6 Ω resistance resistors are connected in series to a 24 V voltage source."
+  },
+  "Two historical questions have been selected and checked against screenshots of the published CKE examination papers.": "Dwa historyczne pytania zostały wybrane i sprawdzone na podstawie zrzutów ekranu opublikowanych dokumentów egzaminacyjnych CKE.",
+  "Uczniowie wyznaczali siłę elektromotoryczną baterii i jej opór wewnętrzny. Podłączali kolejno pięć różnych oporników, mierząc napięcie oraz natężenie prądu.": {
+    "pl": "Uczniowie wyznaczali siłę elektromotoryczną baterii i jej opór wewnętrzny. Podłączali kolejno pięć różnych oporników, mierząc napięcie oraz natężenie prądu.",
+    "en": "The students determined the electric power of the battery and its internal resistance. They then connected five different resistancers, measuring voltage and current."
+  },
+  "Ultraviolet, X-rays and gamma radiation": "Promieniowanie ultrafioletowe, rentgenowskie i gamma",
+  "Uwzględnij absorpcję fotonów, uszkodzenia struktury DNA i możliwość utrwalenia zmian podczas replikacji, jeżeli uszkodzenie nie zostanie prawidłowo naprawione.": {
+    "pl": "Uwzględnij absorpcję fotonów, uszkodzenia struktury DNA i możliwość utrwalenia zmian podczas replikacji, jeżeli uszkodzenie nie zostanie prawidłowo naprawione.",
+    "en": "Take into account photons absorption, DNA structure damage and the ability to fix changes during replication if the damage is not properly repaired."
+  },
+  "Uwzględnij indukcję elektromagnetyczną, pole elektryczne w tkance oraz potencjały błonowe.": {
+    "pl": "Uwzględnij indukcję elektromagnetyczną, pole elektryczne w tkance oraz potencjały błonowe.",
+    "en": "Include electromagnetic induction, electrical field in the tissue and membrane potentials."
+  },
+  "Uwzględnij mięsień rzęskowy, napięcie włókien obwódki rzęskowej oraz zmianę krzywizny i zdolności skupiającej soczewki.": {
+    "pl": "Uwzględnij mięsień rzęskowy, napięcie włókien obwódki rzęskowej oraz zmianę krzywizny i zdolności skupiającej soczewki.",
+    "en": "Take into account the eye muscle, the tension of the fibres of the eye border, and the change in curvature and the ability to focus the lens."
+  },
+  "Uwzględnij przestrzenną strukturę cząsteczek, chiralność białek oraz swoistość oddziaływania z receptorami.": {
+    "pl": "Uwzględnij przestrzenną strukturę cząsteczek, chiralność białek oraz swoistość oddziaływania z receptorami.",
+    "en": "Consider the spatial structure of molecules, the chirality of proteins and specificity of interactions with receptors."
+  },
+  "Uwzględnij przewodnictwo elektryczne, prądy wirowe i regułę Lenza.": {
+    "pl": "Uwzględnij przewodnictwo elektryczne, prądy wirowe i regułę Lenza.",
+    "en": "Include electrical guidance, vortex currents and Lenz's rule."
+  },
+  "Vector products and circular trajectories": "Produkty wektorowe i trajektorie okrągłe",
+  "Velocity selector": "Pomiar prędkości",
+  "Verification and limitations: both historical examination problems were checked against images of the original CKE papers. Their solutions were independently calculated; the official marking schemes were not separately inspected. The correct solenoid formula is": "Weryfikacja i ograniczenia: oba problemy z badaniem historycznym zostały sprawdzone w oparciu o obrazy oryginalnych dokumentów CKE. Ich rozwiązania zostały obliczone niezależnie; oficjalne schematy znakowania nie zostały poddane odrębnej kontroli. Prawidłowa formuła jest",
+  "Verification and limitations: both historical questions and their point allocations were checked against images of the original examination papers. Solutions were independently derived; the official marking schemes were not separately checked. The July 2020 solution diagram contains an extra object marker; the orange object and image are the correct pair. Optical calculations use ideal thin lenses and paraxial approximations. The full official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zarówno pytania historyczne, jak i ich przydziały punktowe zostały sprawdzone na zdjęciach oryginalnych dokumentów egzaminacyjnych. Rozwiązania zostały niezależnie uzyskane; oficjalne schematy znakowania nie były oddzielnie sprawdzane. Schemat roztworu z lipca 2020 r. zawiera dodatkowy marker obiektu; pomarańczowy obiekt i obraz są poprawną parą. Optyczne obliczenia wykorzystują idealne cienkie soczewki i przybliżenia paraksyjne. Pełna oficjalna kontrola wymagań CKE pozostaje nierozstrzygnięta.",
+  "Verification and limitations: both historical questions, numerical data and scoring were checked directly against screenshots of the CKE examination papers and official marking schemes. The diagrams are educational reconstructions. The original exercises have proposed rather than official scoring. Thin-film calculations, optical activity and detailed resolution formulas include supplementary material; the full CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zarówno pytania historyczne, dane numeryczne i punktacja zostały sprawdzone bezpośrednio na podstawie zrzutów ekranu dokumentów egzaminacyjnych CKE i oficjalnych schematów znakowania. Diagramy są rekonstrukcją edukacyjną. Oryginalne ćwiczenia zaproponowały raczej niż oficjalne punktację. Obliczenia z folii cienkowarstwowej, aktywność optyczna i szczegółowe wzory rozdzielczości zawierają materiał uzupełniający, a pełny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical task 17, its five-point allocation and accepted answers were checked against the June 2018 CKE examination and official marking scheme. The remaining exercises are original. Spectral boundaries, illustrative graphs and biological examples are approximate. Advanced field theory extends beyond the core Matura syllabus, whose complete requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie historyczne 17, jego pięciopunktowa alokacja i przyjęte odpowiedzi zostały sprawdzone pod kątem badania CKE w czerwcu 2018 roku i oficjalnego systemu znakowania. Pozostałe ćwiczenia są oryginalne. Granice widmowe, wykresy ilustracyjne i przykłady biologiczne są przybliżone. Zaawansowana teoria pola wykracza poza główny program Matura, którego kompletny audyt wymagań pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical tasks 9.1–9.2 were visually verified against the June 2024 Formuła 2015 paper. Solutions were independently derived; the official marking scheme was not separately checked. The English internal-resistance illustration in section 9 contains an incorrect additional connection; the Polish schematic gives the corrected series circuit. RC differential equations and neuronal models are supplementary material. The complete official CKE requirement audit remains outstanding.": {
+    "pl": "Verification and limitations: historical tasks 9.1–9.2 were visually verified against the June 2024 Formuła 2015 paper. Solutions were independently derived; the official marking scheme was not separately checked. The English internal-resistance illustration in section 9 contains an incorrect additional connection; the Polish schematic gives the corrected series circuit. RC differential equations and neuronal models are supplementary material. The complete official CKE requirement audit remains outstanding.",
+    "en": "Verification and limits: historical task 9.1–9.2 were visually verified against the June 2024 Formula 2015 paper. Solutions were independently derived; the official branding scheme was not separately checked. The English internal-resistance illustration in section 9 contents an inspection additional connection; the Polish schematic gives the corrected series circuit. RC different equations and neural models are supplemental material. The complete official CKE requirements audit claims outstanding."
+  },
+  "Verification and limitations: the historical May 2017 examination question was checked directly against the original paper's page image. The solutions were independently calculated; the official marking scheme was not separately checked. TMS, differential field equations and detailed inductance models are supplementary material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne pytanie egzaminacyjne z maja 2017 r. zostało sprawdzone bezpośrednio w stosunku do obrazka strony oryginalnego papieru. Rozwiązania zostały obliczone niezależnie; oficjalny schemat oznakowania nie został oddzielnie sprawdzony. TMS, równania różnicowe pola i szczegółowe modele indukcji są materiałem uzupełniającym. Kompletny oficjalny audyt wymagań CKE pozostaje niezmieniony.",
+  "Voltage": "Napięcie",
+  "W doświadczeniu Younga zastosowano światło o długości fali 600 nm. Odległość szczelin wynosi 0,3 mm, a odległość ekranu 1,5 m.": {
+    "pl": "W doświadczeniu Younga zastosowano światło o długości fali 600 nm. Odległość szczelin wynosi 0,3 mm, a odległość ekranu 1,5 m.",
+    "en": "Young's experience uses 600 nm wavelength light. The gap distance is 0.3 mm and the screen distance is 1.5 m."
+  },
+  "W interferometrze Michelsona wykorzystano światło o długości fali 500 nm. Przesunięcie zwierciadła spowodowało przejście 200 pełnych prążków.": {
+    "pl": "W interferometrze Michelsona wykorzystano światło o długości fali 500 nm. Przesunięcie zwierciadła spowodowało przejście 200 pełnych prążków.",
+    "en": "Michelson's interferometer used a 500 nm wavelength light. The slide of the mirror caused 200 full striations to pass."
+  },
+  "W modelu biernej błony neuronu opór wynosi 200 MΩ, a pojemność 50 pF.": {
+    "pl": "W modelu biernej błony neuronu opór wynosi 200 MΩ, a pojemność 50 pF.",
+    "en": "In the passive membrane model, the resistance is 200 MΩ and the capacity is 50 pF."
+  },
+  "W nieakomodującym oku równoległe promienie świetlne ogniskują się przed siatkówką.": {
+    "pl": "W nieakomodującym oku równoległe promienie świetlne ogniskują się przed siatkówką.",
+    "en": "In a non-acomoding eye, parallel light beams focus in front of the retina."
+  },
+  "W uproszczonym modelu sieci przesyłowej przekazywana moc wynosi 100 kW, natomiast całkowity opór przewodów wynosi 2 Ω.": {
+    "pl": "W uproszczonym modelu sieci przesyłowej przekazywana moc wynosi 100 kW, natomiast całkowity opór przewodów wynosi 2 Ω.",
+    "en": "In the simplified transmission network model, the transmitted power is 100 kW, while the total resistance of the cables is 2 Ω."
+  },
+  "Wave optics, interference and polarization": "Optyka fali, zakłócenia i polaryzacja",
+  "Wavelength in medium": "Wavellendar in medium",
+  "We are approaching the transition from classical physics to quantum mechanics — the mathematical and physical framework underlying modern chemistry, atomic structure, molecular biology and quantum computing.": "Zbliżamy się do przejścia od fizyki klasycznej do mechaniki kwantowej, co wzmacnia matematyczne i fizyczne ramy leżące u podstaw współczesnej chemii, struktury atomowej, biologii molekularnej i kwantowego obliczeniowego.",
+  "We have now covered approximately one-quarter of the integrated curriculum. Five physics lessons remain before we begin the systematic chemistry stage.": "Zajęliśmy się teraz około jedną czwartą zintegrowanego programu nauczania. Pięć lekcji fizyki pozostało przed rozpoczęciem fazy systematycznej chemii.",
+  "We will investigate how changing magnetic fields generate electric fields, completing the fundamental connection between electricity and magnetism.": "Zbadamy, w jaki sposób zmieniające się pola magnetyczne generują pola elektryczne, kończąc podstawowe połączenie między elektrycznością a magnetyzmem.",
+  "We will investigate how electromagnetic radiation forms images, how the human eye focuses light and how optical instruments extend our ability to observe the universe and the microscopic structures of living organisms.": "Zbadamy jak promieniowanie elektromagnetyczne tworzy obrazy, jak ludzkie oko skupia światło i jak instrumenty optyczne rozszerzają naszą zdolność do obserwacji wszechświata i mikroskopijnych struktur żywych organizmów.",
+  "What distinguishes them is primarily their frequency, wavelength and photon energy.": "To, co ich wyróżnia, to przede wszystkim ich częstotliwość, długość fali i energia fotonowa.",
+  "Wien's displacement law": "Prawo przemieszczania się Wien",
+  "Wiązka protonów przechodzi przez obszar skrzyżowanych jednorodnych pól elektrycznego i magnetycznego. Protony o odpowiedniej szybkości nie ulegają odchyleniu.": "Wiązka protonów przechodzących przez obwód skrojonych jednorodnych uczestników elektrotechnicznego i magnetycznego. Protony o odmiennej uczciwości nie obejmują odchowania.",
+  "Wiązka równoległa przechodzi najpierw przez soczewkę rozpraszającą o ogniskowej −15 cm, a następnie przez soczewkę skupiającą o ogniskowej 40 cm.": {
+    "pl": "Wiązka równoległa przechodzi najpierw przez soczewkę rozpraszającą o ogniskowej −15 cm, a następnie przez soczewkę skupiającą o ogniskowej 40 cm.",
+    "en": "The parallel beam passes first through a scattering lens with a focal length of −15 cm and then through a focus lens with a focal length of 40 cm."
+  },
+  "Wskaż dwa zakresy długości fal, w których barwnik wykazuje największą absorpcję. Wyjaśnij, dlaczego liść może mieć zieloną barwę, oraz określ rolę pochłaniania światła w fotosyntezie.": {
+    "pl": "Wskaż dwa zakresy długości fal, w których barwnik wykazuje największą absorpcję. Wyjaśnij, dlaczego liść może mieć zieloną barwę, oraz określ rolę pochłaniania światła w fotosyntezie.",
+    "en": "Indicate the two wavelength ranges in which the dye shows the highest absorption. Explain why the leaf can have green colour, and define the role of light absorption in photosynthesis."
+  },
+  "Wszystkie trzy odpowiedzi muszą być poprawne, aby otrzymać punkt.": "We wszystkich przypadkach musi być mowa, aby uzyskać punkt.",
+  "Wyjaśnij fizyczne znaczenie zmiany stałej czasowej.": {
+    "pl": "Wyjaśnij fizyczne znaczenie zmiany stałej czasowej.",
+    "en": "Explain the physical meaning of the change in the time constant."
+  },
+  "Wyjaśnij mechanizm akomodacji podczas przenoszenia wzroku z przedmiotu odległego na bliski.": {
+    "pl": "Wyjaśnij mechanizm akomodacji podczas przenoszenia wzroku z przedmiotu odległego na bliski.",
+    "en": "Explain the mechanism of accommodation when moving your sight from a distant object to a close one."
+  },
+  "Wyjaśnij różnicę między diamagnetyzmem, paramagnetyzmem i ferromagnetyzmem. Wskaż, która z tych właściwości charakteryzuje tlen cząsteczkowy.": {
+    "pl": "Wyjaśnij różnicę między diamagnetyzmem, paramagnetyzmem i ferromagnetyzmem. Wskaż, która z tych właściwości charakteryzuje tlen cząsteczkowy.",
+    "en": "Explain the difference between diamagnetism, paramagnetism and ferromagnetism. Show which of these properties is characterized by molecular oxygen."
+  },
+  "Wyjaśnij różnicę między przewodnictwem elektrycznym metali i roztworów elektrolitów. Uzasadnij, dlaczego rozpuszczenie chlorku sodu w wodzie zwiększa jej przewodność.": "Wyłącznie róźnica mieściła się przez przekroczenie elektrotrymu metali i rostworów elektrolitów. Uzsasadniej, dnia rozruchu chlorku sodu w związku z jej przeniesieniem.",
+  "Wyjaśnij znaczenie pojemności elektrycznej błony, kanałów jonowych i różnicy potencjałów dla elektrycznego funkcjonowania neuronu.": {
+    "pl": "Wyjaśnij znaczenie pojemności elektrycznej błony, kanałów jonowych i różnicy potencjałów dla elektrycznego funkcjonowania neuronu.",
+    "en": "Explain the meaning of the electrical capacity of the membrane, ion channels and potential differences for the electrical functioning of the neuron."
+  },
+  "Wyjaśnij, czym są magnetosomy, jaką funkcję pełnią u bakterii magnetotaktycznych oraz w jaki sposób właściwości magnetyczne materii wpływają na zachowanie tych organizmów.": {
+    "pl": "Wyjaśnij, czym są magnetosomy, jaką funkcję pełnią u bakterii magnetotaktycznych oraz w jaki sposób właściwości magnetyczne materii wpływają na zachowanie tych organizmów.",
+    "en": "Explain what magnetosoms are, what they function in magnetotactic bacteria, and how magnetic properties of matter affect the behavior of these organisms."
+  },
+  "Wyjaśnij, dlaczego dwa enancjomery tej samej substancji mogą wywierać odmienne działanie biologiczne.": {
+    "pl": "Wyjaśnij, dlaczego dwa enancjomery tej samej substancji mogą wywierać odmienne działanie biologiczne.",
+    "en": "Explain why two enantiomers of the same substance can have a different biological effect."
+  },
+  "Wyjaśnij, dlaczego magnes spada wolniej w rurce miedzianej niż w plastikowej, mimo że miedź nie jest ferromagnetykiem.": {
+    "pl": "Wyjaśnij, dlaczego magnes spada wolniej w rurce miedzianej niż w plastikowej, mimo że miedź nie jest ferromagnetykiem.",
+    "en": "Explain why the magnet falls slower in a copper tube than in a plastic tube, even though copper is not ferromagnetic."
+  },
+  "Wyjaśnij, dlaczego obecność bardziej masywnej planety może ułatwiać wykrycie zmian prędkości radialnej gwiazdy.": {
+    "pl": "Wyjaśnij, dlaczego obecność bardziej masywnej planety może ułatwiać wykrycie zmian prędkości radialnej gwiazdy.",
+    "en": "Explain why the presence of a more massive planet can facilitate the detection of changes in the radial speed of the star."
+  },
+  "Wyjaśnij, dlaczego widma absorpcyjne różnych substancji mogą się różnić. Uwzględnij poziomy energetyczne, energię fotonu oraz możliwość identyfikacji substancji.": {
+    "pl": "Wyjaśnij, dlaczego widma absorpcyjne różnych substancji mogą się różnić. Uwzględnij poziomy energetyczne, energię fotonu oraz możliwość identyfikacji substancji.",
+    "en": "Explain why absorption spectrums of different substances may vary. Take into account energy levels, photon energy and the ability to identify substances."
+  },
+  "Wyjaśnij, jak zmienne pole magnetyczne wytwarzane podczas TMS może wpływać na elektryczną aktywność neuronów.": {
+    "pl": "Wyjaśnij, jak zmienne pole magnetyczne wytwarzane podczas TMS może wpływać na elektryczną aktywność neuronów.",
+    "en": "Explain how variable magnetic fields produced during TMS can affect the electrical activity of neurons."
+  },
+  "Wyjaśnij, jakie obserwacje przeprowadza się w metodzie tranzytu oraz jakie informacje o planecie można na ich podstawie uzyskać.": {
+    "pl": "Wyjaśnij, jakie obserwacje przeprowadza się w metodzie tranzytu oraz jakie informacje o planecie można na ich podstawie uzyskać.",
+    "en": "Explain what observations are carried out in the transit method and what information about the planet can be obtained from them."
+  },
+  "Wyjaśnij, w jaki sposób promieniowanie UV może zwiększać prawdopodobieństwo powstawania mutacji DNA.": "Wymiar, w jaki sposób promocja UV może doprowadzić do powstania DNA mutacji.",
+  "Wykaż, że siłę ciężkości protonu można pominąć względem siły elektrycznej.": {
+    "pl": "Wykaż, że siłę ciężkości protonu można pominąć względem siły elektrycznej.",
+    "en": "Show that the power of proton gravity can be ignored in relation to the electrical force."
+  },
+  "Wyprowadź zależność okresu ruchu po okręgu dodatnio naładowanej cząstki od jej masy": {
+    "pl": "Wyprowadź zależność okresu ruchu po okręgu dodatnio naładowanej cząstki od jej masy",
+    "en": "Remove the dependence of the movement period on the circle of positive charged particles from its mass"
+  },
+  "Wyznacz kąt obrotu ramki potrzebny do dwukrotnego zmniejszenia strumienia magnetycznego.": {
+    "pl": "Wyznacz kąt obrotu ramki potrzebny do dwukrotnego zmniejszenia strumienia magnetycznego.",
+    "en": "Determine the frame rotation angle needed to double the magnetic flux reduction."
+  },
+  "Wyznacz początkowy strumień magnetyczny przenikający przez ramkę.": {
+    "pl": "Wyznacz początkowy strumień magnetyczny przenikający przez ramkę.",
+    "en": "Set the initial magnetic flux through the frame."
+  },
+  "Wyznacz położenie drugiej soczewki i skonstruuj bieg promieni tak, aby wiązka wychodząca z układu była równoległa do osi optycznej i szersza niż wiązka początkowa.": {
+    "pl": "Wyznacz położenie drugiej soczewki i skonstruuj bieg promieni tak, aby wiązka wychodząca z układu była równoległa do osi optycznej i szersza niż wiązka początkowa.",
+    "en": "Determine the position of the second lens and construct the radius so that the beam exiting from the system is parallel to the optical axis and wider than the initial beam."
+  },
+  "Wyznacz równanie funkcji liniowej": {
+    "pl": "Wyznacz równanie funkcji liniowej",
+    "en": "Set a linear function equation"
+  },
+  "Wyznacz stosunek energii obu fotonów.": {
+    "pl": "Wyznacz stosunek energii obu fotonów.",
+    "en": "Determine the energy ratio of both photons."
+  },
+  "Zadanie 11.1 — 2 pkt": {
+    "pl": "Zadanie 11.1 — 2 pkt",
+    "en": "Task 11.1 — 2 points"
+  },
+  "Zadanie 11.2 — 2 pkt": {
+    "pl": "Zadanie 11.2 — 2 pkt",
+    "en": "Task 11.2 — 2 points"
+  },
+  "Zadanie 17.1 — 2 pkt": {
+    "pl": "Zadanie 17.1 — 2 pkt",
+    "en": "Task 17.1 — 2 points"
+  },
+  "Zadanie 17.2 — 1 pkt": {
+    "pl": "Zadanie 17.2 — 1 pkt",
+    "en": "Task 17.2 — 1 point"
+  },
+  "Zadanie 17.3 — 1 pkt": {
+    "pl": "Zadanie 17.3 — 1 pkt",
+    "en": "Task 17.3 — 1 point"
+  },
+  "Zadanie 17.4 — 1 pkt": {
+    "pl": "Zadanie 17.4 — 1 pkt",
+    "en": "Task 17.4 — 1 point"
+  },
+  "Zadanie 2. Fizyka i matematyka [3 pkt]": {
+    "pl": "Zadanie 2. Fizyka i matematyka [3 pkt]",
+    "en": "Task 2. Physics and mathematics [3 pt]"
+  },
+  "Zadanie 3.1 — 1 pkt": {
+    "pl": "Zadanie 3.1 — 1 pkt",
+    "en": "Task 3.1 — 1 point"
+  },
+  "Zadanie 3.1 — 2 pkt": {
+    "pl": "Zadanie 3.1 — 2 pkt",
+    "en": "Task 3.1 — 2 point"
+  },
+  "Zadanie 3.2 — 2 pkt": {
+    "pl": "Zadanie 3.2 — 2 pkt",
+    "en": "Task 3.2 — 2 points"
+  },
+  "Zadanie 3.3 — 1 pkt": {
+    "pl": "Zadanie 3.3 — 1 pkt",
+    "en": "Task 3.3 — 1 point"
+  },
+  "Zadanie 3.4 — 1 pkt": {
+    "pl": "Zadanie 3.4 — 1 pkt",
+    "en": "Task 3.4 — 1 point"
+  },
+  "Zadanie 3.5 — 2 pkt": {
+    "pl": "Zadanie 3.5 — 2 pkt",
+    "en": "Task 3.5 — 2 point"
+  },
+  "Zadanie 4. Fizyka i matematyka [3 pkt]": {
+    "pl": "Zadanie 4. Fizyka i matematyka [3 pkt]",
+    "en": "Task 4. Physics and mathematics [3 points]"
+  },
+  "Zadanie 6. Fizyka i matematyka [3 pkt]": {
+    "pl": "Zadanie 6. Fizyka i matematyka [3 pkt]",
+    "en": "Task 6. Physics and mathematics [3 pt]"
+  },
+  "Zadanie 7. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 7. Chemia i fizyka [3 pkt]",
+    "en": "Task 7. Chemistry and Physics [3 pt]"
+  },
+  "Zadanie 8. Biologia i chemia [3 pkt]": {
+    "pl": "Zadanie 8. Biologia i chemia [3 pkt]",
+    "en": "Task 8. Biology and Chemistry [3 points]"
+  },
+  "Zadanie 9.1 — 2 pkt": {
+    "pl": "Zadanie 9.1 — 2 pkt",
+    "en": "Task 9.1 — 2 points"
+  },
+  "Zadanie 9.2 — 4 pkt": {
+    "pl": "Zadanie 9.2 — 4 pkt",
+    "en": "Task 9.2 — 4 point"
+  },
+  "Zaznacz siły elektryczną i magnetyczną działające na proton poruszający się prostoliniowo.": {
+    "pl": "Zaznacz siły elektryczną i magnetyczną działające na proton poruszający się prostoliniowo.",
+    "en": "Select the electrical and magnetic forces acting on the proton moving straight-line."
+  },
+  "Zwojnica posiada 500 zwojów. Strumień magnetyczny przenikający przez każdy zwój maleje z 0,008 Wb do 0,002 Wb w czasie 0,15 s.": "Zwojnica posiada 500 zwojów. Strumień magnetyczny przedstawiony przez jedną zwartą liczbę maleje z 0,008 Wb do 0,002 Wb w miejscu 0,15 s.",
+  "m/s prostopadle do pola magnetycznego o indukcji 0,2 T.": "m / s prostopadle do pola magnetycznego o indukcji 0,2 T. a.",
+  "oraz indukcji jednorodnego pola magnetycznego": {
+    "pl": "oraz indukcji jednorodnego pola magnetycznego",
+    "en": "and induction of a homogeneous magnetic field"
+  },
+  "oraz ogniskową": {
+    "pl": "oraz ogniskową",
+    "en": "and focal length"
+  },
+  "otouczelnie.pl": "otouczelnie.pl",
+  "Światło o długości fali 600 nm przechodzi przez szczelinę o szerokości 0,1 mm. Ekran znajduje się w odległości 2 m.": {
+    "pl": "Światło o długości fali 600 nm przechodzi przez szczelinę o szerokości 0,1 mm. Ekran znajduje się w odległości 2 m.",
+    "en": "A 600 nm wavelength light passes through a 0,1 mm wide gap. The screen is 2 m away."
+  },
+  "Światło o długości fali 600 nm w próżni przechodzi z powietrza do wody o współczynniku załamania": {
+    "pl": "Światło o długości fali 600 nm w próżni przechodzi z powietrza do wody o współczynniku załamania",
+    "en": "600 nm wavelength light in vacuum passes from air to water with a break factor"
+  },
+  "Światło rozchodzi się w szkle o współczynniku załamania 1,5 i pada na granicę szkło–powietrze pod kątem 50°.": {
+    "pl": "Światło rozchodzi się w szkle o współczynniku załamania 1,5 i pada na granicę szkło–powietrze pod kątem 50°.",
+    "en": "The light spreads in glass with a break factor of 1,5 and falls to the glass-to-air boundary at an angle of 50°."
   }
 }
