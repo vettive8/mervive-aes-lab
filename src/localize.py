@@ -65,4 +65,7 @@ def localize(content, translations):
                 items[i].append(tag)
     for node, parts in replacements.values():
         node.replace_with(*(x for part in parts for x in (part if isinstance(part,list) else [part])))
+    for table in soup.select('table'):
+        wrapper = soup.new_tag('div', attrs={'class': ['lesson-table', *table.get('class', [])]})
+        table.wrap(wrapper)
     return str(soup)

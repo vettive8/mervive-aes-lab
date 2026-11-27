@@ -43,8 +43,16 @@ img { max-width: 100%; height: auto; }
 .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gallery small { position: absolute; left: 10px; bottom: 10px; padding: 3px 11px; border-radius: 2em; color: white; background: #191c20dc; font-weight: 650; }
 figure { margin: 12px 0; }
-table { display: block; max-width: 100%; overflow: auto; border-collapse: collapse; }
-td,th { border-bottom: 1px solid var(--line); text-align: left; padding: 8px 12px; }
+.lesson-table { margin: 1.2rem 0 1.6rem; max-width: 100%; overflow-x: auto; }
+.lesson-table table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
+.lesson-table :is(th,td) { text-align: start; vertical-align: baseline; padding: .55rem .85rem .55rem 0; }
+.lesson-table tr:not(:last-child) > *, .lesson-table th { border-bottom: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.lesson-table :is(th,td):last-child { padding-inline-end: 0; }
+.lesson-table :is(th,td) p { margin: 0; max-width: none; }
+.lesson-table :is(th,td) p + p { margin-top: .35em; }
+@media (min-width: 761px) {
+  .lesson-table tr:has(> :nth-child(2):last-child) > :first-child { width: 35%; }
+}
 footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 40px; border-top: 1px solid var(--line); }
 pre,code { white-space: pre-wrap; overflow-wrap: anywhere; }
 p { overflow-wrap: break-word; }
