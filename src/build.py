@@ -13,10 +13,22 @@ directories=''.join(card(*t) for t in tracks)
 def page(path,title,content,math=False):
     p=OUT/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
     extras='<link rel="stylesheet" href="/aes/katex/katex.min.css"><script defer src="/aes/katex/katex.min.js"></script><script defer src="/aes/katex/auto-render.min.js"></script><script defer src="/aes/math.js"></script>' if math else ''
+    links = []
+    for route, pl, en in tracks:
+        current = ' aria-current="page"' if path == route else ''
+        links.append(f'<a href="{href(route)}"{current}>{bi(pl,en)}</a>')
+        if route == 'science/' and path.startswith(route):
+            for row in ROWS:
+                entry = route + row['slug'] + '/'
+                current = ' aria-current="page"' if entry.rstrip('/') == path.rstrip('/') else ''
+                links.append(f'<a class="lesson-link" href="{href(entry)}"{current}>{bi(row["pl"],row["en"])}</a>')
     p.write_text(f"""<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · Mervive AES</title><link rel="stylesheet" href="/aes/style.css">{extras}</head><body>
-<header><button id="menu" aria-label="Menu">☰</button><a href="/aes/">Mervive / AES</a><button id="lang" aria-label="Polski / English">EN</button><button id="theme" aria-label="Motyw / Theme">☾</button></header>
-<aside hidden><button aria-label="Zamknij / Close">×</button>{directories}</aside><main>{content}</main>
-<dialog><nav><button class="prev" aria-label="Poprzednie / Previous">←</button><output></output><button class="next" aria-label="Następne / Next">→</button><button class="close" aria-label="Zamknij / Close">×</button></nav><img referrerpolicy="no-referrer" alt=""><a></a></dialog>
+<button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Menu"><span class="panel-icon" aria-hidden="true"></span></button>
+<button id="shade" hidden tabindex="-1" aria-label="Zamknij / Close"></button>
+<aside id="sidebar" hidden><a class="brand" href="/aes/">Mervive <em>AES</em></a><div class="preferences"><button id="lang" aria-label="Polski / English">EN</button><button id="theme" aria-label="Motyw / Theme">☾</button></div><nav>{''.join(links)}</nav></aside><main>{content}</main>
+<dialog aria-label="Galeria / Gallery"><button class="close" aria-label="Zamknij / Close" autofocus>×</button><div class="stage"><img referrerpolicy="no-referrer" alt=""></div>
+<button class="prev" aria-label="Poprzednie zdjęcie / Previous image">←</button><button class="next" aria-label="Następne zdjęcie / Next image">→</button>
+<div class="credit"><output aria-live="polite"></output><a target="_blank" rel="noopener noreferrer"></a></div></dialog>
 <script src="/aes/reader.js"></script></body></html>""",'utf8')
 page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the extended Matura. Start with the four-subject curriculum.')+'</p>'+directories)
 for path,pl,en in tracks:
@@ -26,7 +38,7 @@ for i,r in enumerate(ROWS):
     slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
     nav=''
     for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
-        if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl,en)
+        if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl+' · '+ROWS[n]['pl'],en+' · '+ROWS[n]['en'])
     body=card('science/','Wszystkie lekcje','All lessons')+'<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(r['prompt'])+'</p></section><article>'+content+'</article><footer>'+nav+'</footer>'
     page('science/'+slug,r['pl'],body,True)
 for name in ['style.css','reader.js','math.js']:shutil.copy(ROOT/'src'/name,OUT/name)

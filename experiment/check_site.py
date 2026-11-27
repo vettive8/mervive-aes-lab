@@ -10,7 +10,7 @@ with sync_playwright() as w:
  assert p.goto(url).status==200
  p.click('#lang');p.wait_for_timeout(1200)
  p.locator('main a[href="/aes/science/"]').click()
- p.locator('a[href$="/overview/"]').click();p.wait_for_timeout(1200)
+ p.locator('main a[href$="/overview/"]').click();p.wait_for_timeout(1200)
  galleries=p.locator('.gallery')
  assert galleries.count()==3 and galleries.first.locator('button').count()==3
  galleries.first.scroll_into_view_if_needed();p.wait_for_timeout(1200);galleries.first.locator('button').nth(2).click()
