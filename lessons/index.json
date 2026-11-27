@@ -148,5 +148,29 @@
     "pl": "Lekcja 23 · Zasady dynamiki Newtona",
     "en": "Lesson 23 · Newton’s laws and dynamics",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-24",
+    "pl": "Lekcja 24 · Tarcie, opór i siły mechaniczne",
+    "en": "Lesson 24 · Friction, resistance and mechanical forces",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-25",
+    "pl": "Lekcja 25 · Pęd, impuls siły i zderzenia",
+    "en": "Lesson 25 · Momentum, impulse and collisions",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-26",
+    "pl": "Lekcja 26 · Praca, energia i moc",
+    "en": "Lesson 26 · Work, energy and power",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-27",
+    "pl": "Lekcja 27 · Ruch po okręgu",
+    "en": "Lesson 27 · Circular motion — the physics of rotation",
+    "prompt": "n"
   }
 ]

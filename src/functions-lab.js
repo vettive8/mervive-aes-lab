@@ -19,10 +19,14 @@
   21:["x′(t) = (v − u)t",["v (m/s)",0,30,1,20],["u (m/s)",0,30,1,10]],
   22:["x(t) = v₀t + ½at²",["a (m/s²)",-4,4,.5,1],["v₀ (m/s)",-5,5,.5,2]],
   23:["a = F / m",["F (N)",-10,10,.5,4],["m (kg)",1,5,.5,2]],
+  24:["Fₖ = μₖN",["μₖ",0,1,.05,.3],["N (N)",1,50,1,20]],
+  25:["p = mv",["m (kg)",1,5,.5,2],["v (m/s)",-5,5,.5,3]],
+  26:["W = Fd cos θ",["θ (°)",0,180,5,60],["F (N)",1,10,1,5]],
+  27:["a = v²/r",["v (m/s)",0,8,.5,4],["r (m)",1,5,.5,2]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -34,6 +38,15 @@
    input.type="range";Object.assign(input,{min,max,step,value:start,defaultValue:start});
    const shifts = lang==="pl" ? ["Przesunięcie poziome","Przesunięcie pionowe","Skala pionowa"] : ["Horizontal shift","Vertical shift","Vertical scale"];
    const growthLabels=lang==="pl" ? ["Wartość początkowa","Zmiana na okres (%)","Liczba okresów"] : ["Initial quantity","Change per period (%)","Periods"];
+   const physicsLabels={
+    24:[["Współczynnik tarcia kinetycznego","Siła nacisku"],["Kinetic friction coefficient","Normal force"]],
+    25:[["Masa","Prędkość"],["Mass","Velocity"]],
+    26:[["Kąt między siłą a przemieszczeniem","Siła"],["Angle between force and displacement","Force"]],
+    27:[["Szybkość","Promień"],["Speed","Radius"]]
+   };
+   if(physicsLabels[model]){
+    label.append(physicsLabels[model][lang==="pl"?0:1][panel.querySelectorAll("input").length]+" · ");
+   }
    if(model===21){
     const actor=name.startsWith("v") ? (lang==="pl"?"Pociąg":"Train") : (lang==="pl"?"Obserwator":"Observer");
     label.append(actor+" · ");
@@ -146,6 +159,22 @@
      result="F = "+format(a)+" N   ·   a = "+format(fn(a))+" m/s²";
      break;
     }
+    case 24:
+     xmin=0;xmax=50;ymin=0;ymax=50;fn=normal=>a*normal;dots=[[b,fn(b)]];
+     result="Fₖ = "+format(fn(b))+" N";
+     break;
+    case 25:
+     xmin=-5;xmax=5;ymin=-25;ymax=25;fn=v=>a*v;dots=[[b,fn(b)]];
+     result="p = "+format(fn(b))+" kg·m/s";
+     break;
+    case 26:
+     xmin=0;xmax=180;ymin=-20;ymax=20;fn=angle=>2*b*Math.cos(angle*Math.PI/180);dots=[[a,fn(a)]];
+     result="d = 2 m   ·   W = "+format(fn(a))+" J";
+     break;
+    case 27:
+     xmin=0;xmax=8;ymin=0;ymax=64;fn=v=>v*v/b;dots=[[a,fn(a)]];
+     result="a = "+format(fn(a))+" m/s²";
+     break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -174,9 +203,10 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   if(model===22 || model===23){
-    node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},model===22?"t (s)":"F (N)");
-    node("text",{x:42,y:15,fill:"currentColor","font-size":12},model===22?"x (m)":"a (m/s²)");
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"]};
+   if(axes[model]){
+    node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
+    node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);
    }
    if(model===20){
     for(let k=0;k<=4;k++)node("text",{x:X(k),y:196,fill:"currentColor","font-size":12,"text-anchor":"middle"},String(k));

@@ -4254,5 +4254,581 @@
   "Środek masy człowieka podczas skoku pionowego osiąga wysokość o 0,8 m większą od wysokości w chwili oderwania od podłoża.": {
     "pl": "Środek masy człowieka podczas skoku pionowego osiąga wysokość o 0,8 m większą od wysokości w chwili oderwania od podłoża.",
     "en": "The center of human mass during the vertical jump reaches a height of 0.8 m higher than the height at the moment of separation from the ground."
-  }
+  },
+  ", a ciało o masie 6 kg w punkcie": {
+    "pl": ", a ciało o masie 6 kg w punkcie",
+    "en": "and body weighing 6 kg at the point"
+  },
+  ", equivalent to 10% of the full 60-point paper.": ", co odpowiada 10% pełnego 60-punktowego papieru.",
+  ", porusza się jednostajnie po poziomym okręgu. Nić jest odchylona od pionu o kąt": {
+    "pl": ", porusza się jednostajnie po poziomym okręgu. Nić jest odchylona od pionu o kąt",
+    "en": ", moves uniformly in a horizontal circle. The thread is tilted from the vertical by an angle"
+  },
+  ", przy współrzędnych wyrażonych w metrach.": {
+    "pl": ", przy współrzędnych wyrażonych w metrach.",
+    "en": ", at the coordinates expressed in meters."
+  },
+  ", przyspieszenia ziemskiego": ", Przyspieszenie Ziemskiego",
+  ", zawieszone na lekkiej i nierozciągliwej nici o długości": {
+    "pl": ", zawieszone na lekkiej i nierozciągliwej nici o długości",
+    "en": ", suspended on a light and inexhaustible thread of length"
+  },
+  ". Pomijamy opory ruchu.": "Pomijamy opory ruchu.",
+  "1. A 10 kg block rests horizontally. Find its normal force.": "1. Blok 10 kg spoczywa poziomo. Znajdź jego normalną siłę.",
+  "1. A force of 30 N acts along a displacement of 5 m. Find its work.": "1. Siła 30 N działa wzdłuż przemieszczenia 5 m. Znajdź jego pracę.",
+  "1. Convert 180 RPM into hertz.": "1. Konwertuj 180 RPM na herc.",
+  "1. Find the momentum of a 5 kg body travelling at 8 m/s.": "1. Znajdź pęd 5 kg ciała podróżującego w 8 m / s.",
+  "10% of the 60-point Physics Matura paper.": "10% z 60-punktowego papieru Fizyki Matura.",
+  "10. A body has radial acceleration 6 m/s² and tangential acceleration 8 m/s². Find total acceleration.": "10. Ciało ma przyspieszanie promieniowe 6 m / s ² i przyspieszanie tangential 8 m / s ². Znajdź całkowite przyspieszenie.",
+  "10. A machine performs 900 J of work in 3 s. Find its average power.": "10. Maszyna wykonuje 900 J pracy w 3 s. Znajdź jej średnią moc.",
+  "10. Find the spring force magnitude for k = 300 N/m and x = 0.02 m.": "10. Znajdź wielkość siły sprężyny dla k = 300 N / m i x = 0,02 m.",
+  "10. Two bodies of equal mass approach each other at 5 m/s and stick together. Find their final velocity.": "10. Dwa ciała o równej masie zbliżają się do siebie przy 5 m / s i trzymają się razem.",
+  "11. A ball falls from 4 m and rebounds to 1 m. Find its coefficient of restitution.": "11. Piłka spada z 4 m i zbiórki do 1 m. Znajdź jej współczynnik restytucji.",
+  "11. A motor consumes 500 W and delivers 400 W of useful power. Find its efficiency.": "11. Silnik zużywa 500 W i dostarcza 400 W użytecznej mocy.",
+  "11. Find the limiting minimum speed at the top of a vertical circle of radius 2.5 m for a body attached to an ideal string.": "11. Znajdź minimalną prędkość graniczną na górze pionowego okręgu o promieniu 2,5 m dla nadwozia przymocowanego do idealnej struny.",
+  "11. Quadratic drag acts on a body. Its speed triples. By what factor does drag increase?": "11. Kwadratowe przeciąganie działa na ciało. Jego prędkość trzykrotnie. Przez jaki czynnik zwiększa przeciąganie?",
+  "12. A 2 kg body falls with linear drag coefficient b = 0.5 kg/s. Neglect buoyancy. Find terminal speed.": "12. 2 kg ciała spada z liniowym współczynnikiem oporu b = 0,5 kg / s. Niedrożność wyporności. Znajdź prędkość końcową.",
+  "12. A centrifuge's RPM triples. What happens to RCF at fixed radius?": "12. Trójkąty RPM wirówki. Co się dzieje z RCF w stałym promieniu?",
+  "12. Convert 2 kWh to joules.": "12. Przelicz 2 kWh na dżule.",
+  "12. Masses of 2 kg and 6 kg are at positions 0 m and 4 m. Find their centre of mass.": "12. Masy 2 kg i 6 kg znajdują się w pozycjach 0 m i 4 m. Znajdź ich środek masy.",
+  "13. Does centripetal force perform work in uniform circular motion?": "13. Czy siła centrypetalna wykonuje pracę w jednolitym ruchu kołowym?",
+  "13. Find the combined efficiency of two successive stages with efficiencies of 80% and 50%.": "13. Połączona wydajność dwóch kolejnych etapów z efektywnością 80% i 50%.",
+  "13. For a fixed momentum change, the collision time doubles. What happens to average force magnitude?": "13. Dla stałej zmiany pędu czas zderzenia podwaja się. Co się dzieje ze średnią siłą?",
+  "13. Under Stokes' settling model, a particle's radius doubles. How does its terminal speed change?": "13. W modelu osadniczym Stokesa, promień cząsteczki podwaja się. Jak zmienia się jego prędkość końcowa?",
+  "14. Does an orbiting satellite have acceleration if its speed is constant?": "14. Czy satelita orbitujący ma przyspieszenie, jeśli jego prędkość jest stała?",
+  "14. Does breaking a chemical bond itself release energy?": "14. Czy zerwanie więzi chemicznej samo w sobie uwalnia energię?",
+  "14. Does zero acceleration at terminal speed mean that no forces act?": "14. Czy zerowe przyspieszenie przy prędkości końcowej oznacza, że żadne siły nie działają?",
+  "14. Is total kinetic energy conserved in every isolated collision?": "14. Czy całkowita energia kinetyczna jest zachowana w każdym pojedynczym zderzeniu?",
+  "15. Can muscles consume metabolic energy without performing external mechanical work?": "15. Czy mięśnie mogą zużywać energię metaboliczną bez wykonywania zewnętrznej pracy mechanicznej?",
+  "2. Find the period of a body rotating at 5 Hz.": "2. Znajdź okres obrotu ciała na 5 Hz.",
+  "2. Find the speed of a 4 kg body with momentum magnitude 60 kg·m/s.": "2. Znajdź prędkość 4 kg ciała o wielkości pędzla 60 kg · m / s.",
+  "2. Find the work if the angle between the force and displacement is 60°.": "2. Znajdź pracę, jeśli kąt między siłą a przemieszczeniem wynosi 60 °.",
+  "2. Its static friction coefficient is 0.4. Find maximum static friction.": "2. Jego statyczny współczynnik tarcia wynosi 0,4. Znajdź maksymalne statyczne tarcie.",
+  "3. A constant force of 20 N acts for 3 s. Find its impulse.": "3. Stała siła 20 N działa na 3 s. Znajdź jego impuls.",
+  "3. A horizontal force of 25 N is applied. Find actual static friction.": "3. Stosowana jest siła pozioma 25 N. Znajdź rzeczywiste tarcie statyczne.",
+  "3. Find the angular speed corresponding to 2 Hz.": "3. Znajdź prędkość kątową odpowiadającą 2 Hz.",
+  "3. Find the work of a force perpendicular to displacement.": "3. Znajdź pracę siły prostopadłej do przemieszczenia.",
+  "4. A 2 kg body increases its velocity from 3 to 7 m/s. Find its momentum change.": "4. 2 kg ciało zwiększa prędkość z 3 do 7 m / s. Znajdź jego pędu zmiany.",
+  "4. Find the kinetic energy of a 4 kg body moving at 5 m/s.": "4. Znajdź energię kinetyczną 4 kg ciała poruszającego się w 5 m / s.",
+  "4. Find the tangential speed at radius 0.5 m and angular speed 8 rad/s.": "4. Znajdź prędkość styczną z promieniem 0.5 m i prędkością kątową 8 rad / s.",
+  "4. Its kinetic friction coefficient is 0.3. Find sliding friction.": "4. Jego współczynnik tarcia kinetycznego wynosi 0.3. Znajdź tarcie ślizgowe.",
+  "4/28 modules": "Moduły 4 / 28",
+  "5. A 0.5 kg ball travelling at 10 m/s rebounds at 6 m/s. Find its momentum change.": "5. Piłka o wadze 0,5 kg, która porusza się w odległości 10 m / s, zbiórka o długości 6 m / s.",
+  "5. A 60 N force pulls the sliding block horizontally. Find acceleration.": "5. Siła 60 N ciągnie blok przesuwny poziomo. Znajdź przyspieszenie.",
+  "5. A body's speed triples. How does its kinetic energy change?": "5. Prędkość ciała potroi się. Jak zmienia się energia kinetyczna?",
+  "5. Find centripetal acceleration at v = 12 m/s and r = 6 m.": "5. Znajdź przyspieszenie centrypetalne przy v = 12 m / s i r = 6 m.",
+  "5/28 modules": "Moduły 5 / 28",
+  "6 points": "6 punktów",
+  "6. Find the critical slope angle for μₛ = 1.": "6. Znajdź krytyczny kąt nachylenia dla μηs = 1.",
+  "6. Find the potential energy gained by lifting 8 kg through 3 m.": "6. Znajdź potencjalną energię uzyskaną przez podniesienie 8 kg przez 3 m.",
+  "6. Find the required centripetal force for a 3 kg body under that acceleration.": "6. Znajdź wymaganą siłę centrypetalną dla ciała o masie 3 kg pod tym przyspieszeniem.",
+  "6. That collision lasts 0.02 s. Find the average resultant force magnitude.": "6. Ta kolizja trwa 0.02 s. Znajdź średnią wynikającą z niej wielkość siły.",
+  "6/28 modules": "Moduły 6 / 28",
+  "7. A 3 kg body at 8 m/s joins a stationary 5 kg body. Find their final speed.": "7. 3 kg nadwozie przy 8 m / s łączy się z nieruchomym 5 kg korpusem. Znajdź ich ostatnią prędkość.",
+  "7. A spring has k = 200 N/m and extension 0.2 m. Find its stored energy.": "7. Sprężyna ma k = 200 N / m i rozszerzenie 0.2 m. Znajdź swoją zgromadzoną energię.",
+  "7. Find the acceleration on a frictionless 30° slope.": "7. Znajdź przyspieszenie na beztarcicy 30 ° nachylenia.",
+  "7. Tangential speed doubles at fixed radius. How does centripetal acceleration change?": "7. Prędkość czołowa podwaja się w stałym promieniu. Jak zmienia się przyspieszenie centrypetalne?",
+  "7/28 modules — 25%": "7 / 28 moduły 25%",
+  "8. A body falls freely from rest through 20 m. Find its final speed.": "8. Ciało swobodnie spada z odpoczynku do 20 m. Znajdź jego ostateczną prędkość.",
+  "8. Find braking deceleration for μₖ = 0.5 on a horizontal surface.": "8. Na powierzchni poziomej znajduje się opóźnienie hamowania dla μηs = 0.5.",
+  "8. Find the kinetic energy converted into other forms during that collision.": "8. Znajdź energię kinetyczną przekształconą w inne formy podczas tej kolizji.",
+  "8. Radius doubles at fixed tangential speed. How does centripetal acceleration change?": "8. Promień podwaja się przy stałej prędkości stycznej. Jak zmienia się przyspieszenie centrypetalne?",
+  "9. A frictional force of 12 N opposes a displacement of 5 m. Find its work.": "9. Siła tarcia 12 N sprzeciwia się przemieszczeniu 5 m. Znajdź jego pracę.",
+  "9. Find the braking distance from 20 m/s under that deceleration.": "9. Pod tym opóźnieniem należy znaleźć odległość hamowania od 20 m / s.",
+  "9. Radius doubles at fixed angular speed. How does centripetal acceleration change?": "9. Promień podwaja się przy stałej prędkości kątowej. Jak zmienia się przyspieszenie centrypetalne?",
+  "9. Two identical masses collide centrally and elastically. One is initially stationary. What happens?": "9. Dwie identyczne masy zderzają się centralnie i elastycznie. Jedna jest początkowo nieruchoma. Co się dzieje?",
+  "A body travelling at constant speed can nevertheless accelerate because its velocity changes direction.": "Ciało podróżujące ze stałą prędkością może jednak przyspieszyć, ponieważ jego prędkość zmienia kierunek.",
+  "AES — Lesson 24/170": "AES DEFINICJA 24 / 170",
+  "AES — Lesson 25/170": "AES Superior Lesson 25 / 170",
+  "AES — Lesson 26/170": "AES Superior Lesson 26 / 170",
+  "AES — Lesson 27/170": "AES Superior Lesson 27 / 170",
+  "ATP, metabolism and muscular work": "ATP, metabolizm i praca mięśni",
+  "Adapted diagram showing the pendulum geometry and gravitational force.": "Dostosowany schemat pokazujący geometrię wahadła i siłę grawitacyjną.",
+  "Angular acceleration and torque": "Przyspieszenie kątowe i moment obrotowy",
+  "Angular displacement": "Przesunięcie kątowe",
+  "Angular displacement, radians and periodicity": "Przemieszczenie kątowe, radiany i okresowość",
+  "Angular speed": "Prędkość kątowa",
+  "Angular velocity, frequency and period": "Prędkość kątowa, częstotliwość i okres",
+  "Approximate reaction enthalpy": "Entalpia reakcji przybliżonej",
+  "Artificial gravity period": "Okres grawitacyjny sztuczny",
+  "Assume": "Zakłada się",
+  "Average power": "Średnia moc",
+  "Blood separation and vestibular perception": "Separacja krwi i percepcja przedsionkowa",
+  "Centre of mass": "Środek masy",
+  "Centre-of-mass systems and scattering": "Instalacje centroomasowe i rozpraszanie",
+  "Centre-of-mass velocity": "Prędkość środkowa masy",
+  "Centrifugal force in rotating reference frames": "Siła odśrodkowa w rotacyjnych ramach odniesienia",
+  "Centrifugation and molecular separation": "Odwirowanie i oddzielenie molekularne",
+  "Centripetal acceleration": "Przyspieszenie centrypetalne",
+  "Centripetal acceleration and centripetal force": "Przyspieszenie centrypetalne i siła centrypetalna",
+  "Centripetal force": "Siła centrypetalna",
+  "Change the radius, rotation speed and mass. Observe how they affect tangential velocity, acceleration and required inward force.": "Zmień promień, prędkość obrotową i masę. Zauważ, jak wpływają one na prędkość styczną, przyspieszenie i wymagana siła wewnętrzna.",
+  "Chemical energy and energy transformations": "Transformacje energii chemicznej i energetycznej",
+  "Ciało B o masie": {
+    "pl": "Ciało B o masie",
+    "en": "Body B of mass weight"
+  },
+  "Ciało o masie 0,5 kg, zawieszone na lekkiej nici o długości 1 m, wykonuje pełne obiegi po okręgu w płaszczyźnie pionowej.": {
+    "pl": "Ciało o masie 0,5 kg, zawieszone na lekkiej nici o długości 1 m, wykonuje pełne obiegi po okręgu w płaszczyźnie pionowej.",
+    "en": "A body weighing 0.5 kg, suspended on a light thread of 1 m in length, performs a full circle in a vertical plane."
+  },
+  "Ciało o masie 10 kg zsuwa się ze spoczynku po równi pochyłej z wysokości 5 m. Długość równi wynosi 10 m, a siła tarcia ma stałą wartość 20 N.": {
+    "pl": "Ciało o masie 10 kg zsuwa się ze spoczynku po równi pochyłej z wysokości 5 m. Długość równi wynosi 10 m, a siła tarcia ma stałą wartość 20 N.",
+    "en": "The body of 10 kg falls from the rest equally inclined from 5 m. The length is 10 m and the friction force is 20 N."
+  },
+  "Ciało o masie 2 kg porusza się po okręgu o promieniu 0,5 m z prędkością kątową 6 rad/s.": {
+    "pl": "Ciało o masie 2 kg porusza się po okręgu o promieniu 0,5 m z prędkością kątową 6 rad/s.",
+    "en": "A body weighing 2 kg moves around a circle with a radius of 0.5 m at an angular speed of 6 rad/s."
+  },
+  "Ciało o masie 2 kg znajduje się w punkcie": {
+    "pl": "Ciało o masie 2 kg znajduje się w punkcie",
+    "en": "Body weighing 2 kg is located at the point"
+  },
+  "Ciało o masie 3 kg porusza się z szybkością 8 m/s i zderza się centralnie oraz doskonale sprężyście z nieruchomym ciałem o masie 1 kg.": {
+    "pl": "Ciało o masie 3 kg porusza się z szybkością 8 m/s i zderza się centralnie oraz doskonale sprężyście z nieruchomym ciałem o masie 1 kg.",
+    "en": "The body of 3 kg moves at 8 m/s and collides centrally and perfectly compressed with a still body of 1 kg."
+  },
+  "Ciało o masie 4 kg spada pionowo. Siłę oporu opisuje zależność:": {
+    "pl": "Ciało o masie 4 kg spada pionowo. Siłę oporu opisuje zależność:",
+    "en": "A body weighing 4 kg falls vertically. The resistance describes the relationship:"
+  },
+  "Ciało o masie 4 kg spada swobodnie z wysokości 45 m.": {
+    "pl": "Ciało o masie 4 kg spada swobodnie z wysokości 45 m.",
+    "en": "A body weighing 4 kg falls freely from a height of 45 m."
+  },
+  "Circular motion explains planetary orbits, rotating machinery, centrifugation, the separation of biological samples and aspects of human balance.": "Ruch okrężny wyjaśnia orbity planetarne, wirujące maszyny, wirowanie, oddzielanie próbek biologicznych i aspekty równowagi ludzkiej.",
+  "Circular motion — the physics of rotation": "Ruch okólny wzmacnia fizykę rotacji",
+  "Conical pendulum period": "Okres wahadła stożkowego",
+  "Conservation of angular momentum": "Zachowanie pędu kątowego",
+  "Conservation of mechanical energy": "Ochrona energii mechanicznej",
+  "Conservation of momentum": "Utrzymanie tempa",
+  "Conservation of momentum is one of the most fundamental principles in physics, from collisions between elementary particles to molecular reactions, spacecraft propulsion and biomechanics.": "Zachowanie pędu jest jedną z najbardziej podstawowych zasad fizyki, od kolizji cząstek elementarnych po reakcje molekularne, napęd statków kosmicznych i biomechaniki.",
+  "Conservative force [ADV]": "Siła konserwatywna [ADV]",
+  "Conservative forces and energy landscapes": "Konserwatywne siły i pejzaże energetyczne",
+  "Downhill sliding acceleration": "Przyspieszenie przesuwne w dół",
+  "Dwie identyczne, gładkie kule K₁ oraz K₂ zderzają się niecentralnie i doskonale sprężyście. Przed zderzeniem kula K₁ porusza się, natomiast K₂ spoczywa. Oś I przebiega przez środki kul w chwili kontaktu, a oś II jest do niej prostopadła.": {
+    "pl": "Dwie identyczne, gładkie kule K₁ oraz K₂ zderzają się niecentralnie i doskonale sprężyście. Przed zderzeniem kula K₁ porusza się, natomiast K₂ spoczywa. Oś I przebiega przez środki kul w chwili kontaktu, a oś II jest do niej prostopadła.",
+    "en": "Two identical, smooth K1 and K2 balls collide uncentrally and perfectly compressed. Before the collision, the K1 ball moves and K2 rests. Axis I runs through the center of the spheres at the moment of contact, and axis II is perpendicular to it."
+  },
+  "Dwóch łyżwiarzy o masach 50 kg oraz 75 kg początkowo pozostaje w spoczynku. Po odepchnięciu lżejszy uzyskuje prędkość 6 m/s.": {
+    "pl": "Dwóch łyżwiarzy o masach 50 kg oraz 75 kg początkowo pozostaje w spoczynku. Po odepchnięciu lżejszy uzyskuje prędkość 6 m/s.",
+    "en": "Two skaters with weights of 50 kg and 75 kg initially remain at rest. After pushing, the lighter reaches a speed of 6 m/s."
+  },
+  "Elastic and inelastic collisions": "Elastyczne i nieelastyczne kolizje",
+  "Elastic collision": "Kolizja elastyczna",
+  "Elastic potential energy": "Elastyczna energia potencjalna",
+  "Energy connects almost every area of our curriculum. It provides a common mathematical framework for mechanical motion, chemical reactions, cellular metabolism, thermodynamics and the physical processes underlying life.": "Energia łączy prawie każdy obszar naszego programu nauczania. Zapewnia wspólne ramy matematyczne dla ruchu mechanicznego, reakcji chemicznych, metabolizmu komórkowego, termodynamiki i fizycznych procesów leżących u podstaw życia.",
+  "Energy provides a common framework for understanding mechanical motion, chemical reactions, electricity, metabolism, biological growth and the operation of complex systems.": "Energia stanowi wspólne ramy dla zrozumienia ruchu mechanicznego, reakcji chemicznych, elektryczności, metabolizmu, wzrostu biologicznego i funkcjonowania złożonych systemów.",
+  "Explore an idealized falling body. Change its initial height and mass to investigate the relationship between energy and final speed.": "Poznaj wyidealizowane ciało spadające. Zmień jego początkową wysokość i masę, aby zbadać związek między energią i prędkością końcową.",
+  "Fizyka — 18 maja 2017, Formuła 2015, zadania 2.1–2.2 (3 pkt)": {
+    "pl": "Fizyka — 18 maja 2017, Formuła 2015, zadania 2.1–2.2 (3 pkt)",
+    "en": "Physics — May 18, 2017, Formula 2015, tasks 2.1–2.2 (3 points)"
+  },
+  "Fizyka — 18 maja 2020, Formuła 2015, zadania 1.1–1.3 (6 pkt)": {
+    "pl": "Fizyka — 18 maja 2020, Formuła 2015, zadania 1.1–1.3 (6 pkt)",
+    "en": "Physics — May 18, 2020, Formula 2015, Tasks 1.1–1.3 (6 points)"
+  },
+  "Fizyka — 18 maja 2021, Formuła 2015, zadania 2.1–2.3 (6 pkt)": {
+    "pl": "Fizyka — 18 maja 2021, Formuła 2015, zadania 2.1–2.3 (6 pkt)",
+    "en": "Physics — May 18, 2021, Formula 2015, tasks 2.1–2.3 (6 points)"
+  },
+  "Fizyka — maj 2023, Formuła 2015, zadanie 3.2 (3 pkt)": {
+    "pl": "Fizyka — maj 2023, Formuła 2015, zadanie 3.2 (3 pkt)",
+    "en": "Physics — May 2023, Formula 2015, Task 3.2 (3 points)"
+  },
+  "Force": "Siła",
+  "Frequency": "Częstość występowania",
+  "Frictionless banked curve": "Krzywa bez tarcia",
+  "Generating Circular motion simulator": "Generowanie symulatora ruchu okrągłego",
+  "Gravitational potential energy": "Energia potencjalna grawitacyjna",
+  "Gravitational work": "Praca grawitacyjna",
+  "Horizontal curve threshold": "Próg krzywej poziomej",
+  "Horizontal normal force, no other vertical forces": "Zwykła siła pozioma, brak innych sił pionowych",
+  "I verified all three subquestions against pages 4–5 of the original CKE examination, including the diagrams and point allocations.": "Zweryfikowałem wszystkie trzy podpytania w stosunku do stron 4, 5 oryginalnego badania CKE, w tym schematy i przydziały punktów.",
+  "I verified this question against page 3 of the original examination paper, including its diagram and point allocation.": "Zweryfikowałem to pytanie na stronie 3 oryginalnego dokumentu egzaminacyjnego, w tym jego diagram i przydział punktów.",
+  "Impact absorption and biomechanical protection": "Absorpcja oddziaływania i ochrona biomechaniczna",
+  "Impulse, constant force": "Impuls, stała siła",
+  "Impulse–momentum theorem": "Teoria impulsu rozpędu",
+  "In previous lessons, we often assumed frictionless surfaces and negligible air resistance. Real physical and biological systems rarely satisfy these conditions.": "W poprzednich lekcjach często zakładaliśmy, że powierzchnie bez tarcia i nieistotny opór powietrza. Prawdziwe systemy fizyczne i biologiczne rzadko spełniają te warunki.",
+  "Inclined-plane normal force": "Przyspieszona siła normalna",
+  "Inertia tensors and gyroscopic effects": "Tenzory inercyjne i efekty żyroskopowe",
+  "Instantaneous power": "Moc chwilowa",
+  "Kinetic energy": "Energia kinetyczna",
+  "Kinetic energy from momentum": "Energia kinetyczna z pędu",
+  "Kinetic friction": "Tarcie kinetyczne",
+  "Kinetic, gravitational and elastic potential energy": "Energia potencjalna kinetyczna, grawitacyjna i elastyczna",
+  "Klocek o masie": "Klocek o masie",
+  "Klocek o masie 10 kg jest ciągnięty siłą 50 N pod kątem 30° powyżej poziomu. Współczynnik tarcia kinetycznego wynosi 0,2.": {
+    "pl": "Klocek o masie 10 kg jest ciągnięty siłą 50 N pod kątem 30° powyżej poziomu. Współczynnik tarcia kinetycznego wynosi 0,2.",
+    "en": "A 10 kg block is pulled by a force of 50 N at an angle of 30° above the level. The coefficient of kinetic friction is 0.2."
+  },
+  "Klocek o masie 5 kg przesuwa się po poziomej powierzchni na odległość 10 m. Działa na niego siła 40 N, skierowana pod kątem 60° względem poziomu, oraz siła tarcia o wartości 8 N.": {
+    "pl": "Klocek o masie 5 kg przesuwa się po poziomej powierzchni na odległość 10 m. Działa na niego siła 40 N, skierowana pod kątem 60° względem poziomu, oraz siła tarcia o wartości 8 N.",
+    "en": "The 5 kg pad moves across the horizontal surface at a distance of 10 m. The force of 40 N, directed at an angle of 60° from the level, and the friction force of 8 N."
+  },
+  "Klocek o masie 8 kg spoczywa na poziomym podłożu. Współczynniki tarcia wynoszą:": {
+    "pl": "Klocek o masie 8 kg spoczywa na poziomym podłożu. Współczynniki tarcia wynoszą:",
+    "en": "A block of 8 kg weight rests on a horizontal substrate. The friction coefficients are:"
+  },
+  "Krążek hokejowy po uderzeniu uzyskał szybkość 14 m/s. Przesunął się po lodzie o 28 m przed zatrzymaniem. Przyjmujemy stałą siłę tarcia kinetycznego i pomijamy pozostałe siły poziome.": {
+    "pl": "Krążek hokejowy po uderzeniu uzyskał szybkość 14 m/s. Przesunął się po lodzie o 28 m przed zatrzymaniem. Przyjmujemy stałą siłę tarcia kinetycznego i pomijamy pozostałe siły poziome.",
+    "en": "The hockey puck after impact gained a speed of 14 m/s. It moved on ice by 28 m before stopping. We adopt a constant kinetic friction force and skip the remaining horizontal forces."
+  },
+  "Krążek ślizga się po poziomej powierzchni z szybkością początkową 20 m/s. Współczynnik tarcia kinetycznego wynosi 0,25.": {
+    "pl": "Krążek ślizga się po poziomej powierzchni z szybkością początkową 20 m/s. Współczynnik tarcia kinetycznego wynosi 0,25.",
+    "en": "The disc slides on a horizontal surface with an initial speed of 20 m/s. The coefficient of kinetic friction is 0,25."
+  },
+  "Linear drag": "Przeciąganie liniowe",
+  "Linear-drag terminal speed": "Prędkość terminala Linear- drag",
+  "May 2023 examination archive — task 3.2": "Maj 2023 archiwum egzaminacyjne zadanie 3.2",
+  "Mechanical energy": "Energia mechaniczna",
+  "Mechanical work, energy and power": "Roboty mechaniczne, energia i energia",
+  "Modelowy pojazd porusza się po poziomym zakręcie o promieniu 80 m. Współczynnik tarcia statycznego wynosi 0,5.": {
+    "pl": "Modelowy pojazd porusza się po poziomym zakręcie o promieniu 80 m. Współczynnik tarcia statycznego wynosi 0,5.",
+    "en": "The model vehicle moves on a horizontal curve with a radius of 80 m. The static friction coefficient is 0.5."
+  },
+  "Molecular collisions and reaction mechanisms": "Kolizje molekularne i mechanizmy reakcji",
+  "Molecular rotation and rotational spectroscopy": "Rotacja molekularna i spektroskopia rotacyjna",
+  "Moment of inertia and rotational kinetic energy": "Moment bezwładności i energii kinetycznej obrotowej",
+  "Momentum": "Momentum",
+  "Momentum and impulse": "Momentum i impuls",
+  "Momentum conservation": "Ochrona momentum",
+  "Newton's laws describe how forces change motion. Momentum allows us to investigate entire systems of interacting bodies without necessarily knowing every individual force involved.": "Prawa Newtona opisują, jak zmienia się ruch sił. Momentum pozwala nam badać całe systemy oddziałujących ciał, nie znając koniecznie każdej z nich.",
+  "Next lesson — Lesson 25/170": "Następna lekcja Lekcja 25 / 170",
+  "Next lesson — Lesson 26/170": "Następna lekcja Lekcja 26 / 170",
+  "Next lesson — Lesson 27/170": "Następna lekcja Lekcja 27 / 170",
+  "Next lesson — Lesson 28/170": "Następna lekcja Lekcja 28 / 170",
+  "Notice that changing mass changes the required centripetal force, but not acceleration when radius and angular speed are fixed.": "Zauważcie, że zmiana masy zmienia wymaganą siłę środkową, ale nie przyspiesza się przy ustawianiu promienia i prędkości kątowej.",
+  "Notice that increasing mass increases both potential and kinetic energy, but does not change the speed at a given falling distance in this idealized model.": "Zauważ, że rosnąca masa zwiększa zarówno potencjał, jak i energię kinetyczną, ale nie zmienia prędkości przy danej odległości spadania w tym wyidealizowanym modelu.",
+  "Oblicz czas hamowania krążka.": {
+    "pl": "Oblicz czas hamowania krążka.",
+    "en": "Calculate the brake time of the disc."
+  },
+  "Oblicz częstotliwość, okres oraz wartość prędkości kątowej.": {
+    "pl": "Oblicz częstotliwość, okres oraz wartość prędkości kątowej.",
+    "en": "Calculate frequency, period and value of angular speed."
+  },
+  "Oblicz graniczną minimalną szybkość w najwyższym i najniższym punkcie toru. Wyznacz napięcie nici w najniższym punkcie dla tego przypadku granicznego.": {
+    "pl": "Oblicz graniczną minimalną szybkość w najwyższym i najniższym punkcie toru. Wyznacz napięcie nici w najniższym punkcie dla tego przypadku granicznego.",
+    "en": "Calculate the limit minimum speed at the highest and lowest track point. Set the thread voltage at the lowest point for this border case."
+  },
+  "Oblicz jego początkową energię potencjalną, końcową energię kinetyczną oraz szybkość tuż przed uderzeniem o podłoże.": {
+    "pl": "Oblicz jego początkową energię potencjalną, końcową energię kinetyczną oraz szybkość tuż przed uderzeniem o podłoże.",
+    "en": "Calculate its initial potential energy, final kinetic energy, and speed just before hitting the ground."
+  },
+  "Oblicz początkowy pęd, zmianę pędu oraz wartość średniej siły wypadkowej, jeżeli zderzenie trwa 0,025 s.": {
+    "pl": "Oblicz początkowy pęd, zmianę pędu oraz wartość średniej siły wypadkowej, jeżeli zderzenie trwa 0,025 s.",
+    "en": "Calculate the initial momentum, momentum change and average accident force if the collision takes 0.025 s."
+  },
+  "Oblicz początkową energię potencjalną, pracę tarcia, końcową energię kinetyczną oraz szybkość ciała na dole równi.": {
+    "pl": "Oblicz początkową energię potencjalną, pracę tarcia, końcową energię kinetyczną oraz szybkość ciała na dole równi.",
+    "en": "Calculate initial potential energy, friction, final kinetic energy, and body speed at the bottom equal."
+  },
+  "Oblicz początkową energię sprężystości oraz końcową szybkość klocka. Wyjaśnij, jak zmieniłaby się szybkość przy dwukrotnym zwiększeniu początkowego ściśnięcia sprężyny.": {
+    "pl": "Oblicz początkową energię sprężystości oraz końcową szybkość klocka. Wyjaśnij, jak zmieniłaby się szybkość przy dwukrotnym zwiększeniu początkowego ściśnięcia sprężyny.",
+    "en": "Calculate the initial energy of the spring and the final speed of the block. Explain how the speed would change with a double increase in the initial compression of the spring."
+  },
+  "Oblicz popęd siły, zmianę pędu oraz prędkość końcową ciała, jeżeli początkowo spoczywało.": {
+    "pl": "Oblicz popęd siły, zmianę pędu oraz prędkość końcową ciała, jeżeli początkowo spoczywało.",
+    "en": "Calculate the force drive, the momentum change, and the final speed of the body if it was at first resting."
+  },
+  "Oblicz pracę siły przyłożonej, pracę tarcia oraz zmianę energii kinetycznej klocka.": {
+    "pl": "Oblicz pracę siły przyłożonej, pracę tarcia oraz zmianę energii kinetycznej klocka.",
+    "en": "Calculate applied force, friction work and change of the kinetic energy of the block."
+  },
+  "Oblicz pracę użyteczną, średnią moc użyteczną oraz średnią moc dostarczaną do silnika.": {
+    "pl": "Oblicz pracę użyteczną, średnią moc użyteczną oraz średnią moc dostarczaną do silnika.",
+    "en": "Calculate the useful work, average useful power and average power supplied to the engine."
+  },
+  "Oblicz przybliżoną entalpię reakcji, określ jej charakter energetyczny i wyjaśnij, dlaczego samo zrywanie wiązań nie jest źródłem uwalnianej energii.": {
+    "pl": "Oblicz przybliżoną entalpię reakcji, określ jej charakter energetyczny i wyjaśnij, dlaczego samo zrywanie wiązań nie jest źródłem uwalnianej energii.",
+    "en": "Calculate the approximate entalope of the reaction, determine its energy nature and explain why breaking ties is not the source of the energy released."
+  },
+  "Oblicz prędkość drugiego łyżwiarza oraz całkowitą energię kinetyczną układu po odepchnięciu. Wyjaśnij pochodzenie tej energii.": {
+    "pl": "Oblicz prędkość drugiego łyżwiarza oraz całkowitą energię kinetyczną układu po odepchnięciu. Wyjaśnij pochodzenie tej energii.",
+    "en": "Calculate the speed of the second skater and the total kinetic energy of the system when pushed away. Explain the origin of this energy."
+  },
+  "Oblicz prędkość graniczną oraz przyspieszenie ciała skierowane w dół w chwili, gdy jego szybkość wynosi 10 m/s.": {
+    "pl": "Oblicz prędkość graniczną oraz przyspieszenie ciała skierowane w dół w chwili, gdy jego szybkość wynosi 10 m/s.",
+    "en": "Calculate the limit speed and acceleration of the body facing downwards at a time when its speed is 10 m/s."
+  },
+  "Oblicz prędkość kątową, przyspieszenie dośrodkowe oraz stosunek tego przyspieszenia do": {
+    "pl": "Oblicz prędkość kątową, przyspieszenie dośrodkowe oraz stosunek tego przyspieszenia do",
+    "en": "Calculate the angular speed, the centre acceleration and the ratio of this acceleration to"
+  },
+  "Oblicz prędkość połączonych wózków, początkową i końcową energię kinetyczną oraz ilość energii kinetycznej przekształconej w inne formy.": {
+    "pl": "Oblicz prędkość połączonych wózków, początkową i końcową energię kinetyczną oraz ilość energii kinetycznej przekształconej w inne formy.",
+    "en": "Calculate the speed of the combined trolleys, the initial and final kinetic energy and the amount of kinetic energy converted into other forms."
+  },
+  "Oblicz siłę reakcji podłoża, wartość tarcia, poziomą siłę wypadkową i przyspieszenie klocka podczas poślizgu do przodu.": {
+    "pl": "Oblicz siłę reakcji podłoża, wartość tarcia, poziomą siłę wypadkową i przyspieszenie klocka podczas poślizgu do przodu.",
+    "en": "Calculate the ground reaction force, friction value, horizontal accident force and acceleration of the lock during sliding forward."
+  },
+  "Oblicz szybkość liniową, przyspieszenie dośrodkowe i wartość siły dośrodkowej.": {
+    "pl": "Oblicz szybkość liniową, przyspieszenie dośrodkowe i wartość siły dośrodkowej.",
+    "en": "Calculate linear speed, central acceleration, and the value of the centre force."
+  },
+  "Oblicz wartość opóźnienia, czas hamowania i drogę hamowania.": {
+    "pl": "Oblicz wartość opóźnienia, czas hamowania i drogę hamowania.",
+    "en": "Calculate the deceleration, braking time and braking path."
+  },
+  "Oblicz wartość siły przy wydłużeniu wiązania o 4 pm. Wyraź wynik w niutonach i nanoniutonach. Określ zwrot siły.": {
+    "pl": "Oblicz wartość siły przy wydłużeniu wiązania o 4 pm. Wyraź wynik w niutonach i nanoniutonach. Określ zwrot siły.",
+    "en": "Calculate the force value when the binding is extended by 4 pm. Express the result in Newtons and nanonutones. Specify the force return."
+  },
+  "Oblicz wykonaną pracę, całkowity modelowy wydatek energii metabolicznej oraz jego równoważnik w kilokaloriach.": {
+    "pl": "Oblicz wykonaną pracę, całkowity modelowy wydatek energii metabolicznej oraz jego równoważnik w kilokaloriach.",
+    "en": "Calculate the work done, the total model metabolic energy expenditure and its equivalent in kilocories."
+  },
+  "Oblicz średnią siłę wypadkową w obu przypadkach oraz wyjaśnij, dlaczego wydłużenie czasu hamowania może ograniczać obciążenia mechaniczne.": {
+    "pl": "Oblicz średnią siłę wypadkową w obu przypadkach oraz wyjaśnij, dlaczego wydłużenie czasu hamowania może ograniczać obciążenia mechaniczne.",
+    "en": "Calculate the average accident force in both cases and explain why an increase in braking time can reduce mechanical loads."
+  },
+  "Oblicz, jak zmieni się ich prędkość graniczna, przy pozostałych parametrach niezmienionych.": {
+    "pl": "Oblicz, jak zmieni się ich prędkość graniczna, przy pozostałych parametrach niezmienionych.",
+    "en": "Calculate how their limit speed changes, with the other parameters unchanged."
+  },
+  "Określ, jak zwiększenie szybkości ciała wpływa na kąt odchylenia nici oraz jej napięcie.": {
+    "pl": "Określ, jak zwiększenie szybkości ciała wpływa na kąt odchylenia nici oraz jej napięcie.",
+    "en": "Specify how the increase in body speed affects the angle of the thread deflection and its voltage."
+  },
+  "Original CKE examination — May 2021, pages 4–5": "Oryginalne badanie CKE z maja 2021 r., strony 4 z 5",
+  "Original examination paper — page 3": "Oryginalny papier egzaminacyjny strona 3",
+  "Original examination paper — pages 2–3": "Oryginalny papier egzaminacyjny Simpsonpages 2 Simpson3",
+  "Original exercises with proposed scoring. Przyjmij": "Oryginalne ćwiczenia z proponowanym punktażem. Przyjemność",
+  "Part IV — Actual historical CKE examination": "Część IV Rzeczywiste historyczne badanie CKE",
+  "Part VII — Interactive circular motion laboratory": "Część VII Interaktywne okrągłe laboratorium ruchu",
+  "Part VII — Interactive energy laboratory": "Część VII Interaktywne laboratorium energetyczne",
+  "Part VIII — Formula sheet": "Część VIII Wzór arkusza",
+  "Perfectly inelastic collision": "Całkowicie nieelastyczne zderzenie",
+  "Piłka o masie 0,4 kg porusza się w kierunku ściany z szybkością 12 m/s. Po odbiciu porusza się przeciwnie z szybkością 8 m/s.": {
+    "pl": "Piłka o masie 0,4 kg porusza się w kierunku ściany z szybkością 12 m/s. Po odbiciu porusza się przeciwnie z szybkością 8 m/s.",
+    "en": "The ball weighing 0.4 kg moves towards the wall at a rate of 12 m/s. After reflection, it moves the opposite at a speed of 8 m/s."
+  },
+  "Po odwirowaniu pełnej krwi uzyskano trzy warstwy.": {
+    "pl": "Po odwirowaniu pełnej krwi uzyskano trzy warstwy.",
+    "en": "After centrifugation of whole blood, three layers were obtained."
+  },
+  "Podaj ich główne składniki i wyjaśnij, dlaczego zwiększenie prędkości obrotowej wirówki wpływa na proces rozdzielania składników próbki.": {
+    "pl": "Podaj ich główne składniki i wyjaśnij, dlaczego zwiększenie prędkości obrotowej wirówki wpływa na proces rozdzielania składników próbki.",
+    "en": "Specify their main ingredients and explain why increasing the rotational speed of the centrifuge affects the process of separating the components of the sample."
+  },
+  "Podczas dwóch modelowych prób lądowania zmiana pionowego pędu człowieka wynosi 180 kg·m/s.": {
+    "pl": "Podczas dwóch modelowych prób lądowania zmiana pionowego pędu człowieka wynosi 180 kg·m/s.",
+    "en": "During two model landing attempts, the change in the vertical momentum of the man is 180 kg·m/s."
+  },
+  "Pomiń wypór.": "Pomian wypór.",
+  "Położenie ciała opisują funkcje:": {
+    "pl": "Położenie ciała opisują funkcje:",
+    "en": "The position of the body describes the functions:"
+  },
+  "Quadratic drag": "Przeciąganie kwadratowe",
+  "Quadratic-drag terminal speed": "Prędkość końcowa quadratic- drag",
+  "Recoil and propulsion": "Odtlenianie i napęd",
+  "Recoil from rest": "Odliczanie z wypoczynku",
+  "Reconstructed diagram, based on the original examination. Not an exact reproduction.": "Zrekonstruowany schemat, oparty na pierwotnym badaniu. Nie jest to dokładny reprodukcja.",
+  "Relative centrifugal acceleration": "Względne przyspieszenie odśrodkowe",
+  "Restitution [ADV]": "Restytucja [ADV]",
+  "Reveal complete derivation": "Ujawnienie pełnego pochodzenia",
+  "Reynolds number [ADV]": "Numer Reynoldsa [ADV]",
+  "Rolling motion and equilibrium of rigid bodies": "Ruch obrotowy i równowaga sztywnych korpusów",
+  "Rotating systems and artificial gravity": "Systemy obrotowe i sztuczna grawitacja",
+  "Rotational dynamics — torque, moment of inertia and angular momentum": "Dynamika obrotowa moment obrotowy, moment bezwładności i pędu kątowego",
+  "Rozłóż początkową prędkość kuli K₁ na składowe wzdłuż obu osi. Wyznacz kierunki ruchu kul po zderzeniu.": {
+    "pl": "Rozłóż początkową prędkość kuli K₁ na składowe wzdłuż obu osi. Wyznacz kierunki ruchu kul po zderzeniu.",
+    "en": "Spread the initial K1 ball speed to the components along both axles. Set the direction of motion of the ball after collision."
+  },
+  "Równia pochyła jest nachylona pod kątem 45°. Współczynnik tarcia statycznego wynosi 0,6, natomiast kinetycznego 0,4.": {
+    "pl": "Równia pochyła jest nachylona pod kątem 45°. Współczynnik tarcia statycznego wynosi 0,6, natomiast kinetycznego 0,4.",
+    "en": "The slope is inclined at 45°. The static friction coefficient is 0.6, while the kinetic coefficient is 0.4."
+  },
+  "Sequential efficiency": "Sprawność sekwencyjna",
+  "Silnik podnosi ładunek o masie 200 kg na wysokość 15 m w ciągu 10 s. Sprawność procesu wynosi 80%.": {
+    "pl": "Silnik podnosi ładunek o masie 200 kg na wysokość 15 m w ciągu 10 s. Sprawność procesu wynosi 80%.",
+    "en": "The engine raises a load of 200 kg to 15 m in 10 s. Process efficiency is 80%."
+  },
+  "Skeletal levers, muscle forces and joint mechanics": "Dźwignia szkieletowa, siły mięśniowe i mechanika stawów",
+  "Sliding braking distance": "Odległość hamowania przesuwanego",
+  "Source verification: the historical questions were checked directly against screenshots of pages 4–5 of the original May 2021 CKE paper. The remaining exercises are original. The simulator and diagrams are educational models; the centrifugation and artificial-gravity examples use idealized assumptions. The complete official CKE requirement audit remains outstanding.": "Weryfikacja źródła: pytania historyczne zostały sprawdzone bezpośrednio na podstawie zrzutów ekranu stron 4, 5 oryginalnego papieru CKE z maja 2021 r. Pozostałe ćwiczenia są oryginalne. Symulator i diagramy są modele edukacyjne; przykłady wirówki i grawitacyjne wykorzystują idealizowane założenia. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Sprawdź, czy początkowo nieruchomy klocek zacznie się zsuwać. Oblicz jego przyspieszenie podczas zsuwania.": {
+    "pl": "Sprawdź, czy początkowo nieruchomy klocek zacznie się zsuwać. Oblicz jego przyspieszenie podczas zsuwania.",
+    "en": "See if the motionless block starts to slide at first. Calculate its acceleration while sliding."
+  },
+  "Sprężynę o współczynniku sprężystości 600 N/m ściśnięto o 20 cm. Następnie cała zgromadzona energia sprężystości została przekazana klockowi o masie 1,5 kg.": {
+    "pl": "Sprężynę o współczynniku sprężystości 600 N/m ściśnięto o 20 cm. Następnie cała zgromadzona energia sprężystości została przekazana klockowi o masie 1,5 kg.",
+    "en": "The 600 N/m spring was pressed by 20 cm. Then all the accumulated energy of the spring was transferred to a 1.5 kg block."
+  },
+  "Static equilibrium on slope": "Równowaga statyczna na nachyleniu",
+  "Static friction": "Tarcie statyczne",
+  "Stała sprężystości w uproszczonym modelu wiązania chemicznego wynosi 500 N/m.": {
+    "pl": "Stała sprężystości w uproszczonym modelu wiązania chemicznego wynosi 500 N/m.",
+    "en": "The elasticity constant in the simplified chemical bond model is 500 N/m."
+  },
+  "Stokes' law [ADV]": "Prawo Stokesa [ADV]",
+  "Tangential speed": "Prędkość czołowa",
+  "Tarcza wykonuje 240 obrotów na minutę.": "Tarcza wyciąga 240 obrotów na minutę.",
+  "The historical Matura question was verified using the original May 2017 paper, including a visual inspection of page 3. Its diagrams were independently reconstructed. The remaining exercises are original. Noether's theorem, restitution coefficients and quantum applications are supplementary extensions. The complete official CKE requirement audit remains outstanding.": "Historyczne pytanie Matura zostało zweryfikowane przy użyciu oryginalnego papieru maja 2017, w tym wizualnej kontroli strony 3. Jej diagramy zostały niezależnie zrekonstruowane. Pozostałe ćwiczenia są oryginalne. Teoria Noetera, współczynniki restytucji i kwantowe zastosowania są dodatkowe rozszerzenia. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "The historical Matura task was verified against a published secondary examination archive, rather than directly against the original CKE PDF. The remaining exercises are original. The metabolic calculations use hypothetical efficiency values, and energy landscapes and integral calculus are supplementary. The official requirement-by-requirement CKE audit remains outstanding.": "Historyczne zadanie Matura zostało zweryfikowane w stosunku do opublikowanego archiwum wtórnego badania, a nie bezpośrednio do oryginalnego CKE PDF. Pozostałe ćwiczenia są oryginalne. Obliczenia metaboliczne wykorzystują hipotetyczne wartości wydajności, a pejzaże energetyczne i całkowe kalkulacje są uzupełniające. Oficjalna kontrola CKE wymagania pozostają niezmienione.",
+  "The historical examination questions were checked against the extracted text of the original CKE paper, with visual confirmation of page 3. The page 2 screenshot failed to load. All other exercises are original. Young's modulus, detailed fluid dynamics and Stokes' law are supplementary extensions. The complete official CKE requirement audit remains outstanding.": "Pytania z badania historycznego zostały sprawdzone pod kątem ekstrahowanego tekstu oryginalnego papieru CKE, z wizualnym potwierdzeniem strony 3. Zrzut ekranu strony 2 nie udało się wczytać. Wszystkie inne ćwiczenia są oryginalne. Moduł Young 'a, szczegółowa dynamika płynów i prawo Stokesa są rozszerzeniami uzupełniającymi. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "This actual examination problem combines inclined planes, friction, Newton's laws, trigonometry and mechanical work. You now have all the mathematical and physical tools required to solve it.": "Ten rzeczywisty problem badania łączy nachylone płaszczyzny, tarcie, prawa Newtona, trygonometria i pracy mechanicznej. Teraz masz wszystkie narzędzia matematyczne i fizyczne wymagane do rozwiązania go.",
+  "This examination problem combines the kinematics and dynamics we have studied in the last three lessons. The following is a paraphrase of the archived CKE paper.": "Ten problem badania łączy kinematykę i dynamikę, które studiowaliśmy w ostatnich trzech lekcjach. Poniżej znajduje się parafrazę zarchiwizowanego papieru CKE.",
+  "This problem combines Newton's laws, vector decomposition, momentum conservation and elastic collision mechanics.": "Problem ten łączy w sobie prawa Newtona, rozkład wektorowy, zachowanie pędu i elastyczną mechanikę kolizji.",
+  "Today we connect Newtonian mechanics, trigonometry, vectors and energy conservation with rotating physical systems.": "Dziś łączymy newtonowską mechanikę, trygonometrię, wektory i oszczędzanie energii z obracającymi się systemami fizycznymi.",
+  "Today we investigate how mechanical interactions dissipate energy, restrict movement, enable locomotion and determine the behaviour of materials.": "Dziś badamy, w jaki sposób interakcje mechaniczne rozpraszają energię, ograniczają ruch, umożliwiają lokomotywację i określają zachowanie materiałów.",
+  "Total acceleration": "Całkowite przyspieszenie",
+  "Unlike Newton's laws, which describe individual forces and accelerations, energy methods often allow us to calculate the outcome of an entire physical process without knowing every detail of its trajectory.": "W przeciwieństwie do prawa Newtona, które opisuje poszczególne siły i przyspieszanie, metody energetyczne często pozwalają nam obliczyć wynik całego procesu fizycznego, nie wiedząc o każdym szczególe jego trajektorii.",
+  "Upward angled pulling": "Ciągnięcie w górę kątowe",
+  "Use": "Stosowanie",
+  "Uzasadnij, dlaczego podczas tego zderzenia składowe prędkości wzdłuż osi II pozostają niezmienione.": {
+    "pl": "Uzasadnij, dlaczego podczas tego zderzenia składowe prędkości wzdłuż osi II pozostają niezmienione.",
+    "en": "Explain why the components of the speed along axis II remain unchanged during this collision."
+  },
+  "Uzupełnij diagram o siłę napięcia nici oraz siłę wypadkową działającą na ciało B. Zachowaj prawidłowe proporcje wektorów.": {
+    "pl": "Uzupełnij diagram o siłę napięcia nici oraz siłę wypadkową działającą na ciało B. Zachowaj prawidłowe proporcje wektorów.",
+    "en": "Complete the diagram with the tension strength of the thread and the accident force acting on body B. Keep correct vector proportions."
+  },
+  "Vector equations and conservation laws": "Równania wektorowe i przepisy dotyczące ochrony",
+  "Vertical circle: minimum bottom speed": "Pionowe koło: minimalna prędkość dolna",
+  "Vertical circle: minimum top speed": "Pionowe koło: minimalna prędkość maksymalna",
+  "W hipotetycznej reakcji gazowej łączna energia potrzebna do zerwania wiązań wynosi 950 kJ na mol reakcji, natomiast podczas tworzenia wiązań uwalnia się 1200 kJ na mol reakcji.": {
+    "pl": "W hipotetycznej reakcji gazowej łączna energia potrzebna do zerwania wiązań wynosi 950 kJ na mol reakcji, natomiast podczas tworzenia wiązań uwalnia się 1200 kJ na mol reakcji.",
+    "en": "In a hypothetical gas reaction, the total energy needed to break bonds is 950 kJ per mol of reaction, while in the formation of bonds 1200 kJ per mol of reaction is released."
+  },
+  "W kolejnym doświadczeniu szybkość początkowa krążka wynosi 7 m/s. Wyznacz drogę hamowania w tych samych warunkach.": {
+    "pl": "W kolejnym doświadczeniu szybkość początkowa krążka wynosi 7 m/s. Wyznacz drogę hamowania w tych samych warunkach.",
+    "en": "In another experience, the starting speed of the disc is 7 m/s. Set the braking path under the same conditions."
+  },
+  "W modelowym doświadczeniu człowiek generuje zewnętrzną moc mechaniczną 150 W przez 20 minut. Przyjmij sprawność mechaniczną 25%.": {
+    "pl": "W modelowym doświadczeniu człowiek generuje zewnętrzną moc mechaniczną 150 W przez 20 minut. Przyjmij sprawność mechaniczną 25%.",
+    "en": "In model experience, man generates an external mechanical power of 150 W for 20 minutes. Take mechanical efficiency of 25%."
+  },
+  "W modelu sedymentacji opartym na prawie Stokesa promień cząstek zwiększono trzykrotnie, a lepkość płynu dwukrotnie.": {
+    "pl": "W modelu sedymentacji opartym na prawie Stokesa promień cząstek zwiększono trzykrotnie, a lepkość płynu dwukrotnie.",
+    "en": "In a sedimentation model based on Stokes' law, the particle radius was increased three times and the fluid viscosity doubled."
+  },
+  "W pierwszej próbie czas hamowania wynosi 0,06 s, a w drugiej 0,30 s.": {
+    "pl": "W pierwszej próbie czas hamowania wynosi 0,06 s, a w drugiej 0,30 s.",
+    "en": "In the first test, the braking time is 0.06 s and in the second 0.30 s."
+  },
+  "We will establish the rotational equivalents of mass, force, momentum and kinetic energy, completing the transition from point-particle mechanics to the dynamics of extended bodies.": "Ustalimy równoważniki obrotowe masy, siły, pędu i energii kinetycznej, kończąc przejście od mechaniki cząstek punktowych do dynamiki rozszerzonych ciał.",
+  "We will introduce one of the most powerful principles in physics: conservation of momentum, from collisions between individual particles to the motion of macroscopic systems.": "Wprowadzimy jedną z najpotężniejszych zasad fizyki: zachowanie pędu, od kolizji pomiędzy poszczególnymi cząstkami do ruchu systemów makroskopowych.",
+  "We will investigate why a body travelling at constant speed can nevertheless accelerate, and how rotational motion enables scientific techniques such as centrifugation and ultracentrifugation.": "Zbadamy, dlaczego ciało podróżujące ze stałą prędkością może jednak przyspieszyć, i jak ruch obrotowy umożliwia techniki naukowe, takie jak odwirowanie i ultracentrywirówka.",
+  "Wirówka posiada promień roboczy 0,15 m i wykonuje 2000 obrotów na minutę.": "Wirówka posiada promocję roboczy 0,15 m i wykaże 2000 obrotów na minutę.",
+  "Work–energy theorem": "Teoria energii obliczeniowej pracy",
+  "Work–energy theorem and efficiency": "Teoria i efektywność energetyczna pracy",
+  "Wyjaśnij rolę ATP w funkcjonowaniu komórki. Podaj dwa procesy wykorzystujące sprzężenie z hydrolizą ATP i wyjaśnij, dlaczego komórka musi stale odtwarzać jego zasoby.": {
+    "pl": "Wyjaśnij rolę ATP w funkcjonowaniu komórki. Podaj dwa procesy wykorzystujące sprzężenie z hydrolizą ATP i wyjaśnij, dlaczego komórka musi stale odtwarzać jego zasoby.",
+    "en": "Explain the role of ATP in the function of the cell. Enter two processes that use the ATP hydrolysis and explain why the cell must continuously reproduce its resources."
+  },
+  "Wyjaśnij znaczenie mazi stawowej i chrząstki stawowej podczas ruchu. Podaj przykład sytuacji, w której tarcie jest korzystne dla funkcjonowania organizmu.": {
+    "pl": "Wyjaśnij znaczenie mazi stawowej i chrząstki stawowej podczas ruchu. Podaj przykład sytuacji, w której tarcie jest korzystne dla funkcjonowania organizmu.",
+    "en": "Explain the meaning of joint synovial and joint cartilage during movement. Give an example of a situation where friction is beneficial for the functioning of the body."
+  },
+  "Wyjaśnij, dlaczego nie każde zderzenie cząsteczek substratów prowadzi do reakcji chemicznej. Uwzględnij dwa warunki skutecznego zderzenia w uproszczonej teorii zderzeń.": "Wyłącznie, zgodnie nie później niż w przypadku części podgrup do celów badawczych chemicznej. Uzględna dla warunków skrajnego zwolnienia w ramach niniejszej dyrektywy.",
+  "Wyjaśnij, w jaki sposób bezwładność endolimfy w kanałach półkolistych umożliwia wykrywanie zmian ruchu obrotowego głowy.": {
+    "pl": "Wyjaśnij, w jaki sposób bezwładność endolimfy w kanałach półkolistych umożliwia wykrywanie zmian ruchu obrotowego głowy.",
+    "en": "Explain how the inertia of the endolymph in the semicircular channels enables the detection of changes in the rotational movement of the head."
+  },
+  "Wyprowadź zależność między wartością opóźnienia, współczynnikiem tarcia kinetycznego i przyspieszeniem ziemskim. Wykaż niezależność wyniku od masy krążka.": {
+    "pl": "Wyprowadź zależność między wartością opóźnienia, współczynnikiem tarcia kinetycznego i przyspieszeniem ziemskim. Wykaż niezależność wyniku od masy krążka.",
+    "en": "Draw the relationship between the delay value, kinetic friction coefficient and the acceleration of the earth. Show the independence of the result from the disc mass."
+  },
+  "Wyprowadź zależność okresu obiegu": "Wywóz zalegalizowanej długości okresu objętego",
+  "Wyznacz graniczną szybkość w uproszczonym modelu oraz wyjaśnij, dlaczego masa pojazdu nie występuje w wyniku.": {
+    "pl": "Wyznacz graniczną szybkość w uproszczonym modelu oraz wyjaśnij, dlaczego masa pojazdu nie występuje w wyniku.",
+    "en": "Determine the limit speed in the simplified model and explain why the mass of the vehicle does not occur as a result."
+  },
+  "Wyznacz maksymalne tarcie statyczne, rzeczywiste tarcie przy przyłożeniu poziomej siły 30 N oraz przyspieszenie po rozpoczęciu poślizgu pod działaniem siły 50 N.": {
+    "pl": "Wyznacz maksymalne tarcie statyczne, rzeczywiste tarcie przy przyłożeniu poziomej siły 30 N oraz przyspieszenie po rozpoczęciu poślizgu pod działaniem siły 50 N.",
+    "en": "Determine the maximum static friction, actual friction when applied to a horizontal force of 30 N and acceleration when the slip starts under a force of 50 N."
+  },
+  "Wyznacz prędkości obu ciał po zderzeniu. Sprawdź, czy zachowane zostały pęd całkowity oraz energia kinetyczna.": {
+    "pl": "Wyznacz prędkości obu ciał po zderzeniu. Sprawdź, czy zachowane zostały pęd całkowity oraz energia kinetyczna.",
+    "en": "Set the speed of both bodies after the collision. Check that the total momentum and kinetic energy are preserved."
+  },
+  "Wyznacz różnicę prac": {
+    "pl": "Wyznacz różnicę prac",
+    "en": "Determine the difference in work"
+  },
+  "Wyznacz wektor prędkości, wektor przyspieszenia oraz wartość przyspieszenia dośrodkowego.": {
+    "pl": "Wyznacz wektor prędkości, wektor przyspieszenia oraz wartość przyspieszenia dośrodkowego.",
+    "en": "Specify the velocity vector, acceleration vector and the value of the centrifugal acceleration."
+  },
+  "Wyznacz współrzędne środka masy. Uzasadnij, dlaczego znajduje się on bliżej cięższego ciała.": {
+    "pl": "Wyznacz współrzędne środka masy. Uzasadnij, dlaczego znajduje się on bliżej cięższego ciała.",
+    "en": "Set the coordinates of the center of mass. Explain why it is closer to the heavier body."
+  },
+  "Wózek o masie 4 kg poruszający się z szybkością 10 m/s zderza się doskonale niesprężyście z wózkiem o masie 6 kg poruszającym się w przeciwnym kierunku z szybkością 5 m/s.": "Wózek o masie 4 kg porowatość z zachowaniem 10 m / s zderza jest doborem nieobecności ze względu na wiek o masie 6 kg porowatej jest w przeznaczeniu Kierunku z zachowaniem 5 m / s.",
+  "Young's modulus [ADV]": "Moduł dla młodzieży [ADV]",
+  "Zadanie 1.1 — 2 pkt": {
+    "pl": "Zadanie 1.1 — 2 pkt",
+    "en": "Task 1.1 — 2 points"
+  },
+  "Zadanie 1.2 — 2 pkt": {
+    "pl": "Zadanie 1.2 — 2 pkt",
+    "en": "Task 1.2 — 2 points"
+  },
+  "Zadanie 1.3 — 2 pkt": {
+    "pl": "Zadanie 1.3 — 2 pkt",
+    "en": "Task 1.3 — 2 point"
+  },
+  "Zadanie 2. Fizyka [4 pkt]": {
+    "pl": "Zadanie 2. Fizyka [4 pkt]",
+    "en": "Task 2. Physics [4 pt]"
+  },
+  "Zadanie 2.1 — 2 pkt": {
+    "pl": "Zadanie 2.1 — 2 pkt",
+    "en": "Task 2.1 — 2 point"
+  },
+  "Zadanie 2.2 — 1 pkt": {
+    "pl": "Zadanie 2.2 — 1 pkt",
+    "en": "Task 2.2 — 1 point"
+  },
+  "Zadanie 2.3 — 3 pkt": {
+    "pl": "Zadanie 2.3 — 3 pkt",
+    "en": "Task 2.3 — 3 point"
+  },
+  "Zadanie 3. Fizyka [4 pkt]": {
+    "pl": "Zadanie 3. Fizyka [4 pkt]",
+    "en": "Task 3. Physics [4 pt]"
+  },
+  "Zadanie 4. Fizyka [4 pkt]": {
+    "pl": "Zadanie 4. Fizyka [4 pkt]",
+    "en": "Task 4. Physics [4 points]"
+  },
+  "Zadanie 6. Matematyka i fizyka [3 pkt]": {
+    "pl": "Zadanie 6. Matematyka i fizyka [3 pkt]",
+    "en": "Task 6. Mathematics and Physics [3 pt]"
+  },
+  "Zadanie 7. Chemia i matematyka [2 pkt]": {
+    "pl": "Zadanie 7. Chemia i matematyka [2 pkt]",
+    "en": "Task 7. Chemistry and mathematics [2 points]"
+  },
+  "Zadanie 8. Biologia i fizyka [3 pkt]": {
+    "pl": "Zadanie 8. Biologia i fizyka [3 pkt]",
+    "en": "Task 8. Biology and Physics [3 pt]"
+  },
+  "Zależność siły wypadkowej działającej na ciało o masie 2 kg od czasu przedstawiono na wykresie.": {
+    "pl": "Zależność siły wypadkowej działającej na ciało o masie 2 kg od czasu przedstawiono na wykresie.",
+    "en": "The relationship between the accident force acting on a body weighing 2 kg since time is shown in the graph."
+  },
+  "albo podnosząc pionowo. Współczynnik tarcia podczas wciągania wynosi": {
+    "pl": "albo podnosząc pionowo. Współczynnik tarcia podczas wciągania wynosi",
+    "en": "The coefficient of friction during pulling is equal to or higher vertically."
+  },
+  "arkusz CKE": "Arkusz CKE",
+  "de Broglie wavelength [ADV]": "de Broglie długość fali [ADV]",
+  "kompas.com": "kompas.com",
+  "można przemieścić na wysokość": "można przedstawić na wycenę",
+  "na dwa sposoby: wciągając go ruchem jednostajnym po równi o kącie nachylenia": "na dzień dzisiejszy: wciąższ go ruchem jednostajnym po równinach o kałcie nachylenia",
+  "od długości nici": {
+    "pl": "od długości nici",
+    "en": "from the length of threads"
+  },
+  "oraz kąta": {
+    "pl": "oraz kąta",
+    "en": "and angle"
+  },
+  "poziom rozszerzony": "pozaziom rozszerzony",
+  "youtube.com": "youtube.com"
 }
