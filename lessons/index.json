@@ -130,5 +130,11 @@
     "pl": "Lekcja 20 · Kombinatoryka, rachunek prawdopodobieństwa i statystyka",
     "en": "Lesson 20 · Combinatorics, probability and statistics",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-21",
+    "pl": "Lekcja 21 · Przestrzeń, czas, ruch i układy odniesienia",
+    "en": "Lesson 21 · Space, time, motion and reference frames",
+    "prompt": "n"
   }
 ]

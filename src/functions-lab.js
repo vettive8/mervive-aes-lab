@@ -16,10 +16,11 @@
   18:["f(x) = x²",["x",-.5,1.5,.1,1],["h",-1,1,.01,.5]],
   19:["V(x) = x(24 − 2x)²",["x (cm)",0,12,.1,2]],
   20:["X ∼ Bin(4, p)",["p",0,1,.01,.25],["k",0,4,1,2]],
+  21:["x′(t) = (v − u)t",["v (m/s)",0,30,1,20],["u (m/s)",0,30,1,10]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -31,6 +32,10 @@
    input.type="range";Object.assign(input,{min,max,step,value:start,defaultValue:start});
    const shifts = lang==="pl" ? ["Przesunięcie poziome","Przesunięcie pionowe","Skala pionowa"] : ["Horizontal shift","Vertical shift","Vertical scale"];
    const growthLabels=lang==="pl" ? ["Wartość początkowa","Zmiana na okres (%)","Liczba okresów"] : ["Initial quantity","Change per period (%)","Periods"];
+   if(model===21){
+    const actor=name.startsWith("v") ? (lang==="pl"?"Pociąg":"Train") : (lang==="pl"?"Obserwator":"Observer");
+    label.append(actor+" · ");
+   }
    label.append((model==="growth" ? growthLabels[panel.querySelectorAll("input").length] : model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : model===16 ? name+" (cm)" : name)+" = ",value,input);panel.append(label);
    input.oninput=draw;
    return {input,value};
@@ -118,6 +123,13 @@
      paths=coefficients.map((_,k)=>[[k,0],[k,probability(k)]]);
      dots=[[b,probability(b)]];
      result="P(X = "+b+") = "+format(100*probability(b))+"%";
+     break;
+    }
+    case 21:{
+     xmin=0;xmax=5;ymin=-150;ymax=150;
+     fn=t=>(a-b)*t;dots=[[5,fn(5)]];
+     const pl=lang==="pl";
+     result=(pl?"Prędkość względem obserwatora":"Velocity relative to observer")+" = "+format(a-b)+" m/s   ·   x′(5 s) = "+format(fn(5))+" m";
      break;
     }
     case "growth":{

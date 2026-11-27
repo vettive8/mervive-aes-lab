@@ -3761,5 +3761,180 @@
   "– Position, displacement, distance and trajectories.": "Pozycja, przesunięcie, odległość i trajektorie.",
   "– Relative motion and Galilean transformations.": "Względny ruch i transformacje Galilejskie.",
   "– Space, time and physical reference frames.": "Obudowa przestrzeni, czas i ramy odniesienia fizycznego.",
-  "– The distinction between classical space and relativistic spacetime.": "Rozróżnienie między przestrzenią klasyczną a przestrzenią relatywistyczną."
+  "– The distinction between classical space and relativistic spacetime.": "Rozróżnienie między przestrzenią klasyczną a przestrzenią relatywistyczną.",
+  ", prędkość względem drugiego układu oraz przyspieszenie.": {
+    "pl": ", prędkość względem drugiego układu oraz przyspieszenie.",
+    "en": ", speed relative to the second system and acceleration."
+  },
+  "1. Convert 72 km/h into m/s.": "1. Przelicz 72 km / h na m / s.",
+  "1/28 modules": "Moduły 1 / 28",
+  "10. Two objects approach each other at a combined speed of 15 m/s from 300 m apart. When do they meet?": "10. Dwa obiekty zbliżają się do siebie z prędkością 15 m / s od 300 m od siebie. Kiedy się spotykają?",
+  "11. A frame moves at 4 m/s. An object has x = 30 m at t = 5 s. Find x′ if origins initially coincided.": "11. Rama porusza się przy 4 m / s. Obiekt ma x = 30 m przy t = 5 s. Znajdź x ′ jeśli początkowe pochodzenie początkowo zbiega się.",
+  "12. A wheel rolls without slipping at 8 m/s. Find the ground-relative speed of its top and bottom points.": "12. Koła toczą się bez poślizgu w 8 m / s. Znajdź względną prędkość jego górnych i dolnych punktów.",
+  "2. Convert 15 m/s into km/h.": "2. Przelicz 15 m / s na km / h.",
+  "3. Walk 6 m east and 8 m north. Find distance and displacement magnitude.": "3. Spacer 6 m na wschód i 8 m na północ. Znajdź odległość i wielkość przemieszczenia.",
+  "4. Complete a full circular lap of radius 10 m. Find distance and displacement.": "4. Ukończ pełne okrążenie okrągłe o promieniu 10 m. Znajdź odległość i przesunięcie.",
+  "5. Travel 600 m in 120 seconds. Find average speed.": "5. Podróż 600 m w 120 sekund. Znajdź średnią prędkość.",
+  "6. Two cars travel east at 25 and 15 m/s. Find their relative speed.": "6. Dwa samochody poruszają się na wschód o 25 i 15 m / s. Znajdź ich względną prędkość.",
+  "7. Two cars approach each other at 20 and 30 m/s. Find their closing speed.": "7. Dwa samochody zbliżają się do siebie o 20 i 30 m / s. Znajdź ich prędkość zamykania.",
+  "8. A train moves east at 20 m/s. A passenger walks west at 2 m/s relative to the train. Find ground-relative velocity.": "8. Pociąg porusza się na wschód o 20 m / s. Pasażer porusza się na zachód o 2 m / s względem pociągu.",
+  "9. A boat moves north at 12 m/s relative to water flowing east at 5 m/s. Find its ground-relative speed.": "9. Łódź porusza się na północ o 12 m / s w stosunku do wody płynącej na wschód o 5 m / s. Znajdź swoją prędkość względną.",
+  "AES — Lesson 21/170": "AES Superior Lesson 21 / 170",
+  "Adapted diagram with A at the top, B on the right, C at the bottom and D on the left.": "Dostosowany schemat z A na górze, B na prawej, C na dole i D na lewej stronie.",
+  "Area": "Obszar",
+  "Average speed": "Średnia prędkość",
+  "Average velocity": "Średnia prędkość",
+  "Before studying forces, acceleration, atoms or electromagnetic waves, we need to establish how physical events are described, measured and compared.": "Przed badaniem sił, przyspieszenia, atomów lub fal elektromagnetycznych musimy ustalić, jak opisuje się, mierzy i porównuje zdarzenia fizyczne.",
+  "Displacement": "Przemieszczenie",
+  "Distance relationship": "Relacja na odległość",
+  "Drugi układ porusza się z prędkością 4 m/s w dodatnim kierunku osi OX. Początki układów pokrywają się w chwili początkowej.": {
+    "pl": "Drugi układ porusza się z prędkością 4 m/s w dodatnim kierunku osi OX. Początki układów pokrywają się w chwili początkowej.",
+    "en": "The second system moves at a speed of 4 m/s in the positive direction of the OX axis. The origins of the systems overlap at the beginning."
+  },
+  "Dwa samochody znajdują się w odległości 900 m i poruszają się naprzeciw siebie z szybkościami 72 km/h oraz 36 km/h.": {
+    "pl": "Dwa samochody znajdują się w odległości 900 m i poruszają się naprzeciw siebie z szybkościami 72 km/h oraz 36 km/h.",
+    "en": "The two cars are 900 m away and move opposite each other at 72 km/h and 36 km/h."
+  },
+  "Entire curriculum presentation": "Prezentacja całego programu nauczania",
+  "Fizyka — czerwiec 2016, Formuła 2015, zadanie 2 (2 pkt)": {
+    "pl": "Fizyka — czerwiec 2016, Formuła 2015, zadanie 2 (2 pkt)",
+    "en": "Physics — June 2016, Formula 2015, Task 2 (2 points)"
+  },
+  "For this lesson, I verified one historical CKE task against a secondary examination archive. The other exercises are original. The geometric illustrations are schematic, and the molecular and relativistic models introduce material that will be developed in later lessons. Full official CKE requirement mapping remains outstanding.": "Dla tej lekcji zweryfikowałem jedno historyczne zadanie CKE przeciwko wtórnemu archiwum egzaminacyjnemu. Inne ćwiczenia są oryginalne. Ilustracje geometryczne są schematyczne, a modele molekularne i relatywistyczne wprowadzają materiał, który zostanie opracowany w późniejszych lekcjach.",
+  "Free fall and vertical projection": "Bezpłatny upadek i rzut pionowy",
+  "Functions, derivatives and area under graphs": "Funkcje, derywaty i obszar pod wykresami",
+  "Galilean transformation": "Transformacja w Galilei",
+  "Historical examination archive — June 2016, task 2": "Historyczne archiwum egzaminacyjne Czerwiec 2016, zadanie 2",
+  "Horizontal and oblique projectile motion": "Poziome i skośne ruchy pocisku",
+  "Inertial force, translating frame": "Siła inercyjna, przetłumaczająca ramę",
+  "Instantaneous velocity": "Prędkość chwilowa",
+  "Kinematics — the mathematics of motion": "Kinematyka wzmacnia matematykę ruchu",
+  "Koło o promieniu 0,25 m toczy się bez poślizgu z szybkością środka równą 5 m/s.": {
+    "pl": "Koło o promieniu 0,25 m toczy się bez poślizgu z szybkością środka równą 5 m/s.",
+    "en": "The 0.25 m circle shall run without slipping at a centre speed of 5 m/s."
+  },
+  "Mikroorganizm przemieszcza się przeciwnie do kierunku przepływu płynu z szybkością 8 µm/s względem tego płynu. Płyn porusza się względem ścian naczynia z szybkością 12 µm/s.": {
+    "pl": "Mikroorganizm przemieszcza się przeciwnie do kierunku przepływu płynu z szybkością 8 µm/s względem tego płynu. Płyn porusza się względem ścian naczynia z szybkością 12 µm/s.",
+    "en": "The microorganism moves opposite to the flow direction of the fluid at 8 μm/s relative to this fluid. The fluid moves opposite to the vessel walls at 12 μm/s."
+  },
+  "Movement analysis and biomechanics": "Analiza ruchu i biomechanika",
+  "Next lesson — Lesson 22/170": "Następna lekcja Lekcja 22 / 170",
+  "Numerical integration of motion equations": "Cyfrowa integracja równań ruchu",
+  "Oblicz czas przeprawy, zniesienie wzdłuż brzegu, wartość prędkości względem brzegu oraz długość rzeczywistego toru ruchu.": {
+    "pl": "Oblicz czas przeprawy, zniesienie wzdłuż brzegu, wartość prędkości względem brzegu oraz długość rzeczywistego toru ruchu.",
+    "en": "Calculate the crossing time, the abolition along the shore, the value of the speed relative to the shore and the length of the actual traffic track."
+  },
+  "Oblicz częstość kątową obrotu oraz szybkość względem ziemi najwyższego i najniższego punktu koła.": {
+    "pl": "Oblicz częstość kątową obrotu oraz szybkość względem ziemi najwyższego i najniższego punktu koła.",
+    "en": "Calculate the angular rotation rate and the speed relative to the highest and lowest point of the wheel."
+  },
+  "Oblicz drogę, wartość przemieszczenia, średnią szybkość oraz wartość średniej prędkości wektorowej.": {
+    "pl": "Oblicz drogę, wartość przemieszczenia, średnią szybkość oraz wartość średniej prędkości wektorowej.",
+    "en": "Calculate the path, displacement, average speed and mean vector speed."
+  },
+  "Oblicz ich prędkość względną oraz czas do spotkania.": {
+    "pl": "Oblicz ich prędkość względną oraz czas do spotkania.",
+    "en": "Calculate their relative speed and time to meet."
+  },
+  "Oblicz prędkość pasażera względem ziemi oraz jego przemieszczenie względem obu układów odniesienia w czasie 10 s.": {
+    "pl": "Oblicz prędkość pasażera względem ziemi oraz jego przemieszczenie względem obu układów odniesienia w czasie 10 s.",
+    "en": "Calculate the passenger speed relative to the ground and its displacement relative to both reference systems at 10 s."
+  },
+  "Part IV — Historical CKE examination": "Część IV Badanie historyczne CKE",
+  "Physics investigates the behaviour of matter and energy through space and time.": "Fizyka bada zachowanie materii i energii w przestrzeni i czasie.",
+  "Pociąg porusza się ze stałą prędkością 15 m/s względem ziemi. Pasażer idzie w kierunku jazdy z szybkością 2 m/s względem pociągu.": {
+    "pl": "Pociąg porusza się ze stałą prędkością 15 m/s względem ziemi. Pasażer idzie w kierunku jazdy z szybkością 2 m/s względem pociągu.",
+    "en": "The train moves at a constant speed of 15 m/s relative to the ground. The passenger is moving towards the driving speed of 2 m/s relative to the train."
+  },
+  "Pojemnik z gazem pozostaje nieruchomy względem laboratorium.": "Pojemnik z gazem pozosta nieuruchomiony względem pracy.",
+  "Position": "Pozycja",
+  "Położenie ciała względem nieruchomego układu opisuje funkcja:": {
+    "pl": "Położenie ciała względem nieruchomego układu opisuje funkcja:",
+    "en": "The position of the body relative to the stationary system describes the function:"
+  },
+  "RMS molecular speed": "Prędkość cząsteczkowa RMS",
+  "Relative velocity": "Prędkość względna",
+  "Relativistic velocity addition": "Dodanie prędkości relatywistycznej",
+  "Rolling without slipping": "Toczenie bez poślizgu",
+  "Rzeka ma szerokość 180 m. Nurt płynie z szybkością 3 m/s. Łódź porusza się względem wody prostopadle do brzegu z szybkością 4 m/s.": {
+    "pl": "Rzeka ma szerokość 180 m. Nurt płynie z szybkością 3 m/s. Łódź porusza się względem wody prostopadle do brzegu z szybkością 4 m/s.",
+    "en": "The river is 180 m wide. The boat flows at a speed of 3 m/s. The boat moves perpendicularly towards the water to the shore at a speed of 4 m/s."
+  },
+  "Samochód porusza się bez poślizgu z szybkością 10 m/s względem ziemi. Należy przedstawić wektory prędkości czterech punktów na obwodzie koła oraz obliczyć szybkości jego najwyższego i najniższego punktu.": {
+    "pl": "Samochód porusza się bez poślizgu z szybkością 10 m/s względem ziemi. Należy przedstawić wektory prędkości czterech punktów na obwodzie koła oraz obliczyć szybkości jego najwyższego i najniższego punktu.",
+    "en": "The car moves without sliding at a speed of 10 m/s relative to the ground. Present the four-point vectors per wheel circumference and calculate the speed of its highest and lowest point."
+  },
+  "Stage II — Physics": "Etap II Physics",
+  "The central principle of today's lesson:": "Główna zasada dzisiejszej lekcji:",
+  "This task directly tests vector addition and the relativity of motion. The archive's stated marking scheme awards two points for the correct velocity diagram and the speeds of A and C.": "Zadanie to bezpośrednio bada dodawanie wektorów i względność ruchu. Przedstawiony w archiwum schemat znakowania przyznaje dwa punkty dla prawidłowego diagramu prędkości i prędkości A i C.",
+  "Turysta przemieszcza się 300 m na wschód, następnie 400 m na północ. Całkowity czas ruchu wynosi 100 s.": {
+    "pl": "Turysta przemieszcza się 300 m na wschód, następnie 400 m na północ. Całkowity czas ruchu wynosi 100 s.",
+    "en": "The tourist moves 300 m east, then 400 m north. The total traffic time is 100 s."
+  },
+  "Uniform and accelerated motion": "Jednolity i przyspieszony ruch",
+  "Velocity composition": "Skład prędkości",
+  "We will derive the fundamental equations of motion rather than simply memorize them.": "Otrzymamy podstawowe równania ruchu, a nie po prostu je zapamiętamy.",
+  "Wyjaśnij, dlaczego nie oznacza to, że cząsteczki gazu posiadają zerową energię kinetyczną.": "Wyłącznie, zgodnie nie oznacza to, że niektóre gazowe stanowią zerową energię kinetyczną.",
+  "Wyznacz funkcję": {
+    "pl": "Wyznacz funkcję",
+    "en": "Set a function"
+  },
+  "Wyznacz szybkość i kierunek ruchu mikroorganizmu względem naczynia. Wyjaśnij, dlaczego obserwatorzy związani z płynem i naczyniem odmiennie opisują jego ruch.": {
+    "pl": "Wyznacz szybkość i kierunek ruchu mikroorganizmu względem naczynia. Wyjaśnij, dlaczego obserwatorzy związani z płynem i naczyniem odmiennie opisują jego ruch.",
+    "en": "Determine the rate and direction of motion of the micro-organism relative to the vessel. Explain why observers associated with fluid and vessel describe its movement differently."
+  },
+  "Zadanie 1": {
+    "pl": "Zadanie 1",
+    "en": "Task 1"
+  },
+  "Zadanie 1. Fizyka [3 pkt]": {
+    "pl": "Zadanie 1. Fizyka [3 pkt]",
+    "en": "Task 1. Physics [3 pt]"
+  },
+  "Zadanie 2": {
+    "pl": "Zadanie 2",
+    "en": "Task 2"
+  },
+  "Zadanie 2. Fizyka [3 pkt]": {
+    "pl": "Zadanie 2. Fizyka [3 pkt]",
+    "en": "Task 2. Physics [3 pt]"
+  },
+  "Zadanie 3": {
+    "pl": "Zadanie 3",
+    "en": "Task 3"
+  },
+  "Zadanie 3. Fizyka i matematyka [4 pkt]": {
+    "pl": "Zadanie 3. Fizyka i matematyka [4 pkt]",
+    "en": "Task 3. Physics and mathematics [4 points]"
+  },
+  "Zadanie 4": {
+    "pl": "Zadanie 4",
+    "en": "Task 4"
+  },
+  "Zadanie 5": {
+    "pl": "Zadanie 5",
+    "en": "Task 5"
+  },
+  "Zadanie 5. Matematyka i fizyka [3 pkt]": {
+    "pl": "Zadanie 5. Matematyka i fizyka [3 pkt]",
+    "en": "Task 5. Mathematics and Physics [3 pt]"
+  },
+  "Zadanie 6": {
+    "pl": "Zadanie 6",
+    "en": "Task 6"
+  },
+  "Zadanie 7": {
+    "pl": "Zadanie 7",
+    "en": "Task 7"
+  },
+  "Zadanie 8": {
+    "pl": "Zadanie 8",
+    "en": "Task 8"
+  },
+  "Zadanie 8. Fizyka [3 pkt]": {
+    "pl": "Zadanie 8. Fizyka [3 pkt]",
+    "en": "Task 8. Physics [3 pt]"
+  },
+  "arkusz CKE z odpowiedziami": "Arkusz CKE z departamentami",
+  "motion is always described relative to a reference frame.": "ruch jest zawsze opisywany w stosunku do ramki odniesienia."
 }
