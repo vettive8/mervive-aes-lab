@@ -143,3 +143,19 @@ for (const gallery of document.querySelectorAll(".gallery")) {
   });
   gallery.replaceChildren(...buttons);
 }
+
+for (const img of document.querySelectorAll("article img[src]")) {
+  if (img.closest(".gallery, button, a")) continue;
+  const button = document.createElement("button");
+  button.className = "inline-photo";
+  button.setAttribute("aria-label",img.alt || "Galeria / Gallery");
+  img.replaceWith(button);
+  button.append(img);
+  button.onclick = () => {
+    photos = [{src:img.src, alt:img.alt, title:img.alt, href:""}];
+    opener = button;
+    show(0);
+    dlg.showModal();
+    document.body.classList.add("viewing");
+  };
+}

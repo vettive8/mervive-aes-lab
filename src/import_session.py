@@ -5,6 +5,7 @@ from import_lesson import import_file
 d=Path(sys.argv[1]);root=Path(__file__).resolve().parents[1];index=root/"lessons/index.json"
 entries = {row['slug']: row for row in json.loads(index.read_text('utf-8-sig'))}
 names={0:('Architektura wiedzy','The architecture of knowledge'),1:('Liczby i logika','Numbers and logic'),2:('Ułamki, proporcje i procenty','Fractions, ratios and percentages'),3:('Potęgi, pierwiastki i skala','Powers, roots and scale'),4:('Jednostki, pomiary i niepewność','Units, measurements and uncertainty'),5:('Wyrażenia algebraiczne i tożsamości','Algebraic expressions and identities'),6:('Równania i układy równań','Equations and systems of equations')}
+names[7]=('Nierówności i wartość bezwzględna','Inequalities and absolute values')
 for n,(pl,en) in names.items():
  p=d/f'lesson-{n}.html'
  if not p.exists():continue

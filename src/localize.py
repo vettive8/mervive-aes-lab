@@ -29,7 +29,7 @@ def prepare(content):
 
 def segments(soup):
     for node in soup.find_all(string=True):
-        if any(p.name in ('figure','code','pre') or p.has_attr('data-tex') or
+        if any(p.name in ('figure','code','pre','svg') or p.has_attr('data-tex') or
                set(p.get('class',[])) & {'en','pl'} for p in node.parents):
             continue
         parts = MATH.split(str(node))

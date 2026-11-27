@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape
 import shutil,json
+from diagrams import diagrams
 from localize import localize, DICTIONARY
 translations=json.loads(DICTIONARY.read_text("utf8"))
 ROOT=Path(__file__).resolve().parents[1]
@@ -39,12 +40,13 @@ for path,pl,en in tracks:
 for i,r in enumerate(ROWS):
     slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
     content=localize(content,translations)
+    if slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
     nav=''
     for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
         if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl+' · '+ROWS[n]['pl'],en+' · '+ROWS[n]['en'])
-    body=card('science/','Wszystkie lekcje','All lessons')+'<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(r['prompt'])+'</p></section><article>'+content+'</article><footer>'+nav+'</footer>'
+    body=card('science/','Wszystkie lekcje','All lessons')+'<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(r['prompt'])+'</p></section><article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
     page('science/'+slug,r['pl'],body,True)
-for name in ['style.css','reader.js','math.js']:shutil.copy(ROOT/'src'/name,OUT/name)
+for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js']:shutil.copy(ROOT/'src'/name,OUT/name)
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')

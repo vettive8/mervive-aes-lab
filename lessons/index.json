@@ -24,6 +24,12 @@
     "prompt": "N"
   },
   {
+    "slug": "lesson-2",
+    "pl": "Lekcja 2 · Ułamki, proporcje i procenty",
+    "en": "Lesson 2 · Fractions, ratios and percentages",
+    "prompt": "n"
+  },
+  {
     "slug": "lesson-4",
     "pl": "Lekcja 4 · Jednostki, pomiary i niepewność",
     "en": "Lesson 4 · Units, measurements and uncertainty",
@@ -39,6 +45,12 @@
     "slug": "lesson-6",
     "pl": "Lekcja 6 · Równania i układy równań",
     "en": "Lesson 6 · Equations and systems of equations",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-7",
+    "pl": "Lekcja 7 · Nierówności i wartość bezwzględna",
+    "en": "Lesson 7 · Inequalities and absolute values",
     "prompt": "n"
   }
 ]

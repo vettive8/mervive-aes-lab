@@ -21,4 +21,4 @@ with sync_playwright() as w:
         page.reload(wait_until='domcontentloaded')
         assert page.locator('html').get_attribute('lang') == 'en'
     browser.close()
-print('PASS: lesson body, browser title, navigation and persisted language on all seven pages')
+print(f'PASS: lesson language and navigation on all {len(rows)} pages')
