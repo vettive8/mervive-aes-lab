@@ -23,10 +23,14 @@
   25:["p = mv",["m (kg)",1,5,.5,2],["v (m/s)",-5,5,.5,3]],
   26:["W = Fd cos θ",["θ (°)",0,180,5,60],["F (N)",1,10,1,5]],
   27:["a = v²/r",["v (m/s)",0,8,.5,4],["r (m)",1,5,.5,2]],
+  28:["τ = rF sin θ",["θ (°)",0,180,5,90],["r (m)",.1,2,.1,1]],
+  29:["F(r) / F(r₀) = (r₀/r)²",["r / r₀",1,5,.1,2]],
+  30:["Δp = ρgh",["h (m)",0,10,.25,2],["ρ (kg/m³)",700,1300,10,1000]],
+  31:["⟨Eₖ⟩ = (3/2) kʙ T",["T (K)",100,600,10,300]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -42,6 +46,10 @@
     24:[["Współczynnik tarcia kinetycznego","Siła nacisku"],["Kinetic friction coefficient","Normal force"]],
     25:[["Masa","Prędkość"],["Mass","Velocity"]],
     26:[["Kąt między siłą a przemieszczeniem","Siła"],["Angle between force and displacement","Force"]],
+    28:[["Kąt między wektorem położenia a siłą","Odległość od osi"],["Angle between position and force","Distance from axis"]],
+    29:[["Odległość w jednostkach r₀"],["Distance in units of r₀"]],
+    30:[["Głębokość","Gęstość płynu"],["Depth","Fluid density"]],
+    31:[["Temperatura gazu doskonałego"],["Ideal gas temperature"]],
     27:[["Szybkość","Promień"],["Speed","Radius"]]
    };
    if(physicsLabels[model]){
@@ -175,6 +183,22 @@
      xmin=0;xmax=8;ymin=0;ymax=64;fn=v=>v*v/b;dots=[[a,fn(a)]];
      result="a = "+format(fn(a))+" m/s²";
      break;
+    case 28:
+     xmin=0;xmax=180;ymin=0;ymax=20;fn=angle=>10*b*Math.sin(angle*Math.PI/180);dots=[[a,fn(a)]];
+     result="F = 10 N   ·   τ = "+format(fn(a))+" N·m";
+     break;
+    case 29:
+     xmin=0;xmax=5;ymin=0;ymax=1;fn=r=>r>=1?1/(r*r):NaN;dots=[[a,fn(a)]];
+     result="F(r) = "+format(100*fn(a))+"% F(r₀)";
+     break;
+    case 30:
+     xmin=0;xmax=10;ymin=0;ymax=130;fn=h=>b*9.81*h/1000;dots=[[a,fn(a)]];
+     result="g = 9.81 m/s²   ·   Δp = "+format(fn(a))+" kPa";
+     break;
+    case 31:
+     xmin=0;xmax=600;ymin=0;ymax=13;fn=t=>1.5*.01380649*t;dots=[[a,fn(a)]];
+     result="⟨Eₖ⟩ ≈ "+format(fn(a))+" × 10⁻²¹ J";
+     break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -203,7 +227,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);

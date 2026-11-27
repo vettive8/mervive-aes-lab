@@ -172,5 +172,29 @@
     "pl": "Lekcja 27 · Ruch po okręgu",
     "en": "Lesson 27 · Circular motion — the physics of rotation",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-28",
+    "pl": "Lekcja 28 · Dynamika ruchu obrotowego",
+    "en": "Lesson 28 · Rotational dynamics",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-29",
+    "pl": "Lekcja 29 · Grawitacja i mechanika orbitalna",
+    "en": "Lesson 29 · Gravitation and orbital mechanics",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-30",
+    "pl": "Lekcja 30 · Mechanika płynów, ciśnienie i siła wyporu",
+    "en": "Lesson 30 · Fluid mechanics, pressure and buoyancy",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-31",
+    "pl": "Lekcja 31 · Temperatura, ruch cieplny i energia wewnętrzna",
+    "en": "Lesson 31 · Temperature, thermal motion and internal energy",
+    "prompt": "n"
   }
 ]
