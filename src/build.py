@@ -41,12 +41,16 @@ for i,r in enumerate(ROWS):
     slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
     content=localize(content,translations)
     if slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
-    if slug in {f'lesson-{n}' for n in range(8,20)}:
+    if slug in {f'lesson-{n}' for n in range(8,21)}:
         content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
     nav=''
     for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
         if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl+' · '+ROWS[n]['pl'],en+' · '+ROWS[n]['en'])
-    body=card('science/','Wszystkie lekcje','All lessons')+'<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(r['prompt'])+'</p></section><article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
+    prompt=r['prompt'].strip()
+    prompt_html=''
+    if prompt and prompt.casefold() != 'n':
+        prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
+    body=card('science/','Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
     page('science/'+slug,r['pl'],body,True)
 for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js']:shutil.copy(ROOT/'src'/name,OUT/name)
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)

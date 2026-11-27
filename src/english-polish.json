@@ -3555,5 +3555,211 @@
   },
   "udowodnij nierówność:": "Utrzymująca niemożność:",
   "udowodnij:": "udowodnij:",
-  "wyrażono w jednostkach umownych, a": "Wydawano w jednej chwili Umowne, a"
+  "wyrażono w jednostkach umownych, a": "Wydawano w jednej chwili Umowne, a",
+  "20/20 modules": "Moduły 20 / 20",
+  "27 practice points.": "27 punktów praktycznych.",
+  "AES — Lesson 20/170": "AES Superior Lesson 20 / 170",
+  "Algebra, equations and inequalities": "Algebra, równania i nierówności",
+  "All initial mathematics modules have been presented. Actual mastery has not yet been independently assessed.": "Przedstawiono wszystkie początkowe moduły matematyczne. Rzeczywiste opanowanie nie zostało jeszcze ocenione niezależnie.",
+  "Arrange five distinct books on a shelf.": "Zaaranżuj pięć różnych książek na półce.",
+  "Bayes' theorem": "Twierdzenie Bayesa",
+  "Bernoulli scheme": "Program Bernoulli",
+  "Białe": {
+    "pl": "Białe",
+    "en": "White"
+  },
+  "Calculate 7!.": "Oblicz 7!.",
+  "Classical probability": "Prawdopodobieństwo klasyczne",
+  "Combinations": "Kombinacje",
+  "Complement": "Uzupełnienie",
+  "Conditional probability": "Prawdopodobieństwo warunkowe",
+  "Count three-digit numbers with distinct digits.": "Policz trzy cyfry z odrębnymi cyframi.",
+  "Create a four-digit PIN, allowing repeated digits and leading zeros.": "Utwórz czterocyfrowy PIN, pozwalający na powtarzanie cyfr i wiodących zer.",
+  "Czarne": "Czarneworld. kgm",
+  "Dwa pudełka zawierają kule:": {
+    "pl": "Dwa pudełka zawierają kule:",
+    "en": "Two boxes contain bullets:"
+  },
+  "Entire AES curriculum": "Cały program AES",
+  "Expected successes": "Oczekiwane sukcesy",
+  "Find the expected number of successes in 100 independent trials with p = 0.3.": "Należy znaleźć oczekiwaną liczbę sukcesów w 100 niezależnych badaniach z p = 0,3.",
+  "Find the mean of 3, 5, 7, 9.": "Znajdź średnią 3, 5, 7, 9.",
+  "Find the median of 1, 3, 5, 7, 100.": "Znajdź medianę 1, 3, 5, 7, 100.",
+  "Find the number of distinct arrangements of the letters LEVEL.": "Znajdź liczbę różnych układów litery LEVEL.",
+  "Find the population variance of 2, 4, 6.": "Znajdź wariancję populacji 2, 4, 6.",
+  "Find the probability of at least one head in four independent fair tosses.": "Znajdź prawdopodobieństwo co najmniej jednej głowy w czterech niezależnych rzutach fair.",
+  "Find the probability of exactly two heads in six fair tosses.": "Znajdź prawdopodobieństwo dokładnie dwóch reszek w sześciu rzutach fair.",
+  "For Aa × Aa, find the probability of at least one aa offspring among three independent births.": "W przypadku Aa × Aa, należy ustalić prawdopodobieństwo co najmniej jednego aa potomstwa wśród trzech niezależnych porodów.",
+  "Formuła 2015, mathematics, extended level. Three historical questions verified against published examination archives and paraphrased below.": {
+    "pl": "Formuła 2015, mathematics, extended level. Three historical questions verified against published examination archives and paraphrased below.",
+    "en": "Formula 2015, mathematics, extended level. Three historical questions verified against published exam archives and paraphrased below."
+  },
+  "From this point, mathematics becomes our language for understanding the physical structure and behaviour of reality.": "Od tego momentu matematyka staje się naszym językiem rozumienia fizycznej struktury i zachowania rzeczywistości.",
+  "Functions, polynomials, exponentials and logarithms": "Funkcje, wielomiany, wykładniki i logarytmy",
+  "Geometry, trigonometry, vectors and stereometry": "Geometria, trygonometria, wektory i stereometria",
+  "Hipotetyczny pierwiastek X posiada dwa izotopy o masach 20 u oraz 22 u.": {
+    "pl": "Hipotetyczny pierwiastek X posiada dwa izotopy o masach 20 u oraz 22 u.",
+    "en": "The hypothetical X element has two isotopes of 20 u and 22 u."
+  },
+  "Independent events": "Niezależne wydarzenia",
+  "Jakie jest prawdopodobieństwo, że wszystkie trzy orły wystąpiły w kolejnych rzutach?": {
+    "pl": "Jakie jest prawdopodobieństwo, że wszystkie trzy orły wystąpiły w kolejnych rzutach?",
+    "en": "What is the probability that all three eagles occurred in the subsequent flips?"
+  },
+  "Kontrola: Średni przyrost biomasy (g) 10": "Kontrola: Średni przyrost biomasa (g) 10",
+  "Lesson 21/170 — Space, time, motion and reference frames": "Lekcja 21 / 170: przestrzeń, czas, ruch i ramy odniesienia",
+  "Lessons": "Lekcje",
+  "Limits, derivatives, optimization and proofs": "Limity, pochodne, optymalizacja i dowody",
+  "Mathematical foundations covered": "Zakryte fundamenty matematyczne",
+  "Modules remaining": "Pozostały moduły",
+  "Next stage — Physics": "Następny etap Fizyka Fizyczna",
+  "Niskie stężenie: Średni przyrost biomasy (g) 14": "Niskie stężenie: Średni przyrost biomasa (g) 14",
+  "Numbers, proportions, powers, units and measurements": "Liczby, proporcje, uprawnienia, jednostki i pomiary",
+  "Oblicz liczbę pięciocyfrowych liczb naturalnych złożonych z trzech różnych cyfr nieparzystych i dwóch różnych cyfr parzystych, bez powtarzania cyfr.": {
+    "pl": "Oblicz liczbę pięciocyfrowych liczb naturalnych złożonych z trzech różnych cyfr nieparzystych i dwóch różnych cyfr parzystych, bez powtarzania cyfr.",
+    "en": "Calculate the number of five-digit natural numbers composed of three different odd digits and two different even digits, without repeating the digits."
+  },
+  "Oblicz prawdopodobieństwa otrzymania potomstwa:": {
+    "pl": "Oblicz prawdopodobieństwa otrzymania potomstwa:",
+    "en": "Calculate the probability of receiving offspring:"
+  },
+  "Oblicz prawdopodobieństwo otrzymania dokładnie trzech orłów oraz prawdopodobieństwo otrzymania co najmniej jednego orła.": {
+    "pl": "Oblicz prawdopodobieństwo otrzymania dokładnie trzech orłów oraz prawdopodobieństwo otrzymania co najmniej jednego orła.",
+    "en": "Calculate the probability of receiving exactly three eagles and the probability of receiving at least one eagle."
+  },
+  "Oblicz prawdopodobieństwo wylosowania dwóch kul tego samego koloru oraz prawdopodobieństwo, że obie są białe, pod warunkiem że są tego samego koloru.": {
+    "pl": "Oblicz prawdopodobieństwo wylosowania dwóch kul tego samego koloru oraz prawdopodobieństwo, że obie są białe, pod warunkiem że są tego samego koloru.",
+    "en": "Calculate the probability of drawing two balls of the same color and the probability that both are white, provided that they are of the same color."
+  },
+  "Oblicz prawdopodobieństwo wylosowania kuli białej i podaj pierwsze trzy cyfry po przecinku rozwinięcia dziesiętnego wyniku.": {
+    "pl": "Oblicz prawdopodobieństwo wylosowania kuli białej i podaj pierwsze trzy cyfry po przecinku rozwinięcia dziesiętnego wyniku.",
+    "en": "Calculate the probability of a white ball being drawn and give the first three digits after the decimal point of the decimal point."
+  },
+  "Oblicz procentową zawartość obu izotopów.": {
+    "pl": "Oblicz procentową zawartość obu izotopów.",
+    "en": "Calculate the percentage of both isotopes."
+  },
+  "Oblicz średnią arytmetyczną, odchylenie standardowe danych z mianownikiem 5 oraz wyjaśnij różnicę między błędem systematycznym a przypadkowym rozproszeniem pomiarów.": {
+    "pl": "Oblicz średnią arytmetyczną, odchylenie standardowe danych z mianownikiem 5 oraz wyjaśnij różnicę między błędem systematycznym a przypadkowym rozproszeniem pomiarów.",
+    "en": "Calculate the arithmetic mean, standard deviation of the data with denominator 5 and explain the difference between the systematic error and the random scattering of measurements."
+  },
+  "Oblicz, ile istnieje pięciocyfrowych liczb naturalnych, w których wszystkie cyfry są różne, pierwsza cyfra jest nieparzysta, a ostatnia parzysta.": {
+    "pl": "Oblicz, ile istnieje pięciocyfrowych liczb naturalnych, w których wszystkie cyfry są różne, pierwsza cyfra jest nieparzysta, a ostatnia parzysta.",
+    "en": "Calculate how many five-digit natural numbers there are, in which all numbers are different, the first digit is odd and the last digit is even."
+  },
+  "Okres (s)": "Okres (-y)",
+  "Ordered selections": "Zamówione selekcje",
+  "Ordered selections with repetition": "Zamówione selekcje z powtarzaniem",
+  "Original examination question — May 2024": "Oryginalne pytanie egzaminacyjne z maja 2024 r.",
+  "Original examination — June 2024, task 6": "Egzamin pierwotny Czerwiec 2024, zadanie 6",
+  "Original examination — June 2025, task 5": "Egzamin pierwotny Czerwiec 2025, zadanie 5",
+  "Permutations": "Permutacje",
+  "Pomiar": "Pomiar",
+  "Population variance": "Odchylenie populacji",
+  "Probability and statistics allow us to investigate genetic inheritance, molecular motion, experimental measurements, disease prevalence, evolutionary processes and machine learning.": "Prawdopodobieństwo i statystyki pozwalają nam badać dziedziczenie genetyczne, ruch molekularny, pomiary eksperymentalne, częstość występowania chorób, procesy ewolucyjne i uczenie się maszyn.",
+  "Przedstawiono hipotetyczne wyniki doświadczenia badającego wpływ stężenia substancji na wzrost roślin.": {
+    "pl": "Przedstawiono hipotetyczne wyniki doświadczenia badającego wpływ stężenia substancji na wzrost roślin.",
+    "en": "Hypothetical results of the study of the effects of the substance concentration on plant growth have been presented."
+  },
+  "Przyjmij niezależną segregację alleli i dominację zupełną.": {
+    "pl": "Przyjmij niezależną segregację alleli i dominację zupełną.",
+    "en": "Take independent segregation of alleles and complete domination."
+  },
+  "Pudełko": {
+    "pl": "Pudełko",
+    "en": "Box"
+  },
+  "Roll a fair die. Given an even result, find P(result > 4).": "Roll fair die. Biorąc pod uwagę wynik parzysty, znaleźć P (wynik > 4).",
+  "Roll two fair dice. Find the probability of a sum of 8.": "Rzuć dwie uczciwe kości. Znajdź prawdopodobieństwo sumy 8.",
+  "Rzucamy symetryczną kostką. Wynik 5 lub 6 oznacza wybór pierwszego pudełka. Pozostałe wyniki oznaczają wybór drugiego pudełka.": {
+    "pl": "Rzucamy symetryczną kostką. Wynik 5 lub 6 oznacza wybór pierwszego pudełka. Pozostałe wyniki oznaczają wybór drugiego pudełka.",
+    "en": "We throw a symmetrical ankle, the score 5 or 6 is the choice of the first box, the other results are the choice of the second box."
+  },
+  "Select four people from ten, without assigning roles.": "Wybierz cztery osoby z dziesięciu, bez przypisywania ról.",
+  "Skrzyżowano dwa organizmy o genotypach AaBb.": "Skryżwano dane dla organizacji o genotypach AaBb.",
+  "Sprawna Matura": "Sprawna Matura",
+  "Stage I curriculum presentation": "Prezentacja programu nauczania etapu I",
+  "Stage I — Mathematical foundation completed": "Etap I: fundacja matematyczna ukończona",
+  "Standard deviation": "Odchylenie standardowe",
+  "The first nineteen lessons primarily concerned deterministic relationships. Today we introduce the mathematics of uncertainty.": "Pierwsze dziewiętnaście lekcji dotyczyło przede wszystkim stosunków deterministycznych. Dziś wprowadzamy matematykę niepewności.",
+  "The three historical questions were checked against secondary archives of Formuła 2015 examinations. All integrated exercises and experimental datasets are original. Normal distributions, statistical inference, medical Bayesian inference and statistical mechanics were included as extensions. The complete official CKE requirement audit remains outstanding.": {
+    "pl": "The three historical questions were checked against secondary archives of Formuła 2015 examinations. All integrated exercises and experimental datasets are original. Normal distributions, statistical inference, medical Bayesian inference and statistical mechanics were included as extensions. The complete official CKE requirement audit remains outstanding.",
+    "en": "The three historical questions were checked against secondary archives of Formula 2015 exhibitions. All integrated exercises and experimental datasets are original. Normal distributions, static inference, medical Bayesian inference and static mechanics were included as extensions. The complete official KE require audit claims outside."
+  },
+  "This lesson completes Stage I of our integrated mathematical foundation.": "Ta lekcja kończy etap I naszej zintegrowanej podstawy matematycznej.",
+  "Total probability": "Całkowite prawdopodobieństwo",
+  "Two independent events have probabilities 0.3 and 0.4. Find P(A∩B).": "Dwa niezależne zdarzenia mają prawdopodobieństwo 0.3 i 0.4. Znajdź P (A XiB).",
+  "Under Hardy–Weinberg equilibrium, if q = 0.3, find the heterozygote frequency.": "Pod równowagą Hardy 'ego Weinberga, jeśli q = 0.3, znajdź częstotliwość heterozygote.",
+  "Under independent assortment, find P(aabb) for AaBb × AaBb.": "W ramach niezależnego asortymentu, znaleźć P (aabb) dla AaBb × AaBb.",
+  "Union": "Unia",
+  "W doświadczeniu zmierzono okres drgań wahadła.": {
+    "pl": "W doświadczeniu zmierzono okres drgań wahadła.",
+    "en": "The experience measured the vibration of the pendulum."
+  },
+  "W hipotetycznej mieszaninie chloru częstość izotopu chloru-35 wynosi 80%, natomiast chloru-37 wynosi 20%.": {
+    "pl": "W hipotetycznej mieszaninie chloru częstość izotopu chloru-35 wynosi 80%, natomiast chloru-37 wynosi 20%.",
+    "en": "In a hypothetical mixture of chlorine, the incidence of chlorine-35 is 80%, while chlorine-37 is 20%."
+  },
+  "W populacji znajdującej się w równowadze Hardy'ego–Weinberga częstość homozygot recesywnych wynosi 9%.": {
+    "pl": "W populacji znajdującej się w równowadze Hardy'ego–Weinberga częstość homozygot recesywnych wynosi 9%.",
+    "en": "In the Hardy–Weinberg balance population, the incidence of recessive homozygous homositis is 9%."
+  },
+  "W pudełku znajduje się pięć kul białych i trzy czarne. Losujemy dwie kule bez zwracania.": {
+    "pl": "W pudełku znajduje się pięć kul białych i trzy czarne. Losujemy dwie kule bez zwracania.",
+    "en": "There are five white and three black bullets in the box, and we draw two bullets without returning."
+  },
+  "We now have the mathematical tools required to begin the systematic study of physical and biological systems.": "Mamy teraz narzędzia matematyczne potrzebne do rozpoczęcia systematycznego badania systemów fizycznych i biologicznych.",
+  "We will investigate:": "Zbadamy:",
+  "Weighted mean": "Średnia ważona",
+  "Wskaż grupę o największym średnim przyroście biomasy. Oblicz procentowy wzrost tej wartości względem grupy kontrolnej. Wyjaśnij, dlaczego same średnie nie wystarczają do oceny istotności statystycznej różnic.": {
+    "pl": "Wskaż grupę o największym średnim przyroście biomasy. Oblicz procentowy wzrost tej wartości względem grupy kontrolnej. Wyjaśnij, dlaczego same średnie nie wystarczają do oceny istotności statystycznej różnic.",
+    "en": "Specify the group with the highest average biomass growth. Calculate the percentage increase of this value relative to the control group. Explain why the average alone is not sufficient to assess the statistical significance of differences."
+  },
+  "Wykonano dziesięć rzutów symetryczną monetą i uzyskano dokładnie trzy orły.": {
+    "pl": "Wykonano dziesięć rzutów symetryczną monetą i uzyskano dokładnie trzy orły.",
+    "en": "Ten flips were made with a symmetrical coin and exactly three eagles were obtained."
+  },
+  "Wykonano osiem niezależnych rzutów symetryczną monetą.": "Wykończenie niezaleznych produktów symetrycznej ceny.",
+  "Wysokie stężenie: Średni przyrost biomasy (g) 11": "Wysokie stójenie: Średni przyrost biomasa (g) 11",
+  "Z wybranego pudełka losujemy jedną kulę.": {
+    "pl": "Z wybranego pudełka losujemy jedną kulę.",
+    "en": "We draw one bullet from the selected box."
+  },
+  "Zadanie 1 — Maj 2024, zadanie 8 (3 pkt)": {
+    "pl": "Zadanie 1 — Maj 2024, zadanie 8 (3 pkt)",
+    "en": "Task 1 — May 2024, Task 8 (3 points)"
+  },
+  "Zadanie 2 — Czerwiec 2024, zadanie 6 (3 pkt)": {
+    "pl": "Zadanie 2 — Czerwiec 2024, zadanie 6 (3 pkt)",
+    "en": "Task 2 — June 2024, Task 6 (3 points)"
+  },
+  "Zadanie 3 — Czerwiec 2025, zadanie 5 (2 pkt)": {
+    "pl": "Zadanie 3 — Czerwiec 2025, zadanie 5 (2 pkt)",
+    "en": "Task 3 — June 2025, Task 5 (2 points)"
+  },
+  "Zadanie 9. Biologia i statystyka [3 pkt]": {
+    "pl": "Zadanie 9. Biologia i statystyka [3 pkt]",
+    "en": "Task 9. Biology and Statistics [3 pt]"
+  },
+  "Zakładając losowe łączenie atomów, oblicz prawdopodobieństwo powstania cząsteczki Cl₂ zawierającej dokładnie jeden atom chloru-37.": {
+    "pl": "Zakładając losowe łączenie atomów, oblicz prawdopodobieństwo powstania cząsteczki Cl₂ zawierającej dokładnie jeden atom chloru-37.",
+    "en": "Assuming a random fusion of atoms, calculate the probability of the formation of a Cl2 molecule containing exactly one chlorine-37 atom."
+  },
+  "a) o genotypie aabb,": "a) o genotypie aabb,",
+  "b) o fenotypie dominującym względem obu cech,": "b) o fenotypie dominującym we wstępie obu stopni,",
+  "c) o fenotypie recesywnym względem dokładnie jednej cechy.": {
+    "pl": "c) o fenotypie recesywnym względem dokładnie jednej cechy.",
+    "en": "(c) with a recessive phenotype relative to exactly one characteristic."
+  },
+  "Średnia masa atomowa wynosi 20,4 u.": {
+    "pl": "Średnia masa atomowa wynosi 20,4 u.",
+    "en": "The average atomic mass is 20.4 u."
+  },
+  "Średnie stężenie: Średni przyrost biomasy (g) 17": "Świeże stemplowanie: Średni przyrost biomasa (g) 17",
+  "– Applications to molecular motion, biological movement and scientific observation.": "Zastosowanie do ruchu molekularnego, ruchu biologicznego i obserwacji naukowej.",
+  "– Inertial and non-inertial reference frames.": "Oramy odniesienia inercyjne i nieinercyjne.",
+  "– Position, displacement, distance and trajectories.": "Pozycja, przesunięcie, odległość i trajektorie.",
+  "– Relative motion and Galilean transformations.": "Względny ruch i transformacje Galilejskie.",
+  "– Space, time and physical reference frames.": "Obudowa przestrzeni, czas i ramy odniesienia fizycznego.",
+  "– The distinction between classical space and relativistic spacetime.": "Rozróżnienie między przestrzenią klasyczną a przestrzenią relatywistyczną."
 }

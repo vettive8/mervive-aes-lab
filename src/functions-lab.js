@@ -15,10 +15,11 @@
   17:["f(x) = (x² − 1)/(x − 1)",["x",0,2,.01,.9]],
   18:["f(x) = x²",["x",-.5,1.5,.1,1],["h",-1,1,.01,.5]],
   19:["V(x) = x(24 − 2x)²",["x (cm)",0,12,.1,2]],
+  20:["X ∼ Bin(4, p)",["p",0,1,.01,.25],["k",0,4,1,2]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -110,6 +111,15 @@
      result=(lang==="pl"?"Bok podstawy":"Base side")+" = "+format(24-2*a)+" cm   ·   V = "+format(fn(a))+" cm³";
      break;
     }
+    case 20:{
+     xmin=-.5;xmax=4.5;ymin=0;ymax=1;
+     const coefficients=[1,4,6,4,1];
+     const probability=k=>coefficients[k]*a**k*(1-a)**(4-k);
+     paths=coefficients.map((_,k)=>[[k,0],[k,probability(k)]]);
+     dots=[[b,probability(b)]];
+     result="P(X = "+b+") = "+format(100*probability(b))+"%";
+     break;
+    }
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -137,7 +147,10 @@
     return;
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
-   for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
+   for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
+   if(model===20){
+    for(let k=0;k<=4;k++)node("text",{x:X(k),y:196,fill:"currentColor","font-size":12,"text-anchor":"middle"},String(k));
+   }
    if(model===8){
     const reference=Array.from({length:201},(_,i)=>xmin+(xmax-xmin)*i/200).filter(x=>x*x<=ymax);
     node("polyline",{points:reference.map(x=>X(x)+","+Y(x*x)).join(" "),fill:"none",stroke:"currentColor","stroke-dasharray":"4 4",opacity:".5"});

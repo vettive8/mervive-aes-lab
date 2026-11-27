@@ -124,5 +124,11 @@
     "pl": "Lekcja 19 · Optymalizacja i dowody matematyczne",
     "en": "Lesson 19 · Optimization and mathematical proofs",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-20",
+    "pl": "Lekcja 20 · Kombinatoryka, rachunek prawdopodobieństwa i statystyka",
+    "en": "Lesson 20 · Combinatorics, probability and statistics",
+    "prompt": "n"
   }
 ]
