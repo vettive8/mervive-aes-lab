@@ -25,6 +25,11 @@ def prepare(content):
                 language = None
             if language:
                 el['class'] = [*el.get('class', []), language]
+    for plot in soup.select('svg.lesson-plot[viewbox="0 0 160 130"]'):
+        group = plot.parent.parent
+        cards = group.find_all(recursive=False)
+        if len(cards) == 4 and all(card.select_one(':scope > svg.lesson-plot + span') for card in cards):
+            group['class'] = list(dict.fromkeys([*group.get('class', []), 'polynomial-examples']))
     for paragraph in soup.select("p"):
         text = paragraph.get_text()
         if text.lstrip().startswith("[M]") and "[P]" in text and "[B]" in text:

@@ -95,3 +95,13 @@ article .equation-block, article p:has(.katex-display) { max-width:none; margin:
 .equation-block .katex-display { margin:.25em 0; }
 .subject-legend { white-space:pre-line; }
 .parabola svg {touch-action:pan-y;cursor:default}.parabola label{margin:.6em 0}
+
+.polynomial-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 132px), 1fr));
+  max-width: 720px;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.polynomial-examples > div { text-align: center; line-height: 1.35; }
+.polynomial-examples .lesson-plot { max-width: 160px; margin: 0 auto .35rem; }
