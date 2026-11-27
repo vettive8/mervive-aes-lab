@@ -21,3 +21,5 @@ python experiment/check_site.py
 ```
 
 The browser verification requires Chrome, Playwright and Beautiful Soup. The site check writes a browser recording under Downloads/Mervive AES build experiment. It uses public lesson pages only. The release does not include a logged-in browser profile, chat account credentials or the surrounding private conversation.
+
+Clip 09 opens Lesson 0 on the public site. It shows the three Beyond Matura thumbnails and all nine full-size images in order with publisher links.

@@ -3,7 +3,7 @@ import json,sys
 from bs4 import BeautifulSoup
 from import_lesson import import_file
 d=Path(sys.argv[1]);root=Path(__file__).resolve().parents[1];index=root/"lessons/index.json"
-rows=[r for r in json.loads(index.read_text('utf-8-sig')) if not r['slug'].startswith('lesson-')]
+entries = {row['slug']: row for row in json.loads(index.read_text('utf-8-sig'))}
 names={0:('Architektura wiedzy','The architecture of knowledge'),1:('Liczby i logika','Numbers and logic'),2:('Ułamki, proporcje i procenty','Fractions, ratios and percentages'),3:('Potęgi, pierwiastki i skala','Powers, roots and scale'),4:('Jednostki, pomiary i niepewność','Units, measurements and uncertainty'),5:('Wyrażenia algebraiczne i tożsamości','Algebraic expressions and identities'),6:('Równania i układy równań','Equations and systems of equations')}
 for n,(pl,en) in names.items():
  p=d/f'lesson-{n}.html'
@@ -12,7 +12,9 @@ for n,(pl,en) in names.items():
  marker='Architecture established' if n==0 else f'Lesson {n}/170'
  if marker.lower() not in text.lower() or len(text)<2000:raise ValueError(f'Incomplete lesson {n}')
  slug=f'lesson-{n}';import_file(p,slug)
- prompt="Alright, let's go through the entire curriculum\n\nBiology, Chemistry, Math, physics" if n==0 else 'n'
- rows.append({'slug':slug,'pl':f'Lekcja {n} · {pl}','en':f'Lesson {n} · {en}','prompt':prompt})
+ prompt="Alright, let's go through the entire curriculum\n\nBiology, Chemistry, Math, physics" if n==0 else ('N' if n == 1 else 'n')
+ entries[slug] = {'slug':slug,'pl':f'Lekcja {n} · {pl}','en':f'Lesson {n} · {en}','prompt':prompt}
  print(f'Imported lesson {n}: {len(soup.select("img"))} image references, {len(soup.select("table"))} tables')
+rows = [row for slug, row in entries.items() if not slug.startswith('lesson-')]
+rows.extend(entries[f'lesson-{n}'] for n in names if f'lesson-{n}' in entries)
 index.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n','utf8')

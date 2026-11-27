@@ -12,6 +12,18 @@
     "prompt": "What is smaller than subatomic particles, quarks and quantum physics & computing?"
   },
   {
+    "slug": "lesson-0",
+    "pl": "Lekcja 0 · Architektura wiedzy",
+    "en": "Lesson 0 · The architecture of knowledge",
+    "prompt": "Alright, let's go through the entire curriculum\n\nBiology, Chemistry, Math, physics"
+  },
+  {
+    "slug": "lesson-1",
+    "pl": "Lekcja 1 · Liczby i logika",
+    "en": "Lesson 1 · Numbers and logic",
+    "prompt": "N"
+  },
+  {
     "slug": "lesson-4",
     "pl": "Lekcja 4 · Jednostki, pomiary i niepewność",
     "en": "Lesson 4 · Units, measurements and uncertainty",
