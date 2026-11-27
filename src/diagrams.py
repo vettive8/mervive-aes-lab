@@ -30,4 +30,8 @@ def diagrams(content):
                     break
             h.insert_after(box)
             break
+    for svg in soup.select("svg.lesson-plot"):
+        signs = [el.get_text(strip=True) for el in svg.select("text")][-3:]
+        if signs in (["Positive","Negative","Positive"], ["Dodatnie","Ujemne","Dodatnie"]) and len(svg.select("circle")) == 2:
+            svg["data-quadratic"] = "roots"
     return str(soup)

@@ -90,3 +90,70 @@ function calculator(box, kind, pl) {
 
 
 
+
+for (const graph of document.querySelectorAll('svg[data-quadratic="roots"]')) {
+  const polish = !!graph.closest(".pl");
+  const panel = document.createElement("section");
+  panel.className = "math-figure parabola " + (polish ? "pl" : "en");
+  graph.before(panel);
+  panel.append(graph);
+  const hint = document.createElement("p");
+  hint.textContent = polish ? "Przeciągnij miejsca zerowe na osi x lub użyj suwaków." : "Drag the roots along the x-axis or use the sliders.";
+  panel.append(hint);
+  const dots = [...graph.querySelectorAll("circle")];
+  const [leftBand,rightBand,middleBand] = graph.querySelectorAll("rect");
+  const bands = [leftBand,middleBand,rightBand];
+  const signs = [...graph.querySelectorAll("text")].slice(-3);
+  const curve = graph.querySelector('path[stroke-width="2.5"]');
+  const controls = dots.map((dot,i)=>{
+    const label=document.createElement("label"), slider=document.createElement("input");
+    slider.type="range"; slider.min=0; slider.max=5; slider.step=0.5;
+    slider.value=i+2;
+    label.append(i===0?"x₁":"x₂", slider);
+    panel.append(label);
+    slider.oninput=draw;
+    return slider;
+  });
+  const answer=document.createElement("output"),reset=document.createElement("button");
+  reset.textContent=polish?"Przywróć przykład":"Reset example";
+  reset.onclick=()=>{controls[0].value=2;controls[1].value=3;draw()};
+  panel.append(answer,reset);
+  function draw(){
+    const [r,s]=controls.map(input=>Number(input.value));
+    const lo=Math.min(r,s),hi=Math.max(r,s);
+    const x=v=>50+50*v;
+    const scale=Math.min(20,140/Math.max(1,(hi-lo)**2));
+    const y=v=>145-scale*(v-r)*(v-s);
+    // The midpoint control point gives the exact quadratic Bézier segment.
+    const a=-0.5,b=5.5,m=(a+b)/2;
+    curve.setAttribute("d",`M ${x(a)} ${y(a)} Q ${x(m)} ${2*y(m)-(y(a)+y(b))/2} ${x(b)} ${y(b)}`);
+    dots.forEach((dot,i)=>dot.setAttribute("cx",x(i?s:r)));
+    const edges=[25,x(lo),x(hi),325];
+    bands.forEach((band,i)=>{
+      const width=edges[i+1]-edges[i];
+      band.setAttribute("x",edges[i]);band.setAttribute("width",width);
+      signs[i].setAttribute("x",edges[i]+width/2);
+      signs[i].style.visibility=width<36?"hidden":"visible";
+    });
+    const fmt=v=>v.toLocaleString(polish?"pl-PL":"en-GB");
+    const factor=v=>v===0?"x":"(x − "+fmt(v)+")";
+    answer.textContent="f(x) = "+factor(r)+"·"+factor(s)+"   |   f(x) > 0 ⇔ x < "+fmt(lo)+" "+(polish?"lub":"or")+" x > "+fmt(hi)+"   |   f(x) < 0 ⇔ "+(lo===hi?"x ∈ ∅":fmt(lo)+" < x < "+fmt(hi));
+  }
+  let drag;
+  const point=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(graph.getScreenCTM().inverse());
+  graph.onpointerdown=e=>{
+    if(drag || e.button!==0)return;
+    const p=point(e);
+    const distances=dots.map(dot=>Math.hypot(p.x-Number(dot.getAttribute("cx")),p.y-145));
+    const index=distances.indexOf(Math.min(...distances));
+    if(distances[index]>14)return;
+    drag={id:e.pointerId,index};graph.setPointerCapture(e.pointerId);
+  };
+  graph.onpointermove=e=>{
+    if(drag?.id!==e.pointerId)return;
+    controls[drag.index].value=Math.round((point(e).x-50)/25)/2;
+    draw();
+  };
+  graph.onlostpointercapture=()=>{drag=null};
+  draw();
+}

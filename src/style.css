@@ -86,3 +86,4 @@ dialog button:disabled { opacity: .28; cursor: default; }
 article .equation-block, article p:has(.katex-display) { max-width:none; margin:1.4em 0; overflow-x:auto; }
 .equation-block .katex-display { margin:.25em 0; }
 .subject-legend { white-space:pre-line; }
+.parabola svg {touch-action:pan-y;cursor:default}.parabola label{margin:.6em 0}
