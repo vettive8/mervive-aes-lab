@@ -3010,5 +3010,169 @@
   "17. Find the image of (3,−2) under reflection across OY.": "17. Wyznacz obraz punktu (3,−2) w symetrii względem osi OY.",
   "18. Calculate work done by a 40 N force at 60° to a 10 m displacement.": "18. Oblicz pracę wykonaną przez siłę o wartości 40 N przy przemieszczeniu o 10 m, jeżeli kąt między siłą a przemieszczeniem wynosi 60°.",
   "sciencediagram.com": "sciencediagram.com",
-  "elevise.co.uk": "elevise.co.uk"
+  "elevise.co.uk": "elevise.co.uk",
+  ", dla którego objętość jest największa, oraz oblicz tę objętość.": {
+    "pl": ", dla którego objętość jest największa, oraz oblicz tę objętość.",
+    "en": ", for which the volume is the largest, and calculate that volume."
+  },
+  "0: Objętość 0": "0: Obszerność 0",
+  "1. Find the volume of a cube with edge length 5.": "1. Znajdź objętość sześcianu o długości krawędzi 5.",
+  "10 points.": "10 punktów.",
+  "10. Find its surface area.": "10. Znajdź jego powierzchnię.",
+  "11. Find the volume of a square pyramid with base side 8 and height 9.": "11. Znajdź objętość kwadratowej piramidy z bazową stroną 8 i wysokość 9.",
+  "12. Find the slant height of a regular square pyramid with base side 10 and height 12.": "12. Znajdź wysokość pochylenia regularnej kwadratowej piramidy z bazową stroną 10 i wysokości 12.",
+  "13. Find the area of a spherical cross-section when R = 13 and d = 5.": "13. Znajdź obszar sferycznego przekroju poprzecznego, gdy R = 13 i d = 5.",
+  "14. Find the volume ratio of similar solids whose edge ratio is 2:5.": "14. Znajdź stosunek objętości podobnych ciał stałych, których współczynnik krawędzi wynosi 2: 5.",
+  "15. Find the surface-to-volume ratio of a spherical cell with radius 5 µm.": "15. Znajdź stosunek powierzchni do objętości sferycznej komórki o promieniu 5 µm.",
+  "16. A convex polyhedron has 8 vertices and 12 edges. How many faces does it have?": "16. Wyzwolony polihedron ma 8 wierzchołków i 12 krawędzi. Ile twarzy ma?",
+  "1: Objętość 5.9": "1: Objęcie 5.9",
+  "2. Find its total surface area.": "2. Znajdź jego całkowitą powierzchnię.",
+  "2: Objętość 11": "2: Obszerność 11",
+  "3. Find its space diagonal.": "3. Znajdź jego przestrzeń przekątnej.",
+  "3: Objętość 14.6": "3: Obchodzenie 14.6",
+  "4. Find the space diagonal of a cuboid measuring 6 × 8 × 24.": "4. Znajdź przestrzeń przekątnej cuboid o wymiarach 6 × 8 × 24.",
+  "4: Objętość 16": "4: Objęcie 16",
+  "5. Find the volume of a cylinder with radius 4 and height 10.": "5. Znajdź objętość cylindra o promieniu 4 i wysokości 10.",
+  "5: Objętość 14.4": "5: Obchodzenie 14.4",
+  "6. Find the total surface area of the same cylinder.": "6. Znajdź całkowitą powierzchnię tego samego cylindra.",
+  "6.9282: Objętość 0": "6.9282: Obwód 0",
+  "6: Objętość 9": "6: Objęcie 9",
+  "7. Find the volume of a cone with radius 6 and height 8.": "7. Znajdź objętość stożka o promieniu 6 i wysokości 8.",
+  "8. Find the total surface area of the same cone.": "8. Znajdź całkowitą powierzchnię tego samego stożka.",
+  "9. Find the volume of a ball with radius 6.": "9. Znajdź objętość kuli o promieniu 6.",
+  "AES — Lesson 16/170": "AES Superior Lesson 16 / 170",
+  "Additional essential relationships:": "Dodatkowe istotne związki:",
+  "Auxiliary sketch showing the isosceles triangle formed by the lateral diagonals and a base edge.": "Pomocniczy szkic przedstawiający trójkąt równoramienny utworzony bocznymi przekątnymi i krawędzią bazową.",
+  "Ball": "Piłka",
+  "Base + lateral faces": "Podstawa + boczne twarze",
+  "Cone": "Łożysko",
+  "Continuity, discontinuities and asymptotes": "Ciągłość, zaprzestanie działalności i asymptoty",
+  "Cube": "Koper włoski",
+  "Cuboid": "Cuboid",
+  "Cylinder": "Cylinder",
+  "Cylindryczny zbiornik ma wewnętrzny promień 20 cm i wysokość 50 cm.": "Cylindryczny zbiornik ma wewnêtrzny promień 20 cm i wyrób 50 cm.",
+  "Dwie hipotetyczne komórki kuliste posiadają promienie 3 µm oraz 9 µm.": {
+    "pl": "Dwie hipotetyczne komórki kuliste posiadają promienie 3 µm oraz 9 µm.",
+    "en": "Two hypothetical spherical cells have 3 μm and 9 μm rays."
+  },
+  "Dwie przekątne sąsiednich ścian bocznych wychodzą z jednego wierzchołka. Sinus kąta między nimi wynosi:": {
+    "pl": "Dwie przekątne sąsiednich ścian bocznych wychodzą z jednego wierzchołka. Sinus kąta między nimi wynosi:",
+    "en": "The two diagonals of the adjacent side walls come out of one apex. The sine of the angle between them is:"
+  },
+  "Equilibrium and limiting concentrations": "Równowaga i ograniczenie stężeń",
+  "Formuła 2015, mathematics, extended level. Two verified examination problems, presented in paraphrased form.": {
+    "pl": "Formuła 2015, mathematics, extended level. Two verified examination problems, presented in paraphrased form.",
+    "en": "Formula 2015, mathematicals, extended level. Two verified demonstration problems, presented in paraphrased forms."
+  },
+  "Foundations of real analysis and calculus": "Fundamenty prawdziwej analizy i kalkulacji",
+  "Instantaneous motion and continuous physical models": "Chwilowy ruch i ciągłe modele fizyczne",
+  "It allows us to calculate the volume of physical objects, understand crystal structures, model molecular arrangements, explain cellular size limitations and investigate the spatial architecture of living organisms.": "Pozwala nam to obliczyć objętość obiektów fizycznych, zrozumieć struktury kryształowe, modelowe układy molekularne, wyjaśnić ograniczenia wielkości komórek i zbadać architekturę przestrzenną żywych organizmów.",
+  "Kulę o promieniu 10 cm przecięto płaszczyzną oddaloną od jej środka o 6 cm.": {
+    "pl": "Kulę o promieniu 10 cm przecięto płaszczyzną oddaloną od jej środka o 6 cm.",
+    "en": "A 10 cm radius bullet was cut off by a plane 6 cm from its centre."
+  },
+  "Limits of sequences and functions": "Granice sekwencji i funkcji",
+  "Limits, continuity and infinity": "Granice, ciągłość i nieskończoność",
+  "Metalowy sześcian ma krawędź długości 5 cm oraz gęstość": {
+    "pl": "Metalowy sześcian ma krawędź długości 5 cm oraz gęstość",
+    "en": "The metal cube has a 5 cm edge and density"
+  },
+  "Next lesson — Lesson 17/170": "Następna lekcja Lekcja 17 / 170",
+  "Oblicz jego maksymalną pojemność w litrach oraz masę wody, która wypełni 75% objętości zbiornika. Przyjmij gęstość wody 1 kg/dm³.": {
+    "pl": "Oblicz jego maksymalną pojemność w litrach oraz masę wody, która wypełni 75% objętości zbiornika. Przyjmij gęstość wody 1 kg/dm³.",
+    "en": "Calculate its maximum capacity in litres and the water mass that will fill 75% of the tank volume. Take water density 1 kg/dm3."
+  },
+  "Oblicz jego masę, siłę ciężkości oraz wartość siły wyporu po całkowitym zanurzeniu w wodzie.": {
+    "pl": "Oblicz jego masę, siłę ciężkości oraz wartość siły wyporu po całkowitym zanurzeniu w wodzie.",
+    "en": "Calculate its mass, gravity and displacement force after total immersion in water."
+  },
+  "Oblicz objętość i pole powierzchni całkowitej każdej bryły.": {
+    "pl": "Oblicz objętość i pole powierzchni całkowitej każdej bryły.",
+    "en": "Calculate the volume and area of the total surface area of each block."
+  },
+  "Oblicz objętość, wysokość ściany bocznej, pole powierzchni całkowitej oraz tangens kąta nachylenia ściany bocznej do podstawy.": {
+    "pl": "Oblicz objętość, wysokość ściany bocznej, pole powierzchni całkowitej oraz tangens kąta nachylenia ściany bocznej do podstawy.",
+    "en": "Calculate the volume, height of the side wall, total surface area and tangent of the side wall slope to the base."
+  },
+  "Oblicz pole powierzchni całkowitej graniastosłupa.": {
+    "pl": "Oblicz pole powierzchni całkowitej graniastosłupa.",
+    "en": "Calculate the area of the total prism."
+  },
+  "Oblicz promień przekroju, jego pole oraz stosunek pola przekroju do pola największego możliwego przekroju tej kuli.": {
+    "pl": "Oblicz promień przekroju, jego pole oraz stosunek pola przekroju do pola największego możliwego przekroju tej kuli.",
+    "en": "Calculate the cross-section radius, its field and the ratio of the cross-section field to the area of the largest possible cross-section of this sphere."
+  },
+  "Oblicz stosunek ich pól powierzchni, stosunek objętości oraz stosunek powierzchni do objętości każdej z nich.": {
+    "pl": "Oblicz stosunek ich pól powierzchni, stosunek objętości oraz stosunek powierzchni do objętości każdej z nich.",
+    "en": "Calculate the ratio of their area, the volume ratio and the ratio of the area to the volume of each area."
+  },
+  "One-sided limits, infinity and indeterminate forms": "Oneboczne granice, nieskończoność i nieokreślone formy",
+  "Original June 2024 examination — task 12": "Oryginalne badanie z czerwca 2024",
+  "Original June 2025 examination — task 15": "Oryginalne zadanie z czerwca 2025",
+  "Ostrosłup prawidłowy czworokątny posiada krawędź podstawy długości 12 cm oraz wysokość 8 cm.": {
+    "pl": "Ostrosłup prawidłowy czworokątny posiada krawędź podstawy długości 12 cm oraz wysokość 8 cm.",
+    "en": "The right quadrangle oyster has a base edge of 12 cm long and a height of 8 cm."
+  },
+  "Plane geometry describes two-dimensional relationships. Stereometry extends these relationships into three-dimensional space.": "Geometria samolotu opisuje relacje dwuwymiarowe. Stereometria rozszerza te relacje w przestrzeń trójwymiarową.",
+  "Podstawa graniastosłupa prawidłowego trójkątnego ma krawędź długości": {
+    "pl": "Podstawa graniastosłupa prawidłowego trójkątnego ma krawędź długości",
+    "en": "The base of the triangular prism has a length edge"
+  },
+  "Pyramid": "Piramida",
+  "Regular tetrahedron": "Czworożec regularny",
+  "Reveal solution without calculus": "Roztwór objawiający się bez rachunku",
+  "Right prism": "Prawy pryzmat",
+  "Rozważamy graniastosłupy prawidłowe trójkątne o ustalonym polu powierzchni całkowitej:": {
+    "pl": "Rozważamy graniastosłupy prawidłowe trójkątne o ustalonym polu powierzchni całkowitej:",
+    "en": "We are considering a regular triangular prism with a fixed total surface area:"
+  },
+  "Saturation, population limits and steady states": "Nasycenie, ograniczenia populacji i stany stacjonarne",
+  "Solid": "Stałe",
+  "The complete official CKE requirement mapping remains outstanding.": "Kompletne oficjalne mapowanie wymagań CKE pozostaje niezmienione.",
+  "The two historical mathematics problems were verified against published Formuła 2015 examination archives. All integrated exercises are original. Detailed crystallography, Euler's polyhedron formula and viral symmetry are supplementary extensions. The optimization problem was deliberately solved without calculus because derivatives have not yet been formally introduced.": {
+    "pl": "The two historical mathematics problems were verified against published Formuła 2015 examination archives. All integrated exercises are original. Detailed crystallography, Euler's polyhedron formula and viral symmetry are supplementary extensions. The optimization problem was deliberately solved without calculus because derivatives have not yet been formally introduced.",
+    "en": "The two historical mathematicss problems were verified against published Formula 2015 exhibition archives. All integrated exercises are original. Detailed crystallography, Euler's polyhedron formula and viral symmetry are supportive extensions. The optimization problem was deliberatelated without calculus cause derivatives have not yet formally inducted."
+  },
+  "These problems demonstrate the cumulative value of geometry, algebra, trigonometry and polynomial factorization.": "Problemy te pokazują skumulowaną wartość geometrii, algebry, trygonometrii i wielomianowej faktoryzacji.",
+  "Total surface area": "Całkowita powierzchnia",
+  "Volume": "Wielkość",
+  "W modelowym sześciennym krysztale identyczne atomy zajmują wszystkie osiem wierzchołków oraz środki sześciu ścian komórki elementarnej.": {
+    "pl": "W modelowym sześciennym krysztale identyczne atomy zajmują wszystkie osiem wierzchołków oraz środki sześciu ścian komórki elementarnej.",
+    "en": "In the model cubic crystals, identical atoms occupy all eight vertices and the means of six walls of the elementary cell."
+  },
+  "W odpowiedzi uwzględnij zależność między budową a funkcją.": "W odniesieniu do łącznej zalegalizowanej części budowy a funkcją.",
+  "Walec i stożek mają jednakowe promienie podstaw, równe 5 cm, oraz jednakowe wysokości, równe 12 cm.": {
+    "pl": "Walec i stożek mają jednakowe promienie podstaw, równe 5 cm, oraz jednakowe wysokości, równe 12 cm.",
+    "en": "The roller and cone have the same base radius, equal to 5 cm, and the same height, equal to 12 cm."
+  },
+  "We are approaching the final four lessons of our initial mathematical foundation. Limits will allow us to describe instantaneous changes, preparing us for derivatives, optimization and the mathematical laws governing dynamic scientific systems.": "Zbliżamy się do czterech ostatnich lekcji naszej początkowej podstawy matematycznej. Limity pozwolą nam opisać natychmiastowe zmiany, przygotowując nas do derywatów, optymalizacji i matematycznych praw rządzących dynamicznymi systemami naukowymi.",
+  "Wyjaśnij, dlaczego nie jest ona równa 14, oraz oblicz objętość komórki o krawędzi 400 pm w m³.": {
+    "pl": "Wyjaśnij, dlaczego nie jest ona równa 14, oraz oblicz objętość komórki o krawędzi 400 pm w m³.",
+    "en": "Explain why it is not equal to 14, and calculate the volume of a 400-pm cell in m3."
+  },
+  "Wyjaśnij, w jaki sposób obecność mikrokosmków w komórkach nabłonka jelitowego oraz grzebieni w mitochondriach zwiększa wydajność procesów zachodzących w tych strukturach.": {
+    "pl": "Wyjaśnij, w jaki sposób obecność mikrokosmków w komórkach nabłonka jelitowego oraz grzebieni w mitochondriach zwiększa wydajność procesów zachodzących w tych strukturach.",
+    "en": "Explain how the presence of microcosms in the intestinal epithelial cells and combs in mitochondria increases the efficiency of processes in these structures."
+  },
+  "Wyznacz liczbę atomów przypadających na jedną komórkę elementarną.": {
+    "pl": "Wyznacz liczbę atomów przypadających na jedną komórkę elementarną.",
+    "en": "Determine the number of atoms per elemental cell."
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2024, zadanie 12 (4 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2024, zadanie 12 (4 pkt)",
+    "en": "Task 1 — Math, June 2024, Task 12 (4 points)"
+  },
+  "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 15 (6 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 15 (6 pkt)",
+    "en": "Task 2 — Math, June 2025, Task 15 (6 points)"
+  },
+  "a) Wyprowadź wzór na objętość w zależności od długości krawędzi podstawy": {
+    "pl": "a) Wyprowadź wzór na objętość w zależności od długości krawędzi podstawy",
+    "en": "a) Take the pattern to the volume depending on the length of the base edge"
+  },
+  "b) Wyznacz": {
+    "pl": "b) Wyznacz",
+    "en": "(b) Designation"
+  },
+  "slideshare.net": "slideshare.net"
 }

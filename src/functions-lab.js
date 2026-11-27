@@ -11,10 +11,11 @@
   13:["a² + b² = c²",["a",1,8,.5,3],["b",1,8,.5,4]],
   14:["P = (cos θ, sin θ)",["θ (°)",0,360,5,30]],
   15:["v = (x, y)",["x",-5,5,.5,3],["y",-5,5,.5,4]],
+  16:["V = πr²h",["r",1,6,.5,2],["h",1,8,.5,4]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -26,7 +27,7 @@
    input.type="range";Object.assign(input,{min,max,step,value:start,defaultValue:start});
    const shifts = lang==="pl" ? ["Przesunięcie poziome","Przesunięcie pionowe","Skala pionowa"] : ["Horizontal shift","Vertical shift","Vertical scale"];
    const growthLabels=lang==="pl" ? ["Wartość początkowa","Zmiana na okres (%)","Liczba okresów"] : ["Initial quantity","Change per period (%)","Periods"];
-   label.append((model==="growth" ? growthLabels[panel.querySelectorAll("input").length] : model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : name)+" = ",value,input);panel.append(label);
+   label.append((model==="growth" ? growthLabels[panel.querySelectorAll("input").length] : model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : model===16 ? name+" (cm)" : name)+" = ",value,input);panel.append(label);
    input.oninput=draw;
    return {input,value};
   });
@@ -102,6 +103,18 @@
    svg.replaceChildren();
    function node(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const [key,val] of Object.entries(attrs))n.setAttribute(key,val);if(text!==undefined)n.textContent=text;svg.append(n)}
    function path(points,color,width){node("polyline",{points:points.map(([x,y])=>X(x)+","+Y(y)).join(" "),fill:"none",stroke:color,"stroke-width":width})}
+   if(model===16){
+    const radius=17*a, depth=radius*.24, bottom=172, top=bottom-16*b, cx=225;
+    const pl=lang==="pl";
+    for(const y of [bottom,top])node("ellipse",{cx,cy:y,rx:radius,ry:depth,fill:"none",stroke:"#5287be","stroke-width":2.5});
+    for(const x of [cx-radius,cx+radius])node("line",{x1:x,x2:x,y1:top,y2:bottom,stroke:"#5287be","stroke-width":2.5});
+    node("line",{x1:cx,x2:cx+radius,y1:top,y2:top,stroke:"currentColor"});
+    node("text",{x:cx+radius/2,y:top-4,fill:"currentColor"},"r");
+    node("text",{x:cx+radius+6,y:(top+bottom)/2,fill:"currentColor"},"h");
+    output.value=(pl?"Objętość":"Volume")+" ≈ "+format(Math.PI*a*a*b)+" cm³   ·   "+(pl?"Pole całkowite":"Total surface area")+" ≈ "+format(2*Math.PI*a*(a+b))+" cm²";
+    svg.setAttribute("aria-label",(pl?"Walec":"Cylinder")+", r = "+format(a)+" cm, h = "+format(b)+" cm. "+output.value);
+    return;
+   }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
    if(model===8){

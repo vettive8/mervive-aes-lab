@@ -14,6 +14,7 @@ names.update({
  12:('Ciągi i szeregi','Sequences and series'),
  13:('Geometria płaska','Plane geometry'),
  14:('Trygonometria i fale','Trigonometry and waves'),
+ 16:('Geometria przestrzenna i stereometria','Spatial geometry and stereometry'),
  15:('Wektory i geometria analityczna','Vectors and analytic geometry'),
 })
 for n,(pl,en) in names.items():
@@ -27,5 +28,5 @@ for n,(pl,en) in names.items():
  entries[slug] = {'slug':slug,'pl':f'Lekcja {n} · {pl}','en':f'Lesson {n} · {en}','prompt':prompt}
  print(f'Imported lesson {n}: {len(soup.select("img"))} image references, {len(soup.select("table"))} tables')
 rows = [row for slug, row in entries.items() if not slug.startswith('lesson-')]
-rows.extend(entries[f'lesson-{n}'] for n in names if f'lesson-{n}' in entries)
+rows.extend(entries[f'lesson-{n}'] for n in sorted(names) if f'lesson-{n}' in entries)
 index.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n','utf8')

@@ -100,5 +100,11 @@
     "pl": "Lekcja 15 · Wektory i geometria analityczna",
     "en": "Lesson 15 · Vectors and analytic geometry",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-16",
+    "pl": "Lekcja 16 · Geometria przestrzenna i stereometria",
+    "en": "Lesson 16 · Spatial geometry and stereometry",
+    "prompt": "n"
   }
 ]
