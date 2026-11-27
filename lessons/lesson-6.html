@@ -1,0 +1,621 @@
+<div><div><div><h1><span>AES — Lesson 6/170</span></h1><h1><span>Equations and systems of equations</span></h1><p><span>An equation allows us to discover unknown quantities from known relationships. This is how we calculate molecular composition, predict physical motion, determine genetic frequencies and construct mathematical models of reality.</span></p><p><span>[M] — Mathematics</span><br/><span>[P] — Physics</span><br/><span>[C] — Chemistry</span><br/><span>[B] — Biology</span><br/><span>[ADV] — Beyond Matura</span></p><p><span>Estimated learning time: 90–150 minutes.</span></p><h1><span>Part I — English</span></h1><h2><span>1. Equations and mathematical equivalence [M]</span></h2><p><span>An equation states that two mathematical expressions are equal.</span></p><span>\[
+3x+5=20
+\]</span><p><span>Solving an equation means determining every permissible value of the unknown that makes the equality true.</span></p><span>\[
+3x=15
+\]</span><span>\[
+\boxed{x=5}
+\]</span><p><span>We can perform equivalent transformations by adding, subtracting or multiplying both sides by the same quantity, provided multiplication or division uses a nonzero factor.</span></p><p><span>Not every transformation is reversible. Squaring both sides, for example, can introduce additional solutions.</span></p><h2><span>2. Linear equations [M]</span></h2><p><span>The general form is:</span></p><span>\[
+ax+b=0
+\]</span><p><span>When </span><span>\(a\neq0\)</span><span>:</span></p><span>\[
+\boxed{x=-\frac ba}
+\]</span><p><span>There are three possible cases:</span></p><div><div><div><table><thead><tr><th><span>Condition</span></th><th><span>Number of solutions</span></th></tr></thead><tbody><tr><td><span>\(a\neq0\)</span></td><td><span>Exactly one</span></td></tr><tr><td><span>\(a=0,\ b\neq0\)</span></td><td><span>None</span></td></tr><tr><td><span>\(a=0,\ b=0\)</span></td><td><span>Infinitely many</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Example:</span></p><span>\[
+4(2x-3)-5=3(x+1)
+\]</span><span>\[
+8x-17=3x+3
+\]</span><span>\[
+5x=20
+\]</span><span>\[
+\boxed{x=4}
+\]</span><h2><span>3. Linear equations with parameters [M]</span></h2><p><span>A parameter is a quantity whose value determines the properties of an equation.</span></p><p><span>Consider:</span></p><span>\[
+(m-2)x=6
+\]</span><p><span>If </span><span>\(m\neq2\)</span><span>:</span></p><span>\[
+x=\frac6{m-2}
+\]</span><p><span>If </span><span>\(m=2\)</span><span>:</span></p><span>\[
+0x=6
+\]</span><p><span>There are no solutions.</span></p><p><span>Never divide by an expression containing a parameter without examining when that expression equals zero.</span></p><p><span>Consider a more interesting case:</span></p><span>\[
+(m-2)x=m-2
+\]</span><p><span>For </span><span>\(m\neq2\)</span><span>, the solution is </span><span>\(x=1\)</span><span>.</span></p><p><span>For </span><span>\(m=2\)</span><span>, the equation becomes </span><span>\(0=0\)</span><span>, meaning every real number is a solution.</span></p><h2><span>4. Quadratic equations [M, P, C]</span></h2><p><span>A quadratic equation has the general form:</span></p><span>\[
+ax^2+bx+c=0,\qquad a\neq0
+\]</span><p><span>Its graphical representation is a parabola. The solutions correspond to the points where the parabola intersects the horizontal axis.</span></p><div><div><div><div><div><div><img alt="Generated image 1" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/SdydSe9GwXWnTpMAZ6IUWzjZ8c8UOvL89EjvzGoVQJELWcLG3eim2sW-bJflq69DZmnD-KrQXqsEQdqsGyP4SDMMQettllj8_cH4oKxTxi4E5E1U9FpGP18Swf2s1aU7MzWz0GZ88CKSIisYlCvvMOgwepcM2oJqG-B89uZi3rs?purpose=inline"/><div><div><span><span></span></span><div></div></div></div></div></div></div></div></div></div><p><span>There are several methods of solving quadratic equations:</span></p><ul><li><span>Factorization.</span></li><li><span>Completing the square.</span></li><li><span>The quadratic formula.</span></li><li><span>Viète's formulas when relationships between roots are sufficient.</span></li></ul><h2><span>5. Solving by factorization [M]</span></h2><p><span>Consider:</span></p><span>\[
+x^2-5x+6=0
+\]</span><p><span>Factorize:</span></p><span>\[
+(x-2)(x-3)=0
+\]</span><p><span>A product equals zero if at least one of its factors equals zero.</span></p><p><span>Therefore:</span></p><span>\[
+\boxed{x_1=2,\quad x_2=3}
+\]</span><p><span>Another example:</span></p><span>\[
+3x^2-12x=0
+\]</span><span>\[
+3x(x-4)=0
+\]</span><span>\[
+\boxed{x_1=0,\quad x_2=4}
+\]</span><p><span>Dividing the original equation by </span><span>\(x\)</span><span> would incorrectly eliminate the solution </span><span>\(x=0\)</span><span>.</span></p><h2><span>6. Completing the square [M]</span></h2><p><span>Consider:</span></p><span>\[
+x^2+6x-7=0
+\]</span><p><span>Move the constant:</span></p><span>\[
+x^2+6x=7
+\]</span><p><span>Add nine to both sides:</span></p><span>\[
+x^2+6x+9=16
+\]</span><span>\[
+(x+3)^2=16
+\]</span><span>\[
+x+3=\pm4
+\]</span><span>\[
+\boxed{x_1=1,\quad x_2=-7}
+\]</span><p><span>This method provides the foundation for deriving the quadratic formula.</span></p><h2><span>7. Deriving the quadratic formula [M]</span></h2><p><span>Start with:</span></p><span>\[
+ax^2+bx+c=0
+\]</span><p><span>Multiply by </span><span>\(4a\)</span><span>, where </span><span>\(a\neq0\)</span><span>:</span></p><span>\[
+4a^2x^2+4abx+4ac=0
+\]</span><p><span>Rearrange and add </span><span>\(b^2\)</span><span>:</span></p><span>\[
+4a^2x^2+4abx+b^2=b^2-4ac
+\]</span><p><span>Recognize the algebraic identity:</span></p><span>\[
+(2ax+b)^2=b^2-4ac
+\]</span><p><span>Define the discriminant:</span></p><span>\[
+\boxed{\Delta=b^2-4ac}
+\]</span><p><span>For </span><span>\(\Delta\geq0\)</span><span>:</span></p><span>\[
+2ax+b=\pm\sqrt\Delta
+\]</span><p><span>Consequently:</span></p><span>\[
+\boxed{x_{1,2}=\frac{-b\pm\sqrt\Delta}{2a}}
+\]</span><p><span>We have derived the formula rather than memorized it.</span></p><h2><span>8. The discriminant [M]</span></h2><div><div><div><table><thead><tr><th><span>Discriminant</span></th><th><span>Real solutions</span></th></tr></thead><tbody><tr><td><span>\(\Delta&gt;0\)</span></td><td><span>Two distinct roots</span></td></tr><tr><td><span>\(\Delta=0\)</span></td><td><span>One double root</span></td></tr><tr><td><span>\(\Delta&lt;0\)</span></td><td><span>No real roots</span></td></tr></tbody></table></div></div><div><div></div></div></div><h3><span>Worked example</span></h3><span>\[
+2x^2-7x+3=0
+\]</span><span>\[
+\Delta=(-7)^2-4(2)(3)=25
+\]</span><span>\[
+x_1=\frac{7-5}{4}=\frac12
+\]</span><span>\[
+x_2=\frac{7+5}{4}=3
+\]</span><span>\[
+\boxed{x\in\left\{\frac12,3\right\}}
+\]</span><h2><span>9. Viète's formulas [M]</span></h2><p><span>Viète's formulas describe relationships between polynomial coefficients and roots.</span></p><p><span>Suppose:</span></p><span>\[
+ax^2+bx+c=a(x-x_1)(x-x_2)
+\]</span><p><span>Expanding:</span></p><span>\[
+ax^2+bx+c
+=ax^2-a(x_1+x_2)x+ax_1x_2
+\]</span><p><span>Comparing coefficients gives:</span></p><span>\[
+\boxed{x_1+x_2=-\frac ba}
+\]</span><span>\[
+\boxed{x_1x_2=\frac ca}
+\]</span><p><span>These formulas are particularly important for extended Matura parameter problems.</span></p><h3><span>Example</span></h3><p><span>Given:</span></p><span>\[
+x^2-7x+10=0
+\]</span><p><span>Without explicitly calculating the roots, determine:</span></p><span>\[
+x_1^2+x_2^2
+\]</span><p><span>We know:</span></p><span>\[
+x_1+x_2=7
+\]</span><span>\[
+x_1x_2=10
+\]</span><p><span>Using the square-of-a-sum identity from Lesson 5:</span></p><span>\[
+x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2
+\]</span><span>\[
+=49-20
+\]</span><span>\[
+\boxed{29}
+\]</span><p><span>Other useful relationships:</span></p><span>\[
+(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2
+\]</span><span>\[
+\frac1{x_1}+\frac1{x_2}
+=\frac{x_1+x_2}{x_1x_2}
+\]</span><p><span>The second expression requires both roots to be nonzero.</span></p><h2><span>10. Quadratic equations with parameters [M]</span></h2><p><span>Consider:</span></p><span>\[
+x^2-2mx+9=0
+\]</span><p><span>Determine when the equation has two distinct real solutions.</span></p><p><span>The necessary and sufficient condition is:</span></p><span>\[
+\Delta&gt;0
+\]</span><span>\[
+4m^2-36&gt;0
+\]</span><span>\[
+m^2&gt;9
+\]</span><p><span>Therefore:</span></p><span>\[
+\boxed{m\in(-\infty,-3)\cup(3,\infty)}
+\]</span><h3><span>Determining the signs of roots</span></h3><p><span>For two distinct real roots:</span></p><div><div><div><table><thead><tr><th><span>Condition</span></th><th><span>Interpretation</span></th></tr></thead><tbody><tr><td><span>\(x_1x_2&lt;0\)</span></td><td><span>Opposite signs</span></td></tr><tr><td><span>\(x_1x_2&gt;0,\ x_1+x_2&gt;0\)</span></td><td><span>Both positive</span></td></tr><tr><td><span>\(x_1x_2&gt;0,\ x_1+x_2&lt;0\)</span></td><td><span>Both negative</span></td></tr><tr><td><span>\(x_1x_2=0\)</span></td><td><span>At least one root is zero</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Always check three conditions in parameter problems:</span></p><span>\[
+a\neq0
+\]</span><span>\[
+\Delta&gt;0
+\]</span><p><span>And any additional condition imposed on the roots.</span></p><h2><span>11. Polynomial equations [M]</span></h2><p><span>Polynomial equations can frequently be solved through factorization.</span></p><p><span>Consider:</span></p><span>\[
+x^3-4x^2+x+6=0
+\]</span><p><span>From Lesson 5:</span></p><span>\[
+(x-2)(x-3)(x+1)=0
+\]</span><p><span>Therefore:</span></p><span>\[
+\boxed{x\in\{-1,2,3\}}
+\]</span><h3><span>Biquadratic equations</span></h3><p><span>Consider:</span></p><span>\[
+x^4-5x^2+4=0
+\]</span><p><span>Substitute:</span></p><span>\[
+t=x^2,\qquad t\geq0
+\]</span><p><span>Then:</span></p><span>\[
+t^2-5t+4=0
+\]</span><span>\[
+(t-1)(t-4)=0
+\]</span><p><span>Therefore:</span></p><span>\[
+x^2=1\quad\text{or}\quad x^2=4
+\]</span><span>\[
+\boxed{x\in\{-2,-1,1,2\}}
+\]</span><p><span>Substitution allows us to transform seemingly difficult equations into simpler ones.</span></p><h2><span>12. Rational equations [M]</span></h2><p><span>Rational equations contain quotients of polynomials.</span></p><p><span>Consider:</span></p><span>\[
+\frac{x+1}{x-2}=3
+\]</span><p><span>First determine the domain:</span></p><span>\[
+x\neq2
+\]</span><p><span>Multiply both sides by </span><span>\(x-2\)</span><span>:</span></p><span>\[
+x+1=3x-6
+\]</span><span>\[
+2x=7
+\]</span><span>\[
+\boxed{x=\frac72}
+\]</span><h3><span>Excluded solutions</span></h3><p><span>Consider:</span></p><span>\[
+\frac{x^2-9}{x-3}=6
+\]</span><p><span>The domain excludes </span><span>\(x=3\)</span><span>.</span></p><p><span>Simplifying gives:</span></p><span>\[
+x+3=6
+\]</span><span>\[
+x=3
+\]</span><p><span>But this value is excluded from the original domain.</span></p><p><span>Therefore:</span></p><span>\[
+\boxed{\text{No solutions}}
+\]</span><h2><span>13. Radical equations [M, P]</span></h2><p><span>Consider:</span></p><span>\[
+\sqrt{x+6}=x
+\]</span><p><span>The right-hand side must be nonnegative:</span></p><span>\[
+x\geq0
+\]</span><p><span>Square both sides:</span></p><span>\[
+x+6=x^2
+\]</span><span>\[
+x^2-x-6=0
+\]</span><span>\[
+(x-3)(x+2)=0
+\]</span><p><span>The candidates are </span><span>\(3\)</span><span> and </span><span>\(-2\)</span><span>.</span></p><p><span>However, only </span><span>\(3\)</span><span> satisfies the original equation.</span></p><span>\[
+\boxed{x=3}
+\]</span><p><span>Squaring can introduce extraneous solutions because positive and negative numbers can have identical squares.</span></p><h2><span>14. Absolute-value equations [M]</span></h2><p><span>Consider:</span></p><span>\[
+|2x-3|=7
+\]</span><p><span>This produces two cases:</span></p><span>\[
+2x-3=7
+\]</span><p><span>or:</span></p><span>\[
+2x-3=-7
+\]</span><p><span>Therefore:</span></p><span>\[
+\boxed{x=5\quad\text{or}\quad x=-2}
+\]</span><p><span>A more difficult example:</span></p><span>\[
+|x-2|=2x+1
+\]</span><p><span>The right-hand side must be nonnegative.</span></p><p><span>For </span><span>\(x\geq2\)</span><span>:</span></p><span>\[
+x-2=2x+1
+\]</span><span>\[
+x=-3
+\]</span><p><span>This contradicts the case assumption.</span></p><p><span>For </span><span>\(x&lt;2\)</span><span>:</span></p><span>\[
+2-x=2x+1
+\]</span><span>\[
+x=\frac13
+\]</span><p><span>This satisfies the original equation.</span></p><span>\[
+\boxed{x=\frac13}
+\]</span><h2><span>15. Systems of linear equations [M, P, C, B]</span></h2><p><span>A system requires several equations to be satisfied simultaneously.</span></p><span>\[
+\begin{cases}
+x+y=10\\
+2x+3y=26
+\end{cases}
+\]</span><h3><span>Substitution method</span></h3><p><span>From the first equation:</span></p><span>\[
+x=10-y
+\]</span><p><span>Substitute:</span></p><span>\[
+2(10-y)+3y=26
+\]</span><span>\[
+20+y=26
+\]</span><span>\[
+y=6
+\]</span><span>\[
+x=4
+\]</span><p><span>Therefore:</span></p><span>\[
+\boxed{(x,y)=(4,6)}
+\]</span><h3><span>Elimination method</span></h3><p><span>Multiply the first equation by two and subtract it from the second:</span></p><span>\[
+(2x+3y)-(2x+2y)=26-20
+\]</span><span>\[
+y=6
+\]</span><p><span>Both methods produce the same result.</span></p><h2><span>16. Geometric interpretation of systems [M]</span></h2><p><span>Each linear equation involving two variables can describe a straight line.</span></p><div><div><div><div><div><div><img alt="Generated image 1" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/w3PzEIp-QUFIXA8I_Okggd2tlXsR9u2fOiVyNc219BAWyLMe5-PQeN4_H0nHS370QlCGUvex74eCvMCg5HQlDb2fJor7_BBVP1bwMINl9-eBuwe6fHwXJy-Q_NokWR2IWYs-RAneVQCMRisLkiYIaFgJJkMc_4gNwHotPd017as?purpose=inline"/><div><div><span><span></span></span><div></div></div></div></div></div></div></div></div></div><div><div><div><table><thead><tr><th><span>Relationship between lines</span></th><th><span>Solutions</span></th></tr></thead><tbody><tr><td><span>Intersecting</span></td><td><span>Exactly one</span></td></tr><tr><td><span>Parallel and distinct</span></td><td><span>None</span></td></tr><tr><td><span>Coincident</span></td><td><span>Infinitely many</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>For the previous system:</span></p><div><div><div><table><thead><tr><th><span>x</span></th><th><span>y = 10 − x</span></th><th><span>y = (26 − 2x)/3</span></th></tr></thead><tbody><tr><td><span>1</span></td><td><span>9</span></td><td><span>8</span></td></tr><tr><td><span>4</span></td><td><span>6</span></td><td><span>6</span></td></tr><tr><td><span>7</span></td><td><span>3</span></td><td><span>4</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Both equations agree at </span><span>\((4,6)\)</span><span>.</span></p><h2><span>17. Determinants and matrices [ADV]</span></h2><p><span>A general linear system:</span></p><span>\[
+\begin{cases}
+ax+by=e\\
+cx+dy=f
+\end{cases}
+\]</span><p><span>can be represented in matrix form:</span></p><span>\[
+\begin{pmatrix}
+a&amp;b\\
+c&amp;d
+\end{pmatrix}
+\begin{pmatrix}
+x\\y
+\end{pmatrix}
+=
+\begin{pmatrix}
+e\\f
+\end{pmatrix}
+\]</span><p><span>The determinant is:</span></p><span>\[
+\boxed{D=ad-bc}
+\]</span><p><span>If </span><span>\(D\neq0\)</span><span>, there is exactly one solution:</span></p><span>\[
+x=\frac{ed-bf}{ad-bc}
+\]</span><span>\[
+y=\frac{af-ec}{ad-bc}
+\]</span><p><span>These are Cramer's formulas.</span></p><p><span>Matrix methods are fundamental to linear algebra, machine learning, robotics, quantum computing and computational biology.</span></p><p><span>They are supplementary for our current Matura preparation.</span></p><h2><span>18. Physics application: motion [M, P]</span></h2><p><span>An object starts from rest and accelerates uniformly at </span><span>\(5\text{ m/s}^2\)</span><span>.</span></p><p><span>Its position relative to its starting point is:</span></p><span>\[
+s=\frac12at^2
+\]</span><p><span>After travelling 40 metres:</span></p><span>\[
+40=\frac12(5)t^2
+\]</span><span>\[
+t^2=16
+\]</span><p><span>Mathematically:</span></p><span>\[
+t=\pm4
+\]</span><p><span>Physically, elapsed time must be nonnegative.</span></p><span>\[
+\boxed{t=4\text{ s}}
+\]</span><p><span>The mathematical solution set must be restricted by physical conditions.</span></p><h2><span>19. Physics application: forces [M, P]</span></h2><p><span>Two forces act in opposite directions on a body.</span></p><p><span>Their magnitudes satisfy:</span></p><span>\[
+F_1+F_2=50\text{ N}
+\]</span><p><span>The body's mass is 5 kg, and its acceleration in the direction of </span><span>\(F_1\)</span><span> is </span><span>\(2\text{ m/s}^2\)</span><span>.</span></p><p><span>Using Newton's second law:</span></p><span>\[
+F_1-F_2=ma=10\text{ N}
+\]</span><p><span>The system becomes:</span></p><span>\[
+\begin{cases}
+F_1+F_2=50\\
+F_1-F_2=10
+\end{cases}
+\]</span><p><span>Adding the equations:</span></p><span>\[
+2F_1=60
+\]</span><span>\[
+\boxed{F_1=30\text{ N},\quad F_2=20\text{ N}}
+\]</span><h2><span>20. Chemistry application: balancing chemical equations [M, C]</span></h2><p><span>Chemical equations must conserve the number of atoms of each element.</span></p><p><span>Consider complete propane combustion:</span></p><span>\[
+aC_3H_8+bO_2\rightarrow cCO_2+dH_2O
+\]</span><p><span>Carbon conservation:</span></p><span>\[
+3a=c
+\]</span><p><span>Hydrogen conservation:</span></p><span>\[
+8a=2d
+\]</span><p><span>Oxygen conservation:</span></p><span>\[
+2b=2c+d
+\]</span><p><span>Choose </span><span>\(a=1\)</span><span>:</span></p><span>\[
+c=3,\qquad d=4
+\]</span><span>\[
+2b=6+4=10
+\]</span><span>\[
+b=5
+\]</span><p><span>Therefore:</span></p><span>\[
+\boxed{C_3H_8+5O_2\rightarrow3CO_2+4H_2O}
+\]</span><p><span>Balancing a chemical equation is fundamentally a constrained system of linear equations.</span></p><p><span>This makes it possible to automate chemical equation balancing using software.</span></p><h2><span>21. Chemistry application: unknown mixture composition [M, C]</span></h2><p><span>A hypothetical mixture contains 10 mol of methane and ethane combined.</span></p><p><span>Its total mass is 230 g.</span></p><p><span>Approximate molar masses:</span></p><span>\[
+M(CH_4)=16\text{ g/mol}
+\]</span><span>\[
+M(C_2H_6)=30\text{ g/mol}
+\]</span><p><span>Let </span><span>\(x\)</span><span> and </span><span>\(y\)</span><span> represent the amounts of methane and ethane.</span></p><span>\[
+\begin{cases}
+x+y=10\\
+16x+30y=230
+\end{cases}
+\]</span><p><span>Substitute </span><span>\(x=10-y\)</span><span>:</span></p><span>\[
+160-16y+30y=230
+\]</span><span>\[
+14y=70
+\]</span><span>\[
+y=5
+\]</span><span>\[
+x=5
+\]</span><p><span>The mixture contains five moles of each substance.</span></p><h2><span>22. Biology application: allele frequencies [M, B]</span></h2><p><span>From Hardy–Weinberg equilibrium:</span></p><span>\[
+p+q=1
+\]</span><span>\[
+p^2+2pq+q^2=1
+\]</span><p><span>Suppose the heterozygote frequency is 42%.</span></p><span>\[
+2pq=0.42
+\]</span><p><span>Substitute:</span></p><span>\[
+q=1-p
+\]</span><span>\[
+2p(1-p)=0.42
+\]</span><span>\[
+p^2-p+0.21=0
+\]</span><span>\[
+\Delta=1-0.84=0.16
+\]</span><span>\[
+p=\frac{1\pm0.4}{2}
+\]</span><p><span>Therefore:</span></p><div><div><div><table><thead><tr><th><span>Possible solution</span></th><th><span>p</span></th><th><span>q</span></th></tr></thead><tbody><tr><td><span>First</span></td><td><span>0.7</span></td><td><span>0.3</span></td></tr><tr><td><span>Second</span></td><td><span>0.3</span></td><td><span>0.7</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Both are mathematically and biologically possible under the stated model.</span></p><p><span>Additional information is necessary to distinguish which allele has the higher frequency.</span></p><p><span>This illustrates an important scientific principle: experimental information may be insufficient to identify a unique explanation.</span></p><h2><span>23. Biology application: enzyme kinetics [M, B, ADV]</span></h2><p><span>The Michaelis–Menten model describes the reaction rate of many simple enzyme systems:</span></p><span>\[
+v=\frac{V_{\max}[S]}{K_m+[S]}
+\]</span><p><span>Suppose:</span></p><span>\[
+V_{\max}=100
+\]</span><span>\[
+K_m=2\text{ mmol/L}
+\]</span><p><span>We want to determine the substrate concentration required to reach 80% of the maximum reaction rate.</span></p><span>\[
+80=\frac{100[S]}{2+[S]}
+\]</span><span>\[
+160+80[S]=100[S]
+\]</span><span>\[
+\boxed{[S]=8\text{ mmol/L}}
+\]</span><div><div><div><table><thead><tr><th><span>Substrate concentration (mmol/L)</span></th><th><span>Relative reaction rate</span></th></tr></thead><tbody><tr><td><span>0</span></td><td><span>0%</span></td></tr><tr><td><span>1</span></td><td><span>33.3%</span></td></tr><tr><td><span>2</span></td><td><span>50%</span></td></tr><tr><td><span>4</span></td><td><span>66.7%</span></td></tr><tr><td><span>8</span></td><td><span>80%</span></td></tr><tr><td><span>18</span></td><td><span>90%</span></td></tr><tr><td><span>198</span></td><td><span>99%</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Notice that approaching the maximum becomes increasingly difficult.</span></p><p><span>Similar saturation relationships occur in receptor binding, pharmacology and other biological systems.</span></p><hr/><h1><span>Part II — Polish</span></h1><h1><span>Lekcja 6 — Równania i układy równań</span></h1><h2><span>1. Równania i przekształcenia równoważne [M]</span></h2><p><span>Równanie przedstawia równość dwóch wyrażeń matematycznych.</span></p><span>\[
+3x+5=20
+\]</span><p><span>Rozwiązanie równania polega na wyznaczeniu wszystkich dopuszczalnych wartości niewiadomej, dla których równość jest prawdziwa.</span></p><span>\[
+3x=15
+\]</span><span>\[
+\boxed{x=5}
+\]</span><p><span>Przekształcenia równoważne zachowują zbiór rozwiązań równania.</span></p><p><span>Podnoszenie obu stron równania do kwadratu nie zawsze jest przekształceniem równoważnym, ponieważ może prowadzić do powstania rozwiązań obcych.</span></p><h2><span>2. Równania liniowe [M]</span></h2><p><span>Postać ogólna:</span></p><span>\[
+ax+b=0
+\]</span><p><span>Dla </span><span>\(a\neq0\)</span><span>:</span></p><span>\[
+\boxed{x=-\frac ba}
+\]</span><div><div><div><table><thead><tr><th><span>Warunek</span></th><th><span>Liczba rozwiązań</span></th></tr></thead><tbody><tr><td><span>\(a\neq0\)</span></td><td><span>Jedno</span></td></tr><tr><td><span>\(a=0,\ b\neq0\)</span></td><td><span>Brak</span></td></tr><tr><td><span>\(a=0,\ b=0\)</span></td><td><span>Nieskończenie wiele</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Przykład:</span></p><span>\[
+4(2x-3)-5=3(x+1)
+\]</span><span>\[
+8x-17=3x+3
+\]</span><span>\[
+\boxed{x=4}
+\]</span><h2><span>3. Równania liniowe z parametrem [M]</span></h2><p><span>Parametr jest wielkością, której wartość wpływa na właściwości równania.</span></p><span>\[
+(m-2)x=6
+\]</span><p><span>Dla </span><span>\(m\neq2\)</span><span>:</span></p><span>\[
+x=\frac6{m-2}
+\]</span><p><span>Dla </span><span>\(m=2\)</span><span> równanie nie posiada rozwiązań.</span></p><p><span>Rozważmy:</span></p><span>\[
+(m-2)x=m-2
+\]</span><p><span>Dla </span><span>\(m\neq2\)</span><span> otrzymujemy </span><span>\(x=1\)</span><span>.</span></p><p><span>Dla </span><span>\(m=2\)</span><span> każda liczba rzeczywista jest rozwiązaniem.</span></p><p><span>Przed podzieleniem równania przez wyrażenie zawierające parametr należy sprawdzić, kiedy wyrażenie to jest równe zeru.</span></p><h2><span>4. Równania kwadratowe [M, P, C]</span></h2><p><span>Postać ogólna równania kwadratowego:</span></p><span>\[
+ax^2+bx+c=0,\qquad a\neq0
+\]</span><div><div><div><div><div><div><img alt="Generated image 1" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/OT4dHsLSWY0FSqS_hIEcWZD5wZK0xHO8pYAf59YEyFsFco3tGjMOIrN6ait7HW8poJSTi5jjNiKW7mFPDDhxoFpgZ5-0NIca2AD13cWV2MuPajy9b27XIE-YZ-7M7mORWKidGFLefbHP8Mc4OCrbmh6Xtu8HZYykSEXPyg2DCn4?purpose=inline"/><div><div><span><span></span></span><div></div></div></div></div></div></div></div></div></div><p><span>Rozwiązania odpowiadają miejscom zerowym funkcji kwadratowej, czyli punktom przecięcia paraboli z osią OX.</span></p><p><span>Najważniejsze metody rozwiązywania to rozkład na czynniki, uzupełnianie do kwadratu oraz wykorzystanie wyróżnika trójmianu kwadratowego.</span></p><h2><span>5. Rozkład na czynniki [M]</span></h2><span>\[
+x^2-5x+6=0
+\]</span><span>\[
+(x-2)(x-3)=0
+\]</span><p><span>Iloczyn jest równy zeru, gdy co najmniej jeden z czynników jest równy zeru.</span></p><span>\[
+\boxed{x_1=2,\quad x_2=3}
+\]</span><p><span>Drugi przykład:</span></p><span>\[
+3x^2-12x=0
+\]</span><span>\[
+3x(x-4)=0
+\]</span><span>\[
+\boxed{x_1=0,\quad x_2=4}
+\]</span><p><span>Podzielenie równania przez </span><span>\(x\)</span><span> spowodowałoby utratę rozwiązania </span><span>\(x=0\)</span><span>.</span></p><h2><span>6. Uzupełnianie do kwadratu [M]</span></h2><span>\[
+x^2+6x-7=0
+\]</span><span>\[
+x^2+6x=7
+\]</span><p><span>Dodajemy dziewięć do obu stron:</span></p><span>\[
+x^2+6x+9=16
+\]</span><span>\[
+(x+3)^2=16
+\]</span><span>\[
+x+3=\pm4
+\]</span><span>\[
+\boxed{x_1=1,\quad x_2=-7}
+\]</span><p><span>Metoda ta stanowi podstawę wyprowadzenia wzoru na pierwiastki równania kwadratowego.</span></p><h2><span>7. Wyprowadzenie wzoru na pierwiastki [M]</span></h2><p><span>Rozpoczynamy od równania:</span></p><span>\[
+ax^2+bx+c=0
+\]</span><p><span>Mnożymy obie strony przez </span><span>\(4a\)</span><span>:</span></p><span>\[
+4a^2x^2+4abx+4ac=0
+\]</span><p><span>Przekształcamy:</span></p><span>\[
+4a^2x^2+4abx+b^2=b^2-4ac
+\]</span><p><span>Stosujemy wzór skróconego mnożenia:</span></p><span>\[
+(2ax+b)^2=b^2-4ac
+\]</span><p><span>Definiujemy wyróżnik trójmianu kwadratowego:</span></p><span>\[
+\boxed{\Delta=b^2-4ac}
+\]</span><p><span>Jeżeli </span><span>\(\Delta\geq0\)</span><span>:</span></p><span>\[
+2ax+b=\pm\sqrt\Delta
+\]</span><p><span>Ostatecznie:</span></p><span>\[
+\boxed{x_{1,2}=\frac{-b\pm\sqrt\Delta}{2a}}
+\]</span><h2><span>8. Wyróżnik trójmianu kwadratowego [M]</span></h2><div><div><div><table><thead><tr><th><span>Wyróżnik</span></th><th><span>Liczba pierwiastków rzeczywistych</span></th></tr></thead><tbody><tr><td><span>\(\Delta&gt;0\)</span></td><td><span>Dwa różne</span></td></tr><tr><td><span>\(\Delta=0\)</span></td><td><span>Jeden podwójny</span></td></tr><tr><td><span>\(\Delta&lt;0\)</span></td><td><span>Brak</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Przykład:</span></p><span>\[
+2x^2-7x+3=0
+\]</span><span>\[
+\Delta=49-24=25
+\]</span><span>\[
+x_1=\frac{7-5}{4}=\frac12
+\]</span><span>\[
+x_2=\frac{7+5}{4}=3
+\]</span><span>\[
+\boxed{x\in\left\{\frac12,3\right\}}
+\]</span><h2><span>9. Wzory Viète'a [M]</span></h2><p><span>Z postaci iloczynowej trójmianu kwadratowego:</span></p><span>\[
+ax^2+bx+c=a(x-x_1)(x-x_2)
+\]</span><p><span>otrzymujemy:</span></p><span>\[
+ax^2+bx+c
+=ax^2-a(x_1+x_2)x+ax_1x_2
+\]</span><p><span>Porównując współczynniki:</span></p><span>\[
+\boxed{x_1+x_2=-\frac ba}
+\]</span><span>\[
+\boxed{x_1x_2=\frac ca}
+\]</span><h3><span>Przykład</span></h3><p><span>Dane jest równanie:</span></p><span>\[
+x^2-7x+10=0
+\]</span><p><span>Obliczamy sumę kwadratów pierwiastków bez wyznaczania ich wartości.</span></p><span>\[
+x_1+x_2=7
+\]</span><span>\[
+x_1x_2=10
+\]</span><span>\[
+x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2
+\]</span><span>\[
+\boxed{x_1^2+x_2^2=29}
+\]</span><p><span>Dodatkowe zależności:</span></p><span>\[
+(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2
+\]</span><span>\[
+\frac1{x_1}+\frac1{x_2}
+=\frac{x_1+x_2}{x_1x_2}
+\]</span><p><span>Druga zależność wymaga, aby oba pierwiastki były różne od zera.</span></p><h2><span>10. Równania kwadratowe z parametrem [M]</span></h2><p><span>Wyznaczmy wartości parametru </span><span>\(m\)</span><span>, dla których równanie:</span></p><span>\[
+x^2-2mx+9=0
+\]</span><p><span>posiada dwa różne pierwiastki rzeczywiste.</span></p><span>\[
+\Delta&gt;0
+\]</span><span>\[
+4m^2-36&gt;0
+\]</span><span>\[
+m^2&gt;9
+\]</span><span>\[
+\boxed{m\in(-\infty,-3)\cup(3,\infty)}
+\]</span><h3><span>Znaki pierwiastków równania</span></h3><p><span>Przy dwóch różnych pierwiastkach rzeczywistych:</span></p><div><div><div><table><thead><tr><th><span>Warunek</span></th><th><span>Interpretacja</span></th></tr></thead><tbody><tr><td><span>\(x_1x_2&lt;0\)</span></td><td><span>Przeciwne znaki</span></td></tr><tr><td><span>\(x_1x_2&gt;0,\ x_1+x_2&gt;0\)</span></td><td><span>Oba dodatnie</span></td></tr><tr><td><span>\(x_1x_2&gt;0,\ x_1+x_2&lt;0\)</span></td><td><span>Oba ujemne</span></td></tr><tr><td><span>\(x_1x_2=0\)</span></td><td><span>Co najmniej jeden równy zeru</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Na maturze należy sprawdzić warunek </span><span>\(a\neq0\)</span><span>, odpowiedni warunek dotyczący delty oraz wszystkie dodatkowe warunki dotyczące pierwiastków.</span></p><h2><span>11. Równania wielomianowe [M]</span></h2><span>\[
+x^3-4x^2+x+6=0
+\]</span><p><span>Rozkładamy wielomian na czynniki:</span></p><span>\[
+(x-2)(x-3)(x+1)=0
+\]</span><span>\[
+\boxed{x\in\{-1,2,3\}}
+\]</span><h3><span>Równania dwukwadratowe</span></h3><span>\[
+x^4-5x^2+4=0
+\]</span><p><span>Podstawiamy:</span></p><span>\[
+t=x^2,\qquad t\geq0
+\]</span><span>\[
+t^2-5t+4=0
+\]</span><span>\[
+(t-1)(t-4)=0
+\]</span><p><span>Powracamy do pierwotnej niewiadomej:</span></p><span>\[
+x^2=1\quad\text{lub}\quad x^2=4
+\]</span><span>\[
+\boxed{x\in\{-2,-1,1,2\}}
+\]</span><p><span>Podstawienie umożliwia sprowadzenie bardziej złożonych równań do prostszej postaci.</span></p><h2><span>12. Równania wymierne [M]</span></h2><span>\[
+\frac{x+1}{x-2}=3
+\]</span><p><span>Dziedzina:</span></p><span>\[
+x\neq2
+\]</span><p><span>Mnożymy obie strony przez mianownik:</span></p><span>\[
+x+1=3x-6
+\]</span><span>\[
+\boxed{x=\frac72}
+\]</span><h3><span>Przykład rozwiązania niedopuszczalnego</span></h3><span>\[
+\frac{x^2-9}{x-3}=6
+\]</span><p><span>Dziedzina:</span></p><span>\[
+x\neq3
+\]</span><p><span>Po skróceniu:</span></p><span>\[
+x+3=6
+\]</span><span>\[
+x=3
+\]</span><p><span>Otrzymana wartość nie należy do dziedziny.</span></p><span>\[
+\boxed{\text{Brak rozwiązań}}
+\]</span><h2><span>13. Równania niewymierne [M, P]</span></h2><span>\[
+\sqrt{x+6}=x
+\]</span><p><span>Warunek:</span></p><span>\[
+x\geq0
+\]</span><p><span>Podnosimy obie strony do kwadratu:</span></p><span>\[
+x+6=x^2
+\]</span><span>\[
+(x-3)(x+2)=0
+\]</span><p><span>Otrzymujemy dwóch kandydatów: </span><span>\(3\)</span><span> i </span><span>\(-2\)</span><span>.</span></p><p><span>Drugi nie spełnia równania wyjściowego.</span></p><span>\[
+\boxed{x=3}
+\]</span><p><span>W przypadku równań zawierających pierwiastki należy sprawdzić warunki oraz uzyskane rozwiązania.</span></p><h2><span>14. Równania z wartością bezwzględną [M]</span></h2><span>\[
+|2x-3|=7
+\]</span><p><span>Rozpatrujemy dwa przypadki:</span></p><span>\[
+2x-3=7
+\]</span><span>\[
+2x-3=-7
+\]</span><span>\[
+\boxed{x\in\{-2,5\}}
+\]</span><p><span>Trudniejszy przykład:</span></p><span>\[
+|x-2|=2x+1
+\]</span><p><span>Dla </span><span>\(x\geq2\)</span><span>:</span></p><span>\[
+x-2=2x+1
+\]</span><p><span>Otrzymujemy </span><span>\(x=-3\)</span><span>, co jest sprzeczne z założeniem.</span></p><p><span>Dla </span><span>\(x&lt;2\)</span><span>:</span></p><span>\[
+2-x=2x+1
+\]</span><span>\[
+\boxed{x=\frac13}
+\]</span><p><span>Wartość ta spełnia również równanie wyjściowe.</span></p><h2><span>15. Układy równań liniowych [M, P, C, B]</span></h2><span>\[
+\begin{cases}
+x+y=10\\
+2x+3y=26
+\end{cases}
+\]</span><h3><span>Metoda podstawiania</span></h3><span>\[
+x=10-y
+\]</span><span>\[
+2(10-y)+3y=26
+\]</span><span>\[
+y=6
+\]</span><span>\[
+x=4
+\]</span><span>\[
+\boxed{(x,y)=(4,6)}
+\]</span><h3><span>Metoda przeciwnych współczynników</span></h3><p><span>Mnożymy pierwsze równanie przez dwa i odejmujemy je od drugiego:</span></p><span>\[
+(2x+3y)-(2x+2y)=26-20
+\]</span><span>\[
+y=6
+\]</span><p><span>Obie metody prowadzą do tego samego rozwiązania.</span></p><h2><span>16. Interpretacja geometryczna układów równań [M]</span></h2><div><div><div><div><div><div><img alt="Generated image 1" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/w3PzEIp-QUFIXA8I_Okggd2tlXsR9u2fOiVyNc219BAWyLMe5-PQeN4_H0nHS370QlCGUvex74eCvMCg5HQlDb2fJor7_BBVP1bwMINl9-eBuwe6fHwXJy-Q_NokWR2IWYs-RAneVQCMRisLkiYIaFgJJkMc_4gNwHotPd017as?purpose=inline"/><div><div><span><span></span></span><div></div></div></div></div></div></div></div></div></div><div><div><div><table><thead><tr><th><span>Rodzaj układu</span></th><th><span>Interpretacja</span></th><th><span>Rozwiązania</span></th></tr></thead><tbody><tr><td><span>Oznaczony</span></td><td><span>Proste przecinające się</span></td><td><span>Jedno</span></td></tr><tr><td><span>Sprzeczny</span></td><td><span>Różne proste równoległe</span></td><td><span>Brak</span></td></tr><tr><td><span>Nieoznaczony</span></td><td><span>Proste pokrywające się</span></td><td><span>Nieskończenie wiele</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Rozwiązanie układu odpowiada współrzędnym punktu wspólnego obu prostych, jeżeli taki punkt jest jedyny.</span></p><h2><span>17. Macierze i wyznaczniki [ADV]</span></h2><p><span>Układ:</span></p><span>\[
+\begin{cases}
+ax+by=e\\
+cx+dy=f
+\end{cases}
+\]</span><p><span>można przedstawić w postaci macierzowej:</span></p><span>\[
+\begin{pmatrix}
+a&amp;b\\
+c&amp;d
+\end{pmatrix}
+\begin{pmatrix}
+x\\y
+\end{pmatrix}
+=
+\begin{pmatrix}
+e\\f
+\end{pmatrix}
+\]</span><p><span>Wyznacznik macierzy współczynników:</span></p><span>\[
+\boxed{D=ad-bc}
+\]</span><p><span>Jeżeli </span><span>\(D\neq0\)</span><span>, układ posiada dokładnie jedno rozwiązanie:</span></p><span>\[
+x=\frac{ed-bf}{ad-bc}
+\]</span><span>\[
+y=\frac{af-ec}{ad-bc}
+\]</span><p><span>Są to wzory Cramera.</span></p><p><span>Algebra liniowa ma fundamentalne zastosowanie w sztucznej inteligencji, grafice komputerowej, robotyce, mechanice kwantowej i bioinformatyce.</span></p><h2><span>18. Zastosowanie w fizyce: ruch [M, P]</span></h2><p><span>Ciało rozpoczyna ruch ze stanu spoczynku i porusza się ze stałym przyspieszeniem </span><span>\(5\text{ m/s}^2\)</span><span>.</span></p><span>\[
+s=\frac12at^2
+\]</span><p><span>Po przebyciu 40 metrów:</span></p><span>\[
+40=\frac12\cdot5t^2
+\]</span><span>\[
+t^2=16
+\]</span><p><span>Matematycznie:</span></p><span>\[
+t=\pm4
+\]</span><p><span>Jednak czas, który upłynął od początku ruchu, nie może być ujemny.</span></p><span>\[
+\boxed{t=4\text{ s}}
+\]</span><h2><span>19. Zastosowanie w fizyce: siły [M, P]</span></h2><p><span>Na ciało działają dwie przeciwnie skierowane siły.</span></p><p><span>Suma ich wartości wynosi 50 N.</span></p><p><span>Masa ciała wynosi 5 kg, a przyspieszenie w kierunku pierwszej siły wynosi </span><span>\(2\text{ m/s}^2\)</span><span>.</span></p><p><span>Z drugiej zasady dynamiki Newtona:</span></p><span>\[
+F_1-F_2=ma=10\text{ N}
+\]</span><span>\[
+\begin{cases}
+F_1+F_2=50\\
+F_1-F_2=10
+\end{cases}
+\]</span><p><span>Po dodaniu równań:</span></p><span>\[
+2F_1=60
+\]</span><span>\[
+\boxed{F_1=30\text{ N},\quad F_2=20\text{ N}}
+\]</span><h2><span>20. Zastosowanie w chemii: uzgadnianie równań reakcji [M, C]</span></h2><p><span>Rozważmy spalanie całkowite propanu.</span></p><span>\[
+aC_3H_8+bO_2\rightarrow cCO_2+dH_2O
+\]</span><p><span>Bilans atomów węgla:</span></p><span>\[
+3a=c
+\]</span><p><span>Bilans atomów wodoru:</span></p><span>\[
+8a=2d
+\]</span><p><span>Bilans atomów tlenu:</span></p><span>\[
+2b=2c+d
+\]</span><p><span>Przyjmujemy </span><span>\(a=1\)</span><span>.</span></p><p><span>Otrzymujemy:</span></p><span>\[
+c=3,\quad d=4,\quad b=5
+\]</span><span>\[
+\boxed{C_3H_8+5O_2\rightarrow3CO_2+4H_2O}
+\]</span><p><span>Uzgadnianie równań reakcji chemicznych można sprowadzić do rozwiązywania układów równań liniowych.</span></p><h2><span>21. Zastosowanie w chemii: skład mieszaniny [M, C]</span></h2><p><span>Mieszanina metanu i etanu zawiera łącznie 10 moli gazów i posiada masę 230 g.</span></p><span>\[
+M(CH_4)=16\text{ g/mol}
+\]</span><span>\[
+M(C_2H_6)=30\text{ g/mol}
+\]</span><p><span>Niech </span><span>\(x\)</span><span> oznacza liczbę moli metanu, a </span><span>\(y\)</span><span> liczbę moli etanu.</span></p><span>\[
+\begin{cases}
+x+y=10\\
+16x+30y=230
+\end{cases}
+\]</span><p><span>Podstawiamy:</span></p><span>\[
+16(10-y)+30y=230
+\]</span><span>\[
+14y=70
+\]</span><span>\[
+\boxed{x=5\text{ mol},\quad y=5\text{ mol}}
+\]</span><h2><span>22. Zastosowanie w biologii: częstości alleli [M, B]</span></h2><p><span>Dla populacji znajdującej się w równowadze Hardy'ego–Weinberga:</span></p><span>\[
+p+q=1
+\]</span><span>\[
+p^2+2pq+q^2=1
+\]</span><p><span>Załóżmy, że częstość heterozygot wynosi 42%.</span></p><span>\[
+2pq=0,42
+\]</span><span>\[
+2p(1-p)=0,42
+\]</span><span>\[
+p^2-p+0,21=0
+\]</span><span>\[
+\Delta=0,16
+\]</span><span>\[
+p=\frac{1\pm0,4}{2}
+\]</span><div><div><div><table><thead><tr><th><span>Możliwość</span></th><th><span>p</span></th><th><span>q</span></th></tr></thead><tbody><tr><td><span>Pierwsza</span></td><td><span>0,7</span></td><td><span>0,3</span></td></tr><tr><td><span>Druga</span></td><td><span>0,3</span></td><td><span>0,7</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Obydwa rozwiązania są dopuszczalne.</span></p><p><span>Sama znajomość częstości heterozygot nie pozwala określić, który allel występuje częściej.</span></p><h2><span>23. Zastosowanie w biologii: kinetyka enzymatyczna [M, B, ADV]</span></h2><p><span>Równanie Michaelisa–Mentena:</span></p><span>\[
+v=\frac{V_{\max}[S]}{K_m+[S]}
+\]</span><p><span>Przyjmujemy:</span></p><span>\[
+V_{\max}=100
+\]</span><span>\[
+K_m=2\text{ mmol/dm}^3
+\]</span><p><span>Wyznaczamy stężenie substratu potrzebne do uzyskania 80% maksymalnej szybkości reakcji.</span></p><span>\[
+80=\frac{100[S]}{2+[S]}
+\]</span><span>\[
+160+80[S]=100[S]
+\]</span><span>\[
+\boxed{[S]=8\text{ mmol/dm}^3}
+\]</span><div><div><div><table><thead><tr><th><span>Stężenie substratu (mmol/dm³)</span></th><th><span>Względna szybkość reakcji</span></th></tr></thead><tbody><tr><td><span>0</span></td><td><span>0%</span></td></tr><tr><td><span>1</span></td><td><span>33,3%</span></td></tr><tr><td><span>2</span></td><td><span>50%</span></td></tr><tr><td><span>4</span></td><td><span>66,7%</span></td></tr><tr><td><span>8</span></td><td><span>80%</span></td></tr><tr><td><span>18</span></td><td><span>90%</span></td></tr><tr><td><span>198</span></td><td><span>99%</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Wraz ze wzrostem stężenia substratu szybkość reakcji zbliża się do wartości maksymalnej.</span></p><p><span>Podobne zależności nasycenia występują w procesach wiązania ligandów z receptorami oraz w farmakologii.</span></p><hr/><h1><span>Part III — Independent practice</span></h1><p><span>Solve these equations without assistance.</span></p><div><div><div><table><thead><tr><th><span>No.</span></th><th><span>Equation</span></th><th><span>Difficulty</span></th></tr></thead><tbody><tr><td><span>1</span></td><td><span>\(5x-7=18\)</span></td><td><span>Basic</span></td></tr><tr><td><span>2</span></td><td><span>\(3(2x-1)=4x+9\)</span></td><td><span>Basic</span></td></tr><tr><td><span>3</span></td><td><span>\(x^2-9x+20=0\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>4</span></td><td><span>\(3x^2-5x-2=0\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>5</span></td><td><span>\(x^4-13x^2+36=0\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>6</span></td><td><span>\((x+3)/(x-1)=2\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>7</span></td><td><span>\(\sqrt{x+12}=x\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>8</span></td><td><span>\(\lvert3x-5\rvert=10\)</span></td><td><span>Intermediate</span></td></tr><tr><td><span>9</span></td><td><span>\(x^2-mx+16=0\)</span><span>: find m for two distinct real roots</span></td><td><span>Extended</span></td></tr><tr><td><span>10</span></td><td><span>\(x^2-6x+2=0\)</span><span>: determine the sum of squared roots without solving</span></td><td><span>Extended</span></td></tr></tbody></table></div></div><div><div></div></div></div><hr/><h1><span>Part IV — Actual historical Matura questions</span></h1><p><span>Formuła 2015, poziom rozszerzony.</span></p><h2><span>Zadanie 1. Matematyka — maj 2024, zadanie 2 [1 pkt]</span></h2><p><span>Determine the number of real solutions of:</span></p><span>\[
+|2x-4|=3x+1
+\]</span><p><span>A. Zero.</span></p><p><span>B. One.</span></p><p><span>C. Two.</span></p><p><span>D. Four.</span></p><p><a href="https://wielkimatematyk.pl/matura-matematyka-rozszerzona/formula-2015/2024/maj/?utm_source=chatgpt.com" rel="noopener noreferrer"><span>Original historical examination</span></a></p><h2><span>Zadanie 2. Matematyka — czerwiec 2024, zadanie 14 [6 pkt]</span></h2><p><span>Determine all real values of </span><span>\(m\)</span><span> for which:</span></p><span>\[
+(3-m)x^2+(m+1)x-(m+1)^2=0
+\]</span><p><span>has two distinct real roots satisfying:</span></p><span>\[
+x_1^2+x_2^2=x_1x_2+7
+\]</span><p><span>This is an authentic six-point extended Matura problem.</span></p><p><span>You already possess the necessary algebraic tools:</span></p><ul><li><span>The discriminant.</span></li><li><span>Viète's formulas.</span></li><li><span>Algebraic identities.</span></li><li><span>Polynomial factorization.</span></li><li><span>Parameter restrictions.</span></li></ul><p><a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/zadanie/14/?utm_source=chatgpt.com" rel="noopener noreferrer"><span>Original question and detailed marking criteria</span></a></p><h2><span>Zadanie 3. Chemia — czerwiec 2025, zadanie 10 [2 pkt]</span></h2><p><span>A 250 g solution initially contains 2% sodium hydroxide by mass. A further 9 g of a solid NaOH and KOH mixture is dissolved in it.</span></p><p><span>The molar ratio in the added mixture is:</span></p><span>\[
+n_{NaOH}:n_{KOH}=3:1
+\]</span><p><span>Given:</span></p><span>\[
+M(NaOH)=40\text{ g/mol}
+\]</span><span>\[
+M(KOH)=56\text{ g/mol}
+\]</span><p><span>Calculate the final mass percentage of NaOH. Round to one decimal place.</span></p><p><a href="https://biologhelp.pl/zadania-maturalne-chemia/stezenia-roztworow?utm_source=chatgpt.com" rel="noopener noreferrer"><span>Original historical chemistry question</span></a></p><p><span>These three historical problems provide nine available examination points across mathematics and chemistry.</span></p><hr/><h1><span>Part V — Integrated examination practice</span></h1><p><span>Original exercises, designed to consolidate knowledge across all four subjects.</span></p><h2><span>Zadanie 1. Matematyka [3 pkt]</span></h2><p><span>Rozwiąż równanie:</span></p><span>\[
+x^4-10x^2+9=0
+\]</span><h2><span>Zadanie 2. Matematyka [4 pkt]</span></h2><p><span>Wyznacz wszystkie wartości parametru </span><span>\(m\)</span><span>, dla których równanie:</span></p><span>\[
+x^2-mx+4=0
+\]</span><p><span>posiada dwa różne dodatnie pierwiastki rzeczywiste.</span></p><h2><span>Zadanie 3. Fizyka [3 pkt]</span></h2><p><span>Na ciało o masie 8 kg działają dwie przeciwnie skierowane siły. Suma ich wartości wynosi 100 N.</span></p><p><span>Ciało porusza się z przyspieszeniem </span><span>\(5\text{ m/s}^2\)</span><span>.</span></p><p><span>Oblicz wartości obu sił.</span></p><h2><span>Zadanie 4. Fizyka [2 pkt]</span></h2><p><span>Ciało posiada energię kinetyczną 450 J i masę 4 kg.</span></p><p><span>Korzystając ze wzoru:</span></p><span>\[
+E_k=\frac12mv^2
+\]</span><p><span>oblicz szybkość ciała.</span></p><h2><span>Zadanie 5. Chemia [3 pkt]</span></h2><p><span>Mieszanina metanu i etanu zawiera łącznie 6 moli gazów. Jej masa wynosi 138 g.</span></p><p><span>Oblicz liczbę moli każdego składnika i jego udział molowy w mieszaninie.</span></p><h2><span>Zadanie 6. Chemia [2 pkt]</span></h2><p><span>Uzgodnij równanie całkowitego spalania butanu metodą bilansu atomów:</span></p><span>\[
+C_4H_{10}+O_2\rightarrow CO_2+H_2O
+\]</span><h2><span>Zadanie 7. Biologia [3 pkt]</span></h2><p><span>W populacji znajdującej się w równowadze Hardy'ego–Weinberga częstość heterozygot wynosi 32%.</span></p><p><span>Wyznacz wszystkie możliwe częstości obu alleli.</span></p><h2><span>Zadanie 8. Biologia [3 pkt]</span></h2><p><span>Szybkość reakcji enzymatycznej opisuje równanie:</span></p><span>\[
+v=\frac{120[S]}{3+[S]}
+\]</span><p><span>Wyznacz stężenie substratu, dla którego szybkość reakcji wynosi 90 jednostek. Wyjaśnij również, dlaczego dalszy wzrost stężenia substratu nie powoduje nieograniczonego wzrostu szybkości reakcji.</span></p><p><span>Stężenie wyrażono w mmol/dm³.</span></p><hr/><h1><span>Part VI — Answer key</span></h1><h3><span>Independent practice</span></h3><div><div><div><table><thead><tr><th><span>Exercise</span></th><th><span>Answer</span></th></tr></thead><tbody><tr><td><span>1</span></td><td><span>\(x=5\)</span></td></tr><tr><td><span>2</span></td><td><span>\(x=6\)</span></td></tr><tr><td><span>3</span></td><td><span>\(x=4,\ 5\)</span></td></tr><tr><td><span>4</span></td><td><span>\(x=-1/3,\ 2\)</span></td></tr><tr><td><span>5</span></td><td><span>\(x=-3,-2,2,3\)</span></td></tr><tr><td><span>6</span></td><td><span>\(x=5\)</span></td></tr><tr><td><span>7</span></td><td><span>\(x=4\)</span></td></tr><tr><td><span>8</span></td><td><span>\(x=-5/3,\ 5\)</span></td></tr><tr><td><span>9</span></td><td><span>\(m&lt;-8\)</span><span> or </span><span>\(m&gt;8\)</span></td></tr><tr><td><span>10</span></td><td><span>32</span></td></tr></tbody></table></div></div><div><div></div></div></div><h3><span>Historical examination questions</span></h3><div><div><div><table><thead><tr><th><span>Question</span></th><th><span>Answer</span></th></tr></thead><tbody><tr><td><span>Mathematics, May 2024</span></td><td><span>B — one solution</span></td></tr><tr><td><span>Mathematics, June 2024</span></td><td><span>\(m=1\)</span><span> or </span><span>\(m=-1-\frac{2\sqrt{42}}3\)</span></td></tr><tr><td><span>Chemistry, June 2025</span></td><td><span>4.3%</span></td></tr></tbody></table></div></div><div><div></div></div></div><h3><span>Integrated examination</span></h3><div><div><div><table><thead><tr><th><span>Zadanie</span></th><th><span>Odpowiedź</span></th></tr></thead><tbody><tr><td><span>1</span></td><td><span>\(x\in\{-3,-1,1,3\}\)</span></td></tr><tr><td><span>2</span></td><td><span>\(m&gt;4\)</span></td></tr><tr><td><span>3</span></td><td><span>70 N oraz 30 N</span></td></tr><tr><td><span>4</span></td><td><span>15 m/s</span></td></tr><tr><td><span>5</span></td><td><span>Po 3 mole każdego gazu; po 50% molowych</span></td></tr><tr><td><span>6</span></td><td><span>\(2C_4H_{10}+13O_2\rightarrow8CO_2+10H_2O\)</span></td></tr><tr><td><span>7</span></td><td><span>\(p=0,8,\ q=0,2\)</span><span> lub odwrotnie</span></td></tr><tr><td><span>8</span></td><td><span>9 mmol/dm³; nasycenie centrów aktywnych enzymu</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Total: 23 practice points.</span></p><h1><span>Part VII — Mastery tracking</span></h1><div><div><div><table><thead><tr><th><span>Competency</span></th><th><span>Priority</span></th></tr></thead><tbody><tr><td><span>Equivalent transformations</span></td><td><span>Essential</span></td></tr><tr><td><span>Linear equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Quadratic equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Discriminant</span></td><td><span>Essential</span></td></tr><tr><td><span>Viète's formulas</span></td><td><span>Essential</span></td></tr><tr><td><span>Parameter equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Polynomial equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Rational equations and domains</span></td><td><span>Essential</span></td></tr><tr><td><span>Radical equations</span></td><td><span>High</span></td></tr><tr><td><span>Absolute-value equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Systems of equations</span></td><td><span>Essential</span></td></tr><tr><td><span>Scientific equation modelling</span></td><td><span>Essential</span></td></tr><tr><td><span>Matrices and determinants</span></td><td><span>Advanced</span></td></tr><tr><td><span>Quantitative enzyme kinetics</span></td><td><span>Advanced</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Three historical questions were verified against archived examination sources. The remaining exercises are original. Matrices and quantitative enzyme kinetics extend beyond the immediate examination objectives. The full official curriculum audit remains outstanding.</span></p><hr/><h1><span>AES — Progress</span></h1><p><span>6/170 modules presented — 3.53% of our proposed master curriculum. Actual mastery requires independent assessment.</span></p><h1><span>Next lesson — Lesson 7/170</span></h1><h2><span>Inequalities, absolute values and mathematical constraints</span></h2><div><div><div><table><thead><tr><th><span>Discipline</span></th><th><span>Application</span></th></tr></thead><tbody><tr><td><span>Mathematics</span></td><td><span>Linear, quadratic, polynomial and rational inequalities</span></td></tr><tr><td><span>Mathematics</span></td><td><span>Parameter inequalities and mathematical proofs</span></td></tr><tr><td><span>Physics</span></td><td><span>Physical limits and permissible conditions</span></td></tr><tr><td><span>Chemistry</span></td><td><span>Solubility limits and reaction conditions</span></td></tr><tr><td><span>Biology</span></td><td><span>Physiological ranges and environmental tolerance</span></td></tr><tr><td><span>Computer science</span></td><td><span>Constraints and optimization</span></td></tr><tr><td><span>Advanced science</span></td><td><span>Mathematical modelling of feasible systems</span></td></tr></tbody></table></div></div><div><div></div></div></div><p><span>Equations determine exact solutions. Inequalities determine entire regions of possible solutions — a foundation of optimization, scientific modelling and engineering.</span></p></div></div></div>

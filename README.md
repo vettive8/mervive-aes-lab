@@ -1,0 +1,48 @@
+# Mervive AES Lab
+
+A Windows WebView2 browser and a static lesson reader for students using ChatGPT. The browser UI, clipboard exporter, regression fixture and reader in this repository are the Mervive project. ChatGPT is an external service operated by OpenAI.
+
+[Open the learning directory](https://mervive.com/aes/) · [Watch the recordings](https://github.com/vettive8/mervive-aes-lab/releases/tag/experiment-01)
+
+## Read a lesson
+
+Open the four-subject track. Each entry preserves a learner prompt and the corresponding reply. A gallery presents up to three previews. Select one to browse the original sequence and its source links. Equations render with KaTeX. The PL/EN button translates the controls; lesson text stays in the languages in which it was exported. The biology/chemistry and maths/physics tracks have their own directories.
+
+## Build the browser on Windows
+
+Install the Microsoft Edge WebView2 Runtime and .NET Framework 4.x development/compiler tools. From PowerShell run these commands:
+
+```powershell
+cd browser
+.\Build.ps1
+.\bin\Mervive.exe
+```
+
+Sign into ChatGPT in your own browser profile. The overlapping-squares button under a reply copies an HTML lesson into both rich and plain clipboard formats, so a text-only paste can retain image and source URLs. The download icon saves HTML. The header copy icon collects a conversation. Online image availability depends on the original hosts. A low-memory benchmark is available in the browser directory; this experiment did not measure performance against another browser.
+
+## Build the reader
+
+Requires Node.js, Python 3 and Beautiful Soup. For verification install Playwright and Chrome as well.
+
+```sh
+npm ci
+python -m pip install beautifulsoup4 playwright
+python src/build.py
+python -m http.server 8000 --directory dist
+```
+
+Open http://localhost:8000/aes/. To add a reply, run `python src/import_lesson.py "paste.txt" lesson-7`, add its original prompt and bilingual navigation titles to `lessons/index.json`, then rebuild. The importer retains safe formatting and HTTP(S) links. It removes scripts, event handlers and embedded documents.
+
+## The export experiment
+
+The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. The experiment does not establish that this caused the learner's original failure. Export start, completion and exceptions are reported in the browser console.
+
+```sh
+python experiment/test_gallery.py browser/LessonExport.js
+```
+
+The terminal recording shows the failing test, the code change and the successful retest. Browser captures show real browsing and copy activity. The build recording shows the reader generated from the captured replies. These silent clips are separate takes intended for later editing. The GitHub release includes individually downloadable MP4s. The experiment documents observable agent actions, source changes and tool results. It does not expose model internals.
+
+## License
+
+MIT applies to the first-party software. The lesson examples, trademarks, third-party images, source pages and dependencies retain their respective rights and licenses. Source-page attribution is preserved with each credited image. The browser uses Microsoft's WebView2 SDK under its own terms.

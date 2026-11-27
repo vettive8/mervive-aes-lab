@@ -1,0 +1,15 @@
+{
+  "name": "mervive-aes-studio",
+  "version": "1.0.0",
+  "description": "AES lesson reader and browser-export experiment",
+  "scripts": {
+    "build": "python src/build.py"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "katex": "0.19.1"
+  },
+  "private": true
+}

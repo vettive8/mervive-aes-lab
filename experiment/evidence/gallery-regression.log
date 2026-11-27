@@ -1,0 +1,33 @@
+REPRODUCE / one image URL, three credited slides
+> python.exe -X utf8 test_gallery.py LessonExport.js
+Błąd / Error · Nie udało się odczytać galerii / Gallery did not load
+Traceback (most recent call last):
+  File "workspace\aes-studio\experiment\test_gallery.py", line 34, in <module>
+    assert "Copied" in btn.get_attribute("title"),"Repeated image URL stalled the gallery"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Repeated image URL stalled the gallery
+INSPECT / if(items.length && items[items.length-1].src===src) return;
+> git --no-pager diff -U1 -- LessonExport.js
+diff --git a/LessonExport.js b/LessonExport.js
+index 4cceaec..b06b03d 100644
+--- a/LessonExport.js
++++ b/LessonExport.js
+@@ -54,3 +54,3 @@
+           const src=photo.currentSrc||photo.src;
+-          if(items.length && items[items.length-1].src===src) return;
++          // The viewer counter identifies a slide, even when two slides share an image URL.
+           return {src,source:source.href,title:source.innerText.trim(),total:Number(counter[2])};
+@@ -191,5 +191,6 @@
+       try {
+-        await action();draw(btn,"done");btn.title="Skopiowano / Copied";
++        console.info("[Mervive export] start",kind);
++        await action();console.info("[Mervive export] complete",kind);draw(btn,"done");btn.title="Skopiowano / Copied";
+         if(kind==="save")btn.title="Zapisano / Saved";
+-      } catch(e) {draw(btn,"error");btn.title="Błąd / Error · "+e.message;}
++      } catch(e) {console.error("[Mervive export] failed",kind,e);draw(btn,"error");btn.title="Błąd / Error · "+e.message;}
+       finally {
+VERIFY / same browser, same fixture, same clipboard check
+> python.exe -X utf8 test_gallery.py LessonExport.js
+Skopiowano / Copied
+PASS: all three slides copied with their own source links.
+Regression test passed.

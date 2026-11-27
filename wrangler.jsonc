@@ -1,0 +1,1 @@
+{"name":"mervive-aes-studio","compatibility_date":"2026-11-26","assets":{"directory":"./dist","html_handling":"auto-trailing-slash"},"routes":[{"pattern":"mervive.com/aes","zone_name":"mervive.com"},{"pattern":"mervive.com/aes/*","zone_name":"mervive.com"}],"workers_dev":false}

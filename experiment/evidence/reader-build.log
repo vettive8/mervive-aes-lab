@@ -1,0 +1,35 @@
+BUILD / prompt + exported reply -> Mervive lesson
+EDIT  src/style.css  /  keyboard focus for gallery and reader controls
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+READ  src/import_lesson.py  /  preserving figures and source credits
+    for el in list(main.find_all(True)):
+        if el.parent is None: continue
+        if el.name in {"style","script","iframe","object","form","template"}:el.decompose();continue
+        if el.name not in ALLOWED:el.unwrap();continue
+        old=el.attrs.copy();el.attrs={}
+        for k in ("alt","data-tex","colspan","rowspan","start"):
+            if k in old:el[k]=old[k]
+        if el.name=="section" and "data-gallery" in old:el["class"]="gallery"
+        for k in ("href","src"):
+            if k in old and safe_url(old[k]):el[k]=old[k]
+        if el.name=="img":el["loading"]="lazy";el["referrerpolicy"]="no-referrer"
+        if el.name=="a":el["rel"]="noopener noreferrer"
+    return main.decode_contents()
+def import_file(source,slug):
+    if not re.fullmatch(r'[a-z0-9-]+',slug):raise ValueError("Invalid lesson slug")
+> python.exe -X utf8 import_session.py Mervive AES build experiment
+Imported lesson 4: 55 image references, 23 tables
+Imported lesson 5: 30 image references, 11 tables
+Imported lesson 6: 4 image references, 19 tables
+> python.exe -X utf8 build.py
+Built 5 prompt-and-response pages across the AES directory.
+OUTPUT / directory, project tracks, individual lessons
+/aes/biology-chemistry/
+/aes/
+/aes/math-physics/
+/aes/science/
+/aes/science/lesson-4/
+/aes/science/lesson-5/
+/aes/science/lesson-6/
+/aes/science/overview/
+/aes/science/quarks/

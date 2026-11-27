@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "overview",
+    "pl": "Plan AES 400",
+    "en": "The AES 400 curriculum",
+    "prompt": "Combining rozszerzena matura Chemistry, Biology, Physics, Math\n\nWszystko na 100%"
+  },
+  {
+    "slug": "quarks",
+    "pl": "Co jest mniejsze od kwarku?",
+    "en": "What is smaller than a quark?",
+    "prompt": "What is smaller than subatomic particles, quarks and quantum physics & computing?"
+  },
+  {
+    "slug": "lesson-4",
+    "pl": "Lekcja 4 · Jednostki, pomiary i niepewność",
+    "en": "Lesson 4 · Units, measurements and uncertainty",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-5",
+    "pl": "Lekcja 5 · Wyrażenia algebraiczne i tożsamości",
+    "en": "Lesson 5 · Algebraic expressions and identities",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-6",
+    "pl": "Lekcja 6 · Równania i układy równań",
+    "en": "Lesson 6 · Equations and systems of equations",
+    "prompt": "n"
+  }
+]
