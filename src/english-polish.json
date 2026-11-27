@@ -1623,5 +1623,1182 @@
   "b) Określ, dla której komórki ten stosunek jest korzystniejszy pod względem wymiany substancji.": "b) Określ, dla której komiksy ten stodunek jest koramicznym pod względem wymienności subwencji.",
   "c) Oblicz oczekiwaną liczbę osobników o fenotypie dominującym wśród 240 potomków.": "c) Oblicz ocenię liczbę osobników o fenotyp dominujący we wszystkich 240 potomków.",
   "c) Uzasadnij odpowiedź, uwzględniając powierzchnię wymiany i objętość komórki.": "c) UZASADNIJ ODŁOŻENIA, UZASADNIAJĄCA POSTĘPOWANIE WYMIENIANE I OBEJMUJĄCE KOMORKI.",
-  "pozostają w stosunku 2 : 5 : 8.": "stać w miejscu 2: 5: 8."
+  "pozostają w stosunku 2 : 5 : 8.": "stać w miejscu 2: 5: 8.",
+  "1. Find a₂₀ if a₁ = 3 and d = 5.": "1. Znajdź lub jeśli a = 3 i d = 5.",
+  "1. log₂ 32": "1. log RR32",
+  "10 points": "10 punktów",
+  "10. Calculate 12 + 6 + 3 + …": {
+    "pl": "10. Calculate 12 + 6 + 3 + …",
+    "en": "10. Calculate 12 + 6 + 3 + ..."
+  },
+  "10. Solve log₃(x−2) = 2": "10. Rozwiązywanie logarytmów (x - 2) = 2",
+  "11. Calculate 6 − 3 + 1.5 − 0.75 + …": {
+    "pl": "11. Calculate 6 − 3 + 1.5 − 0.75 + …",
+    "en": "11. Calculate 6 − 3 + 1.5 − 0.75 + ..."
+  },
+  "11. Solve log₂ x + log₂(x−2) = 3": "11. Rozwiązywanie logarytmicznych discount (x - 2) = 3",
+  "12. Determine whether 2/(n+1) is increasing or decreasing.": "12. Określić, czy 2 / (n + 1) wzrasta lub maleje.",
+  "12. Solve log₁/₂(x−1) ≥ −3": "12. Rozwiązywanie logarytmów",
+  "13. Find the limit of (3n + 2)/(n − 1) as n approaches infinity.": "13. Znajdź granicę (3n + 2) / (n − 1), gdy n zbliża się do nieskończoności.",
+  "13. Solve 5ˣ = 17": "13. Rozwiązywanie 5XVII = 17",
+  "14. Calculate the sum from k = 1 to 10 of 1/[k(k+1)].": "14. Obliczyć sumę od k = 1 do 10 z 1 / [k (k + 1)].",
+  "14. Find pH if [H₃O⁺] = 5 × 10⁻⁴ mol/L": "14. Znajdź pH, jeśli [H RRRR] = 5 × 10 RRRR / l",
+  "15. Find the remaining percentage after 6 half-lives": "15. Znajdź pozostałą część po 6 połowicznych przeżyciach",
+  "15. Find the remaining percentage after four successive losses of 25%.": "15. Znajdź pozostały procent po czterech kolejnych stratach 25%.",
+  "16. Find the increase in sound intensity level when intensity increases 1000 times": "16. Znajdź wzrost natężenia dźwięku, gdy intensywność wzrasta 1000 razy",
+  "16. Find the number of cells after 12 ideal doubling generations, starting with 10 cells.": "16. Znajdź liczbę komórek po 12 idealnych podwojeniach pokoleń, zaczynając od 10 komórek.",
+  "2 pts": "2 pty",
+  "2. Find d if a₃ = 11 and a₉ = 35.": "2. Znajdź d, jeśli a = 11 i a = 35.",
+  "2. log₃ (1/81)": "2) log RRRR (1 / 81)",
+  "3. Calculate 1 + 2 + … + 200.": {
+    "pl": "3. Calculate 1 + 2 + … + 200.",
+    "en": "3. Calculate 1 + 2 + ... + 200."
+  },
+  "3. log₄ 8": "3. Log8",
+  "4. Find the sum of the first 30 terms of 4, 7, 10, …": {
+    "pl": "4. Find the sum of the first 30 terms of 4, 7, 10, …",
+    "en": "4. Find the sum of the first 30 terms of 4, 7, 10, ..."
+  },
+  "4. log₉ 27": "4. log SIG27",
+  "5 pts": "5 pts",
+  "5. Find x if 2, x, 18 are consecutive arithmetic terms.": "5. Znajdź x jeśli 2, x, 18 są kolejnymi wyrażeniami arytmetycznymi.",
+  "5. log₅ 125 + log₅ 25": "5. log: 125 + log: 25",
+  "6. Find a₈ if a₁ = 3 and q = 2.": "6. Znajdź lub jeśli a = 3 i q = 2.",
+  "6. log₂ 48 − log₂ 3": "6. log",
+  "7 pts": "7 pts",
+  "7. Calculate 2 + 4 + 8 + … + 512.": {
+    "pl": "7. Calculate 2 + 4 + 8 + … + 512.",
+    "en": "7. Calculate 2 + 4 + 8 + ... + 512."
+  },
+  "7. log₂ 7 × log₇ 2": "7. log RR7 × log RR2",
+  "8. Find x if 9, x, 49 are consecutive geometric terms.": "8. Znajdź x jeśli 9, x, 49 są kolejnymi wyrażeniami geometrycznymi.",
+  "8. Solve 3^(2x−1) = 81": "8. Rozwiąż 3 ^ (2x -1) = 81",
+  "9. Find q if a₁ = 2 and a₅ = 162.": "9. Znajdź q, jeśli a = 2 i a = 162.",
+  "9. Solve 4ˣ − 6·2ˣ + 8 = 0": "9. Rozwiąż 4-6 · 2-7 = 0",
+  "AES — Lesson 11/170": "AES Superior Lesson 11 / 170",
+  "AES — Lesson 12/170": "AES Superior Lesson 12 / 170",
+  "Acid dilution calculations": "Obliczenia rozcieńczenia kwasem",
+  "Angles, triangles, congruence, similarity": "Kąty, trójkąty, przystanie, podobieństwo",
+  "Archived logarithm examination questions": "Archiwizowane pytania egzaminacyjne logarytmu",
+  "Arithmetic and geometric sequences, recurrence relations, sums": "Sekwencje arytmetyczne i geometryczne, relacje powtarzania, sumy",
+  "Arithmetic mean property": "Średnia arytmetyczna nieruchomości",
+  "Arithmetic sequence finite sum": "Suma końcowa sekwencji arytmetycznej",
+  "Arithmetic sequence general term": "Ogólny termin sekwencji arytmetycznej",
+  "Biological population generations": "Pokolenia populacji biologicznej",
+  "Buffer equilibrium calculations": "Obliczenia równowagi buforowej",
+  "Cellular structures and geometric organization": "Struktury komórkowe i organizacja geometryczna",
+  "Change of logarithm base": "Zmiana podstawy logarytmu",
+  "Change per period / Zmiana na okres": "Zmiana na okres / Zmiana na okres",
+  "Ciąg geometryczny": "Ogólna geometria",
+  "Ciąg geometryczny określono rekurencyjnie:": "Ciąg geometryczny okreslony okres restrukturyzacji:",
+  "Combined arithmetic and geometric problems": "Połączone problemy arytmetyczne i geometryczne",
+  "Continuous growth and decay": "Ciągły wzrost i rozkład",
+  "Convergence conditions": "Warunki konwergencji",
+  "Czas": {
+    "pl": "Czas",
+    "en": "Time"
+  },
+  "Decibel calculations": "Obliczenia decybela",
+  "Discrete energy losses and repeated physical processes": "Niepowtarzalne straty energii i powtarzające się procesy fizyczne",
+  "Dynamical systems, convergence and chaos": "Dynamiczne systemy, konwergencja i chaos",
+  "Euclidean and non-Euclidean geometry": "Geometria euklidesowa i nieeuklidesowa",
+  "Euler's number and natural logarithms": "Liczba Eulera i logarytmy naturalne",
+  "Experiment with 100% growth, 50% decay and 1% growth over many periods. Notice the enormous cumulative effect of repeated multiplication.": "Eksperymentuj ze 100% wzrostem, 50% rozkładem i 1% wzrostem w wielu okresach. Zauważ ogromny skumulowany efekt wielokrotnego mnożenia.",
+  "Explicit and recursive definitions": "Wyraźne i powtarzające się definicje",
+  "Exponential chemical kinetics": "Eksponentna kinetyka chemiczna",
+  "Exponential equations": "Równania szczegółowe",
+  "Exponential function properties": "Właściwości funkcji zewnętrznej",
+  "Exponential functions describe systems whose rate of change is proportional to their current state. Logarithms allow us to reverse exponential relationships and represent enormous ranges of values on manageable scales.": "Funkcje zewnętrzne opisują systemy, których szybkość zmian jest proporcjonalna do ich obecnego stanu. Logarytmy pozwalają nam na odwrócenie zależności wykładniczych i reprezentowanie ogromnych zakresów wartości na możliwej do zarządzania skali.",
+  "Exponential functions, logarithms and the mathematics of change": "Funkcje zewnętrzne, logarytmy i matematyka zmian",
+  "Exponential growth and decay / Wzrost i zanik wykładniczy": {
+    "pl": "Exponential growth and decay / Wzrost i zanik wykładniczy",
+    "en": "Exponential growth and decay / Growth and exponential atrophy"
+  },
+  "Exponential inequalities": "Nierówności zewnętrzne",
+  "Fibonacci sequence and nonlinear dynamics (ADV)": "Sekwencja Fibonacci i dynamika nieliniowa (ADV)",
+  "Final value / Wynik": {
+    "pl": "Final value / Wynik",
+    "en": "Final value / Result"
+  },
+  "Formuła 2015, mathematics, extended level. Three historical examination tasks selected from published archives, progressing from basic geometric series to a five-point interdisciplinary algebra problem.": {
+    "pl": "Formuła 2015, mathematics, extended level. Three historical examination tasks selected from published archives, progressing from basic geometric series to a five-point interdisciplinary algebra problem.",
+    "en": "Formula 2015, mathematics, extended level. Three historical exercise tasks selected from published archives, progressing from basic geometry series to a five-point interdisciplinary algebra problem."
+  },
+  "Formuła 2015, poziom rozszerzony. The following tasks were checked against published examination archives.": {
+    "pl": "Formuła 2015, poziom rozszerzony. The following tasks were checked against published examination archives.",
+    "en": "Formula 2015, the level extended. The following tasks were checked against published exhibition archives."
+  },
+  "Four historical examination tasks were checked against secondary archives. The remaining exercises are original. Continuous kinetic models, pharmacokinetics, information entropy and formal buffer equations extend beyond the core examination material. Complete official CKE requirement mapping remains outstanding.": "Pozostałe ćwiczenia są oryginalne. Nieustanne modele kinetyczne, farmakokinetyka, entropia informacji i formalne równania buforowe wykraczają poza podstawowe materiały do badań.",
+  "Generations, reproduction and Fibonacci patterns": "Generacje, reprodukcja i wzory Fibonacci",
+  "Geometric constructions and proofs": "Konstrukcje i elementy geometryczne",
+  "Geometric mean property": "Średnia geometryczna właściwość",
+  "Geometric relationships, optical rays and displacement": "Stosunki geometryczne, promienie optyczne i przesunięcia",
+  "Geometric sequence finite sum": "Suma końcowa sekwencji geometrycznej",
+  "Geometric sequence general term": "Geometryczny sekwencja ogólny termin",
+  "Historical chemistry questions on pH": "Historyczne pytania chemiczne dotyczące pH",
+  "Historical examination practice": "Praktyka egzaminów historycznych",
+  "Historical extended Matura practice": "Historyczna rozszerzona praktyka Matura",
+  "Historical geometric-series examination questions": "Pytania egzaminacyjne z serii geometrycznej",
+  "Hodowla początkowo zawiera 100 komórek. W przyjętym modelu każda komórka dzieli się na dwie w każdym pokoleniu i żadna komórka nie obumiera.": "Hodowla początko zawiaza 100 komórek. W przypadku modelu kaźda komórka działa na rzecz w kazdym pokoleniu i na rzecz komunikacji nie obumiery.",
+  "Infinite geometric series": "Nieskończona seria geometryczna",
+  "Infinite geometric series, convergence and proofs": "Nieskończona seria geometryczna, konwergencja i efekty",
+  "Initial quantity / Wartość początkowa": "Ilość początkowa / Wartość pocztowa",
+  "Każde rozcieńczenie zwiększa objętość roztworu czterokrotnie bez zmiany liczby moli rozpatrywanej substancji.": "Każde rozwiazanie zwizane z ograniczeniem rottworu częściowo bez zmian liczenia moli rozpatrywanej substancji.",
+  "Lesson 11 competencies": "Lekcja 11 kompetencji",
+  "Lesson 12 competencies": "Lekcja 12 kompetencji",
+  "Logarithm definition and domain": "Definicja logarytmu i domena",
+  "Logarithmic equations": "Równania logarytmiczne",
+  "Logarithmic identities": "Tożsamości logarytmiczne",
+  "Logarithmic inequalities": "Nierówności logarytmiczne",
+  "Mathematical induction": "Indukcja matematyczna",
+  "Maximum score: 23 practice points.": "Maksymalny wynik: 23 punkty praktyczne.",
+  "Molecular geometry and symmetry": "Geometria i symetria molekularna",
+  "Monotonicity and boundedness": "Monotoniczność i stopień zmęczenia",
+  "Multiplication factor / Mnożnik": "Mnożnik / Mnożnik",
+  "Natężenie dźwięku zwiększono dwustukrotnie.": "Nasienie dnia zwiększono dwustukrotnie.",
+  "Negative common ratios": "Współczynniki ujemne",
+  "Next lesson — Lesson 12/170": "Następna lekcja Lekcja 12 / 170",
+  "Next lesson — Lesson 13/170": "Następna lekcja Lekcja 13 / 170",
+  "Niech:": "Niech:",
+  "Oblicz energię pozostałą po pięciu cyklach oraz energię przekazaną w tym czasie do innych form.": {
+    "pl": "Oblicz energię pozostałą po pięciu cyklach oraz energię przekazaną w tym czasie do innych form.",
+    "en": "Calculate the energy remaining after five cycles and the energy transferred at that time to other forms."
+  },
+  "Oblicz końcowe pH, zaokrąglając wynik do jednego miejsca po przecinku.": {
+    "pl": "Oblicz końcowe pH, zaokrąglając wynik do jednego miejsca po przecinku.",
+    "en": "Calculate the final pH by rounding the result to one decimal place."
+  },
+  "Oblicz końcowe stężenie molowe oraz procent początkowego stężenia, jaki stanowi otrzymana wartość.": {
+    "pl": "Oblicz końcowe stężenie molowe oraz procent początkowego stężenia, jaki stanowi otrzymana wartość.",
+    "en": "Calculate the final molar concentration and the percentage of the initial concentration of the value obtained."
+  },
+  "Oblicz masę pozostałego izotopu po 18 godzinach oraz czas, po którym pozostanie 10% początkowej masy izotopu.": {
+    "pl": "Oblicz masę pozostałego izotopu po 18 godzinach oraz czas, po którym pozostanie 10% początkowej masy izotopu.",
+    "en": "Calculate the mass of the remaining isotope after 18 hours and the time after which 10% of the initial isotope mass will remain."
+  },
+  "Oblicz masę substancji pozostałą po trzech ekstrakcjach oraz całkowitą wydajność ekstrakcji.": {
+    "pl": "Oblicz masę substancji pozostałą po trzech ekstrakcjach oraz całkowitą wydajność ekstrakcji.",
+    "en": "Calculate the mass of the substance remaining after three extractions and the total extraction efficiency."
+  },
+  "Oblicz oczekiwaną liczebność po czterech okresach i wyjaśnij, dlaczego zastosowano ciąg geometryczny, a nie arytmetyczny.": {
+    "pl": "Oblicz oczekiwaną liczebność po czterech okresach i wyjaśnij, dlaczego zastosowano ciąg geometryczny, a nie arytmetyczny.",
+    "en": "Calculate the expected number after four periods and explain why a geometrical and not arithmetical string was used."
+  },
+  "Oblicz pOH, pH oraz określ odczyn roztworu w temperaturze 25°C.": {
+    "pl": "Oblicz pOH, pH oraz określ odczyn roztworu w temperaturze 25°C.",
+    "en": "Calculate the POH, pH and determine the reaction of the solution at 25°C."
+  },
+  "Oblicz przybliżone pH, a następnie wyjaśnij, dlaczego dwukrotne rozcieńczenie obu składników wodą w przyjętym modelu nie zmieni wartości pH.": {
+    "pl": "Oblicz przybliżone pH, a następnie wyjaśnij, dlaczego dwukrotne rozcieńczenie obu składników wodą w przyjętym modelu nie zmieni wartości pH.",
+    "en": "Calculate the approximate pH and then explain why diluting the two components twice with water in the adopted model will not change the pH."
+  },
+  "Oblicz sumę wszystkich wyrazów ciągu geometrycznego.": {
+    "pl": "Oblicz sumę wszystkich wyrazów ciągu geometrycznego.",
+    "en": "Calculate the sum of all geometrical string terms."
+  },
+  "Oblicz sumę wszystkich wyrazów tego ciągu.": {
+    "pl": "Oblicz sumę wszystkich wyrazów tego ciągu.",
+    "en": "Calculate the sum of all the terms of this string."
+  },
+  "Oblicz wysokość osiągniętą po trzecim odbiciu oraz całkowitą drogę przebytą przez piłkę w idealizowanym modelu nieskończonej liczby odbić.": {
+    "pl": "Oblicz wysokość osiągniętą po trzecim odbiciu oraz całkowitą drogę przebytą przez piłkę w idealizowanym modelu nieskończonej liczby odbić.",
+    "en": "Calculate the height achieved after the third rebound and the total path of the ball in the idealized model of infinite number of rebounds."
+  },
+  "Oblicz zmianę poziomu natężenia dźwięku.": {
+    "pl": "Oblicz zmianę poziomu natężenia dźwięku.",
+    "en": "Calculate the change in sound intensity."
+  },
+  "Oblicz:": {
+    "pl": "Oblicz:",
+    "en": "Calculate:"
+  },
+  "Original June 2024 examination": "Oryginalne badanie Czerwiec 2024",
+  "Original June 2025 examination — task 12": "Oryginalne zadanie z czerwca 2025",
+  "Original May 2024 examination — task 11": "Oryginalne maj 2024 badanie zadanie11",
+  "Original task and solution": "Oryginalne zadanie i rozwiązanie",
+  "PCR amplification and bacterial growth": "Wzmacnianie PCR i wzrost bakterii",
+  "Part III — Interactive exponential laboratory": "Część III: Interaktywne laboratorium wykładnicze",
+  "Part IV — Independent practice": "Część IV Niezależna praktyka",
+  "Part V — Historical CKE examination questions": "Część V Okoliczności Historyczne pytania egzaminacyjne CKE",
+  "Part VI — Integrated examination practice": "Część VI Wdrożenie zintegrowanej praktyki egzaminacyjnej",
+  "Part VII — Answer key": "Część VII Klucz odpowiedzi",
+  "Part VIII — Mastery tracking": "Część VIII Śledzenie Mistrzostw",
+  "Periods / Liczba okresów": "Okresy / Liczba okresów",
+  "Pharmacokinetic models (ADV)": "Modele farmakokinetyczne (ADV)",
+  "Piłkę upuszczono z wysokości 12 m. Po każdym odbiciu osiąga połowę poprzedniej maksymalnej wysokości.": {
+    "pl": "Piłkę upuszczono z wysokości 12 m. Po każdym odbiciu osiąga połowę poprzedniej maksymalnej wysokości.",
+    "en": "The ball was dropped from a height of 12 m. After each rebound it reaches half of the previous maximum height."
+  },
+  "Początkowa energia mechaniczna układu wynosi 500 J. W każdym cyklu zmniejsza się o 10% aktualnej wartości.": {
+    "pl": "Początkowa energia mechaniczna układu wynosi 500 J. W każdym cyklu zmniejsza się o 10% aktualnej wartości.",
+    "en": "The initial mechanical energy of the system is 500 J. Each cycle is reduced by 10% of the current value."
+  },
+  "Początkowa masa izotopu promieniotwórczego wynosi 200 mg, a okres połowicznego rozpadu wynosi sześć godzin.": {
+    "pl": "Początkowa masa izotopu promieniotwórczego wynosi 200 mg, a okres połowicznego rozpadu wynosi sześć godzin.",
+    "en": "The initial mass of the radioactive isotope is 200 mg and the half-life of the decay is six hours."
+  },
+  "Początkowo populacja liczy 400 osobników.": "Początko populacja liczy 400 osobników.",
+  "Próbka początkowo zawiera 500 cząsteczek DNA.": "Przekaz pocztowy zawiera 500 częściowych DNA.",
+  "Pythagoras, Thales, polygons and circles": "Pitagoras, Thales, wielokąty i kręgi",
+  "Radioactive half-life calculations": "Obliczenia radioaktywnego okresu półtrwania",
+  "Recursion and iterative algorithms": "Algorytmy powtarzające i iteracyjne",
+  "Repeated physical energy losses": "Powtarzające się straty energii fizycznej",
+  "Reveal complete solution": "Ujawnij kompletny roztwór",
+  "Reveal full solution": "Ujawnienie pełnego roztworu",
+  "Reveal proof": "Dowód ujawniony",
+  "Rosnący ciąg arytmetyczny": "Rosnący głos arytmetyczny",
+  "Roztwór buforowy zawiera słaby kwas o": {
+    "pl": "Roztwór buforowy zawiera słaby kwas o",
+    "en": "The buffer solution contains weak acid o"
+  },
+  "Roztwór mocnego kwasu o pH 4 i objętości 20 cm³ rozcieńczono do objętości 50 cm³.": "Rozwójr moongo kwasu o pH 4 i objêcie 20 cm ³ rozwi ± zano do objêcia 50 cm ³.",
+  "Roztwór o początkowym stężeniu 0,8 mol/dm³ poddano czterem kolejnym rozcieńczeniom.": "Rozporządzenie o początku stanowiącym 0,8 mol / dm poddano czeremowi kolejnemu rozjemcom.",
+  "Sequence parameter problems": "Problemy z parametrami sekwencji",
+  "Sequences describe systems that evolve step by step. Series describe the accumulated effects of those steps.": "Sekwencje opisują systemy, które ewoluują krok po kroku. Serie opisują skumulowane efekty tych kroków.",
+  "Sequences, arithmetic and geometric series": "Sekwencje, szeregi arytmetyczne i geometryczne",
+  "Serial dilution and extraction": "Rozcieńczanie i ekstrakcja seryjne",
+  "Shannon entropy (ADV)": "Entropia Shannon (ADV)",
+  "Sigma notation": "Notacja Sigma",
+  "Stężenie jonów wodorotlenkowych w rozcieńczonym roztworze wodnym wynosi:": {
+    "pl": "Stężenie jonów wodorotlenkowych w rozcieńczonym roztworze wodnym wynosi:",
+    "en": "The concentration of hydroxide ions in the diluted aqueous solution is:"
+  },
+  "Stężenie sprzężonej zasady jest pięciokrotnie większe od stężenia kwasu.": {
+    "pl": "Stężenie sprzężonej zasady jest pięciokrotnie większe od stężenia kwasu.",
+    "en": "The concentration of the conjugate base is five times higher than the concentration of acid."
+  },
+  "Successive extraction and dilution": "Kolejne ekstrakcje i rozcieńczenie",
+  "Telescoping sums": "Sumy teleskopowe",
+  "The three historical mathematics tasks were verified against published secondary examination archives. Their solutions were derived independently here. The integrated science exercises are original. Nonlinear dynamics, telescoping series and formal induction are supplementary extensions; the complete official CKE requirement mapping remains outstanding.": "Trzy historyczne zadania matematyczne zostały zweryfikowane z opublikowanych archiwów wtórnych badań. Ich rozwiązania powstały niezależnie tutaj. Zintegrowane ćwiczenia naukowe są oryginalne. Nieliniowa dynamika, seria teleskopów i formalna indukcja są dodatkowe rozszerzenia; pełne oficjalne mapowanie wymagań CKE pozostaje nietknięte.",
+  "These mathematical structures connect compound growth, radioactive decay, repeated chemical extraction, biological reproduction, population dynamics, recursive algorithms and the foundations of calculus.": "Te struktury matematyczne łączą wzrost związków, rozpadu radioaktywnego, wielokrotnego ekstrakcji chemicznej, biologicznego rozmnażania, dynamiki populacji, algorytmów rekursywnych i podstaw obliczeń.",
+  "Three verified examination tasks. The full mathematics paper is worth 50 points.": "Trzy zweryfikowane zadania egzaminacyjne. Pełny papier matematyczny jest wart 50 punktów.",
+  "Together, they explain radioactive decay, bacterial reproduction, chemical kinetics, acidity, sound intensity, pharmacokinetics and information theory.": "Wspólnie wyjaśniają radioaktywny rozkład, rozmnażanie bakterii, kinetykę chemiczną, kwasowość, intensywność dźwięku, farmakokinetykę i teorię informacyjną.",
+  "Total": "Ogółem",
+  "Trzy dodatnie liczby": "Trzy dodatnie liczby",
+  "Uwzględnij dziedzinę.": "Ukręcając dziecię.",
+  "W ciągu arytmetycznym:": "W cygu arytmetycznym:",
+  "W hipotetycznej hodowli liczebność bakterii zmienia się zgodnie z równaniem:": "W hipotetycznej hodoli likrowania Bakterie zmienienia się zgodnie z innym:",
+  "W hipotetycznym modelu populacji pomiędzy kolejnymi okresami liczebność wzrasta o 25%.": "W hipoetycznym modelu populacji obejmuje kolejne okresy liczenia wartości o 25%.",
+  "W próbce znajduje się 200 mg substancji rozpuszczonej. Każda ekstrakcja usuwa 80% substancji pozostającej w fazie początkowej.": "W przypadku zmiany pozycji 200 mg substancji rozłożonej. Każda exstrakcja usuwa 80% substancji w fazie pocztowej.",
+  "We now move from numerical and algebraic structures to the geometry of space, preparing for trigonometry, vectors, mechanics and molecular structures.": "Przechodzimy od struktur numerycznych i algebraicznych do geometrii przestrzeni, przygotowując się do trygonometrii, wektorów, mechaniki i struktur molekularnych.",
+  "We will investigate how simple mathematical rules, applied repeatedly, can produce both predictable patterns and remarkably complex behaviour.": "Zbadamy, jak proste zasady matematyczne, stosowane wielokrotnie, mogą tworzyć zarówno przewidywalne wzorce, jak i niezwykle złożone zachowanie.",
+  "Wyznacz": {
+    "pl": "Wyznacz",
+    "en": "Designation"
+  },
+  "Wyznacz pierwszy wyraz, różnicę ciągu oraz sumę pierwszych 30 wyrazów.": {
+    "pl": "Wyznacz pierwszy wyraz, różnicę ciągu oraz sumę pierwszych 30 wyrazów.",
+    "en": "Specify the first word, the string difference and the sum of the first 30 words."
+  },
+  "Wyznacz wszystkie trzy liczby oraz sumę nieskończonego szeregu geometrycznego o pierwszym wyrazie": {
+    "pl": "Wyznacz wszystkie trzy liczby oraz sumę nieskończonego szeregu geometrycznego o pierwszym wyrazie",
+    "en": "Determine all three numbers and the sum of an infinite geometric series with the first word"
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2019, zadanie 4 (1 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2019, zadanie 4 (1 pkt)",
+    "en": "Task 1 — Mathematics, June 2019, Task 4 (1 point)"
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 1 (1 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 1 (1 pkt)",
+    "en": "Task 1 — Math, June 2023, Task 1 (1 point)"
+  },
+  "Zadanie 2 — Matematyka, czerwiec 2024, zadanie 1 (1 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, czerwiec 2024, zadanie 1 (1 pkt)",
+    "en": "Task 2 — Math, June 2024, Task 1 (1 point)"
+  },
+  "Zadanie 2 — Matematyka, maj 2024, zadanie 11 (4 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, maj 2024, zadanie 11 (4 pkt)",
+    "en": "Task 2 — Math, May 2024, Task 11 (4 points)"
+  },
+  "Zadanie 3 — Matematyka, czerwiec 2025, zadanie 12 (5 pkt)": {
+    "pl": "Zadanie 3 — Matematyka, czerwiec 2025, zadanie 12 (5 pkt)",
+    "en": "Task 3 — Math, June 2025, Task 12 (5 points)"
+  },
+  "Zadanie 3 — Matematyka, maj 2021, zadanie 6 (3 pkt)": {
+    "pl": "Zadanie 3 — Matematyka, maj 2021, zadanie 6 (3 pkt)",
+    "en": "Task 3 — Math, May 2021, Task 6 (3 points)"
+  },
+  "Zadanie 4 — Chemia, czerwiec 2016, zadanie 10 (2 pkt)": {
+    "pl": "Zadanie 4 — Chemia, czerwiec 2016, zadanie 10 (2 pkt)",
+    "en": "Task 4 — Chemistry, June 2016, Task 10 (2 points)"
+  },
+  "Zadanie 7. Biologia [2 pkt]": {
+    "pl": "Zadanie 7. Biologia [2 pkt]",
+    "en": "Task 7. Biology [2 pt]"
+  },
+  "Zakładając idealną wydajność PCR, oblicz liczbę cząsteczek po 15 cyklach. Podaj jeden czynnik ograniczający rzeczywistą wydajność reakcji.": {
+    "pl": "Zakładając idealną wydajność PCR, oblicz liczbę cząsteczek po 15 cyklach. Podaj jeden czynnik ograniczający rzeczywistą wydajność reakcji.",
+    "en": "Assuming the perfect PCR performance, calculate the number of molecules after 15 cycles. Enter one factor limiting the actual response performance."
+  },
+  "a) Oblicz liczebność hodowli po ośmiu pokoleniach.": {
+    "pl": "a) Oblicz liczebność hodowli po ośmiu pokoleniach.",
+    "en": "(a) Calculate the number of farms after eight generations."
+  },
+  "a) Oblicz liczebność populacji po dwóch godzinach.": {
+    "pl": "a) Oblicz liczebność populacji po dwóch godzinach.",
+    "en": "(a) Calculate the population after two hours."
+  },
+  "arkusz": "Arkusz",
+  "arkusz, rozwiązania": "Arkusz, rozkwitanie",
+  "b) Oblicz czas potrzebny do osiągnięcia liczebności 6400 osobników.": {
+    "pl": "b) Oblicz czas potrzebny do osiągnięcia liczebności 6400 osobników.",
+    "en": "(b) Calculate the time needed to achieve the 6400 individuals."
+  },
+  "b) Oblicz łączną liczbę podziałów komórkowych.": {
+    "pl": "b) Oblicz łączną liczbę podziałów komórkowych.",
+    "en": "(b) Calculate the total number of cell divisions."
+  },
+  "c) Podaj jeden biologiczny czynnik ograniczający dalszy wzrost liczebności hodowli.": {
+    "pl": "c) Podaj jeden biologiczny czynnik ograniczający dalszy wzrost liczebności hodowli.",
+    "en": "(c) Specify one biological factor limiting further growth in the number of farms."
+  },
+  "c) Wyjaśnij, dlaczego w rzeczywistych warunkach przedstawiony model nie może obowiązywać bez ograniczeń.": "c) Wymiar, dzień w rzeczywiskach praw przedstawionych modelu nie może być objęty bez ograniczenia.",
+  "i ilorazie odwrotnym do ilorazu wyjściowego ciągu.": "i ilorazie odwrotu do ilorazu wychodzącego ciągu.",
+  "iitianacademy.com": "iitiancrediy.com",
+  "pH and pOH calculations": "Obliczenia pH i pOH",
+  "spełnia warunki:": {
+    "pl": "spełnia warunki:",
+    "en": "meets the conditions:"
+  },
+  "spełnia:": {
+    "pl": "spełnia:",
+    "en": "meets:"
+  },
+  "tworzą rosnący ciąg geometryczny o sumie 105. Są również odpowiednio pierwszym, drugim i szóstym wyrazem pewnego ciągu arytmetycznego.": "Komisja zauważa, że w odniesieniu do wszystkich środków, o których mowa w ust. 1 lit. a), b) i c) niniejszego artykułu, Komisja nie jest w stanie stwierdzić, czy środek pomocy jest zgodny z rynkiem wewnętrznym.",
+  "tworzą rosnący ciąg geometryczny.": "W tym celu rosnąca geometria.",
+  "wyrażono w minutach.": "Wyrażono w minutach.",
+  ", as stated in the solution and shown in the Polish illustration. The complete official CKE requirement mapping remains outstanding.": ", jak stwierdzono w rozwiązaniu i pokazano na polskiej ilustracji. Kompletne oficjalne mapowanie wymagań CKE pozostaje niezmienione.",
+  "0: Parametr fizjologiczny 50": "0: Parametr fizjologiczny 50",
+  "1. A triangle has angles 35° and 75°. Find the third angle.": "1. Trójkąt ma kąt 35 ° i 75 °. Znajdź trzeci kąt.",
+  "1. Convert 150° into radians.": "1. Przelicz 150 ° na radiany.",
+  "10. A circle has radius 12. Find the length of a 90° arc.": "10. Koło ma promień 12. Znajdź długość 90 ° łuku.",
+  "10. Solve cos 2x = 0 on [0, 2π].": "10. Rozwiąż cos 2x = 0 na [0, 2∞].",
+  "11. Solve tan x = −1 for all real x.": "11. Rozwiązywanie tan x = -1 dla wszystkich prawdziwych x.",
+  "11. Two intersecting chords satisfy PA = 3, PB = 8 and PC = 4. Find PD.": "11. Dwa akordy przecinające spełniają PA = 3, PB = 8 i PC = 4. Znajdź PD.",
+  "12. Find each interior angle of a regular octagon.": "12. Znajdź każdy kąt wewnętrzny regularnego ośmiokątnego.",
+  "12. Solve 2cos²x − cos x = 0 on [0, 2π].": "12. Rozwiąż 2cos ² x − cos x = 0 na [0, 2∞].",
+  "12: Parametr fizjologiczny 50": "12: Parametr fizjologiczny 50",
+  "13. Find the number of diagonals in a decagon.": "13. Znajdź liczbę przekątnych w dekagonie.",
+  "13. Find the third side of a triangle with sides 7 and 8 enclosing 60°.": "13. Znajdź trzeci bok trójkąta z bokami 7 i 8 otaczającymi 60 °.",
+  "14. Find the area of a regular hexagon of side 4.": "14. Znajdź obszar regularnego sześciokąta z boku 4.",
+  "14. Find the area of a triangle with sides 10 and 12 enclosing 30°.": "14. Znajdź obszar trójkąta z bokami 10 i 12 otaczającymi 30 °.",
+  "15. Find the area of a 60° sector with radius 9.": "15. Znajdź obszar 60 ° sektora o promieniu 9.",
+  "15. Find the circumradius if a side of length 10 lies opposite a 30° angle.": "15. Znajdź obwód, jeśli bok długości 10 leży naprzeciwko kąta 30 °.",
+  "15: Parametr fizjologiczny 42.9": "15: Parametr fizjologiczny 42.9",
+  "16. An isosceles trapezoid has an incircle and bases of lengths 4 and 9. Find its height and area.": "16. Trapez równoramienny ma siekacz i podstawy długości 4 i 9. Znajdź jego wysokość i powierzchnię.",
+  "16. Calculate the horizontal component of a 40 N force inclined at 60°.": "16. Obliczyć poziomą część siły 40 N nachylonej w 60 °.",
+  "17. A wave has a frequency of 5 Hz. Find its period.": "17. Fala ma częstotliwość 5 Hz. Znajdź jej okres.",
+  "18. Find the angular frequency of a 2 Hz oscillator.": "18. Znajdź częstotliwość kątową oscylatora 2 Hz.",
+  "18: Parametr fizjologiczny 40": "18: Parametr fizjologiczny 40",
+  "2. A right triangle has legs 9 and 12. Find its hypotenuse.": "2. Trójkąt prostokątny ma nogi 9 i 12. Znajdź jego przeciwprostokątne.",
+  "2. Convert 7π/4 into degrees.": "2. Konwertuj 7δ / 4 do stopni.",
+  "21: Parametr fizjologiczny 42.9": "21: Parametr fizjologiczny 42.9",
+  "24: Parametr fizjologiczny 50": "24: Parametr fizjologiczny 50",
+  "3. Calculate sin 120°.": "3. Obliczyć sin 120 °.",
+  "3. Find the diagonal of a square of side 7.": "3. Znajdź przekątną kwadratu z boku 7.",
+  "3: Parametr fizjologiczny 57.1": "3: Parametr fizjologiczny 57.1",
+  "4. Calculate cos 225°.": "4. Obliczyć cos 225 °.",
+  "4. Find the height of an equilateral triangle of side 8.": "4. Znajdź wysokość trójkąta równobocznego z boku 8.",
+  "5. Calculate tan 330°.": "5. Obliczyć opaleniznę 330 °.",
+  "5. Two similar triangles have side ratio 2:5. Find their area ratio.": "5. Dwa podobne trójkąty mają stosunek boczny 2: 5. Znajdź ich stosunek powierzchni.",
+  "6. Find the area of a triangle with sides 5, 12 and 13.": "6. Znajdź pole trójkąta bokami 5, 12 i 13.",
+  "6. Given cos x = 5/13 and x in quadrant IV, find sin x.": "6. Biorąc pod uwagę cos x = 5 / 13 i x w kwadrancie IV, znaleźć sin x.",
+  "6: Parametr fizjologiczny 60": "6: Parametr fizjologiczny 60",
+  "7 points": "7 punktów",
+  "7. Find the inradius of a triangle with sides 5, 12 and 13.": "7. Znajdź niepromień trójkąta z bokami 5, 12 i 13.",
+  "7. Simplify 1 − cos²x.": "7. Uprość 1 - cos ² x.",
+  "8. Calculate sin 15° exactly.": "8. Obliczyć dokładnie grzech 15 °.",
+  "8. Find the circumradius of the same triangle.": "8. Znajdź obwód tego samego trójkąta.",
+  "9. An inscribed angle is 38°. Find the central angle subtending the same arc.": "9. Kąt wpisywany wynosi 38 °. Znajdź kąt środkowy, który poddaje ten sam łuk.",
+  "9. Solve sin x = √3/2 on [0, 2π].": "9. Rozwiąż sin x = √ 3 / 2 w dniu [0, 2В].",
+  "9: Parametr fizjologiczny 57.1": "9: Parametr fizjologiczny 57.1",
+  "A and B are consecutive vertices of a parallelogram ABCD. They are the intersection points of the line:": "A i B są kolejnymi wierzchołkami równoległoboku ABCD. Są punktami przecięcia linii:",
+  "AES — Lesson 13/170": "AES Superior Lesson 13 / 170",
+  "AES — Lesson 14/170": "AES Superior Lesson 14 / 170",
+  "AES — Lesson 15/170": "AES Superior Lesson 15 / 170",
+  "Add (3,−2) and (−1,5).": "Dodać (3, -2) i (-1,5).",
+  "Adjacent/hypotenuse": "Nasilenie / przeciwnadciśnieniowe",
+  "Angle between vectors": "Kąt między wektorami",
+  "Angle bisector theorem": "Teoria kąta bisektora",
+  "Angular frequency": "Częstotliwość kątowa",
+  "Auxiliary coordinate diagram; vertex D lies outside the displayed region.": "Pomocniczy schemat współrzędnych; wierzchołek D znajduje się poza wyświetlanym obszarem.",
+  "Auxiliary sketch showing the triangles used in the proof.": "Pomocniczy szkic pokazujący trójkąty użyte w dowodach.",
+  "Biomechanics and spatial organization": "Biomechanika i organizacja przestrzenna",
+  "Bond angles and molecular geometry": "Kąty wiązania i geometria molekularna",
+  "Calculate the dot product of (2,3) and (4,−1).": "Obliczyć iloczyn skalarny (2,3) i (4, -1).",
+  "Calculate the length of side BC.": "Oblicz długość boku BC.",
+  "Calculate work done by a 40 N force at 60° to a 10 m displacement.": "Obliczyć pracę przy użyciu siły 40 N przy 60 ° do 10 m przesunięcia.",
+  "Cartesian coordinates, distances, midpoints, equations of lines and circles": "Współrzędne kartezjańskie, odległości, punkty środkowe, równania linii i okręgów",
+  "Cell geometry, virus capsids and surface-to-volume relationships": "Geometria komórek, wirusy i związki powierzchniowo-objętościowe",
+  "Centres of mass, spatial measurements and density": "Ośrodki masy, pomiarów przestrzennych i gęstości",
+  "Ciało o masie 10 kg znajduje się na równi pochyłej nachylonej pod kątem 30°.": {
+    "pl": "Ciało o masie 10 kg znajduje się na równi pochyłej nachylonej pod kątem 30°.",
+    "en": "The body weighing 10 kg is on a slope inclined at an angle of 30°."
+  },
+  "Circle circumference": "Obwód koła",
+  "Circle equation": "Równanie okrągłe",
+  "Cięciwy AB i CD przecinają się w punkcie P.": "Cieciwy AB i CD przesiadują w punkcie P.",
+  "Concept": "Koncepcja",
+  "Cosine": "Kosina",
+  "Cosine theorem": "Teoria kosinusa",
+  "Crystal lattices and three-dimensional molecular structures": "Kryształowe kraty i trójwymiarowe struktury molekularne",
+  "Cyclic quadrilateral": "Czworokąt cykliczny",
+  "Dane są hipotetyczne, a nie rzeczywistymi pomiarami fizjologicznymi.": {
+    "pl": "Dane są hipotetyczne, a nie rzeczywistymi pomiarami fizjologicznymi.",
+    "en": "The data is hypothetical, not actual physiological measurements."
+  },
+  "Dane są punkty:": {
+    "pl": "Dane są punkty:",
+    "en": "The data are points:"
+  },
+  "Dany jest okrąg:": {
+    "pl": "Dany jest okrąg:",
+    "en": "The circle is given:"
+  },
+  "Dany jest trójkąt o bokach długości 13, 14 i 15.": {
+    "pl": "Dany jest trójkąt o bokach długości 13, 14 i 15.",
+    "en": "There is a triangle with sides lengths 13, 14 and 15."
+  },
+  "Determine whether (2,3) and (−3,2) are perpendicular.": "Określić, czy (2,3) i (-3,2) są prostopadłe.",
+  "Disk area": "Powierzchnia dysku",
+  "Dot product": "Produkt z kropki",
+  "Double-angle cosine": "Podwójny kąt cosinus",
+  "Double-angle sine": "Podwójny kąt sinus",
+  "Dwa boki trójkąta mają długości 7 i 10, a kąt między nimi wynosi 60°.": {
+    "pl": "Dwa boki trójkąta mają długości 7 i 10, a kąt między nimi wynosi 60°.",
+    "en": "The two sides of the triangle are 7 and 10 long, and the angle between them is 60°."
+  },
+  "Dwa podobne trójkąty mają pola równe 48 cm² oraz 108 cm².": {
+    "pl": "Dwa podobne trójkąty mają pola równe 48 cm² oraz 108 cm².",
+    "en": "Two similar triangles have fields of 48 cm2 and 108 cm2."
+  },
+  "Dwie modelowe komórki mają przekroje w kształcie koła.": {
+    "pl": "Dwie modelowe komórki mają przekroje w kształcie koła.",
+    "en": "Two model cells have circular cross-sections."
+  },
+  "Essential formula": "Wzór zasadniczy",
+  "Fala posiada długość 0,8 m i częstotliwość 5 Hz.": {
+    "pl": "Fala posiada długość 0,8 m i częstotliwość 5 Hz.",
+    "en": "The wave has a length of 0.8 m and a frequency of 5 Hz."
+  },
+  "Find AB for A=(2,−1), B=(7,3).": "Znajdź AB dla A = (2, − 1), B = (7,3).",
+  "Find the angle between (1,1) and (1,0).": "Znajdź kąt między (1,1) i (1,0).",
+  "Find the area of the triangle with vertices (0,0), (6,0), (2,4).": "Znajdź obszar trójkąta wierzchołkami (0,0), (6,0), (2,4).",
+  "Find the centre and radius of x²+y²−4x+6y−12=0.": "Znajdź środek i promień x ² + y ² -4x + 6y -12 = 0.",
+  "Find the distance between (1,2) and (4,6).": "Należy znaleźć odległość między (1,2) a (4,6).",
+  "Find the distance from (1,2) to 3x+4y−1=0.": "Znajdź odległość od (1,2) do 3x + 4y − 1 = 0.",
+  "Find the image of (3,−2) under reflection across OY.": "Znajdź obraz (3, -2) pod odbiciem OY.",
+  "Find the intersections of x²+y²=25 and y=4.": "Znajdź skrzyżowania x ² + y ² = 25 i y = 4.",
+  "Find the line through (2,3) and (4,7).": "Znajdź linię przez (2,3) i (4,7).",
+  "Find the magnitude of (1,2,2).": "Znajdź wielkość (1,2,2).",
+  "Find the magnitude of (6,8).": "Znajdź wielkość (6,8).",
+  "Find the midpoint of (−3,5) and (7,1).": "Znajdź punkt środkowy (-3,5) i (7,1).",
+  "Find the tangent to x²+y²=25 at (4,3).": "Znajdź tangens do x ² + y ² = 25 w (4,3).",
+  "Force components": "Elementy siłowe",
+  "Force components, projectile motion, waves and oscillations": "Elementy siłowe, ruch pocisku, fale i oscylacje",
+  "Forces, velocity, acceleration, work and vector fields": "Siły, prędkość, przyspieszenie, praca i pola wektorowe",
+  "Formuła 2015, mathematics, extended level. The following two questions were verified against published examination archives. They are presented in paraphrased form.": {
+    "pl": "Formuła 2015, mathematics, extended level. The following two questions were verified against published examination archives. They are presented in paraphrased form.",
+    "en": "Formula 2015, mathematicals, extended level. The following two questions were verified against published examination archives. They are presented in paraphrased forms."
+  },
+  "Formuła 2015, mathematics, extended level. These three historical questions have been checked against published examination archives.": {
+    "pl": "Formuła 2015, mathematics, extended level. These three historical questions have been checked against published examination archives.",
+    "en": "Formula 2015, mathematics, extended level. These three historical questions have been checked against published exam archives."
+  },
+  "Formuła 2015, mathematics, extended level. These two historical proofs have been checked against published examination archives and can be solved using knowledge from our first thirteen lessons.": {
+    "pl": "Formuła 2015, mathematics, extended level. These two historical proofs have been checked against published examination archives and can be solved using knowledge from our first thirteen lessons.",
+    "en": "Formula 2015, mathematicals, extended level. These two historical proofs have been checked against published exam archives and can be solved using knowledge from our first thirteen lessons."
+  },
+  "Fourier analysis and signal processing": "Analiza Fouriera i przetwarzanie sygnałów",
+  "Fundamental identity": "Tożsamość podstawowa",
+  "General line equation": "Równanie linii ogólnej",
+  "Geometry connects abstract mathematics with the physical structure of reality. It explains the shapes of molecules, the propagation of light, the organization of tissues and the spatial relationships between physical objects.": "Geometria łączy abstrakcyjną matematykę z fizyczną strukturą rzeczywistości. Wyjaśnia kształty cząsteczek, rozmnażanie światła, organizację tkanek i przestrzenne relacje pomiędzy obiektami fizycznymi.",
+  "Harmonic motion": "Ruch harmoniczny",
+  "Heron's formula": "Wzór Herona",
+  "Hipotetyczny parametr fizjologiczny opisano funkcją:": "Hipotetyczny parametr fizjologiczny opisano funkczy:",
+  "Historical examination practice:": "Praktyka egzaminów historycznych:",
+  "Historical examination practice: 6 points.": "Historyczna praktyka egzaminacyjna: 6 punktów.",
+  "Historical trigonometry examination questions": "Pytania z badania trygonometrii historycznej",
+  "Inscribed angle": "Kąt naznaczony",
+  "Intersecting chords": "Akordy przecinające",
+  "Its distance from the line AB equals:": "Jego odległość od linii AB równa się:",
+  "Kierunki dwóch wiązań w idealnym modelu tetraedrycznym opisano wektorami:": "Kierunki dwumiesięczne w idealnym modelem tetraedrycznym opisano wektorami:",
+  "Kąt między wektorem siły a wektorem położenia punktu jej przyłożenia wynosi 30°.": {
+    "pl": "Kąt między wektorem siły a wektorem położenia punktu jej przyłożenia wynosi 30°.",
+    "en": "The angle between the force vector and the vector of the position of the point of its application shall be 30°."
+  },
+  "Maximum score: 24 practice points.": "Maksymalny wynik: 24 punkty treningowe.",
+  "Maximum score: 25 practice points.": "Maksymalny wynik: 25 punktów praktycznych.",
+  "Mechanical work": "Roboty mechaniczne",
+  "Midpoint": "Środek",
+  "Modelowe komórki plastra miodu mają przekroje w kształcie sześciokątów foremnych o boku długości 3 mm.": {
+    "pl": "Modelowe komórki plastra miodu mają przekroje w kształcie sześciokątów foremnych o boku długości 3 mm.",
+    "en": "The model honeycomb cells have hexagon-shaped slices of 3 mm long side."
+  },
+  "Molecular dipole moments and tetrahedral geometry": "Molekularne momenty dipole i geometria tetrahedralna",
+  "Na ciało działa stała siła:": {
+    "pl": "Na ciało działa stała siła:",
+    "en": "The body is affected by constant force:"
+  },
+  "Na ciało o masie 5 kg działają siły:": {
+    "pl": "Na ciało o masie 5 kg działają siły:",
+    "en": "There are forces on a body weighing 5 kg:"
+  },
+  "Next lesson — Lesson 14/170": "Następna lekcja Lekcja 14 / 170",
+  "Next lesson — Lesson 15/170": "Następna lekcja Lekcja 15 / 170",
+  "Next lesson — Lesson 16/170": "Następna lekcja Lekcja Kompetentna 16 / 170",
+  "Normalize (5,12).": "Znormalizować (5,12).",
+  "Oblicz długości odcinków CP i PD.": {
+    "pl": "Oblicz długości odcinków CP i PD.",
+    "en": "Calculate the lengths of CP and PD episodes."
+  },
+  "Oblicz długość trzeciego boku, pole trójkąta oraz promień okręgu opisanego.": {
+    "pl": "Oblicz długość trzeciego boku, pole trójkąta oraz promień okręgu opisanego.",
+    "en": "Calculate the length of the third side, the triangle field and the radius of the circle described."
+  },
+  "Oblicz iloczyn skalarny, cosinus kąta pomiędzy wektorami oraz przybliżoną miarę kąta.": {
+    "pl": "Oblicz iloczyn skalarny, cosinus kąta pomiędzy wektorami oraz przybliżoną miarę kąta.",
+    "en": "Calculate the scalar product, cosine of the angle between the vectors and the approximate measure of the angle."
+  },
+  "Oblicz jego pole, promień okręgu wpisanego, promień okręgu opisanego oraz wysokość opuszczoną na bok długości 14.": {
+    "pl": "Oblicz jego pole, promień okręgu wpisanego, promień okręgu opisanego oraz wysokość opuszczoną na bok długości 14.",
+    "en": "Calculate its field, the radius of the entered circle, the radius of the described circle, and the height left on the side of the length 14."
+  },
+  "Oblicz kąt padania oraz kąt pomiędzy promieniem padającym i odbitym, rozumiany jako kąt między ramionami wychodzącymi z punktu odbicia.": {
+    "pl": "Oblicz kąt padania oraz kąt pomiędzy promieniem padającym i odbitym, rozumiany jako kąt między ramionami wychodzącymi z punktu odbicia.",
+    "en": "Calculate the angle of fall and the angle between the falling and reflected radius, understood as the angle between the arms coming from the point of reflection."
+  },
+  "Oblicz odległość początku układu współrzędnych od otrzymanej prostej.": {
+    "pl": "Oblicz odległość początku układu współrzędnych od otrzymanej prostej.",
+    "en": "Calculate the distance of the beginning of the coordinate system from the line obtained."
+  },
+  "Oblicz odległość pomiędzy jądrami atomów tlenu.": {
+    "pl": "Oblicz odległość pomiędzy jądrami atomów tlenu.",
+    "en": "Calculate the distance between the oxygen nucleus."
+  },
+  "Oblicz odległość punktu:": {
+    "pl": "Oblicz odległość punktu:",
+    "en": "Calculate point distance:"
+  },
+  "Oblicz okres, częstość kołową oraz prędkość rozchodzenia się fali.": {
+    "pl": "Oblicz okres, częstość kołową oraz prędkość rozchodzenia się fali.",
+    "en": "Calculate the period, wheel rate and wave rate."
+  },
+  "Oblicz pola obu przekrojów oraz ich stosunek. Wyjaśnij, dlaczego zwiększenie średnicy trzykrotnie nie powoduje trzykrotnego zwiększenia pola przekroju.": {
+    "pl": "Oblicz pola obu przekrojów oraz ich stosunek. Wyjaśnij, dlaczego zwiększenie średnicy trzykrotnie nie powoduje trzykrotnego zwiększenia pola przekroju.",
+    "en": "Calculate the fields of both cross-sections and their ratio. Explain why increasing the diameter three times does not result in a three-fold increase in the cross-sectional area."
+  },
+  "Oblicz pole przekroju jednej komórki oraz łączną powierzchnię 100 takich przekrojów, pomijając grubość ścian.": {
+    "pl": "Oblicz pole przekroju jednej komórki oraz łączną powierzchnię 100 takich przekrojów, pomijając grubość ścian.",
+    "en": "Calculate one cell's cross-section area and the total area of 100 such cross-sections, disregarding wall thickness."
+  },
+  "Oblicz pracę wykonaną przez siłę.": {
+    "pl": "Oblicz pracę wykonaną przez siłę.",
+    "en": "Calculate the work done by the force."
+  },
+  "Oblicz wartość ich wektorowej sumy w zależności od": {
+    "pl": "Oblicz wartość ich wektorowej sumy w zależności od",
+    "en": "Calculate the value of their vector sum according to"
+  },
+  "Oblicz wartość momentu siły dla tego kąta oraz dla kąta 90°. Wyjaśnij różnicę.": {
+    "pl": "Oblicz wartość momentu siły dla tego kąta oraz dla kąta 90°. Wyjaśnij różnicę.",
+    "en": "Calculate the force torque for this angle and for the 90° angle. Explain the difference."
+  },
+  "Oblicz wysokość budynku. Podaj dwa założenia fizyczne potrzebne do zastosowania tego modelu.": {
+    "pl": "Oblicz wysokość budynku. Podaj dwa założenia fizyczne potrzebne do zastosowania tego modelu.",
+    "en": "Calculate the height of the building. Specify the two physical assumptions needed to apply this model."
+  },
+  "Obwód mniejszego trójkąta wynosi 32 cm.": {
+    "pl": "Obwód mniejszego trójkąta wynosi 32 cm.",
+    "en": "The circumference of the smaller triangle is 32 cm."
+  },
+  "Określ kierunek przepływu netto tlenu podczas dyfuzji biernej przez przepuszczalną dla niego błonę. Wyjaśnij, dlaczego transport ten nie wymaga bezpośredniego zużycia ATP.": {
+    "pl": "Określ kierunek przepływu netto tlenu podczas dyfuzji biernej przez przepuszczalną dla niego błonę. Wyjaśnij, dlaczego transport ten nie wymaga bezpośredniego zużycia ATP.",
+    "en": "Specify the direction of net flow of oxygen during passive diffusion through the permeable membrane. Explain why this transport does not require direct consumption of ATP."
+  },
+  "One graphical correction: in the English inequality illustration, the shading extends too far to the right. The correct interval is": "Jedna korekta graficzna: w angielskiej ilustracji nierówności, cieniowanie rozciąga się zbyt daleko w prawo. Prawidłowy przedział jest",
+  "Opposite angles sum to 180°": "Suma kątów przeciwległych do 180 °",
+  "Opposite/hypotenuse": "Naprzeciwko / przeciwprostokątna",
+  "Original June 2024 examination — task 11": "Oryginalne czerwiec 2024 egzamin zadanie11",
+  "Original examination and marking criteria — May 2024, task 7": "Pierwotne kryteria badania i znakowania maj 2024, zadanie 7",
+  "Original examination archive — June 2023": "Oryginalne archiwum egzaminacyjne Czerwiec 2023",
+  "Original examination — June 2024, task 13": "Egzamin pierwotny Czerwiec 2024, zadanie 13",
+  "Original examination — June 2024, task 8": "Egzamin pierwotny czerwiec 2024, zadanie 8",
+  "Original examination — May 2024": "Egzamin pierwotny w maju 2024 r.",
+  "Orthogonality": "Ortogonalność",
+  "Part VII — Formula sheet": "Część VII Arkusz wzorów",
+  "Periodic biological processes and biomechanics": "Okresowe procesy biologiczne i biomechanika",
+  "Pionowy słup o wysokości 1,8 m rzuca cień o długości 2,4 m. W tym samym momencie budynek rzuca cień o długości 36 m.": {
+    "pl": "Pionowy słup o wysokości 1,8 m rzuca cień o długości 2,4 m. W tym samym momencie budynek rzuca cień o długości 36 m.",
+    "en": "A vertical pillar of 1.8 m high casts a shadow of 2.4 m in length. At the same time, the building casts a shadow of 36 m in length."
+  },
+  "Plane geometry — the mathematical structure of space": "Geometria samolotu wzmacnia strukturę matematyczną przestrzeni",
+  "Podaj ich kształty geometryczne oraz wyjaśnij, dlaczego cząsteczka CO₂ jest niepolarna, mimo że zawiera wiązania polarne.": {
+    "pl": "Podaj ich kształty geometryczne oraz wyjaśnij, dlaczego cząsteczka CO₂ jest niepolarna, mimo że zawiera wiązania polarne.",
+    "en": "Give them geometric shapes and explain why the CO2 molecule is non-polar, even though it contains polar bonds."
+  },
+  "Point-to-line distance": "Odległość point- to- line",
+  "Polygon angle sum": "Suma kąta wielogonowego",
+  "Pomiń tarcie. Oblicz składowe siły ciężkości oraz przyspieszenie ciała wzdłuż równi.": {
+    "pl": "Pomiń tarcie. Oblicz składowe siły ciężkości oraz przyspieszenie ciała wzdłuż równi.",
+    "en": "Skip the friction. Calculate the components of the force of gravity and the acceleration of the body along the equals."
+  },
+  "Porównaj cząsteczki CO₂ i H₂O.": "Poręczna część części CO",
+  "Prisms, pyramids, cylinders, cones and spheres": "Pryzmaty, piramidy, cylindry, stożki i kule",
+  "Promień światła pada na płaskie zwierciadło pod kątem 35° względem powierzchni zwierciadła.": {
+    "pl": "Promień światła pada na płaskie zwierciadło pod kątem 35° względem powierzchni zwierciadła.",
+    "en": "A beam of light falls on a flat mirror at an angle of 35° relative to the surface of the mirror."
+  },
+  "Przekątne wypukłego czworokąta ABCD przecinają się w punkcie S.": {
+    "pl": "Przekątne wypukłego czworokąta ABCD przecinają się w punkcie S.",
+    "en": "The diagonals of the convex ABCD quadrangle intersect at the S point."
+  },
+  "Pythagorean theorem": "Twierdzenie Pitagorasa",
+  "Radian measure": "Radykalny środek",
+  "Radians, unit circle and trigonometric identities": "Radiany, jednostki okręgu i tożsamości trygonometryczne",
+  "Refraction": "Refrakcja",
+  "Regular hexagon area": "Regularna powierzchnia sześciokątna",
+  "Required knowledge: Pythagoras, properties of tangential quadrilaterals, algebraic identities and the inequality between arithmetic and geometric means.": "Wymagany wiedza: Pitagoras, właściwości tangicznych czworokątów, algebraiczny tożsamość i nierówność między arytmetyczny i geometryczny środek.",
+  "Resultant force": "Siła rezystancyjna",
+  "Reveal complete proof": "Ujawnienie kompletnego dowodu",
+  "Reveal complete solution in Polish": "Kompletne rozwiązanie w języku polskim",
+  "Rozwiąż równanie w przedziale": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1303 / 2013 z dnia 11 grudnia 2013 r. w sprawie ustanowienia Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych (Dz.U. L 347 z 20.12.2013, s. 671).",
+  "Równoległobok ma sąsiednie boki długości 6 i 9 oraz pole 18. Oblicz długość jego dłuższej przekątnej.": {
+    "pl": "Równoległobok ma sąsiednie boki długości 6 i 9 oraz pole 18. Oblicz długość jego dłuższej przekątnej.",
+    "en": "The parallelogram has adjacent sides of lengths 6 and 9 and field 18. Calculate the length of its longer diagonal."
+  },
+  "Schematic drawing, not to scale.": "Schematyczne rysowanie, nie na skalę.",
+  "Similarity and area": "Podobieństwo i obszar",
+  "Sine": "Sine",
+  "Sine theorem": "Twierdzenie SINE",
+  "Sine, cosine, tangent and cotangent": "Sine, cosinus, tangens i cotangens",
+  "Slope": "Nachylenie",
+  "Sprawdź, czy prosta": "Sprawdz, czy prosta",
+  "Stężenie tlenu na zewnątrz komórki jest większe niż wewnątrz niej.": {
+    "pl": "Stężenie tlenu na zewnątrz komórki jest większe niż wewnątrz niej.",
+    "en": "The oxygen concentration on the outside of the cell is greater than that on the inside of it."
+  },
+  "Surface areas, volumes, spatial angles and cross-sections": "Obszary powierzchniowe, wielkości, kąty przestrzenne i przekroje",
+  "Tangent": "TangentCity in Germany",
+  "Tangent and secant": "Tangens i secant",
+  "Tangential quadrilateral": "Czworokąt czołowy",
+  "Tetrahedral angle": "Kąt tetrahedralny",
+  "The critical examination detail is that merely quoting the converse of the intersecting-chords theorem is not accepted for this particular task. The requested geometric relationship must be demonstrated.": "Krytyczny szczegół badania polega na tym, że jedynie cytowanie konwersu akordów międzysegmentowych nie jest akceptowane dla tego konkretnego zadania. Wymagany związek geometryczny musi być wykazany.",
+  "The three historical questions were verified against secondary examination archives. All integrated exercises are original. Fourier analysis and quantitative circadian models are supplementary.": "Trzy historyczne pytania zostały zweryfikowane na podstawie archiwów wtórnych badań. Wszystkie zintegrowane ćwiczenia są oryginalne. Analiza Fouriera i modele ilościowe cyrkadii są dodatkowe.",
+  "The two historical mathematics questions were verified against secondary examination archives. The integrated science exercises are original. Formal vector products, gradient calculus and multidimensional vector spaces are supplementary extensions. The complete official CKE requirement mapping remains outstanding.": "Dwa historyczne pytania matematyczne zostały zweryfikowane na podstawie archiwów wtórnych badań. Zintegrowane ćwiczenia naukowe są oryginalne. Formalne produkty wektorowe, obliczenia gradientu i wielowymiarowe przestrzenie wektorowe są rozszerzeniami uzupełniającymi.",
+  "The two historical mathematics tasks were verified using secondary examination archives. All remaining exercises are original. Molecular geometry was introduced qualitatively ahead of chemical bonding, and non-Euclidean geometry is supplementary. The official requirement-by-requirement CKE curriculum audit remains outstanding.": "Wszystkie pozostałe ćwiczenia są oryginalne. Geometria molekularna została wprowadzona jakościowo przed wiązaniem chemicznym, a geometria nieeuklidesowa jest uzupełniająca. Audyt programu CKE jest nadal niekompletny.",
+  "The x-coordinate of A is negative.": "Współrzędna x A jest ujemna.",
+  "They are fundamental to mechanics, electromagnetism, molecular chemistry, biomechanics, quantum mechanics and artificial intelligence.": "Są one fundamentalne dla mechaniki, elektromagnetyzmu, chemii molekularnej, biomechaniki, mechaniki kwantowej i sztucznej inteligencji.",
+  "This is an actual four-point extended Matura problem that combines trigonometric identities, factorization and periodic equations.": "Jest to faktyczny czteropunktowy rozszerzony problem Matura, który łączy trygonometryczne tożsamości, faktoryzacji i okresowych równań.",
+  "This six-point question combines equations, quadratic functions, distance formulas, coordinate geometry and domain restrictions. All the necessary tools have now been introduced in AES.": "To pytanie sześciopunktowe łączy równania, funkcje kwadratowe, formuły odległości, geometrię współrzędnych i ograniczenia domen. Wszystkie niezbędne narzędzia zostały wprowadzone w AES.",
+  "Today we study Euclidean plane geometry —": "Dzisiaj studiujemy geometrię płaszczyzny euklidesowej",
+  "Torque": "Pokrętło",
+  "Torque magnitude": "Wielkość momentu obrotowego",
+  "Trapez równoramienny o podstawach długości": {
+    "pl": "Trapez równoramienny o podstawach długości",
+    "en": "Equilateral trapezoidal trapezoidal with length bases"
+  },
+  "Triangle angle sum": "Suma trójkąta",
+  "Triangle area": "Obszar trójkąta",
+  "Triangle circumradius": "Promień trójkąta",
+  "Triangle inradius": "Niepromień trójkąta",
+  "Trigonometric equations, sine and cosine theorems": "Równania trygonometryczne, twierdzenia sinusa i cosinusa",
+  "Trigonometry connects geometry with periodic functions and provides the mathematical foundation for mechanics, electromagnetism, acoustics, optics and neuroscience.": "Trygonometria łączy geometrię z funkcjami okresowymi i stanowi podstawę matematyczną dla mechaniki, elektromagnetyzmu, akustyki, optyki i neurobiologii.",
+  "Trigonometry connects the geometry of space with periodic changes in time. It is fundamental to mechanics, optics, electromagnetism, molecular geometry, biomechanics, neuroscience and signal processing.": "Trigonometria łączy geometrię przestrzeni z okresowymi zmianami w czasie. Ma fundamentalne znaczenie dla mechaniki, optyki, elektromagnetyzmu, geometrii molekularnej, biomechaniki, neurobiologii i przetwarzania sygnałów.",
+  "Trigonometry — angles, oscillations and the mathematics of waves": "Promienniki trygonometrii, oscylacje i matematyka fal",
+  "Trójkąt ma boki długości 4, 5 i 6. Wyznacz cosinus jego największego kąta.": {
+    "pl": "Trójkąt ma boki długości 4, 5 i 6. Wyznacz cosinus jego największego kąta.",
+    "en": "The triangle has sides lengths of 4, 5 and 6."
+  },
+  "Udowodnij tożsamość:": "Udzielam pomocy:",
+  "Udowodnij, że jego pole jest większe od": {
+    "pl": "Udowodnij, że jego pole jest większe od",
+    "en": "Prove his field is bigger than"
+  },
+  "Udowodnij, że wszystkie cztery wierzchołki czworokąta leżą na jednym okręgu.": {
+    "pl": "Udowodnij, że wszystkie cztery wierzchołki czworokąta leżą na jednym okręgu.",
+    "en": "Prove that all four tops of the quadrilaterals lie on one circle."
+  },
+  "Unit vector": "Wektor jednostkowy",
+  "Until now, most of our mathematical models have described individual quantities. Vectors allow us to describe systems in multiple dimensions, incorporating direction, position, orientation and spatial relationships.": "Do tej pory większość naszych modeli matematycznych opisywała indywidualne ilości. Wektory pozwalają nam opisywać systemy w wielu wymiarach, zawierające kierunek, położenie, orientację i relacje przestrzenne.",
+  "Ustal, czy kąt między siłą i przemieszczeniem jest ostry, prosty czy rozwarty. Uzasadnij odpowiedź na podstawie iloczynu skalarnego.": {
+    "pl": "Ustal, czy kąt między siłą i przemieszczeniem jest ostry, prosty czy rozwarty. Uzasadnij odpowiedź na podstawie iloczynu skalarnego.",
+    "en": "Determine whether the angle between force and displacement is sharp, simple or open. Justify the response based on the scalar product."
+  },
+  "Vector addition, subtraction, magnitude and scalar products": "Dodawanie wektora, odejmowanie, wielkość i produkty skalarne",
+  "Vector coordinates": "Współrzędne wektorowe",
+  "Vector magnitude": "Wielkość wektora",
+  "Vector spaces, linear algebra and multidimensional AI representations": "Przestrzenie wektorowe, algebra liniowa i wielowymiarowe reprezentacje AI",
+  "Vectors will allow us to move from individual numerical quantities to mathematical descriptions of multidimensional physical, biological and computational systems.": "Wektory pozwolą nam przejść od indywidualnych ilości liczbowych do matematycznych opisów wielowymiarowych systemów fizycznych, biologicznych i obliczeniowych.",
+  "Vertex C belongs to the line:": "Vertex C należy do linii:",
+  "W liniowej cząsteczce CO₂ obydwa wiązania C=O mają długość około 116 pm.": {
+    "pl": "W liniowej cząsteczce CO₂ obydwa wiązania C=O mają długość około 116 pm.",
+    "en": "In a linear CO2 molecule, both C=O bonds are approximately 116 pm long."
+  },
+  "W uproszczonym modelu biomechanicznym mięsień działa siłą 200 N. Odległość punktu przyłożenia siły od osi obrotu stawu wynosi 4 cm.": {
+    "pl": "W uproszczonym modelu biomechanicznym mięsień działa siłą 200 N. Odległość punktu przyłożenia siły od osi obrotu stawu wynosi 4 cm.",
+    "en": "In the simplified biomechanical model, the muscle acts by force of 200 N. The point of application of force from the axis of rotation of the joint is 4 cm."
+  },
+  "W uproszczonym modelu cząsteczki dwa momenty dipolowe wiązań posiadają jednakową wartość": "W ramach modelu częściowo dla momentowych dipolacji mających jedną wartość",
+  "Wave speed": "Prędkość fali",
+  "Wektor przemieszczenia:": "Wektor przedsiebiorstwa:",
+  "Wiadomo, że:": "Wiadomo, że:",
+  "Wyjaśnij jedną geometryczną zaletę układu sześciokątnego.": {
+    "pl": "Wyjaśnij jedną geometryczną zaletę układu sześciokątnego.",
+    "en": "Explain one geometric advantage of the hexagonal system."
+  },
+  "Wyjaśnij, dlaczego analogiczne dodanie długości obu wiązań w cząsteczce H₂O nie pozwala obliczyć rzeczywistej odległości pomiędzy jądrami atomów wodoru.": {
+    "pl": "Wyjaśnij, dlaczego analogiczne dodanie długości obu wiązań w cząsteczce H₂O nie pozwala obliczyć rzeczywistej odległości pomiędzy jądrami atomów wodoru.",
+    "en": "Explain why the analogous addition of the length of both bonds in the H2O molecule does not allow to calculate the actual distance between the nucleus of hydrogen atoms."
+  },
+  "Wyznacz równanie symetralnej odcinka o końcach:": {
+    "pl": "Wyznacz równanie symetralnej odcinka o końcach:",
+    "en": "Determine the equation of the symmetrical segment at ends:"
+  },
+  "Wyznacz skalę podobieństwa większego trójkąta względem mniejszego oraz obwód większego trójkąta. Uzasadnij zastosowaną zależność.": {
+    "pl": "Wyznacz skalę podobieństwa większego trójkąta względem mniejszego oraz obwód większego trójkąta. Uzasadnij zastosowaną zależność.",
+    "en": "Determine the scale of the larger triangle's similarity to the smaller triangle and the circumference of the larger triangle."
+  },
+  "Wyznacz wartość maksymalną, wartość minimalną oraz godzinę osiągnięcia maksimum w ciągu jednej doby.": {
+    "pl": "Wyznacz wartość maksymalną, wartość minimalną oraz godzinę osiągnięcia maksimum w ciągu jednej doby.",
+    "en": "Set the maximum value, minimum value and time to reach the maximum within one day."
+  },
+  "Wyznacz wektor siły wypadkowej, jego wartość oraz wartość przyspieszenia.": {
+    "pl": "Wyznacz wektor siły wypadkowej, jego wartość oraz wartość przyspieszenia.",
+    "en": "Determine the accident force vector, its value and the acceleration value."
+  },
+  "Wyznacz współrzędne środka oraz promień okręgu.": {
+    "pl": "Wyznacz współrzędne środka oraz promień okręgu.",
+    "en": "Set the coordinates of the center and the radius of the circle."
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 2 (1 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 2 (1 pkt)",
+    "en": "Task 1 — Math, June 2023, Task 2 (1 point)"
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2024, zadanie 8 (3 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2024, zadanie 8 (3 pkt)",
+    "en": "Task 1 — Mathematics, June 2024, Task 8 (3 points)"
+  },
+  "Zadanie 1 — Matematyka, maj 2024, zadanie 1 (1 pkt)": {
+    "pl": "Zadanie 1 — Matematyka, maj 2024, zadanie 1 (1 pkt)",
+    "en": "Task 1 — Math, May 2024, Task 1 (1 point)"
+  },
+  "Zadanie 1. Matematyka [4 pkt]": {
+    "pl": "Zadanie 1. Matematyka [4 pkt]",
+    "en": "Task 1. Math [4 points]"
+  },
+  "Zadanie 2 — Matematyka, czerwiec 2024, zadanie 13 (6 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, czerwiec 2024, zadanie 13 (6 pkt)",
+    "en": "Task 2 — Math, June 2024, Task 13 (6 points)"
+  },
+  "Zadanie 2 — Matematyka, maj 2024, zadanie 7 (3 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, maj 2024, zadanie 7 (3 pkt)",
+    "en": "Task 2 — Math, May 2024, Task 7 (3 points)"
+  },
+  "Zadanie 2 — Matematyka, maj 2025, zadanie 5 (2 pkt)": {
+    "pl": "Zadanie 2 — Matematyka, maj 2025, zadanie 5 (2 pkt)",
+    "en": "Task 2 — Math, May 2025, Task 5 (2 points)"
+  },
+  "Zadanie 3 — Matematyka, czerwiec 2024, zadanie 11 (4 pkt)": {
+    "pl": "Zadanie 3 — Matematyka, czerwiec 2024, zadanie 11 (4 pkt)",
+    "en": "Task 3 — Math, June 2024, Task 11 (4 points)"
+  },
+  "Zadanie 3. Matematyka [4 pkt]": {
+    "pl": "Zadanie 3. Matematyka [4 pkt]",
+    "en": "Task 3. Mathematics [4 pt]"
+  },
+  "Zadanie 5. Fizyka [3 pkt]": {
+    "pl": "Zadanie 5. Fizyka [3 pkt]",
+    "en": "Task 5. Physics [3 pt]"
+  },
+  "Zadanie 8. Biologia i matematyka [3 pkt]": {
+    "pl": "Zadanie 8. Biologia i matematyka [3 pkt]",
+    "en": "Task 8. Biology and Math [3 pt]"
+  },
+  "a) współrzędne wektorów AB oraz BC,": {
+    "pl": "a) współrzędne wektorów AB oraz BC,",
+    "en": "(a) the coordinates of the AB and BC vectors,"
+  },
+  "and has a positive x-coordinate.": "i ma dodatnią współrzędną x.",
+  "and the parabola:": "oraz parabola:",
+  "b) długości obu wektorów,": {
+    "pl": "b) długości obu wektorów,",
+    "en": "(b) the length of both vectors,"
+  },
+  "c) ich iloczyn skalarny,": "c) ich iloczynu skalarnego,",
+  "d) miarę kąta ABC.": "d) miera kąta ABC.",
+  "i tworzą kąt 120°.": "i w tym celu kąt 120 °.",
+  "jest styczna do okręgu, czy przecina go w dwóch punktach. Wyznacz współrzędne punktów wspólnych, jeżeli istnieją.": {
+    "pl": "jest styczna do okręgu, czy przecina go w dwóch punktach. Wyznacz współrzędne punktów wspólnych, jeżeli istnieją.",
+    "en": "is tangent to the circle, or intersects it at two points. Set coordinates of common points if any."
+  },
+  "matura rozszerzona": "matura rozszerzona",
+  "od prostej:": "od prostaj:",
+  "planimetria": "planimetria",
+  "posiada okrąg wpisany.": "że się spóźniłem.",
+  "Średnica pierwszej wynosi 10 µm, a drugiej 30 µm.": {
+    "pl": "Średnica pierwszej wynosi 10 µm, a drugiej 30 µm.",
+    "en": "The first diameter is 10 μm and the second 30 μm."
+  },
+  "— one of the most important areas of extended Mathematics Matura.": "Jeden z najważniejszych obszarów rozszerzonej Matury Matematyki.",
+  ", a następnie dla otrzymanej wartości rozwiąż nierówność:": ", a następnie dla ograniczonej wartości rozdzielczej:",
+  ", dla którego wielomian jest podzielny przez": {
+    "pl": ", dla którego wielomian jest podzielny przez",
+    "en": "for which polynomial is divisible by"
+  },
+  "1. Determine the degree of 7x⁵ − 3x² + 8.": "1. Określ stopień 7x 03x ² + 8.",
+  "10. Rewrite (3x + 7)/(x − 2).": "10. Przepisz (3x + 7) / (x − 2).",
+  "11. Find the asymptotes of (3x + 7)/(x − 2).": "11. Znajdź asymptoty (3x + 7) / (x − 2).",
+  "12. Solve (x − 4)/(x + 2) ≤ 0.": "12. Odkręć (x − 4) / (x + 2) ≤ 0.",
+  "13. Simplify (x² − 25)/(x − 5).": "13. Uprość (x ² - 25) / (x − 5).",
+  "14. Determine the oblique asymptote of (x² + 3)/(x + 1).": "14. Określić asymptotę skokową (x ² + 3) / (x + 1).",
+  "2. Expand (x² + 3x − 2)(x − 1).": "2. Rozszerz (x ² + 3x − 2) (x − 1).",
+  "3. Divide x³ − 6x² + 11x − 6 by x − 1.": "3. Podziel x ³ − 6x ² + 11x − 6 przez x − 1.",
+  "4. Find the remainder of x³ − 4x + 7 divided by x + 2.": "4. Znajdź resztę x ³ − 4x + 7 podzielonych przez x + 2.",
+  "5. Find m if x³ + mx − 12 is divisible by x − 2.": "5. Znajdź m, jeśli x ³ + mx − 12 jest podzielne przez x − 2.",
+  "6. Factorize x³ − 9x.": "6. Faktorize x ³ - 9x.",
+  "7. Find the roots of (x − 3)²(x + 2).": "7. Znajdź korzenie (x -3) ² (x + 2).",
+  "8 points": "8 punktów",
+  "8. Solve x(x − 2)(x + 3) > 0.": "8. Odkręć x (x - 2) (x + 3) > 0.",
+  "9. Determine the domain of (x + 2)/(x² − 9).": "9. Określić domenę (x + 2) / (x ² -9).",
+  "AES — Lesson 10/170": "AES Superior Lesson 10 / 170",
+  "Archived examination and marking criteria — May 2024": "Kryteria badania i znakowania archiwizacji maj 2024 r.",
+  "Archived question and detailed scoring — May 2022": "Pytania archiwizacji i szczegółowe oceny w maju 2022 r.",
+  "Archived task and solution — May 2025": "Archiwizacja zadania i rozwiązania w maju 2025 r.",
+  "Archived task — June 2023": "Archiwizacja zadania: czerwiec 2023",
+  "Before advancing, you should be capable of performing these operations independently.": "Przed postępem, należy być w stanie wykonać te operacje niezależnie.",
+  "Chemical equilibrium calculations": "Obliczenia równowagi chemicznej",
+  "Dana jest funkcja:": {
+    "pl": "Dana jest funkcja:",
+    "en": "Dana is a function:"
+  },
+  "Dany jest wielomian:": {
+    "pl": "Dany jest wielomian:",
+    "en": "The data is polynomial:"
+  },
+  "Dla otrzymanej wartości parametru rozwiąż nierówność:": "Dla ograniczonej wartości parametru rozwijanie niemożności:",
+  "Enzyme saturation": "Wysadzenie enzymatyczne",
+  "Euler's number, continuous growth and information entropy": "Liczba Eulera, ciągły wzrost i entropia informacyjna",
+  "Exponential and logarithmic functions are particularly important because they describe how systems multiply, decay, accumulate and transmit information across vastly different scales.": "Funkcje zewnętrzne i logarytmiczne są szczególnie ważne, ponieważ opisują sposób, w jaki systemy mnożą się, rozkładają, gromadzą i przekazują informacje w znacznie różnych skalach.",
+  "Exponential functions, logarithmic identities, equations and inequalities": "Funkcje zewnętrzne, tożsamość logarytmiczna, równania i nierówności",
+  "Formuła 2015, mathematics, extended level. Four actual examination tasks, with dates, numbering and scores checked against published examination archives.": {
+    "pl": "Formuła 2015, mathematics, extended level. Four actual examination tasks, with dates, numbering and scores checked against published examination archives.",
+    "en": "Formula 2015, mathematicals, extended level. Four actual exhibition tasks, with dates, numbering and scores checked against published exhibition archives."
+  },
+  "Four mathematics tasks from actual extended Matura papers.": "Cztery zadania matematyczne z rzeczywiście rozszerzonych Matura papieru.",
+  "Gdzie": "ŻaglieCity in Germany",
+  "Historical examination practice available": "Dostępna praktyka egzaminacyjna z zakresu historii",
+  "Homographic functions": "Funkcje homograficzne",
+  "Horizontal, vertical and oblique asymptotes": "Asymptoty poziome, pionowe i skośne",
+  "Horner's method": "Metoda Hornera",
+  "Inverse-square physical relationships": "Wewnętrzny kwadratowy związek fizyczny",
+  "Linear and quadratic functions are only the beginning. Polynomial and rational functions allow us to describe more complex relationships, including gravitational fields, chemical equilibrium, enzyme kinetics, optical systems and computational models.": "Funkcje liniowe i kwadratowe są dopiero początkiem. Funkcje wielonomiczne i racjonalne pozwalają nam opisać bardziej złożone relacje, w tym pola grawitacyjne, równowagę chemiczną, kinetykę enzymów, systemy optyczne i modele obliczeniowe.",
+  "Next lesson — Lesson 11/170": "Następna lekcja Lekcja 11 / 170",
+  "Oblicz odległość obrazu oraz wartość bezwzględną powiększenia liniowego. Określ, czy obraz jest rzeczywisty, czy pozorny.": {
+    "pl": "Oblicz odległość obrazu oraz wartość bezwzględną powiększenia liniowego. Określ, czy obraz jest rzeczywisty, czy pozorny.",
+    "en": "Calculate the distance of the image and the absolute value of the linear zoom. Specify whether the image is real or apparent."
+  },
+  "Oblicz stężenie potrzebne do zajęcia 80% miejsc wiążących. Wyjaśnij, dlaczego w tym modelu dwukrotny wzrost stężenia ligandu nie musi powodować dwukrotnego wzrostu stopnia zajęcia receptorów.": {
+    "pl": "Oblicz stężenie potrzebne do zajęcia 80% miejsc wiążących. Wyjaśnij, dlaczego w tym modelu dwukrotny wzrost stężenia ligandu nie musi powodować dwukrotnego wzrostu stopnia zajęcia receptorów.",
+    "en": "Calculate the concentration needed to occupy 80% of the binding sites. Explain why this model does not need to increase the level of ligand twice."
+  },
+  "Oblicz sumę wszystkich pierwiastków wielomianu:": {
+    "pl": "Oblicz sumę wszystkich pierwiastków wielomianu:",
+    "en": "Calculate the sum of all elements of the polynomial:"
+  },
+  "Oblicz szybkość reakcji dla stężenia substratu 4 mmol/dm³.": {
+    "pl": "Oblicz szybkość reakcji dla stężenia substratu 4 mmol/dm³.",
+    "en": "Calculate response rate for substrate 4 mmol/dm3."
+  },
+  "Oblicz wartość siły przy odległości 6 m.": {
+    "pl": "Oblicz wartość siły przy odległości 6 m.",
+    "en": "Calculate the force value at 6 m distance."
+  },
+  "Original exercises across all four subjects, with proposed scoring.": "Oryginalne ćwiczenia we wszystkich czterech tematach, z proponowanym punktacji.",
+  "Polynomial approximation": "Wielomianowe zbliżenie",
+  "Polynomial arithmetic": "Arytmetyczne wielomianowe",
+  "Polynomial degree and leading coefficient": "Wielomianowy stopień i współczynnik wiodący",
+  "Polynomial division": "Rejon wielomianowy",
+  "Polynomial equations and inequalities": "Wielomianowe równania i nierówności",
+  "Population growth, pharmacokinetics and cellular processes": "Wzrost populacji, farmakokinetyka i procesy komórkowe",
+  "Quantitative receptor binding": "Wiązanie ilościowe z receptorami",
+  "Radioactive decay, sound intensity and attenuation": "Rozpad promieniotwórczy, intensywność dźwięku i tłumienie",
+  "Rational equations and inequalities": "Równania i nierówności rasowe",
+  "Rational functions and domain restrictions": "Funkcje racjonalne i ograniczenia domen",
+  "Rational-root theorem": "Teoria roota racjonalnego",
+  "Remainder and Bézout's theorems": "Twierdzenia pozostałych i Bézout",
+  "Reszta z dzielenia przez": "Reszta z dzielenia przez",
+  "Rozłóż na czynniki wielomian:": {
+    "pl": "Rozłóż na czynniki wielomian:",
+    "en": "Spread to polynomial factors:"
+  },
+  "Siła grawitacji pomiędzy dwoma ciałami punktowymi wynosi 72 N przy odległości 2 m.": {
+    "pl": "Siła grawitacji pomiędzy dwoma ciałami punktowymi wynosi 72 N przy odległości 2 m.",
+    "en": "The gravity force between the two point bodies is 72 N at a distance of 2 m."
+  },
+  "Soczewka skupiająca ma ogniskową 12 cm. Przedmiot znajduje się w odległości 18 cm od soczewki.": {
+    "pl": "Soczewka skupiająca ma ogniskową 12 cm. Przedmiot znajduje się w odległości 18 cm od soczewki.",
+    "en": "The focus lens has a focal length of 12 cm. The object is 18 cm from the lens."
+  },
+  "Solve before revealing the answers.": "Rozwiąż to, zanim ujawnisz odpowiedzi.",
+  "Stopień zajęcia miejsc wiążących receptora opisano równaniem:": "Stopień wykorzystania części więdnących receptorów opisano równinami:",
+  "Stężenie wolnego ligandu": "Stędź wolngo ligandu",
+  "Szybkość reakcji enzymatycznej opisuje model:": "Szybkość reakcji enzymatycznej opisuje model:",
+  "The four historical mathematics tasks were checked against secondary examination archives. Physics, chemistry and biology exercises are original. Quantitative receptor binding and polynomial approximation are supplementary topics rather than confirmed standalone Matura requirements. The full official CKE curriculum audit remains outstanding.": "Cztery historyczne zadania matematyczne zostały sprawdzone w oparciu o archiwa egzaminów wtórnych. Fizyka, chemia i ćwiczenia biologii są oryginalne. Ilościowy związek receptorów i wielomianowe zbliżenie są tematy uzupełniające, a nie potwierdzone same wymagania Matura. Pełny oficjalny audyt programu CKE pozostaje nierozstrzygnięty.",
+  "Thin-lens equation": "Równanie soczewek cienkich",
+  "Total: 24 practice points.": "Razem: 24 punkty praktyki.",
+  "W hipotetycznym układzie równowagowym:": {
+    "pl": "W hipotetycznym układzie równowagowym:",
+    "en": "In a hypothetical equilibrium arrangement:"
+  },
+  "Wielomian:": "Wielomian:",
+  "Wyjaśnij biologiczne znaczenie asymptoty poziomej.": "Wyznacz biologiczną wartość asymptoty pozamejskiej.",
+  "Wykorzystaj:": "Wykorzysta:",
+  "Wyznacz dziedzinę, zbiór wartości oraz równania asymptot.": {
+    "pl": "Wyznacz dziedzinę, zbiór wartości oraz równania asymptot.",
+    "en": "Specify the field, set of values and equations of asymptot."
+  },
+  "Wyznacz parametr": {
+    "pl": "Wyznacz parametr",
+    "en": "Set Parameter"
+  },
+  "Wyznacz resztę z dzielenia wielomianu:": {
+    "pl": "Wyznacz resztę z dzielenia wielomianu:",
+    "en": "Set the rest of the polynomial split:"
+  },
+  "Wyznacz również odległość, przy której siła wynosiłaby 18 N. Przyjmij, że masy ciał nie ulegają zmianie.": {
+    "pl": "Wyznacz również odległość, przy której siła wynosiłaby 18 N. Przyjmij, że masy ciał nie ulegają zmianie.",
+    "en": "Also determine the distance at which the force would be 18 N. Please assume that the weight of the bodies does not change."
+  },
+  "Wyznacz równowagowe stężenia wszystkich trzech substancji.": {
+    "pl": "Wyznacz równowagowe stężenia wszystkich trzech substancji.",
+    "en": "Determine the equilibrium concentrations of all three substances."
+  },
+  "Wyznacz stężenie substratu, przy którym szybkość reakcji osiąga 90% wartości maksymalnej.": {
+    "pl": "Wyznacz stężenie substratu, przy którym szybkość reakcji osiąga 90% wartości maksymalnej.",
+    "en": "Determine the concentration of the substrate at which the response rate reaches 90% of the maximum value."
+  },
+  "Wyznacz współczynniki": {
+    "pl": "Wyznacz współczynniki",
+    "en": "Determination of coefficients"
+  },
+  "Wyznacz wszystkie jego pierwiastki.": {
+    "pl": "Wyznacz wszystkie jego pierwiastki.",
+    "en": "Set all its elements."
+  },
+  "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 3 [1 pkt]": {
+    "pl": "Zadanie 1 — Matematyka, czerwiec 2023, zadanie 3 [1 pkt]",
+    "en": "Task 1 — Math, June 2023, Task 3 [1 point]"
+  },
+  "Zadanie 2 — Matematyka, maj 2024, zadanie 5 [2 pkt]": {
+    "pl": "Zadanie 2 — Matematyka, maj 2024, zadanie 5 [2 pkt]",
+    "en": "Task 2 — Math, May 2024, Task 5 [2 points]"
+  },
+  "Zadanie 3 — Matematyka, maj 2025, zadanie 1 [1 pkt]": {
+    "pl": "Zadanie 3 — Matematyka, maj 2025, zadanie 1 [1 pkt]",
+    "en": "Task 3 — Math, May 2025, Task 1 [1 point]"
+  },
+  "Zadanie 4 — Matematyka, maj 2022, zadanie 9 [4 pkt]": {
+    "pl": "Zadanie 4 — Matematyka, maj 2022, zadanie 9 [4 pkt]",
+    "en": "Task 4 — Math, May 2022, Task 9 [4 points]"
+  },
+  "jest iloczynem:": {
+    "pl": "jest iloczynem:",
+    "en": "is the product of:"
+  },
+  "oraz:": {
+    "pl": "oraz:",
+    "en": "and:"
+  },
+  "oznacza wartość liczbową równowagowego stężenia C w mol/dm³.": "oznacja wartości liżącej również nowego stanu C w mol / dm ³.",
+  "pH, pOH, reaction kinetics and equilibrium": "pH, pOH, kinetyka reakcji i równowaga",
+  "początkowe stężenia A oraz B wynoszą po 1 mol/dm³, natomiast początkowe stężenie C wynosi zero.": {
+    "pl": "początkowe stężenia A oraz B wynoszą po 1 mol/dm³, natomiast początkowe stężenie C wynosi zero.",
+    "en": "The initial concentrations of A and B are 1 mol/dm3 and the initial concentrations of C are zero."
+  },
+  "przez dwumian": "przez dwumian",
+  "wynosi −30.": {
+    "pl": "wynosi −30.",
+    "en": "is −30."
+  },
+  "wyrażono w nmol/dm³.": "Wydawano w nmol / dm ³.",
+  "Platonic solids, symmetry groups and higher-dimensional geometry": "Stałe platoniczne, grupy symetryczne i geometria wysokowymiarowa",
+  "We will extend the geometry of flat surfaces into three-dimensional space, connecting mathematical solids with the actual architecture of matter and living organisms.": "Rozszerzymy geometrię płaskich powierzchni na przestrzeń trójwymiarową, łącząc matematyczne stałe z rzeczywistą architekturą materii i żywych organizmów.",
+  ". Sprawdź, czy są one identyczne.": "Sprawdz, czy są one identyczne.",
+  "0: Prędkość 0 m/s": "0: Prędość 0 m / s",
+  "10: Prędkość 4 m/s": "10: Przeciętność 4 m / s",
+  "10: Względna aktywność enzymu 10%": "10: Względna aktywność enzymu 10%",
+  "12: Prędkość 0 m/s": "12: Przystąpienie 0 m / s",
+  "20: Względna aktywność enzymu 30%": "20: Względna aktywność enzymu 30%",
+  "2: Prędkość 4 m/s": "2: Prędość 4 m / s",
+  "30: Względna aktywność enzymu 65%": "30: Względna aktywność enzymu 65%",
+  "4: Prędkość 8 m/s": "4: Prędość 8 m / s",
+  "50: Względna aktywność enzymu 45%": "50: Względna aktywność enzymu 45%",
+  "6: Prędkość 8 m/s": "6: Przystąpienie 8 m / s",
+  "8: Prędkość 8 m/s": "8: Przekroczenie 8 m / s",
+  "A body's position is described by:": "Pozycja ciała jest opisana przez:",
+  "A solution contains 0.8 mol of a dissolved substance.": "Roztwór zawiera 0,8 mol rozpuszczonej substancji.",
+  "AES — Lesson 8/170": "AES Superior Lesson 8 / 170",
+  "Absolute-value transformations": "Transformacje wartości Absolutevalue",
+  "An equation identifies relationships between quantities. A function describes how one quantity depends on another.": "Równanie identyfikuje zależności pomiędzy ilościami. Funkcja opisuje, w jaki sposób jedna ilość zależy od innej.",
+  "Calculate its position at": "Oblicz jego położenie w",
+  "Calculate the concentration for solution volumes of 0.5, 1, 2 and 4 dm³. Determine the physical domain and range of this idealized function, and explain its monotonicity.": "Obliczyć stężenie dla objętości roztworu 0,5, 1, 2 i 4 dm ³. Określić domen i zakres tej funkcji idealizowanej i wyjaśnić jej monotoniczność.",
+  "Calculate the relative reaction rate at substrate concentrations of 0, 5, 15 and 45 mmol/dm³. Explain why increasing substrate concentration eventually produces progressively smaller increases in reaction rate.": "Obliczyć względną szybkość reakcji przy stężeniach substratu 0, 5, 15 i 45 mmol / dm ³. Wyjaśnij, dlaczego zwiększenie stężenia substratu powoduje stopniowo mniejszy wzrost szybkości reakcji.",
+  "Chemical concentration models": "Modele koncentracji chemicznej",
+  "Combined domain restrictions": "Ograniczenia dotyczące domeny połączonej",
+  "Consider an enzyme described by:": "Rozważ enzym opisany przez:",
+  "Count the intersections of the horizontal line and the function's graph.": "Policz skrzyżowania linii poziomej i wykres funkcji.",
+  "Curriculum exposure, not demonstrated examination mastery.": "Narażenie na działanie programu nauczania, nie wykazane opanowanie badań.",
+  "Dane są funkcje:": {
+    "pl": "Dane są funkcje:",
+    "en": "Data are functions:"
+  },
+  "Definition of a function": "Definicja funkcji",
+  "Determine whether f(x) = x³ + 2x is even or odd": "Określić, czy f (x) = x ³ + 2x jest parzysty czy nieparzysty",
+  "Determining the range": "Określanie zakresu",
+  "Domain and codomain": "Domena i współdziedzina",
+  "Domain of f(x) = 1/(x − 7)": "Dziedzina f (x) = 1 / (x -7)",
+  "Domain of f(x) = √(3x − 12)": "Domena f (x) = Δ( 3x -12)",
+  "Domain of f(x) = √(x + 2)/(x − 3)": "Domena f (x) = Δ( x + 2) / (x − 3)",
+  "Dose–response functions": "Funkcje odpowiedzi zależnej od dawki",
+  "Enzyme saturation curves": "Krzywe nasycenia enzymy",
+  "Even and odd functions": "Funkcje parzyste i dziwne",
+  "Extrema, parameter problems and optimization": "Extrema, problemy z parametrami i optymalizacja",
+  "Find f(g(x)) if f(x) = 2x + 1 and g(x) = x²": "Znajdź f (g (x)) jeśli f (x) = 2x + 1 i g (x) = x ²",
+  "Find g(f(x)) for the same functions": "Znajdź g (f (x)) dla tych samych funkcji",
+  "Find the inverse of f(x) = 4x − 8": "Znajdź odwrotność f (x) = 4x -8",
+  "Formuła 2015, mathematics, extended level. I located four relevant historical tasks in examination archives. The prompts below are paraphrased.": {
+    "pl": "Formuła 2015, mathematics, extended level. I located four relevant historical tasks in examination archives. The prompts below are paraphrased.",
+    "en": "Formula 2015, mathematics, extended level. I located four relevant historical tasks in demonstration archives. The prompts below are paraphrased."
+  },
+  "Four historical extended mathematics questions were checked against Formuła 2015 examination archives. The integrated science exercises and model datasets are original. Quantitative logistic growth, Hill equations and Michaelis–Menten kinetics are supplementary extensions. The complete official CKE curriculum audit remains outstanding.": {
+    "pl": "Four historical extended mathematics questions were checked against Formuła 2015 examination archives. The integrated science exercises and model datasets are original. Quantitative logistic growth, Hill equations and Michaelis–Menten kinetics are supplementary extensions. The complete official CKE curriculum audit remains outstanding.",
+    "en": "Four historical extended mathematics questions were checked against Formula 2015 exhibition archives. The integrated science exercises and model datasets are original. Quantum logistic growth, Hill equalitys and Michaelis–Menten kinetics are supportive extensions. The complete official CKEcurriculum audit claims outside."
+  },
+  "Function composition": "Skład funkcji",
+  "Functions allow us to model physical motion, chemical reactions, population growth, neuronal activity, hormone concentrations and thousands of other scientific phenomena.": "Funkcje pozwalają nam modelować ruch fizyczny, reakcje chemiczne, wzrost populacji, aktywność neuronalną, stężenia hormonów i tysiące innych zjawisk naukowych.",
+  "General, vertex and factored forms of quadratic functions": "Ogólne, wierzchołkowe i faktorowe formy funkcji kwadratowych",
+  "Graph interpretation": "Interpretacja wykresu",
+  "Graph reflections and scaling": "Odblaski i skalowanie wykresów",
+  "Horizontal and vertical translations": "Tłumaczenia horyzontalne i wertykalne",
+  "Inverse functions": "Funkcje odwrotne",
+  "Lesson 8 competencies": "Lekcja 8 kompetencji",
+  "Linear calibration curves and concentration measurements": "Liniowe krzywe kalibracji i pomiary stężenia",
+  "Linear regression and model fitting": "Regresja liniowa i dopasowanie modelu",
+  "M/ADV": "M / ADV",
+  "Matura rozszerzona maj 2019, zadanie 3": {
+    "pl": "Matura rozszerzona maj 2019, zadanie 3",
+    "en": "Extensive Matura May 2019, Task 3"
+  },
+  "Maximum and minimum values": "Maksymalne i minimalne wartości",
+  "Monotonicity": "Monotoniczność",
+  "Monotonicity of f(x) = (x − 4)²": "Monotoniczność f (x) = (x - 4) ²",
+  "Na wykresie przedstawiono hipotetyczne wyniki badania aktywności enzymu.": "Na wycenę przedstawioną przez Hipotetyczne wyjazdy badania aktywności enzymu.",
+  "Next lesson — Lesson 9/170": "Następna lekcja Lekcja 9 / 170",
+  "Oblicz położenie ciała po dwóch sekundach i po pięciu sekundach oraz średnią prędkość w tym przedziale czasu.": {
+    "pl": "Oblicz położenie ciała po dwóch sekundach i po pięciu sekundach oraz średnią prędkość w tym przedziale czasu.",
+    "en": "Calculate the position of the body after two seconds and after five seconds and the average speed in this time interval."
+  },
+  "Original examination — June 2025": "Egzamin pierwotny czerwiec 2025 r.",
+  "Original examination — May 2019": "Egzamin pierwotny maj 2019 r.",
+  "Parameter m": "Parametr m",
+  "Physical domain restrictions": "Ograniczenia domeny fizycznej",
+  "Piecewise functions": "Funkcje w języku piecewise",
+  "Population genetics and mathematical optimization": "Genetyka populacji i optymalizacja matematyczna",
+  "Population growth models": "Modele wzrostu populacji",
+  "Porównano dwa modele wzrostu populacji: wykładniczy oraz logistyczny.": {
+    "pl": "Porównano dwa modele wzrostu populacji: wykładniczy oraz logistyczny.",
+    "en": "Two models of population growth were compared: exponential and logistical."
+  },
+  "Position, velocity and acceleration graphs": "Grafy położenia, prędkości i przyspieszenia",
+  "Położenie ciała poruszającego się wzdłuż osi OX opisuje funkcja:": {
+    "pl": "Położenie ciała poruszającego się wzdłuż osi OX opisuje funkcja:",
+    "en": "The position of the body moving along the OX axis describes the function:"
+  },
+  "Range of f(x) = x² + 5": "Zakres f (x) = x ² + 5",
+  "Range of f(x) = −(x − 3)² + 7": "Zakres f (x) = − (x - 3) ² + 7",
+  "Reconstructed graph based on the historical task's specified coordinates.": "Zrekonstruowany wykres na podstawie podanych współrzędnych zadania historycznego.",
+  "Rozpoznaj wzór funkcji przedstawionej na wykresie.": "Rozpocząć działalność gospodarczą na wykresie.",
+  "Roztwór zawiera 0,6 mola określonej substancji.": "Rozporządzenie wykonawcze 0,6 mola okreslonej substancii.",
+  "Slope, intercepts, parallel and perpendicular lines": "Nachylenie, przechwytywanie, linie równoległe i prostopadłe",
+  "Total historical practice available: 4 examination points.": "Całkowita dostępna praktyka historyczna: 4 punkty egzaminacyjne.",
+  "Transform y = x² three units left and two down": "Transform y = x ² trzy jednostki lewo i dwa w dół",
+  "Uniform and accelerated motion, projectile trajectories": "Jednolity i przyspieszony ruch, trajektorie pocisków",
+  "We will move from general function properties to detailed mathematical modelling and more difficult extended Matura problems.": "Przejdziemy od ogólnych właściwości funkcji do szczegółowego modelowania matematycznego i trudniejsze rozszerzone problemy Matura.",
+  "Wielki Matematyk": "Wielki Matematyk",
+  "Wskaż przedział czasu, w którym ciało poruszało się ze stałą niezerową prędkością. Oblicz przyspieszenie w pierwszych czterech sekundach ruchu.": {
+    "pl": "Wskaż przedział czasu, w którym ciało poruszało się ze stałą niezerową prędkością. Oblicz przyspieszenie w pierwszych czterech sekundach ruchu.",
+    "en": "Calculate the acceleration in the first four seconds of motion."
+  },
+  "Wyjaśnij różnicę między tymi modelami. Podaj dwa czynniki środowiskowe, które mogą ograniczać wzrost rzeczywistej populacji.": {
+    "pl": "Wyjaśnij różnicę między tymi modelami. Podaj dwa czynniki środowiskowe, które mogą ograniczać wzrost rzeczywistej populacji.",
+    "en": "Explain the difference between these models. Specify two environmental factors that may limit the growth of the real population."
+  },
+  "Wykres prędkości ciała przedstawiono poniżej.": {
+    "pl": "Wykres prędkości ciała przedstawiono poniżej.",
+    "en": "The body speed chart is shown below."
+  },
+  "Wyznacz dziedzinę funkcji:": {
+    "pl": "Wyznacz dziedzinę funkcji:",
+    "en": "Specify the field of function:"
+  },
+  "Wyznacz fizyczną dziedzinę funkcji. Oblicz stężenie dla objętości 0,2 dm³ oraz objętość potrzebną do uzyskania stężenia 0,15 mol/dm³.": {
+    "pl": "Wyznacz fizyczną dziedzinę funkcji. Oblicz stężenie dla objętości 0,2 dm³ oraz objętość potrzebną do uzyskania stężenia 0,15 mol/dm³.",
+    "en": "Calculate the physical field of function. Calculate the concentration for a volume of 0.2 dm3 and the volume needed to obtain a concentration of 0.15 mol/dm3."
+  },
+  "Wyznacz wektor przesunięcia, które przekształca wykres funkcji": {
+    "pl": "Wyznacz wektor przesunięcia, które przekształca wykres funkcji",
+    "en": "Select the shift vector that transforms the function graph"
+  },
+  "Wyznacz wzory funkcji": {
+    "pl": "Wyznacz wzory funkcji",
+    "en": "Set Function Patterns"
+  },
+  "Wyznacz zbiór wartości funkcji określonej dla wszystkich liczb rzeczywistych:": {
+    "pl": "Wyznacz zbiór wartości funkcji określonej dla wszystkich liczb rzeczywistych:",
+    "en": "Set a set of function values defined for all real numbers:"
+  },
+  "Wyznacz zbiór wartości oraz przedziały monotoniczności funkcji:": {
+    "pl": "Wyznacz zbiór wartości oraz przedziały monotoniczności funkcji:",
+    "en": "Specify the set of values and the monotonity ranges of the function:"
+  },
+  "Zadanie 1 — Matematyka, maj 2024, zadanie 3 [1 pkt]": {
+    "pl": "Zadanie 1 — Matematyka, maj 2024, zadanie 3 [1 pkt]",
+    "en": "Task 1 — Math, May 2024, Task 3 [1 point]"
+  },
+  "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 2 [1 pkt]": {
+    "pl": "Zadanie 2 — Matematyka, czerwiec 2025, zadanie 2 [1 pkt]",
+    "en": "Task 2 — Math, June 2025, Task 2 [1 point]"
+  },
+  "Zadanie 3 — Matematyka, czerwiec 2025, zadanie 3 [1 pkt]": {
+    "pl": "Zadanie 3 — Matematyka, czerwiec 2025, zadanie 3 [1 pkt]",
+    "en": "Task 3 — Math, June 2025, Task 3 [1 point]"
+  },
+  "Zadanie 4 — Matematyka, maj 2019, zadanie 3 [1 pkt]": {
+    "pl": "Zadanie 4 — Matematyka, maj 2019, zadanie 3 [1 pkt]",
+    "en": "Task 4 — Mathematics, May 2019, Task 3 [1 point]"
+  },
+  "Zeros and signs": "Zerosy i znaki",
+  "Zeros of f(x) = x² − 9": "Zery f (x) = x ² -9",
+  "a) Wskaż przedział pomiędzy zbadanymi temperaturami, w którym aktywność enzymu wzrastała według przedstawionych danych.": {
+    "pl": "a) Wskaż przedział pomiędzy zbadanymi temperaturami, w którym aktywność enzymu wzrastała według przedstawionych danych.",
+    "en": "(a) Indicate the interval between the temperatures at which the enzyme activity increased according to the data submitted."
+  },
+  "and": "oraz",
+  "b) Podaj temperaturę odpowiadającą najwyższej zmierzonej aktywności.": {
+    "pl": "b) Podaj temperaturę odpowiadającą najwyższej zmierzonej aktywności.",
+    "en": "(b) Specify the temperature corresponding to the highest measured activity."
+  },
+  "c) Wyjaśnij przyczynę możliwego spadku aktywności enzymatycznej powyżej tej temperatury.": "c) Wyłącznie przynosić może spadu aktywności enzymatycznej tej umiarkowanej.",
+  "oraz": {
+    "pl": "oraz",
+    "en": "and"
+  },
+  "posiada dokładnie dwa różne rozwiązania rzeczywiste.": {
+    "pl": "posiada dokładnie dwa różne rozwiązania rzeczywiste.",
+    "en": "has exactly two different real solutions."
+  },
+  "seconds. Determine its average velocity between the second and sixth seconds. Explain why the position–time graph is not a straight line.": "Sekundy. Określ jego średnią prędkość między sekundą a szóstą. Wyjaśnij, dlaczego wykres położenia czasu nie jest prostą linią.",
+  "slidetodoc.com": "slidetodoc.com",
+  "w wykres funkcji": "w wykresie funkcii"
 }

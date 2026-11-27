@@ -6,6 +6,16 @@ d=Path(sys.argv[1]);root=Path(__file__).resolve().parents[1];index=root/"lessons
 entries = {row['slug']: row for row in json.loads(index.read_text('utf-8-sig'))}
 names={0:('Architektura wiedzy','The architecture of knowledge'),1:('Liczby i logika','Numbers and logic'),2:('Ułamki, proporcje i procenty','Fractions, ratios and percentages'),3:('Potęgi, pierwiastki i skala','Powers, roots and scale'),4:('Jednostki, pomiary i niepewność','Units, measurements and uncertainty'),5:('Wyrażenia algebraiczne i tożsamości','Algebraic expressions and identities'),6:('Równania i układy równań','Equations and systems of equations')}
 names[7]=('Nierówności i wartość bezwzględna','Inequalities and absolute values')
+names.update({
+ 8:('Funkcje, dziedzina i zbiór wartości','Functions, domain and range'),
+ 9:('Funkcje liniowe i kwadratowe','Linear and quadratic functions'),
+ 10:('Wielomiany i funkcje wymierne','Polynomials and rational functions'),
+ 11:('Funkcje wykładnicze i logarytmy','Exponential functions and logarithms'),
+ 12:('Ciągi i szeregi','Sequences and series'),
+ 13:('Geometria płaska','Plane geometry'),
+ 14:('Trygonometria i fale','Trigonometry and waves'),
+ 15:('Wektory i geometria analityczna','Vectors and analytic geometry'),
+})
 for n,(pl,en) in names.items():
  p=d/f'lesson-{n}.html'
  if not p.exists():continue

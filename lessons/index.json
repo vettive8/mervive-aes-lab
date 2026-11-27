@@ -52,5 +52,47 @@
     "pl": "Lekcja 7 · Nierówności i wartość bezwzględna",
     "en": "Lesson 7 · Inequalities and absolute values",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-8",
+    "pl": "Lekcja 8 · Funkcje, dziedzina i zbiór wartości",
+    "en": "Lesson 8 · Functions, domain and range",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-10",
+    "pl": "Lekcja 10 · Wielomiany i funkcje wymierne",
+    "en": "Lesson 10 · Polynomials and rational functions",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-11",
+    "pl": "Lekcja 11 · Funkcje wykładnicze i logarytmy",
+    "en": "Lesson 11 · Exponential functions and logarithms",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-12",
+    "pl": "Lekcja 12 · Ciągi i szeregi",
+    "en": "Lesson 12 · Sequences and series",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-13",
+    "pl": "Lekcja 13 · Geometria płaska",
+    "en": "Lesson 13 · Plane geometry",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-14",
+    "pl": "Lekcja 14 · Trygonometria i fale",
+    "en": "Lesson 14 · Trigonometry and waves",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-15",
+    "pl": "Lekcja 15 · Wektory i geometria analityczna",
+    "en": "Lesson 15 · Vectors and analytic geometry",
+    "prompt": "n"
   }
 ]

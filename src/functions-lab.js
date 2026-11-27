@@ -1,0 +1,110 @@
+/* Interactive worked examples. Coordinates and labels share the same scale. */
+(() => {
+ const lesson=Number(document.currentScript.dataset.lesson.split("-")[1]);
+ const root=document.querySelector("article");
+ const configs={
+  8:["g(x) = a(x − h)² + k",["h",-4,4,.5,2],["k",-4,4,.5,1],["a",-3,3,.25,1]],
+  9:["f(x) = a(x − h)² + k",["a",-2,2,.25,1],["h",-3,3,.5,0],["k",-4,4,.5,0]],
+  10:["f(x) = a/(x − h)",["a",.5,4,.5,1],["h",-3,3,.25,0]],
+  11:["f(x) = bˣ",["b",.25,3,.25,2],["x",-3,3,.25,1]],
+  12:["xₙ₊₁ = r xₙ(1 − xₙ)",["r",.5,4,.05,3.8],["x₀",.01,.99,.001,.2]],
+  13:["a² + b² = c²",["a",1,8,.5,3],["b",1,8,.5,4]],
+  14:["P = (cos θ, sin θ)",["θ (°)",0,360,5,30]],
+  15:["v = (x, y)",["x",-5,5,.5,3],["y",-5,5,.5,4]],
+  wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
+ };
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/quadratic|kwadrat/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const headings=[...root.querySelectorAll("h2,h3")];
+ function insert(model,heading,lang){
+  const config=configs[model],panel=document.createElement("section");
+  panel.className="math-figure function-lab "+lang;
+  panel.dataset.model=model;
+  const title=document.createElement("strong");title.textContent=config[0];panel.append(title);
+  const inputs=config.slice(1).map(([name,min,max,step,start])=>{
+   const label=document.createElement("label"),input=document.createElement("input"),value=document.createElement("output");
+   input.type="range";Object.assign(input,{min,max,step,value:start,defaultValue:start});
+   const shifts = lang==="pl" ? ["Przesunięcie poziome","Przesunięcie pionowe","Skala pionowa"] : ["Horizontal shift","Vertical shift","Vertical scale"];
+   label.append((model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : name)+" = ",value,input);panel.append(label);
+   input.oninput=draw;
+   return {input,value};
+  });
+  const ns="http://www.w3.org/2000/svg",svg=document.createElementNS(ns,"svg"),output=document.createElement("output");
+  svg.setAttribute("viewBox","0 0 460 205");svg.setAttribute("role","img");panel.append(svg,output);
+  const reset=document.createElement("button");reset.textContent=lang==="pl"?"Przywróć przykład":"Reset example";reset.onclick=()=>{inputs.forEach(i=>i.input.value=i.input.defaultValue);draw()};panel.append(reset);
+  if(model===12 || model==="wave"){
+   // Captured readouts and SVG were snapshots of these controls.
+   let node=heading.nextElementSibling;
+   while(node && ["DIV","svg"].includes(node.tagName) && !node.querySelector("table,img,section.gallery")){
+    const next=node.nextElementSibling;node.remove();node=next;
+   }
+  }
+  if(model===8){
+   let snapshot=heading.nextElementSibling;
+   while(snapshot && !/^H[1-6]$/.test(snapshot.tagName)){
+    if(snapshot.querySelector("svg.lesson-plot") && snapshot.textContent.includes("g(x)")){
+     snapshot.replaceWith(panel);break;
+    }
+    snapshot=snapshot.nextElementSibling;
+   }
+  }
+  if(model===14){
+   let node=heading.nextElementSibling;
+   while(node && !/^H[1-6]$/.test(node.tagName)){
+    if(node.tagName==="DIV" && node.querySelector("svg") && /cos|90°/i.test(node.textContent) && !node.querySelector("table")){
+     node.replaceWith(panel);break;
+    }
+    node=node.nextElementSibling;
+   }
+  }
+  if(!panel.isConnected)heading.after(panel);
+  function draw(){
+   const format=n=>Number(n.toFixed(3)).toLocaleString(lang==="pl"?"pl-PL":"en-GB");
+   const [a,b,c]=inputs.map(({input,value})=>{value.value=format(+input.value);return +input.value});
+   let xmin=-5,xmax=5,ymin=-6,ymax=6,fn,paths=[],dots=[],result;
+   switch(model){
+    case 8:{
+     fn=x=>c*(x-a)**2+b;dots=[[a,b]];
+     const range=c===0?"{"+format(b)+"}":c>0?"["+format(b)+", +∞)":"(−∞, "+format(b)+"]";
+     result=(c===0?"g(x) = "+format(b):(lang==="pl"?"Wierzchołek":"Vertex")+" ("+format(a)+"; "+format(b)+")")+"   ·   "+(lang==="pl"?"Zbiór wartości":"Range")+" "+range;
+     break;
+    }
+    case 9:fn=x=>a*(x-b)**2+c;dots=[[b,c]];result=a===0?"f(x) = "+format(c):"a = "+format(a)+"   ·   V = ("+format(b)+"; "+format(c)+")";break;
+    case 10:fn=x=>a/(x-b);result="x ≠ "+format(b)+"   ·   f("+format(b+1)+") = "+format(a);break;
+    case 11:fn=x=>a**x;dots=[[b,fn(b)]];result=format(a)+" ^ "+format(b)+" = "+format(fn(b));break;
+    case 12:{xmin=0;xmax=40;ymin=0;ymax=1;let x=b;for(let i=0;i<=40;i++){dots.push([i,x]);if(i<40)x=a*x*(1-x)}paths=[dots];result="x₄₀ ≈ "+format(x);break}
+    case 13:xmin=-1;ymin=-1;ymax=8.5;xmax=xmin+(ymax-ymin)*390/155;paths=[[[0,0],[a,0],[0,b],[0,0]]];result="c = "+format(Math.hypot(a,b))+"   ·   "+(lang==="pl"?"Pole":"Area")+" = "+format(a*b/2);break;
+    case 14:{ymin=-1.25;ymax=1.25;xmax=ymax*390/155;xmin=-xmax;const rad=a*Math.PI/180,x=Math.cos(rad),y=Math.sin(rad);paths=[Array.from({length:181},(_,i)=>[Math.cos(i*Math.PI/90),Math.sin(i*Math.PI/90)]),[[0,0],[x,y],[x,0]]];dots=[[x,y]];result="cos θ = "+format(x)+"   ·   sin θ = "+format(y)+"   ·   tan θ = "+(a%180===90?(lang==="pl"?"nieokreślony":"undefined"):format(y/x));break}
+    case 15:xmax=ymax*390/155;xmin=-xmax;paths=[[[0,0],[a,b]],[[a,0],[a,b],[0,b]]];dots=[[a,b]];result="|v| = √(x² + y²) = "+format(Math.hypot(a,b));break;
+    case "wave":xmin=0;xmax=2;ymin=-3.5;ymax=3.5;fn=t=>a*Math.sin(2*Math.PI*b*t);result="A = "+format(a)+"   ·   T = "+format(1/b)+" s   ·   ω ≈ "+format(2*Math.PI*b)+" rad/s";break;
+   }
+   if(dots.length===1 && fn){ymin=Math.min(ymin,dots[0][1]-1);ymax=Math.max(ymax,dots[0][1]+1)}
+   const X=x=>42+390*(x-xmin)/(xmax-xmin),Y=y=>178-155*(y-ymin)/(ymax-ymin);
+   svg.replaceChildren();
+   function node(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const [key,val] of Object.entries(attrs))n.setAttribute(key,val);if(text!==undefined)n.textContent=text;svg.append(n)}
+   function path(points,color,width){node("polyline",{points:points.map(([x,y])=>X(x)+","+Y(y)).join(" "),fill:"none",stroke:color,"stroke-width":width})}
+   path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
+   for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
+   if(model===8){
+    const reference=Array.from({length:201},(_,i)=>xmin+(xmax-xmin)*i/200).filter(x=>x*x<=ymax);
+    node("polyline",{points:reference.map(x=>X(x)+","+Y(x*x)).join(" "),fill:"none",stroke:"currentColor","stroke-dasharray":"4 4",opacity:".5"});
+   }
+   if(fn){let segment=[];for(let i=0;i<=400;i++){const x=xmin+(xmax-xmin)*i/400,y=fn(x);if(y>=ymin && y<=ymax){segment.push([x,y])}else if(segment.length){paths.push(segment);segment=[]}}if(segment.length)paths.push(segment)}
+   paths.forEach(p=>path(p,"#5287be",2.5));dots.forEach(([x,y])=>node("circle",{cx:X(x),cy:Y(y),r:3,fill:"#ba853e"}));
+   if(model===8)title.textContent="g(x) = "+format(c)+"(x "+(a<0?"+":"−")+" "+format(Math.abs(a))+")² "+(b<0?"−":"+")+" "+format(Math.abs(b));
+   output.value=result;svg.setAttribute("aria-label",config[0]+", "+result);
+  }
+  draw();
+ }
+ for(const lang of ["en","pl"]){
+  const local=headings.filter(h=>h.closest("."+lang));
+  const first=local.find(h=>topics[lesson].test(h.textContent))||local[0];
+  if(first)insert(lesson,first,lang);
+ }
+ if(lesson===14){
+  for(const lang of ["pl","en"]){
+   const local=headings.filter(h=>h.closest("."+lang));
+   const heading=local.find(h=>topics.wave.test(h.textContent)) || local.find(h=>/drgania harmoniczne|harmonic motion/i.test(h.textContent));
+   if(heading)insert("wave",heading,lang);
+  }
+ }
+})();
