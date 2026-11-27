@@ -19,7 +19,7 @@ with sync_playwright() as w:
             if page.locator('html').get_attribute('lang') != language:
                 page.locator('#lang').click()
             labs = page.locator('.function-lab:visible')
-            assert labs.count() == (2 if number==14 else 1), (number,language,labs.count())
+            assert labs.count() == (2 if number in (11,14) else 1), (number,language,labs.count())
             for lab in labs.all():
                 value=lab.locator(':scope > output')
                 original=value.inner_text()

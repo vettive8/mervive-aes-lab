@@ -11,6 +11,7 @@
   13:["a² + b² = c²",["a",1,8,.5,3],["b",1,8,.5,4]],
   14:["P = (cos θ, sin θ)",["θ (°)",0,360,5,30]],
   15:["v = (x, y)",["x",-5,5,.5,3],["y",-5,5,.5,4]],
+  growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
  const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
@@ -24,7 +25,8 @@
    const label=document.createElement("label"),input=document.createElement("input"),value=document.createElement("output");
    input.type="range";Object.assign(input,{min,max,step,value:start,defaultValue:start});
    const shifts = lang==="pl" ? ["Przesunięcie poziome","Przesunięcie pionowe","Skala pionowa"] : ["Horizontal shift","Vertical shift","Vertical scale"];
-   label.append((model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : name)+" = ",value,input);panel.append(label);
+   const growthLabels=lang==="pl" ? ["Wartość początkowa","Zmiana na okres (%)","Liczba okresów"] : ["Initial quantity","Change per period (%)","Periods"];
+   label.append((model==="growth" ? growthLabels[panel.querySelectorAll("input").length] : model===8 ? shifts[panel.querySelectorAll("input").length]+" ("+name+")" : name)+" = ",value,input);panel.append(label);
    input.oninput=draw;
    return {input,value};
   });
@@ -86,6 +88,13 @@
     case 13:xmin=-1;ymin=-1;ymax=8.5;xmax=xmin+(ymax-ymin)*390/155;paths=[[[0,0],[a,0],[0,b],[0,0]]];result="c = "+format(Math.hypot(a,b))+"   ·   "+(lang==="pl"?"Pole":"Area")+" = "+format(a*b/2);break;
     case 14:{ymin=-1.25;ymax=1.25;xmax=ymax*390/155;xmin=-xmax;const rad=a*Math.PI/180,x=Math.cos(rad),y=Math.sin(rad);paths=[Array.from({length:181},(_,i)=>[Math.cos(i*Math.PI/90),Math.sin(i*Math.PI/90)]),[[0,0],[x,y],[x,0]]];dots=[[x,y]];result="cos θ = "+format(x)+"   ·   sin θ = "+format(y)+"   ·   tan θ = "+(a%180===90?(lang==="pl"?"nieokreślony":"undefined"):format(y/x));break}
     case 15:xmax=ymax*390/155;xmin=-xmax;paths=[[[0,0],[a,b]],[[a,0],[a,b],[0,b]]];dots=[[a,b]];result="|v| = √(x² + y²) = "+format(Math.hypot(a,b));break;
+    case "growth":{
+     const factor=(1+b/100)**c,final=a*factor;
+     xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
+     paths=[Array.from({length:c+1},(_,n)=>[n,a*(1+b/100)**n])];dots=[[c,final]];
+     result=(lang==="pl"?"Wynik":"Final value")+" ≈ "+format(final)+"   ·   "+(lang==="pl"?"Mnożnik":"Factor")+" ≈ "+format(factor);
+     break;
+    }
     case "wave":xmin=0;xmax=2;ymin=-3.5;ymax=3.5;fn=t=>a*Math.sin(2*Math.PI*b*t);result="A = "+format(a)+"   ·   T = "+format(1/b)+" s   ·   ω ≈ "+format(2*Math.PI*b)+" rad/s";break;
    }
    if(dots.length===1 && fn){ymin=Math.min(ymin,dots[0][1]-1);ymax=Math.max(ymax,dots[0][1]+1)}
@@ -110,6 +119,18 @@
   const local=headings.filter(h=>h.closest("."+lang));
   const first=local.find(h=>topics[lesson].test(h.textContent))||local[0];
   if(first)insert(lesson,first,lang);
+ }
+ if(lesson===11){
+  const snapshot=root.querySelector('svg[viewBox="0 0 340 185"]')?.parentElement;
+  if(snapshot?.querySelector("h3") && snapshot.textContent.includes("619.17")){
+   const anchor=document.createElement("div");
+   snapshot.replaceWith(anchor);
+   for(const lang of ["pl","en"]){
+    const heading=document.createElement("h3");heading.className=lang;
+    heading.textContent=lang==="pl"?"Wzrost i zanik wykładniczy":"Exponential growth and decay";
+    anchor.append(heading);insert("growth",heading,lang);
+   }
+  }
  }
  if(lesson===14){
   for(const lang of ["pl","en"]){
