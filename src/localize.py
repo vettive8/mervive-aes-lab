@@ -25,6 +25,10 @@ def prepare(content):
                 language = None
             if language:
                 el['class'] = [*el.get('class', []), language]
+    for paragraph in soup.select("p"):
+        text = paragraph.get_text()
+        if text.lstrip().startswith("[M]") and "[P]" in text and "[B]" in text:
+            paragraph["class"] = [*paragraph.get("class", []), "subject-legend"]
     return soup
 
 def segments(soup):
