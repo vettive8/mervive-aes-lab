@@ -118,5 +118,11 @@
     "pl": "Lekcja 18 · Pochodne i chwilowe tempo zmian",
     "en": "Lesson 18 · Derivatives and instantaneous rates of change",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-19",
+    "pl": "Lekcja 19 · Optymalizacja i dowody matematyczne",
+    "en": "Lesson 19 · Optimization and mathematical proofs",
+    "prompt": "n"
   }
 ]

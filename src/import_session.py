@@ -15,6 +15,7 @@ names.update({
  13:('Geometria płaska','Plane geometry'),
  14:('Trygonometria i fale','Trigonometry and waves'),
  17:('Granice, ciągłość i nieskończoność','Limits, continuity and infinity'),
+ 19:('Optymalizacja i dowody matematyczne','Optimization and mathematical proofs'),
  18:('Pochodne i chwilowe tempo zmian','Derivatives and instantaneous rates of change'),
  16:('Geometria przestrzenna i stereometria','Spatial geometry and stereometry'),
  15:('Wektory i geometria analityczna','Vectors and analytic geometry'),

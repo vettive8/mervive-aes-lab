@@ -3399,5 +3399,161 @@
   "wyznacz pochodną, przedziały monotoniczności oraz wszystkie ekstrema lokalne.": {
     "pl": "wyznacz pochodną, przedziały monotoniczności oraz wszystkie ekstrema lokalne.",
     "en": "determine the derivative, the monotony ranges and all local extremes."
-  }
+  },
+  ", dla których odległość środka podstawy od tworzącej wynosi 5.": {
+    "pl": ", dla których odległość środka podstawy od tworzącej wynosi 5.",
+    "en": ", for which the distance between the centre of the base and the forming centre is 5."
+  },
+  ". Z pozostałej części utworzono pudełko bez pokrywki.": {
+    "pl": ". Z pozostałej części utworzono pudełko bez pokrywki.",
+    "en": "A box without a lid was created from the rest of the piece."
+  },
+  "12 points": "12 punktów",
+  "24% of a 50-point Formuła 2015 mathematics paper.": {
+    "pl": "24% of a 50-point Formuła 2015 mathematics paper.",
+    "en": "24% of a 50-point Formula 2015 mathmatics paper."
+  },
+  "AES — Lesson 19/170": "AES Superior Lesson 19 / 170",
+  "AM–GM inequality": "AM GENERALNY Nierówność",
+  "Algebraic proofs": "Algebraiczne dowody",
+  "Bayesian inference, statistical mechanics and AI": "Bayesian inference, statistical mechanics and AI",
+  "Classification of stationary points": "Klasyfikacja punktów stacjonarnych",
+  "Closed-interval optimization": "Optymalizacja odstępu zamkniętego",
+  "Completing the square": "Uzupełnianie kwadratu",
+  "Conditional probability, Bayes' theorem, Bernoulli trials": "Prawdopodobieństwo warunkowe, teoria Bayesa, badania Bernoulli",
+  "Contradiction": "Zakłócenie",
+  "Counterexample": "Przelicznik",
+  "Deduction from known assumptions": "Odliczenie od znanych założeń",
+  "Demonstrating logical impossibility": "Wykazanie niemożliwości logicznych",
+  "Direct proof": "Dowód bezpośredni",
+  "Disprove the claim that every prime number is odd.": "Obniżyć twierdzenie, że każda liczba pierwsza jest dziwna.",
+  "Disproving universal claims": "Roszczenie roszczeń powszechnych",
+  "Dla dowolnego": "Dla dowolnego",
+  "Dla wszystkich dodatnich liczb rzeczywistych": "Dla wszystkich dodaćnich liczb rzeczywistych",
+  "Endpoint comparison": "Porównanie punktu końcowego",
+  "Energię potencjalną układu opisuje zależność:": {
+    "pl": "Energię potencjalną układu opisuje zależność:",
+    "en": "The potential energy of the system describes the dependence of:"
+  },
+  "Energię wyrażono w dżulach, a wydłużenie w metrach.": {
+    "pl": "Energię wyrażono w dżulach, a wydłużenie w metrach.",
+    "en": "Energy is expressed in joules and an increase in meters."
+  },
+  "Factorization": "Faktoryzacja",
+  "Find the extrema of x³ − 3x on [0,3].": "Znajdź skrajność x ³ -3x na [0,3].",
+  "Find the largest possible area of a rectangle with perimeter 80.": "Znajdź największą możliwą powierzchnię prostokąta z obwodem 80.",
+  "Find the maximum of G(N)=0.4N(1−N/500) for N ≥ 0.": "Maksymalne stężenie G (N) = 0,4N (1 − N / 500) dla N ≥ 0.",
+  "Find the maximum of −2x² + 16x − 10.": "Znajdź maksimum -2x ² + 16x -10.",
+  "Find the maximum product of two positive numbers whose sum is 30.": "Znajdź maksymalny iloczyn dwóch liczb dodatnich, których suma wynosi 30.",
+  "Find the minimum of U(x)=5x²−20x.": "Znajdź minimum U (x) = 5x ² -20x.",
+  "Find the minimum of x + 36/x for x > 0.": "Znajdź minimum x + 36 / x dla x > 0.",
+  "Find the minimum of x² − 10x + 29.": "Znajdź minimum x ² -10x + 29.",
+  "First derivative": "Pierwsza pochodna",
+  "Formuła 2015, mathematics, extended level. Three tasks verified against published examination archives and presented below in paraphrased form.": {
+    "pl": "Formuła 2015, mathematics, extended level. Three tasks verified against published examination archives and presented below in paraphrased form.",
+    "en": "Formula 2015, mathematics, extended level. Three tasks verified against published exam archives and presented below in paraphrased forms."
+  },
+  "Genetic probability, inheritance and statistical inference": "Prawdopodobieństwo genetyczne, dziedziczenie i wnioski statystyczne",
+  "Lagrange multipliers": "Mnożniki lagrange",
+  "Liczby rzeczywiste": "Liczby rzeczywiste",
+  "Mean, median, variance and standard deviation": "Średnia, mediana, wariancja i odchylenie standardowe",
+  "Method": "Metoda",
+  "Molecular distributions and experimental data": "Rozkład molekularny i dane doświadczalne",
+  "Monotonicity and extrema": "Monotoniczność i ekstrema",
+  "Multivariable constrained optimization [ADV]": "Wielostopniowa ograniczona optymalizacja [ADV]",
+  "Next lesson — Lesson 20/170": "Następna lekcja Lekcja 20 / 170",
+  "Oblicz optymalną wartość inwestycji oraz maksymalną korzyść netto.": {
+    "pl": "Oblicz optymalną wartość inwestycji oraz maksymalną korzyść netto.",
+    "en": "Calculate the optimal investment value and the maximum net benefit."
+  },
+  "Określ warunek zachodzenia równości.": "Określ warunek zachodzenia równinoœci.",
+  "Optimization determines the best possible outcome under specified conditions. Mathematical proofs establish whether a conclusion is necessarily true.": "Optymalizacja określa najlepszy możliwy wynik w określonych warunkach. Dowodów matematycznych ustalić, czy wniosek jest koniecznie prawdziwe.",
+  "Organizm posiada ograniczoną ilość zasobów energetycznych.": "Organizacja posiada ograniczoną liczbę odbiorców energii.",
+  "Original examination — June 2023": "Egzamin pierwotny czerwiec 2023 r.",
+  "Original examination — May 2023": "Egzamin pierwotny w maju 2023 r.",
+  "Original six-point optimization problem — May 2025": "Original six-point optimization problem Simply May 2025",
+  "Part VII — Optimization toolkit": "Część VII Zestaw narzędzi optymalizacji",
+  "Permutations, variations, combinations": "Permutacje, zmiany, kombinacje",
+  "Products, positive sums and ratios": "Produkty, kwoty dodatnie i współczynniki",
+  "Prove that a² + b² ≥ 2ab.": "Udowodnij, że a ² + b ² ≥ 2ab.",
+  "Prove that n(n+1) is even for every integer n.": "Udowodnij, że n (n + 1) jest nawet dla każdej liczby całkowitej n.",
+  "Prove that x² + 1 > 2x for x ≠ 1.": "Udowodnij, że x ² + 1 > 2x dla x ▼ 1.",
+  "Przekrój osiowy stożka. Odcinek DE jest prostopadły do tworzącej BC. Rysunek pomocniczy.": {
+    "pl": "Przekrój osiowy stożka. Odcinek DE jest prostopadły do tworzącej BC. Rysunek pomocniczy.",
+    "en": "The axis cross section of the cone. The DE section is perpendicular to the BC. Auxiliary drawing."
+  },
+  "Reveal two methods": "Ujawnij dwie metody",
+  "Rozważamy stożki o wysokości": "Rozważymy stożki o wydolność",
+  "Second derivative": "Druga pochodna",
+  "Statistical behaviour and measurement uncertainty": "Zachowanie statystyczne i niepewność pomiaru",
+  "The three historical questions were checked against secondary archives of CKE examinations. The integrated science exercises are original, and the biological and chemical optimization models are hypothetical. The illustrations are schematic. Thermodynamic optimization and Lagrange multipliers are supplementary topics. The complete official CKE requirement mapping remains outstanding.": "Trzy historyczne pytania zostały sprawdzone pod kątem wtórnych archiwów badań CKE. Zintegrowane ćwiczenia naukowe są oryginalne, a biologiczne i chemiczne modele optymalizacji są hipotetyczne. Ilustracje są schematyczne. Optymalizacja termodynamiczna i mnożniki Lagrange są dodatkowe tematy. Kompletne oficjalne mapowanie wymagań CKE pozostaje niezapomniane.",
+  "This final problem combines plane geometry, stereometry, rational functions, inequalities, differentiation and optimization. It is an excellent cumulative assessment of the preceding lessons.": "Ten ostatni problem łączy geometrię płaszczyzny, stereometrię, racjonalne funkcje, nierówności, zróżnicowanie i optymalizację. Jest to doskonała łączna ocena poprzednich lekcji.",
+  "This will complete Stage I of AES, our initial mathematical foundation. From Lesson 21 onward, we begin the systematic study of physics.": "To zakończy etap I AES, naszą początkową fundację matematyczną. Od lekcji 21 dalej, rozpoczynamy systematyczne badania fizyki.",
+  "Together, they provide the foundations of engineering, scientific reasoning, artificial intelligence, biological modelling and efficient resource allocation.": "Razem stanowią one fundamenty inżynierii, rozumowania naukowego, sztucznej inteligencji, modelowania biologicznego i efektywnego przydziału zasobów.",
+  "Uzasadnij, że otrzymana wartość jest minimum globalnym.": {
+    "pl": "Uzasadnij, że otrzymana wartość jest minimum globalnym.",
+    "en": "Justify that the value obtained is a global minimum."
+  },
+  "W hipotetycznym doświadczeniu wydajność procesu chemicznego opisuje funkcja:": "W hipotecznym dowiadczeniu wydajnosci procesu chemicznego opisy funkcji:",
+  "W modelu klasycznym moc użyteczna urządzenia zależy od pewnego parametru sterującego": "W przypadku metody kalkulacyjnej można uznać za dopuszczalną od pełnego parametru ster-tego",
+  "W uproszczonym modelu korzyść netto z inwestycji komórki w określony proces metaboliczny wynosi:": {
+    "pl": "W uproszczonym modelu korzyść netto z inwestycji komórki w określony proces metaboliczny wynosi:",
+    "en": "In a simplified model, the net benefit of cell investment in a specific metabolic process is:"
+  },
+  "When to use": "Kiedy stosować",
+  "Wyjaśnij, dlaczego zwiększenie nakładów energetycznych na jeden proces biologiczny może ograniczać inny proces. Podaj dwa przykłady takich kompromisów oraz wyjaśnij, dlaczego maksymalizacja pojedynczej funkcji nie musi prowadzić do optymalnego funkcjonowania całego organizmu.": {
+    "pl": "Wyjaśnij, dlaczego zwiększenie nakładów energetycznych na jeden proces biologiczny może ograniczać inny proces. Podaj dwa przykłady takich kompromisów oraz wyjaśnij, dlaczego maksymalizacja pojedynczej funkcji nie musi prowadzić do optymalnego funkcjonowania całego organizmu.",
+    "en": "Explain why an increase in energy expenditure on one biological process can limit another process. Give two examples of such compromises and explain why maximising a single function does not have to lead to optimal functioning of the whole body."
+  },
+  "Wykaż, że": "Wykaż, że",
+  "Wyznacz czas maksymalizujący ilość produktu oraz jej wartość. Wyjaśnij, dlaczego otrzymany wynik nie musi obowiązywać poza zakresem badanego modelu.": {
+    "pl": "Wyznacz czas maksymalizujący ilość produktu oraz jej wartość. Wyjaśnij, dlaczego otrzymany wynik nie musi obowiązywać poza zakresem badanego modelu.",
+    "en": "Determine the time to maximize the quantity of product and its value. Explain why the result obtained does not have to apply beyond the range of the model being tested."
+  },
+  "Wyznacz funkcję objętości, jej dziedzinę, optymalną wartość": {
+    "pl": "Wyznacz funkcję objętości, jej dziedzinę, optymalną wartość",
+    "en": "Determine the volume function, its domain, optimal value"
+  },
+  "Wyznacz najmniejszą wartość funkcji:": {
+    "pl": "Wyznacz najmniejszą wartość funkcji:",
+    "en": "Specify the smallest function value:"
+  },
+  "Wyznacz położenie odpowiadające minimum energii potencjalnej i oblicz wartość energii w tym położeniu. Uzasadnij stabilność równowagi w przyjętym modelu.": {
+    "pl": "Wyznacz położenie odpowiadające minimum energii potencjalnej i oblicz wartość energii w tym położeniu. Uzasadnij stabilność równowagi w przyjętym modelu.",
+    "en": "Determine the position corresponding to the minimum potential energy and calculate the energy value in this position. Justify the equilibrium stability in the model."
+  },
+  "Wyznacz wartość parametru odpowiadającą maksymalnej mocy i oblicz tę moc.": {
+    "pl": "Wyznacz wartość parametru odpowiadającą maksymalnej mocy i oblicz tę moc.",
+    "en": "Set the value of the parameter corresponding to the maximum power and calculate that power."
+  },
+  "Z kwadratowego arkusza o boku 30 cm wycięto w narożnikach jednakowe kwadraty o boku": "Z kadratowego arkusza o boku 30 cm wyliczone w narożnikach jednych kwratów o boku",
+  "Zadanie 1 — Maj 2023, zadanie 6 (3 pkt)": {
+    "pl": "Zadanie 1 — Maj 2023, zadanie 6 (3 pkt)",
+    "en": "Task 1 — May 2023, Task 6 (3 points)"
+  },
+  "Zadanie 2 — Czerwiec 2023, zadanie 7 (3 pkt)": {
+    "pl": "Zadanie 2 — Czerwiec 2023, zadanie 7 (3 pkt)",
+    "en": "Task 2 — June 2023, Task 7 (3 points)"
+  },
+  "Zadanie 3 — Maj 2025, zadanie 15 (6 pkt)": {
+    "pl": "Zadanie 3 — Maj 2025, zadanie 15 (6 pkt)",
+    "en": "Task 3 — May 2025, Task 15 (6 points)"
+  },
+  "a) Wyprowadź wzór:": "a) Wyprodukuj wszystko:",
+  "b) Wyznacz wysokość stożka o najmniejszej objętości oraz oblicz tę objętość.": {
+    "pl": "b) Wyznacz wysokość stożka o najmniejszej objętości oraz oblicz tę objętość.",
+    "en": "(b) Specify the height of the cone with the smallest volume and calculate that volume."
+  },
+  "oraz największą objętość pudełka.": {
+    "pl": "oraz największą objętość pudełka.",
+    "en": "and the largest volume of the box."
+  },
+  "oznacza ilość uzyskanego produktu, nie procentową wydajność reakcji.": "oznacza ilość uzyskanego produktu, nie procesowa wydajność reakcyjnych.",
+  "spełniają warunki:": {
+    "pl": "spełniają warunki:",
+    "en": "meet the conditions:"
+  },
+  "udowodnij nierówność:": "Utrzymująca niemożność:",
+  "udowodnij:": "udowodnij:",
+  "wyrażono w jednostkach umownych, a": "Wydawano w jednej chwili Umowne, a"
 }

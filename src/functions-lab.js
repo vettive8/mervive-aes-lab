@@ -14,10 +14,11 @@
   16:["V = πr²h",["r",1,6,.5,2],["h",1,8,.5,4]],
   17:["f(x) = (x² − 1)/(x − 1)",["x",0,2,.01,.9]],
   18:["f(x) = x²",["x",-.5,1.5,.1,1],["h",-1,1,.01,.5]],
+  19:["V(x) = x(24 − 2x)²",["x (cm)",0,12,.1,2]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -101,6 +102,12 @@
      const tangent=2*a,secant=2*a+b;
      dots=b===0?[[a,fn(a)]]:[[a,fn(a)],[a+b,fn(a+b)]];
      result=(lang==="pl"?"Nachylenie siecznej":"Secant slope")+" = "+(b===0?(lang==="pl"?"nieokreślone":"undefined"):format(secant))+"   ·   f′("+format(a)+") = "+format(tangent);
+     break;
+    }
+    case 19:{
+     xmin=0;xmax=12;ymin=0;ymax=1100;
+     fn=x=>x*(24-2*x)**2;dots=[[a,fn(a)]];
+     result=(lang==="pl"?"Bok podstawy":"Base side")+" = "+format(24-2*a)+" cm   ·   V = "+format(fn(a))+" cm³";
      break;
     }
     case "growth":{
