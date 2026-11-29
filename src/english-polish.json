@@ -9792,5 +9792,986 @@
     "pl": "– Stałej miedzi.",
     "en": "- Solid copper."
   },
-  "– Stopionego chlorku sodu.": "\"Stopionego chlorku sodu\"."
+  "– Stopionego chlorku sodu.": "\"Stopionego chlorku sodu\".",
+  "(mol/L·s)": "(mol / l · s)",
+  ". Wybierz odpowiedni wskaźnik spośród fenoloftaleiny i oranżu metylowego.": ". Wybierz odpowiadanie wsżaźnika socjalnego fenoloftaleiny i oranżu metylowego.",
+  "0.01: Kwas A — α (%) 27, Kwas B — α (%) 9.5": "0, 01: Kwas A Xα (%) 27, Kwas B XVIα (%) 9, 5",
+  "0.02: Kwas A — α (%) 20, Kwas B — α (%) 6.8": "0, 02: Kwas A Greasα (%) 20, Kwas B Greasα (%) 6, 8",
+  "0.05: Kwas A — α (%) 13.2, Kwas B — α (%) 4.4": "0, 05: Kwas A Greasα (%) 13, 2 Kwas B Greasα (%) 4, 4",
+  "0.1: Kwas A — α (%) 9.5, Kwas B — α (%) 3.1": "0. 1: Kwas A Xelα (%) 9. 5, Kwas B Xelα (%) 3. 1",
+  "0: Względna aktywność enzymu (%) 5": "0: Względna aktywność enzymu (%) 5",
+  "1. Is every water-soluble substance an electrolyte?": "1. Czy każda substancja rozpuszczalna w wodzie jest elektrolitem?",
+  "1. What does reaction rate measure?": "1. Co mierzy wskaźnik reakcji?",
+  "1. What is a Brønsted acid?": "1. Co to jest kwas Brønsted?",
+  "1. What is equal at dynamic equilibrium?": "1. Co jest równe w równowadze dynamicznej?",
+  "1. What is the sign of ΔH for an exothermic reaction?": "1. Jaki jest znak ΔH dla reakcji egzotermicznej?",
+  "1. Why is an aqueous sodium acetate solution alkaline?": "1. Dlaczego roztwór wodny octanu sodu jest alkaliczny?",
+  "10. Can an enzyme make a thermodynamically unfavourable reaction favourable by catalysis alone?": "10. Czy enzym może spowodować, że termodynamicznie niekorzystna reakcja będzie korzystna przez samą katalitykę?",
+  "10. Does a catalyst change the equilibrium constant?": "10. Czy katalizator zmienia stałą równowagi?",
+  "10. Does a catalyst change the reaction enthalpy?": "10. Czy katalizator zmienia entalpię reakcji?",
+  "10. Find the pH of 0.001 mol/L Ba(OH)₂ at 25°C.": "10. Ustal pH 0,001 mol / l Ba (OH)",
+  "10. What is the equivalence-point pH of a weak acid titrated with a strong base?": "10. Jaki jest równoważny pH punktu słabego kwasu miareczkowanego mocną bazą?",
+  "10. Which dissociation stage of phosphoric acid has the greatest equilibrium constant?": "10. Który etap dysocjacji kwasu fosforowego ma największą stałą równowagi?",
+  "10: Względna aktywność enzymu (%) 15": "10: Względna aktywność enzymu (%) 15",
+  "11. Does a catalyst change the equilibrium constant?": "11. Czy katalizator zmienia stałą równowagi?",
+  "11. Does removing a product generally favour further product formation?": "11. Czy usunięcie produktu na ogół sprzyja dalszemu tworzeniu produktu?",
+  "11. What happens to pH when a strong acid is diluted tenfold?": "11. Co się dzieje z pH, gdy silny kwas jest rozcieńczony dziesięciokrotnie?",
+  "11. What is a spectator ion?": "11. Czym jest ion widza?",
+  "11. What is the half-life of a simple first-order reaction?": "11. Jaki jest okres połowicznej reakcji pierwszego rzędu?",
+  "11. What is the relationship between pH and pKa at half-equivalence?": "11. Jaka jest zależność między pH a pKa przy połowie równoważności?",
+  "12. At what substrate concentration does a Michaelis–Menten enzyme reach half its maximum rate?": "12. Przy jakim stężeniu substratu enzym Michaelis Simenten osiąga połowę jego maksymalnej szybkości?",
+  "12. Can an endothermic process be spontaneous?": "12. Czy proces endotermiczny może być spontaniczny?",
+  "12. Can the pH values of two solutions simply be averaged after mixing?": "12. Czy wartości pH dwóch roztworów można po prostu uśredniać po zmieszaniu?",
+  "12. What is the reaction Gibbs free-energy change at equilibrium?": "12. Jaka jest reakcja Gibbs free-energy zmiany w równowadze?",
+  "12. Which indicator is commonly suitable for weak-acid–strong-base titration?": "12. Który wskaźnik jest powszechnie odpowiedni do miareczkowania słabego kwasu siarkowego?",
+  "12. Write the net ionic equation for silver chloride precipitation.": "12. Napisz równanie jonowe netto dla opadów chlorku srebra.",
+  "13. Does negative ΔG guarantee a fast reaction?": "13. Czy ujemna ΔG gwarantuje szybką reakcję?",
+  "13. What are the mobile charge carriers in electrolyte solutions?": "13. Jakie są przenośne nośniki opłat w rozwiązaniach elektrolitowych?",
+  "13. What colour does phenolphthalein have at pH 3?": "13. Jaki kolor ma fenoloftaleina przy pH 3?",
+  "13. What is the relationship between standard reaction Gibbs energy and K?": "13. Jaki jest związek pomiędzy standardową reakcją Gibbs energy i K?",
+  "13. Why does increasing substrate concentration eventually produce little additional increase in enzyme activity?": "13. Dlaczego zwiększenie stężenia substratów powoduje w końcu niewielkie dodatkowe zwiększenie aktywności enzymów?",
+  "13. Why should an indicator change colour in the steep region of the titration curve?": "13. Dlaczego wskaźnik powinien zmieniać kolor w stromym obszarze krzywej miareczkowania?",
+  "14. How many sodium and potassium ions does the sodium–potassium ATPase transport per ATP?": "14. Ile jonów sodu i potasu transportuje ATPaza sodowo-potasowa na ATP?",
+  "14. Is ATP hydrolysis favourable merely because a phosphate bond breaks?": "14. Czy hydroliza ATP jest korzystna tylko z powodu rozpadu wiązania fosforanowego?",
+  "14. Is a metabolically active cell at global thermodynamic equilibrium?": "14. Czy komórka aktywna metabolicznie jest w globalnej równowadze termodynamicznej?",
+  "14. Is neutral pH always exactly 7?": "14. Czy neutralny pH zawsze jest dokładnie 7?",
+  "14. What happens to apparent Vmax in competitive inhibition?": "14. Co się dzieje z widocznym Vmax w kompetycyjnym hamowaniu?",
+  "14. Which organs regulate the bicarbonate buffer system?": "14. Które organy regulują system buforowy wodorowęglanu?",
+  "15. Why can changing pH alter enzyme activity?": "15. Dlaczego zmiana pH może zmieniać aktywność enzymu?",
+  "1:1 titration at equivalence": "1: 1 miareczkowanie przy równoważności",
+  "2. Are reactant and product concentrations necessarily equal at equilibrium?": "2. Czy stężenie reagentu i produktu musi być równe w równowadze?",
+  "2. Does every molecular collision produce a reaction?": "2. Czy każda kolizja molekularna wywołuje reakcję?",
+  "2. Is acetic acid a strong or weak electrolyte?": "2. Czy kwas octowy jest silnym lub słabym elektrolitem?",
+  "2. What is a Lewis base?": "2. Czym jest baza Lewisa?",
+  "2. What is the sign of ΔH for an endothermic reaction?": "2. Jaki jest znak ΔH dla reakcji endotermicznej?",
+  "2. Why is NH₄Cl solution acidic?": "2. Dlaczego roztwór NH XML jest kwaśny?",
+  "20: Względna aktywność enzymu (%) 35": "20: Względna aktywność enzymu (%) 35",
+  "3. Can reaction orders always be determined from stoichiometric coefficients?": "3. Czy polecenia reakcji mogą być zawsze określane na podstawie współczynników stechiometrycznych?",
+  "3. Does NaCl undergo significant acid–base hydrolysis?": "3. Czy NaCl jest poddawany znaczącej hydrolizie zasadowej kwasów?",
+  "3. Does a large equilibrium constant indicate a fast reaction?": "3. Czy duża stała równowagi wskazuje na szybką reakcję?",
+  "3. Is sodium acetate a strong or weak electrolyte?": "3. Czy octan sodu jest silnym lub słabym elektrolitem?",
+  "3. What happens to ΔH when a reaction is reversed?": "3. Co się dzieje z ΔH, gdy reakcja jest odwrócona?",
+  "3. What is the conjugate base of H₂PO₄⁻?": "3. Jaka jest sprzężona podstawa H RRRR?",
+  "300: Stała równowagi reakcji A 100, Stała równowagi reakcji B 0.5": {
+    "pl": "300: Stała równowagi reakcji A 100, Stała równowagi reakcji B 0.5",
+    "en": "300: Response equilibrium constant A 100, Response equilibrium constant B 0.5"
+  },
+  "30: Względna aktywność enzymu (%) 70": "30: Względna aktywność enzymu (%) 70",
+  "37: Względna aktywność enzymu (%) 100": "37: Względna aktywność enzymu (%) 100",
+  "4. Find the chloride-ion concentration in 0.2 mol/L CaCl₂.": "4. Stężenie jonów chlorowych należy znaleźć w 0,2 mol / l CaCl",
+  "4. For v = k[A]²[B], what is the overall reaction order?": "4. Dla v = k [A] ² [B], jaka jest ogólna kolejność reakcji?",
+  "4. What does a typical acidic buffer contain?": "4. Co zawiera typowy kwaśny bufor?",
+  "4. What happens to K when the reaction equation is reversed?": "4. Co się dzieje z K, gdy równanie reakcji jest odwrócone?",
+  "4. What happens to ΔH when all reaction coefficients triple?": "4. Co się dzieje z ΔH, gdy wszystkie współczynniki reakcji potrójną?",
+  "4. What is the conjugate acid of NH₃?": "4. Jaki jest sprzężony kwas NH?",
+  "400: Stała równowagi reakcji A 20, Stała równowagi reakcji B 2": {
+    "pl": "400: Stała równowagi reakcji A 20, Stała równowagi reakcji B 2",
+    "en": "400: Response Balance Steady A 20, Response Balance Steady B 2"
+  },
+  "45: Względna aktywność enzymu (%) 65": "45: Względna aktywność enzymu (%) 65",
+  "5. Can bicarbonate act as both an acid and a base?": "5. Czy wodorowęglan może działać zarówno jako kwas i podstawa?",
+  "5. Does enthalpy depend on the reaction pathway?": "5. Czy entalpia zależy od ścieżki reakcji?",
+  "5. Find the ideal total ion concentration in 0.1 mol/L Al₂(SO₄)₃.": "5. Znajdź idealne całkowite stężenie jonów w 0,1 mol / L Al",
+  "5. If [A] doubles in that reaction, with [B] constant, how does the rate change?": "5. Jeśli [A] podwaja się w tej reakcji, ze stałą [B], jak zmienia się szybkość?",
+  "5. What happens to K when all coefficients are doubled?": "5. Co się dzieje z K, gdy wszystkie współczynniki są podwojone?",
+  "5. What is the buffer pH when acid and conjugate base concentrations are equal?": "5. Jakie jest pH bufora, gdy stężenie kwasu i sprzężonych zasad są równe?",
+  "500: Stała równowagi reakcji A 5, Stała równowagi reakcji B 6": {
+    "pl": "500: Stała równowagi reakcji A 5, Stała równowagi reakcji B 6",
+    "en": "500: Response equilibrium constant A 5, Response equilibrium constant B 6"
+  },
+  "50: Względna aktywność enzymu (%) 25": "50: Względna aktywność enzymu (%) 25",
+  "6. A buffer has pKa = 5 and a base-to-acid ratio of 10. Find pH.": "6. Bufor ma pKa = 5 i stosunek bazowo-kwasowy 10. Znajdź pH.",
+  "6. Find the pH when [H₃O⁺] = 10⁻⁴ mol/L.": "6. Znajdź pH, gdy [H RRRR] = 10 RRRR / L.",
+  "6. If both concentrations double, how does the rate change?": "6. Jeśli oba stężenia się podwoją, jak zmienia się szybkość?",
+  "6. What does α = 0.03 mean?": "6. Co oznacza α = 0,03?",
+  "6. What is the standard enthalpy of formation of O₂(g)?": "6. Jaka jest standardowa entalpia tworzenia się O Ř( g)?",
+  "6. When Q is greater than K, which direction is favoured?": "6. Kiedy Q jest większy niż K, w którym kierunku jest preferowany?",
+  "600: Stała równowagi reakcji A 1.5, Stała równowagi reakcji B 12": {
+    "pl": "600: Stała równowagi reakcji A 1.5, Stała równowagi reakcji B 12",
+    "en": "600: Response equilibrium constant A 1.5, Response equilibrium constant B 12"
+  },
+  "60: Względna aktywność enzymu (%) 2": "60: Względna aktywność enzymu (%) 2",
+  "7. A 0.1 mol/L monoprotic acid has α = 2%. Find its hydronium concentration.": "7. Kwas monoprotowy 0,1 mol / l ma α = 2%. Znajdź jego stężenie hydronium.",
+  "7. Are pure solids included in the standard equilibrium expression?": "7. Czy czyste substancje stałe są zawarte w standardowym wyrażeniu równowagi?",
+  "7. Does breaking a chemical bond release energy?": "7. Czy zerwanie więzi chemicznych uwalnia energię?",
+  "7. Find the pH when [OH⁻] = 10⁻³ mol/L at 25°C.": "7. Znajdź pH, gdy [OH] = 10 OH mol / l w temp. 25 ° C",
+  "7. How does increasing temperature generally affect reaction rate?": "7. W jaki sposób wzrost temperatury wpływa na szybkość reakcji?",
+  "7. What happens to ideal buffer pH when both components are diluted equally?": "7. Co się dzieje z idealnym pH bufora, gdy oba składniki są rozcieńczone równomiernie?",
+  "700: Stała równowagi reakcji A 0.5, Stała równowagi reakcji B 22": {
+    "pl": "700: Stała równowagi reakcji A 0.5, Stała równowagi reakcji B 22",
+    "en": "700: Response equilibrium constant A 0.5, Response equilibrium constant B 22"
+  },
+  "70: Względna aktywność enzymu (%) 0": "70: Względna aktywność enzymu (%) 0",
+  "8. A reaction breaks bonds requiring 500 kJ and forms bonds releasing 700 kJ. Find ΔH.": "8. Reakcja łamie wiązania wymagające 500 kJ i tworzy obligacje uwalniające 700 kJ. Znajdź ΔH.",
+  "8. Does a catalyst change reaction enthalpy?": "8. Czy reakcja katalizatora zmienia entalpię?",
+  "8. How does compression affect ammonia synthesis equilibrium?": "8. W jaki sposób kompresja wpływa na równowagę syntezy amoniaku?",
+  "8. How many times greater is hydrogen-ion activity at pH 3 than at pH 5?": "8. Ile razy większa jest aktywność jonów uwodornionych przy pH 3 niż przy pH 5?",
+  "8. What happens to buffer capacity per unit volume during dilution?": "8. Co się dzieje z pojemnością buforową na jednostkę objętości podczas rozcieńczania?",
+  "8. What happens to the degree of dissociation of a weak acid during dilution?": "8. Co się dzieje ze stopniem dysocjacji słabego kwasu podczas rozcieńczania?",
+  "9. A reaction has ΔH = −400 kJ/mol. Find the energy released by reacting 0.25 mol.": "9. Reakcja ma ΔH = -400 kJ / mol. Znajdź energię uwalnianą przez reakcję 0,25 mol.",
+  "9. Does a catalyst shift equilibrium?": "9. Czy katalizator przesuwa równowagę?",
+  "9. Does its dissociation constant change during dilution at constant temperature?": "9. Czy jego stała dysocjacja zmienia się podczas rozcieńczania w stałej temperaturze?",
+  "9. How does heating affect an exothermic forward reaction's thermodynamic equilibrium constant?": "9. W jaki sposób ogrzewanie wpływa na stałą równowagi termicznej reakcji egzotermicznej?",
+  "9. Is the equivalence point always at pH 7?": "9. Czy punkt równoważności jest zawsze przy pH 7?",
+  "9. Which acid is stronger: pKa = 3 or pKa = 5?": "9. Który kwas jest silniejszy: pKa = 3 lub pKa = 5?",
+  "A reaction can be thermodynamically favourable yet proceed so slowly that it is practically unobservable. Catalysts, temperature, concentrations and molecular structure can alter reaction rates enormously.": "Reakcja może być termodynamicznie korzystne, ale postępuj tak powoli, że jest praktycznie nieosiągalny. Katalizatory, temperatura, stężenia i struktura molekularna mogą zmieniać szybkość reakcji ogromnie.",
+  "AES — Lesson 59/170": "AES Superior Lesson 59 / 170",
+  "AES — Lesson 60/170": "AES Superior Lesson 60 / 170",
+  "AES — Lesson 61/170": "AES Superior Lesson 61 / 170",
+  "AES — Lesson 62/170": "AES DEFINICJA 62 / 170",
+  "AES — Lesson 63/170": "AES Superior Lesson 63 / 170",
+  "AES — Lesson 64/170": "AES Superior Lesson 64 / 170",
+  "ATP hydrolysis and metabolic energy": "Hydroliza ATP i energia metaboliczna",
+  "Acid": "Kwas",
+  "Acid dissociation constant": "Stała dysocjacji kwasowej",
+  "Acid pKₐ": "Kwaśne pKMexicolor",
+  "Acid strength": "Zawartość kwasu",
+  "Acidic buffer": "Bufor acydyczny",
+  "Acidic, basic, amphoteric and neutral oxides": "Tlenki acydowe, podstawowe, amfoteryczne i neutralne",
+  "Acid–base balance": "Bilans bazowy kwasowości",
+  "Acid–base indicator": "Wskaźnik bazowy kwasowości",
+  "Acid–base reactions involve the transfer of protons or electron pairs.": "Reakcje oparte na kwasach obejmują transfer protonów lub par elektronów.",
+  "Acid–base titration": "miareczkowanie bazy kwasowej",
+  "Activation energy": "Energia aktywacyjna",
+  "Active site": "Aktywne miejsce",
+  "Akceptor protonu": "Aceptor protonu",
+  "Amphiprotic species": "Gatunki amphiprotyczne",
+  "Amphoterism and complex-ion formation": "Amfoteryzm i tworzenie się kręgów",
+  "Analit": "Analit",
+  "Analyte": "Analizator",
+  "Approximate reconstruction of the original CKE graph. Equivalence occurs near 60 cm³ and pH 5.": "Przybliżona rekonstrukcja oryginalnego wykresu CKE. Równoważność występuje w pobliżu 60 cm ³ i pH 5.",
+  "Archived question and CKE scoring criteria": "Kryteria zapisania pytania i punktacji w skali CKE",
+  "Archived scoring criteria": "Archiwizowane kryteria punktowania",
+  "Archived solution and scoring criteria": "Zarchiwizowane rozwiązania i kryteria punktowania",
+  "Arrhenius equation": "Równanie Arrheniusa",
+  "Arrhenius equation and temperature dependence": "Arrhenius równanie i zależność od temperatury",
+  "Arrhenius plot slope": "Arrhenius fabuła nachylenie",
+  "Arrhenius, Brønsted–Lowry and Lewis theories": "Arrhenius, Brønsted Behind Lowry i teorie Lewisa",
+  "Autoionization": "Autojonizacja",
+  "Autoionization of water": "Autojonizacja wody",
+  "Autoprotoliza": "Autoprotoliza",
+  "Average reactant consumption rate": "Średnia konsumpcja reagentów",
+  "Base": "Podstawa",
+  "Base-to-acid ratio": "Współczynnik bazowo-to- kwasowy",
+  "Basic buffer": "Podstawowy bufor",
+  "Bicarbonate buffer": "Bufor dwuwęglanowy",
+  "Blood buffers and physiological homeostasis": "Bufory krwi i homeostaza fizjologiczna",
+  "Blood pH, gastric acid and enzyme activity": "pH krwi, kwas żołądkowy i aktywność enzymu",
+  "Bohr effect": "Efekt bohr",
+  "Bond energies and calorimetry": "Energia i kalorymetria obligacji",
+  "Bond energy": "Energia związana z obligacjami",
+  "Bond energy method": "Metoda związana z energią obligacji",
+  "Both questions below were verified against screenshots of the original Formuła 2015 examination papers and archived scoring criteria.": {
+    "pl": "Both questions below were verified against screenshots of the original Formuła 2015 examination papers and archived scoring criteria.",
+    "en": "Both questions below were verified against screenshots of the original Formula 2015 exhibition papers and archived scoring criteria."
+  },
+  "Buffer capacity": "Zdolność buforowa",
+  "Buffer pH": "Wartość pH bufora",
+  "Buffer solution": "Roztwór buforowy",
+  "Buffer solutions, salt hydrolysis and acid–base titration": "Roztwory buforowe, hydrolizę soli i miareczkowanie zasad kwasowych",
+  "Buffer systems": "Systemy buforowe",
+  "Buffer systems provide resistance to pH changes. Salt hydrolysis explains why solutions of certain salts are acidic or alkaline. Titration allows us to determine unknown concentrations through controlled chemical reactions.": "Systemy buforowe zapewniają odporność na zmiany pH. Hydroliza soli wyjaśnia, dlaczego roztwory niektórych soli są kwaśne lub alkaliczne. Titration pozwala nam określić nieznane stężenia poprzez kontrolowane reakcje chemiczne.",
+  "Bufor octanowy zawiera 0,2 mola kwasu octowego i 0,2 mola anionów octanowych.": "Bufor octanowy zawiera 0,2 mola kwasu octowego i 0,2 mola anionów octanowych.",
+  "Bufor wodorowęglanowy": "Bufor woodorowęglanowy",
+  "Bufor zawiera kwas o": "Bufor zawiera kwas o",
+  "Butane": "Butan",
+  "CH₃COOH": "CHE CHICOOH",
+  "CKE question bank — task 45": "CKE pytanie bank sumption zadanie 45",
+  "CO₂ produced per litre": "CO ∞ produkowany na litr",
+  "Calorimeter heat": "Ciepło kaloryczne",
+  "Calorimetry": "Kalorymetria",
+  "Carbon dioxide, mineral compounds and physiological relevance": "Dwutlenek węgla, związki mineralne i znaczenie fizjologiczne",
+  "Catalysis and reaction mechanisms": "Mechanizmy katalityczne i reakcje",
+  "Catalyst": "Katalizator",
+  "Chemia — 12 czerwca 2023, Formuła 2015, zadania 9–10 (4 pkt)": {
+    "pl": "Chemia — 12 czerwca 2023, Formuła 2015, zadania 9–10 (4 pkt)",
+    "en": "Chemistry — 12 June 2023, Formula 2015, Tasks 9–10 (4 points)"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadanie 12 (1 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadanie 12 (1 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Task 12 (1 point)"
+  },
+  "Chemia — 16 maja 2022, Formuła 2015, zadania 18.1–18.2 (2 pkt)": {
+    "pl": "Chemia — 16 maja 2022, Formuła 2015, zadania 18.1–18.2 (2 pkt)",
+    "en": "Chemistry — May 16, 2022, Formula 2015, Tasks 18.1–18.2 (2 points)"
+  },
+  "Chemia — czerwiec 2025, Formuła 2015, zadanie 12 (2 pkt)": {
+    "pl": "Chemia — czerwiec 2025, Formuła 2015, zadanie 12 (2 pkt)",
+    "en": "Chemistry — June 2025, Formula 2015, Task 12 (2 points)"
+  },
+  "Chemia — maj 2025, Formuła 2015, zadania 17.1–17.2 (3 pkt)": {
+    "pl": "Chemia — maj 2025, Formuła 2015, zadania 17.1–17.2 (3 pkt)",
+    "en": "Chemistry — May 2025, Formula 2015, Tasks 17.1–17.2 (3 points)"
+  },
+  "Chemical equilibrium and Le Chatelier's principle": "Równowaga chemiczna i zasada Le Chatelier",
+  "Chemical equilibrium determines the composition of reaction mixtures, the dissociation of acids, the solubility of salts, oxygen binding to haemoglobin and the direction of metabolic transformations.": "Równowaga chemiczna określa skład mieszanin reakcji, dysocjację kwasów, rozpuszczalność soli, wiązanie tlenu z hemoglobiny oraz kierunek przemian metabolicznych.",
+  "Chemical kinetics and catalysis": "Kinetyka chemiczna i kataliza",
+  "Chemical reactions do not always proceed until all substrates are consumed. Many reactions are reversible and eventually establish a dynamic equilibrium.": "Reakcje chemiczne nie zawsze postępują aż wszystkie substraty są spożywane. Wiele reakcji są odwracalne i ostatecznie ustalić równowagę dynamiczną.",
+  "Chemical reactions involve transformations of both matter and energy.": "Reakcje chemiczne obejmują transformacje zarówno materii, jak i energii.",
+  "Ciśnienie parcjalne": "Ciśnienienijalne",
+  "Classification and nomenclature of oxides": "Klasyfikacja i nazewnictwo tlenków",
+  "Collision theory and activation energy": "Teoria kolizji i energia aktywacyjna",
+  "Combined reactions": "Reakcje mieszane",
+  "Competitive and noncompetitive inhibition": "Hamowanie konkurencyjne i niekonkurencyjne",
+  "Competitive inhibition": "Hamowanie konkurencyjne",
+  "Concentration equilibrium constant": "Stała równowagi stężenia",
+  "Conjugate acid": "Kwas konjutacyjny",
+  "Conjugate acid–base constants": "Konjugate kwasowa konstanty zasadowe",
+  "Conjugate acid–base pair": "Skonygat kwasu zasadowego pary",
+  "Conjugate acid–base pairs": "Złączka kwasowa parami zasadowymi",
+  "Conjugate base": "Baza łączona",
+  "Conjugate base — A⁻": "Baza przyłączona",
+  "Constant-pressure heat": "Trwałe ciśnienie ciepła",
+  "Cztery roztwory wodne przygotowano w jednakowej temperaturze:": "Częstotliwość rozbudowanych wejść przygotowano w jednej z temperatur:",
+  "Dana jest reakcja:": {
+    "pl": "Dana jest reakcja:",
+    "en": "There's a reaction:"
+  },
+  "Dany jest kwas o wartości:": {
+    "pl": "Dany jest kwas o wartości:",
+    "en": "The value of acid is given:"
+  },
+  "Degree of dissociation": "Stopień dysocjacji",
+  "Dissociation constant": "Stała dysocjacji",
+  "Dla hipotetycznej reakcji:": "Dla hipotetyczna reakcji:",
+  "Dla każdego jonu podaj wzór sprzężonego kwasu oraz sprzężonej zasady, jeżeli istnieją w typowym modelu wodnym:": {
+    "pl": "Dla każdego jonu podaj wzór sprzężonego kwasu oraz sprzężonej zasady, jeżeli istnieją w typowym modelu wodnym:",
+    "en": "For each ion, specify the formula of the conjugated acid and the conjugated base if they exist in a typical water model:"
+  },
+  "Dla reakcji opisanej równaniem:": "Dla reakcji opisanej równinanim:",
+  "Dla reakcji w temperaturze 298 K:": "Dla reakcji w temperaturze 298 K:",
+  "Dla reakcji:": "Dla reakcii:",
+  "Do 60 cm³ badanego roztworu KOH albo NH₃ dodawano roztwór HCl o stężeniu 0,10 mol/dm³. Początkowe stężenie zasady wynosiło około 0,1 mol/dm³.": {
+    "pl": "Do 60 cm³ badanego roztworu KOH albo NH₃ dodawano roztwór HCl o stężeniu 0,10 mol/dm³. Początkowe stężenie zasady wynosiło około 0,1 mol/dm³.",
+    "en": "A 0,10 mol/dm3 HCl solution was added to 60 cm3 of the KOH or NH3 test solution. The initial concentration of the base was approximately 0,1 mol/dm3."
+  },
+  "Do zobojętnienia 25 cm³ roztworu H₂SO₄ zużyto 40 cm³ NaOH o stężeniu 0,2 mol/dm³.": "Do zobojętnienia 25 cm ³ ³ rożwu H ŘSO ¦ wiêzanie 40 cm ³ NaOH o ¶ wiêciu 0,2 mol / dm ³.",
+  "Dodano 0,05 mola NaOH.": "Dodano 0,05 mola NaOH.",
+  "Donor protonu": "Donor protonu",
+  "Doświadczenie": "Domyślanie",
+  "Dwukrotnym zwiększeniu stężenia A.": "Dwukrotny termin składania wniosków A.",
+  "Dwukrotnym zwiększeniu stężeń obu substratów.": "Dwukrotny zwiękseniu stędu substratów.",
+  "Dynamic chemical equilibrium": "Dynamiczna równowaga chemiczna",
+  "Dynamic equilibrium": "Równowaga dynamiczna",
+  "Dysocjacja elektrolityczna": "Dysocjacja elektrolityczna",
+  "Efekt Bohra": "Fekt Bohra",
+  "Effective collision": "Skuteczne zderzenie",
+  "Electrical conductivity": "Przewodność elektryczna",
+  "Electrical neutrality": "Neutralność elektryczna",
+  "Electrolyte": "Elektrolity",
+  "Electrolytes produce mobile ions when dissolved in suitable solvents or, in the case of ionic compounds, when melted.": "Elektrolity wytwarzają jony ruchome rozpuszczone w odpowiednich rozpuszczalnikach lub, w przypadku związków jonowych, stopione.",
+  "Electrolytic dissociation": "Dysocjacja elektrolityczna",
+  "Elektrolit": "Elektrolit",
+  "Endothermic reaction": "Reakcja endotermiczna",
+  "Endpoint": "Punkt końcowy",
+  "Energia (kJ/mol)": "Energia (kJ / mol)",
+  "Energia aktywacji": "Energia aktywizacja",
+  "Energia swobodna Gibbsa": "Energia swobodna Gibbsa",
+  "Energia wewnętrzna": "Energia zachodnia",
+  "Energia wiązania": "Energia wiązania",
+  "Energy coupling": "Łączenie energii",
+  "Energy released per litre": "Energia uwalniana na litr",
+  "Entalpia": "Entalpia",
+  "Entalpia spalania": "Entalpia spalania",
+  "Entalpia tworzenia": "Entalpia tworzenia",
+  "Entalpia tworzenia (kJ/mol)": "Entalpia tworzenia (kJ / mol)",
+  "Enthalpy of combustion": "Entalpia spalania",
+  "Enthalpy of formation": "Entalpia tworzenia",
+  "Enthalpy of formation and combustion": "Entalpia powstawania i spalania",
+  "Enzym posiada:": "Enzym posiada:",
+  "Enzyme kinetics and Michaelis–Menten equation": "Kinetyka enzymatyczna i równanie Michaelis Significmenten",
+  "Equilibrium (mol/L)": "Równoważność (mol / l)",
+  "Equilibrium concentration calculations": "Obliczenia stężenia równoważnego",
+  "Equilibrium constant": "Stała równoważna",
+  "Equilibrium constants and reaction quotient": "Stałe Równoważność i współczynnik reakcji",
+  "Equilibrium displacement": "Wyporność równoważna",
+  "Equilibrium yield": "Wydajność wyrównawcza",
+  "Equimolar acidic buffer": "Bufor kwasowy equimolaru",
+  "Equivalence point": "Równoważny punkt",
+  "Etap ograniczający szybkość": "Estup ograniczający zdolność obsługi",
+  "Exam 1 — 10 June 2016, task 10 (2 points)": "Egzamin 1 10 czerwca 2016, zadanie 10 (2 punktów)",
+  "Exam 2 — 14 May 2021, task 15 (2 points)": "Egzamin 2, 14 maja 2021 r., zadanie 15 (2 punkty)",
+  "Exothermic and endothermic reactions": "Reakcje egzotermiczne i endotermiczne",
+  "Exothermic reaction": "Reakcja egzotermiczna",
+  "Experiment with increasing substrate concentration while holding": "Eksperyment ze zwiększającym się stężeniem substratu w trakcie przechowywania",
+  "Fenoloftaleina": "Fenoloftaleina",
+  "First law of thermodynamics": "Pierwsze prawo termodynamiki",
+  "First-order concentration [ADV]": "Koncentracja pierwszego rzędu [ADV]",
+  "First-order half-life [ADV]": "Okres połowicznego rozpadu pierwszego rzędu [ADV]",
+  "Formation enthalpy method": "Metoda entalpii formacji",
+  "Forward reaction": "Reakcja do przodu",
+  "Fraction of maximum rate": "Frakcja maksymalnej stawki",
+  "Funkcja stanu": "Funkcja stanu",
+  "Gaz LPG jest mieszaniną propanu i butanu. Skład mieszaniny zmienia się zależnie od pory roku.": {
+    "pl": "Gaz LPG jest mieszaniną propanu i butanu. Skład mieszaniny zmienia się zależnie od pory roku.",
+    "en": "LPG is a mixture of propane and butane. The composition of the mixture varies according to the season."
+  },
+  "Gibbs free energy": "Gibbs free energy",
+  "Gibbs free energy and equilibrium constants": "Gibbs free energy and balance constants",
+  "Gęstość cieczy": "Gęstość cieczy",
+  "Half-equivalence point": "Punkt równoważności w połowie",
+  "Half-maximal enzyme activity": "Maksymalna aktywność enzymu",
+  "Heat and energy conservation": "Ochrona ciepła i energii",
+  "Heat transfer": "Transfer ciepła",
+  "Henderson–Hasselbalch equation": "Równanie Hendersona Hasselbalcha",
+  "Hess's law and reaction combinations": "Prawo hesowe i kombinacje reakcji",
+  "Heterogeneous equilibrium": "Równowaga heterogeniczna",
+  "Hipotetyczna krzywa miareczkowania słabego kwasu mocną zasadą.": {
+    "pl": "Hipotetyczna krzywa miareczkowania słabego kwasu mocną zasadą.",
+    "en": "Hypothetically, a weak acid titration curve with a strong base."
+  },
+  "Hipotetyczne dane dla dwóch słabych kwasów jednoprotonowych w jednakowej temperaturze.": {
+    "pl": "Hipotetyczne dane dla dwóch słabych kwasów jednoprotonowych w jednakowej temperaturze.",
+    "en": "Hypothetic data for two weak monoproton acids at the same temperature."
+  },
+  "Hipotetyczne dane dotyczące termodynamicznych stałych równowagi.": {
+    "pl": "Hipotetyczne dane dotyczące termodynamicznych stałych równowagi.",
+    "en": "Hypothetic data on thermodynamic equilibrium constants."
+  },
+  "Hipotetyczne krzywe aktywności dwóch enzymów.": "Hipotetyczny krzywe działalności dwóch enzymów.",
+  "Hipotetyczne wyniki pomiaru aktywności enzymu przy jednakowych pozostałych warunkach.": {
+    "pl": "Hipotetyczne wyniki pomiaru aktywności enzymu przy jednakowych pozostałych warunkach.",
+    "en": "Hypothetic results of the measurement of enzyme activity under the same other conditions."
+  },
+  "Hipotetyczny profil energetyczny, wartości w kJ/mol.": "Hipotetyczny profil energetyczny, wartość w kJ / mol.",
+  "Homogeneous equilibrium": "Równowaga jednorodna",
+  "Hydroliza soli": "Hydroliza soli",
+  "Hydrolysis of a weak acid's conjugate base": "Hydroliza sprzężonej bazy słabego kwasu",
+  "Hydronium concentration": "Stężenie hydronium",
+  "Hydronium consumed by hydroxide — 1.8 mmol": "Hydronium spożywany przez wodorotlenek 1,8 mmol",
+  "Hydronium ion": "Wodorojon",
+  "Hydroxides and their properties": "Hydroksydy i ich właściwości",
+  "Ideal Michaelis–Menten model without inhibition or substrate depletion.": "Idealny model preparatu Michaelis Baseball Menten bez hamowania lub zmniejszenia stężenia substratów.",
+  "Iloczyn jonowy wody": "Ilocyn jonowy sody",
+  "Iloraz reakcji": "Iloraz reakcii",
+  "Inhibicja kompetycyjna": "Inhibicja kompetycyjna",
+  "Initial (mol/L)": "Początkowy (mol / l)",
+  "Initial hydronium amount — 2 mmol": "Początkowa ilość hydronium",
+  "Internal energy": "Energia wewnętrzna",
+  "Interpretation of titration curves": "Interpretacja krzywych miareczkowania",
+  "Ionic mobility": "Mobilność jonowa",
+  "Ionic product of water": "Jonowy produkt wodny",
+  "Jon hydroniowy / oksoniowy": "Jon hydoniowy / oksoniowy",
+  "Jon obserwator": "Jon obserwator",
+  "KOH": "KOH",
+  "Kalorymetria": "Kalorymetria",
+  "Katalizator": "Katalizator",
+  "Kinetyka chemiczna": "Kinetyka chemiczna",
+  "Korzystając z danych:": "Korzystający z dani:",
+  "Krzywa miareczkowania": "Krzywa miareczkowa",
+  "Kwas": "Kwawaters _ world- class. kgm",
+  "Le Chatelier's principle": "Zasada Le Chatelier",
+  "Letni LPG": "LPG Letni",
+  "Living organisms must maintain relatively stable chemical conditions despite continuously producing and consuming acids and bases.": "Żywe organizmy muszą utrzymywać stosunkowo stabilne warunki chemiczne pomimo ciągłego wytwarzania i spożywania kwasów i zasad.",
+  "Logarithmic pH calculations": "Obliczenia pH logarytmicznego",
+  "Maximum rate": "Maksymalna stawka",
+  "Mechanizm reakcji": "Mechanizm reakcii",
+  "Miareczkowanie": "Miareczkowo",
+  "Michaelis constant": "Stała Michaelis",
+  "Michaelis constant Kₘ": "Michaelis stały Khaix",
+  "Michaelis–Menten kinetics [ADV]": "Kinetyka Michaelis Physimenten [ADV]",
+  "Miejsce aktywne": "Miejsce aktywne",
+  "Mocny elektrolit": "Motny elektrolit",
+  "Molecular and net ionic equations": "Równania molekularne i jonowe netto",
+  "Molowe entalpie spalania:": "Molowe entalpie spalania:",
+  "Monoprotic acid ion concentration": "Stężenie jonów kwasu monoprotynowego",
+  "Na podstawie danych wyznacz równanie kinetyczne, całkowity rząd reakcji oraz stałą szybkości.": {
+    "pl": "Na podstawie danych wyznacz równanie kinetyczne, całkowity rząd reakcji oraz stałą szybkości.",
+    "en": "Based on the data, determine the kinetic equation, the total response row and the speed constant."
+  },
+  "Net ionic equation": "Równanie jonowe netto",
+  "Neutralization": "Neutralizacja",
+  "Neutralization reactions": "Reakcje neutralizacyjne",
+  "Next lesson — Lesson 60/170": "Następna lekcja Lekcja 60 / 170",
+  "Next lesson — Lesson 61/170": "Następna lekcja Lekcja 61 / 170",
+  "Next lesson — Lesson 62/170": "Następna lekcja Lekcja 62 / 170",
+  "Next lesson — Lesson 63/170": "Następna lekcja Lekcja 63 / 170",
+  "Next lesson — Lesson 64/170": "Następna lekcja Lekcja 64 / 170",
+  "Next lesson — Lesson 65/170": "Następna lekcja Lekcja 65 / 170",
+  "Nieelektrolit": "Nieelektrolit",
+  "Nonelectrolyte": "Nonelektrolity",
+  "Notice that changing total concentration while maintaining the acid-to-base ratio does not change the predicted pH. It does, however, change the buffer's capacity.": "Należy zauważyć, że zmiana całkowitego stężenia przy zachowaniu współczynnika acid-to-base nie zmienia przewidywanego pH, lecz zmienia zdolność bufora.",
+  "Oblicz ciepło pobrane przez roztwór, ciepło reakcji oraz molową entalpię reakcji, jeżeli zużyto 0,1 mola substratu o współczynniku stechiometrycznym równym 1. Przyjmij stałe ciśnienie.": {
+    "pl": "Oblicz ciepło pobrane przez roztwór, ciepło reakcji oraz molową entalpię reakcji, jeżeli zużyto 0,1 mola substratu o współczynniku stechiometrycznym równym 1. Przyjmij stałe ciśnienie.",
+    "en": "Calculate the heat taken by the solution, reaction heat and molar reaction entalling if 0.1 moles of a substrate with a stoichiometric factor of 1. Take constant pressure."
+  },
+  "Oblicz czas połowicznej przemiany, stężenie po 50 sekundach i procent zużytego substratu.": {
+    "pl": "Oblicz czas połowicznej przemiany, stężenie po 50 sekundach i procent zużytego substratu.",
+    "en": "Calculate half-life, concentration after 50 seconds and percentage of substrate used."
+  },
+  "Oblicz energię potrzebną do rozerwania wiązań, energię wydzieloną podczas tworzenia wiązań oraz przybliżoną entalpię reakcji.": {
+    "pl": "Oblicz energię potrzebną do rozerwania wiązań, energię wydzieloną podczas tworzenia wiązań oraz przybliżoną entalpię reakcji.",
+    "en": "Calculate the energy needed to break the bonds, the energy separated when creating bonds, and the approximate response entally."
+  },
+  "Oblicz entalpię reakcji, energię aktywacji bez katalizatora oraz energię aktywacji reakcji katalizowanej.": {
+    "pl": "Oblicz entalpię reakcji, energię aktywacji bez katalizatora oraz energię aktywacji reakcji katalizowanej.",
+    "en": "Calculate the reaction entalling, activation energy without catalyst and catalysed reaction activation energy."
+  },
+  "Oblicz entalpię reakcji:": {
+    "pl": "Oblicz entalpię reakcji:",
+    "en": "Calculate reaction enthalgia:"
+  },
+  "Oblicz iloraz reakcji, jeżeli aktualne stężenia wynoszą:": {
+    "pl": "Oblicz iloraz reakcji, jeżeli aktualne stężenia wynoszą:",
+    "en": "Calculate the reaction quotient if the current concentrations are:"
+  },
+  "Oblicz ilość energii wydzielonej podczas całkowitego spalania 1 dm³ letniego LPG po przeprowadzeniu go w stan gazowy, przy założeniach podanych w zadaniu.": {
+    "pl": "Oblicz ilość energii wydzielonej podczas całkowitego spalania 1 dm³ letniego LPG po przeprowadzeniu go w stan gazowy, przy założeniach podanych w zadaniu.",
+    "en": "Calculate the amount of energy emitted during the total combustion of 1 dm3 of the year LPG after it has been carried out in a gaseous state, with the assumptions given in the task."
+  },
+  "Oblicz ilość energii wydzielonej podczas spalenia 45 g glukozy.": {
+    "pl": "Oblicz ilość energii wydzielonej podczas spalenia 45 g glukozy.",
+    "en": "Calculate the amount of energy emitted during burning 45 g glucose."
+  },
+  "Oblicz jego stałą dysocjacji, wartość": {
+    "pl": "Oblicz jego stałą dysocjacji, wartość",
+    "en": "Calculate its constant dissociation, value"
+  },
+  "Oblicz końcowe ilości obu składników oraz pH buforu.": {
+    "pl": "Oblicz końcowe ilości obu składników oraz pH buforu.",
+    "en": "Calculate the final quantities of both components and the pH of the buffer."
+  },
+  "Oblicz końcowe stężenie jonów hydroniowych, końcowe pH oraz zmianę pH.": {
+    "pl": "Oblicz końcowe stężenie jonów hydroniowych, końcowe pH oraz zmianę pH.",
+    "en": "Calculate the final concentration of hydronium ions, final pH and pH change."
+  },
+  "Oblicz liczbę przetransportowanych jonów Na⁺, liczbę jonów K⁺ oraz wypadkową liczbę dodatnich ładunków elementarnych przeniesionych na zewnątrz komórki.": {
+    "pl": "Oblicz liczbę przetransportowanych jonów Na⁺, liczbę jonów K⁺ oraz wypadkową liczbę dodatnich ładunków elementarnych przeniesionych na zewnątrz komórki.",
+    "en": "Calculate the number of Na+ ions transported, the number of K+ ions and the number of positive elementary charges transferred to the outside of the cell."
+  },
+  "Oblicz objętość NaOH odpowiadającą temu punktowi, wartość": {
+    "pl": "Oblicz objętość NaOH odpowiadającą temu punktowi, wartość",
+    "en": "Calculate NaOH volume corresponding to this point, value"
+  },
+  "Oblicz pH dla dwóch wartości ciśnienia parcjalnego CO₂:": {
+    "pl": "Oblicz pH dla dwóch wartości ciśnienia parcjalnego CO₂:",
+    "en": "Calculate the pH for the two values of the CO2 partial pressure:"
+  },
+  "Oblicz pH dla następujących stosunków stężeń zasady do kwasu:": {
+    "pl": "Oblicz pH dla następujących stosunków stężeń zasady do kwasu:",
+    "en": "Calculate the pH for the following base to acid concentration ratios:"
+  },
+  "Oblicz pH roztworów:": {
+    "pl": "Oblicz pH roztworów:",
+    "en": "Calculate the pH of the solutions:"
+  },
+  "Oblicz przybliżone stężenie jonów hydroniowych, pH oraz stopień dysocjacji. Sprawdź zasadność zastosowanego przybliżenia.": {
+    "pl": "Oblicz przybliżone stężenie jonów hydroniowych, pH oraz stopień dysocjacji. Sprawdź zasadność zastosowanego przybliżenia.",
+    "en": "Calculate approximate concentration of hydronium ions, pH and degree of dissociation. Check the validity of the approximation used."
+  },
+  "Oblicz również ilość energii wydzielonej podczas całkowitego spalania 23 g etanolu.": {
+    "pl": "Oblicz również ilość energii wydzielonej podczas całkowitego spalania 23 g etanolu.",
+    "en": "Calculate also the amount of energy separated during the total combustion of 23 g ethanol."
+  },
+  "Oblicz standardową entalpię spalania etanolu:": {
+    "pl": "Oblicz standardową entalpię spalania etanolu:",
+    "en": "Calculate the standard ethanol-fired entalling:"
+  },
+  "Oblicz stałą dysocjacji kwasu, korzystając z dokładniejszej postaci prawa Ostwalda.": {
+    "pl": "Oblicz stałą dysocjacji kwasu, korzystając z dokładniejszej postaci prawa Ostwalda.",
+    "en": "Calculate the constant dissociation of acid, using the more accurate form of the law of Ostwald."
+  },
+  "Oblicz stałą hydrolizy anionu octanowego, przybliżone stężenie jonów OH⁻ oraz pH.": {
+    "pl": "Oblicz stałą hydrolizy anionu octanowego, przybliżone stężenie jonów OH⁻ oraz pH.",
+    "en": "Calculate the constant hydrolysis of the acetate anion, approximate concentration of OH− ions and pH."
+  },
+  "Oblicz stałą równowagi reakcji, stałą reakcji odwrotnej oraz stałą reakcji po podwojeniu wszystkich współczynników stechiometrycznych.": {
+    "pl": "Oblicz stałą równowagi reakcji, stałą reakcji odwrotnej oraz stałą reakcji po podwojeniu wszystkich współczynników stechiometrycznych.",
+    "en": "Calculate the reaction equilibrium constant, the inverse reaction constant and the reaction constant after doubling all stoichiometric factors."
+  },
+  "Oblicz stężenia:": {
+    "pl": "Oblicz stężenia:",
+    "en": "Calculate the concentrations:"
+  },
+  "Oblicz stężenie jonów hydroniowych, stężenie jonów wodorotlenkowych oraz pOH.": {
+    "pl": "Oblicz stężenie jonów hydroniowych, stężenie jonów wodorotlenkowych oraz pOH.",
+    "en": "Calculate the concentration of hydronium ions, the concentration of hydroxide ions and pOH."
+  },
+  "Oblicz stężenie kationów, stężenie anionów i całkowite stężenie jonów, zakładając całkowitą dysocjację.": {
+    "pl": "Oblicz stężenie kationów, stężenie anionów i całkowite stężenie jonów, zakładając całkowitą dysocjację.",
+    "en": "Calculate the concentration of cations, the concentration of anions and the total concentration of ions, assuming total dissociation."
+  },
+  "Oblicz szybkość reakcji dla stężeń substratu równych 1, 2 i 6 mmol/L.": {
+    "pl": "Oblicz szybkość reakcji dla stężeń substratu równych 1, 2 i 6 mmol/L.",
+    "en": "Calculate response rate for substrate concentrations of 1.2 and 6 mmol/L."
+  },
+  "Oblicz termodynamiczną stałą równowagi oraz określ kierunek przemiany netto, gdy": {
+    "pl": "Oblicz termodynamiczną stałą równowagi oraz określ kierunek przemiany netto, gdy",
+    "en": "Calculate the thermodynamic equilibrium constant and determine the direction of net transformation when"
+  },
+  "Oblicz zmianę energii swobodnej układu po sprzężeniu reakcji biosyntezy z hydrolizą jednego oraz dwóch moli ATP.": {
+    "pl": "Oblicz zmianę energii swobodnej układu po sprzężeniu reakcji biosyntezy z hydrolizą jednego oraz dwóch moli ATP.",
+    "en": "Calculate the change in the free energy of the system after combining the biosynthesis reaction with the hydrolysis of one and two moles of ATP."
+  },
+  "Oblicz zmianę entalpii podczas powstawania jednego mola amoniaku, podczas rozkładu dwóch moli amoniaku oraz podczas powstawania sześciu moli amoniaku.": {
+    "pl": "Oblicz zmianę entalpii podczas powstawania jednego mola amoniaku, podczas rozkładu dwóch moli amoniaku oraz podczas powstawania sześciu moli amoniaku.",
+    "en": "Calculate the change in entalpy during the formation of one mole of ammonia, during the decomposition of two moles of ammonia and during the formation of six moles of ammonia."
+  },
+  "Oblicz średnią szybkość zużywania A, średnią szybkość powstawania B oraz końcowe stężenie B, zakładając jego początkowy brak i stałą objętość.": {
+    "pl": "Oblicz średnią szybkość zużywania A, średnią szybkość powstawania B oraz końcowe stężenie B, zakładając jego początkowy brak i stałą objętość.",
+    "en": "Calculate the average consumption rate A, mean B-scene and final B-scene, assuming its initial absence and constant volume."
+  },
+  "Observe the diminishing marginal increase in reaction rate as the enzyme approaches saturation.": "Obserwować zmniejszający się marginalny wzrost szybkości reakcji, gdy enzym zbliża się do nasycenia.",
+  "Odczytaj objętość odpowiadającą punktowi równoważnikowemu i wartość": "Odliczenie kwoty odpowiadającej punktowi równiania i wartości",
+  "Odczytaj temperaturę optymalną spośród badanych wartości. Wyjaśnij wzrost aktywności w zakresie od 10°C do 30°C oraz jej spadek powyżej 45°C.": {
+    "pl": "Odczytaj temperaturę optymalną spośród badanych wartości. Wyjaśnij wzrost aktywności w zakresie od 10°C do 30°C oraz jej spadek powyżej 45°C.",
+    "en": "Read the optimal temperature of the values tested. Explain the increase in activity from 10°C to 30°C and its decrease above 45°C."
+  },
+  "Official CKE marking scheme": "Oficjalny system znakowania CKE",
+  "Official CKE question bank — Formuła 2015, task 45a": {
+    "pl": "Official CKE question bank — Formuła 2015, task 45a",
+    "en": "Official CKE question bank — Formula 2015, Task 45a"
+  },
+  "Official marking scheme — page 9": "Oficjalny system znakowania strona 9",
+  "Określ kierunek przemiany netto i porównaj szybkości reakcji prostej oraz odwrotnej.": {
+    "pl": "Określ kierunek przemiany netto i porównaj szybkości reakcji prostej oraz odwrotnej.",
+    "en": "Specify the direction of the net transformation and compare the speed of the straight and reverse reactions."
+  },
+  "Określ odczyn wodnych roztworów następujących soli:": "Okólnik odbiegający od innych rostworów nastepujących soli:",
+  "Określ wpływ następujących zmian na równowagową ilość amoniaku:": {
+    "pl": "Określ wpływ następujących zmian na równowagową ilość amoniaku:",
+    "en": "Specify the impact of the following changes on the equilibrium of ammonia:"
+  },
+  "Określ zmianę szybkości reakcji po:": "Określ zmianę zasad postępowania po:",
+  "Oranż metylowy": "Oranż metylowy",
+  "Original CKE examination — June 2023": "Oryginalne badanie CKE czerwiec 2023",
+  "Original archived question and CKE scoring criteria": "Oryginalne zarchiwizowane pytania i kryteria oceny punktacji CKE",
+  "Original examination — May 2022, pages 14–15": "Egzamin pierwotny w maju 2022 r., s. 14.",
+  "Original examination — page 10": "Egzamin pierwotny strona 10",
+  "Original examination — page 5": "Egzamin pierwotny strona 5",
+  "Original examination — page 6": "Egzamin pierwotny na stronie 6",
+  "Original exercises with proposed scoring. Assume 25°C and ideal dilute-solution behaviour.": "Oryginalne ćwiczenia z proponowanym punktażem. Przyjmij 25 ° C i idealne zachowanie roztworu rozcieńczalnika.",
+  "Original exercises with proposed scoring. Assume 25°C and the ordinary dilute-solution approximations.": "Oryginalne ćwiczenia z proponowanym punktacji. Przyjmij 25 ° C i zwykłe przybliżenia roztworu rozcieńczalnika.",
+  "Original practice: 24 points, including 3 supplementary biochemistry points. Historical practice: 3 points.": "Oryginalna praktyka: 24 punkty, w tym 3 dodatkowe punkty biochemii. Praktyka historyczna: 3 punkty.",
+  "Original practice: 24 points, including 3 supplementary points. Historical practice: 4 points.": "Praktyka oryginalna: 24 punktów, w tym 3 punkty uzupełniające. Praktyka historyczna: 4 punkty.",
+  "Original practice: 24 points, including 6 supplementary points. Historical examination: 2 points. Additional CKE question-bank exercise.": "Oryginalna praktyka: 24 punktów, w tym 6 punktów dodatkowych. Historyczne badanie: 2 punktów. Dodatkowe CKE question- bank ćwiczenia.",
+  "Ostwald's law": "Prawo Ostwalda",
+  "Otrzymano następującą zależność:": "Otrzymano nastepująca zaległość:",
+  "Overall reaction order": "Ogólna kolejność reakcji",
+  "Oxides, hydroxides and amphoterism": "Tlenki, wodorotlenki i amfoteryzm",
+  "Part IV — Authentic CKE examination practice": "Część IV: Autentyczna praktyka egzaminacyjna CKE",
+  "Part VII — Interactive buffer laboratory": "Część VII Interaktywne laboratorium buforowe",
+  "Part VII — Interactive enzyme kinetics laboratory": "Część VII Interaktywne laboratorium kinetyki enzymów",
+  "Percentage dissociation": "Procent dysocjacji",
+  "Physiological bicarbonate buffer [ADV]": "Bufor dwuwęglanowy fizjologiczny [ADV]",
+  "Początkowe stężenia wynoszą:": "Poczęte stany wychodzące:",
+  "Początkowe stężenia:": "Poczętne stwardnienie:",
+  "Początkowe stężenie substratu wynosi 0,8 mol/dm³.": {
+    "pl": "Początkowe stężenie substratu wynosi 0,8 mol/dm³.",
+    "en": "The initial concentration of the substrate is 0.8 mol/dm3."
+  },
+  "Podczas całkowitego utleniania jednego mola glukozy wydziela się około 2803 kJ energii w postaci ciepła w warunkach spalania przy stałym ciśnieniu.": {
+    "pl": "Podczas całkowitego utleniania jednego mola glukozy wydziela się około 2803 kJ energii w postaci ciepła w warunkach spalania przy stałym ciśnieniu.",
+    "en": "During the total oxidation of one mole of glucose, approximately 2803 kJ of heat-based energy is emitted at constant pressure."
+  },
+  "Podwyższenie temperatury przy stałej objętości.": {
+    "pl": "Podwyższenie temperatury przy stałej objętości.",
+    "en": "Increase in temperature at constant volume."
+  },
+  "Pojemność buforowa": "Pojemność buforowa",
+  "Pomiń pojemność cieplną kalorymetru i straty ciepła.": {
+    "pl": "Pomiń pojemność cieplną kalorymetru i straty ciepła.",
+    "en": "Skip calorimeter thermal capacity and heat loss."
+  },
+  "Pompa sodowo-potasowa przeprowadziła": {
+    "pl": "Pompa sodowo-potasowa przeprowadziła",
+    "en": "The sodium potassium pump was carried out"
+  },
+  "Porównaj ilość energii oraz ilość CO₂ powstających podczas spalania jednakowych objętości zimowego i letniego LPG.": {
+    "pl": "Porównaj ilość energii oraz ilość CO₂ powstających podczas spalania jednakowych objętości zimowego i letniego LPG.",
+    "en": "Compare the amount of energy and CO2 generated during the combustion of the same volume of winter and summer LPG."
+  },
+  "Porównaj wartości pH roztworów 1 i 2, 2 i 3 oraz 3 i 4.": {
+    "pl": "Porównaj wartości pH roztworów 1 i 2, 2 i 3 oraz 3 i 4.",
+    "en": "Compare pH values of solutions 1 and 2, 2 and 3, 3 and 4."
+  },
+  "Pozostałe warunki są stałe.": {
+    "pl": "Pozostałe warunki są stałe.",
+    "en": "The other conditions are permanent."
+  },
+  "Prawo Hessa": "Prawo Hessa",
+  "Precipitation": "Precypitacja",
+  "Produkt pośredni": "Produkt złożony",
+  "Propane": "Propan",
+  "Protein and amino acid protonation": "Proteina i proteina aminokwasowa",
+  "Proton acceptor": "Proton accessitor",
+  "Proton donor": "Dawca protonów",
+  "Przesunięcie równowagi": "Przełączenie równinagi",
+  "Przewodnictwo elektryczne": "Przewodzenie energii elektrycznej",
+  "Przy stałej temperaturze i objętości oblicz stosunek szybkości syntezy po zużyciu połowy początkowej ilości jodu do szybkości początkowej.": {
+    "pl": "Przy stałej temperaturze i objętości oblicz stosunek szybkości syntezy po zużyciu połowy początkowej ilości jodu do szybkości początkowej.",
+    "en": "At constant temperature and volume, calculate the ratio of the synthesis rate after the consumption of half of the initial iodine to the initial rate."
+  },
+  "Przyjmij następujące średnie energie wiązań:": "Przyjąć najgłębsze źródła energii:",
+  "Punkt końcowy": "Punkt koñcowyCity in Germany",
+  "Punkt połowicznego zmiareczkowania": {
+    "pl": "Punkt połowicznego zmiareczkowania",
+    "en": "Half-moderate point"
+  },
+  "Punkt równoważnikowy": "Punkt równiania",
+  "Punkt równoważnikowy podczas miareczkowania słabego kwasu jednoprotonowego osiągnięto po dodaniu 30 cm³ NaOH.": {
+    "pl": "Punkt równoważnikowy podczas miareczkowania słabego kwasu jednoprotonowego osiągnięto po dodaniu 30 cm³ NaOH.",
+    "en": "The equivalency point during titration of weak monoprotonic acid was reached after adding 30 cm3 NaOH."
+  },
+  "Rate constant": "Stała stawka",
+  "Rate law": "Prawo dotyczące stóp procentowych",
+  "Rate-limiting step": "Etap ograniczający ratę",
+  "Reaction direction [ADV]": "Kierunek reakcji [ADV]",
+  "Reaction enthalpy": "Entalpia reakcji",
+  "Reaction extent": "Zakres reakcji",
+  "Reaction mechanism": "Mechanizm reagowania",
+  "Reaction order": "Rozkaz reakcji",
+  "Reaction order and concentration–time graphs": "Kolejność reakcji i stężenie wykresy czasu",
+  "Reaction quotient": "Współczynnik reakcji",
+  "Reaction rates and rate laws": "Wskaźniki reakcji i przepisy dotyczące stóp procentowych",
+  "Reakcja biosyntezy charakteryzuje się zmianą energii swobodnej:": "Reakcja biosyntezy characteryzuje się zmienia energetycznie swobodna:",
+  "Reakcja egzotermiczna": "Reakcja egotermiczna",
+  "Reakcja endotermiczna": "Reakcja endotermiczna",
+  "Reakcja odwracalna": "Reaksja odwracalna",
+  "Reakcja odwrotna": "Reakcja odwrotna",
+  "Reakcja prosta": "Reakcja prosta",
+  "Reakcja:": "Reakcja:",
+  "Reguła przekory": {
+    "pl": "Reguła przekory",
+    "en": "The Rule of Perverseness"
+  },
+  "Remaining hydronium — 0.2 mmol, distributed in 50 mL.": "Pozostające hydronium 0, 2 mmol, rozprowadzane w 50 ml.",
+  "Reverse equilibrium constant": "Stała równowagi wstecznej",
+  "Reverse reaction": "Reakcja wsteczna",
+  "Reversible biochemical reactions": "Odwracalne reakcje biochemiczne",
+  "Reversible reaction": "Reakcja odwracalna",
+  "Rozpatrz reakcję syntezy amoniaku:": "Rozpatruję muzykę amoniak:",
+  "Rozpatrz reakcję:": "Rozpatr reaktuje:",
+  "Rozstrzygnij, czy obniżenie temperatury spowoduje zwiększenie równowagowego stężenia amoniaku oraz zwiększenie szybkości jego syntezy. Uzasadnij obie odpowiedzi.": {
+    "pl": "Rozstrzygnij, czy obniżenie temperatury spowoduje zwiększenie równowagowego stężenia amoniaku oraz zwiększenie szybkości jego syntezy. Uzasadnij obie odpowiedzi.",
+    "en": "Determine whether lowering the temperature will increase the equilibrium of ammonia concentrations and increase the rate of synthesis."
+  },
+  "Roztwór MgCl₂ posiada stężenie 0,15 mol/dm³.": "Rozwór MgCl architektura 0,15 mol / dm ³.",
+  "Roztwór buforowy": "Roztwór buforowy",
+  "Roztwór mocnego kwasu o objętości 50 cm³ i pH równym 2 rozcieńczono do objętości 2 dm³.": "Rozwójr moongo kwasu o objetości 50 cm ³ i pH równnym 2 rozgałęzionym do objetości 2 zł.",
+  "Roztwór mocnego kwasu o pH 4 i objętości 20 cm³ rozcieńczono do objętości 50 cm³. Wyznacz końcowe pH z dokładnością do jednego miejsca po przecinku.": {
+    "pl": "Roztwór mocnego kwasu o pH 4 i objętości 20 cm³ rozcieńczono do objętości 50 cm³. Wyznacz końcowe pH z dokładnością do jednego miejsca po przecinku.",
+    "en": "The solution of strong acid with pH 4 and a volume of 20 cm3 has been diluted to a volume of 50 cm3. Determine the final pH to one decimal place."
+  },
+  "Roztwór octanu sodu posiada stężenie 0,1 mol/dm³.": "Rozporządzenie octanu sodu posiada stan 0,1 mol / dm ³.",
+  "Roztwór posiada pH równe 3,5.": "Roztwor posiada pH równe 3,5.",
+  "Ruchliwość jonowa": "Ruchliwość jonowa",
+  "Rząd reakcji": "Rzed reakcji",
+  "Równanie jonowe skrócone": "Równinie jonowe skrócone",
+  "Równanie kinetyczne": "Równinie kinetyczne",
+  "Równanie kinetyczne syntezy:": "Równinie kinetyczne syntezy:",
+  "Równowaga chemiczna": "Równowaga chemiczna",
+  "Równowaga dynamiczna": "Równowaga dynamiczna",
+  "Równowaga heterogeniczna": "Równowaga heterogeneczna",
+  "Równowaga homogeniczna": "Równowaga homogeniczna",
+  "Równowaga kwasowo-zasadowa": "Równowaga kwasowo- zasadowa",
+  "Salt hydrolysis": "Hydroliza soli",
+  "Scaled reaction equation": "Równanie reakcji skalowanej",
+  "Skorzystaj z równania:": "Skorzysta z równin:",
+  "Small-dissociation approximation": "Niewielkie zbliżenie dysocjacji",
+  "Spectator ion": "Jon spektratora",
+  "Sprzężenie energetyczne": "Sprzedaż energii elektrycznej",
+  "Sprzężona zasada": "Sprzedaż zasada",
+  "Sprzężony kwas": "Skupiony kwas",
+  "Stan przejściowy": "Stan przebojowy",
+  "Standard Gibbs energy [ADV]": "Standardowa energia Gibbs [ADV]",
+  "State function": "Funkcja państwa",
+  "Stała Michaelisa": {
+    "pl": "Stała Michaelisa",
+    "en": "Michaelis' constant"
+  },
+  "Stała dysocjacji": {
+    "pl": "Stała dysocjacji",
+    "en": "Dissociation constant"
+  },
+  "Stała równowagi": {
+    "pl": "Stała równowagi",
+    "en": "Balance constant"
+  },
+  "Stała szybkości nieodwracalnej reakcji pierwszego rzędu wynosi:": {
+    "pl": "Stała szybkości nieodwracalnej reakcji pierwszego rzędu wynosi:",
+    "en": "The rate constant of the irreversible first-order reaction shall be:"
+  },
+  "Stała szybkości reakcji": {
+    "pl": "Stała szybkości reakcji",
+    "en": "Response rate constants"
+  },
+  "Stopień dysocjacji": "Stopień dysocjacji",
+  "Strong acid dilution": "Silne rozcieńczanie kwasu",
+  "Strong and weak acids and bases": "Silne i słabe kwasy i zasady",
+  "Strong electrolyte": "Silny elektrolit",
+  "Strącanie osadu": "Strąkanie osadu",
+  "Stężenie (mol/dm³)": "Stopień (mol / dm ³)",
+  "Stężenie początkowe słabego kwasu jednoprotonowego wynosi 0,1 mol/dm³, a stopień dysocjacji 4%.": {
+    "pl": "Stężenie początkowe słabego kwasu jednoprotonowego wynosi 0,1 mol/dm³, a stopień dysocjacji 4%.",
+    "en": "The initial concentration of weak monoprotonic acid is 0.1 mol/dm3 and the degree of dissociation is 4%."
+  },
+  "Substancja amfiprotyczna": "Substancja amfiprofilna",
+  "Substrate concentration [S]": "Stężenie podłoża [S]",
+  "Summer LPG": "Letni LPG",
+  "Summer: CO₂ mass 1.7 kg": "Lato: masa CO2 1,7 kg",
+  "Summer: Energy 27.9 MJ": "Lato: Energia 27.9 MJ",
+  "Szybkość reakcji": "Szybkość reakcji",
+  "Słaby elektrolit": {
+    "pl": "Słaby elektrolit",
+    "en": "Weak electrolyte"
+  },
+  "Słaby kwas jednoprotonowy posiada stężenie 0,2 mol/dm³ oraz stałą dysocjacji:": {
+    "pl": "Słaby kwas jednoprotonowy posiada stężenie 0,2 mol/dm³ oraz stałą dysocjacji:",
+    "en": "Weak monoprotonic acid has a concentration of 0.2 mol/dm3 and a constant dissociation:"
+  },
+  "Słaby kwas jednoprotonowy posiada stężenie początkowe 0,25 mol/dm³. Jego stopień dysocjacji wynosi 2%.": {
+    "pl": "Słaby kwas jednoprotonowy posiada stężenie początkowe 0,25 mol/dm³. Jego stopień dysocjacji wynosi 2%.",
+    "en": "Weak monoprotonic acid has an initial concentration of 0.25 mol/dm3. Its degree of dissociation is 2%."
+  },
+  "Temperature, pressure and concentration effects": "Skutki temperatury, ciśnienia i stężenia",
+  "Termochemia": "Termochemia",
+  "The laboratory uses the Henderson–Hasselbalch approximation.": "Laboratorium stosuje przybliżenie Henderson Hasselbalch.",
+  "The next lesson combines logarithms, dissociation, equilibrium and biological homeostasis into one of the most frequently examined areas of chemistry.": "Następna lekcja łączy logarytmy, dysocjację, równowagę i biologiczną homeostazę w jeden z najczęściej analizowanych obszarów chemii.",
+  "Thermochemistry": "Termochemia",
+  "Thermochemistry explains why combustion releases heat, why some reactions absorb energy, how chemical energy can be measured and how organisms obtain usable energy from nutrients.": "Termochemia wyjaśnia, dlaczego spalanie uwalnia ciepło, dlaczego niektóre reakcje pochłaniają energię, jak można mierzyć energię chemiczną i jak organizmy uzyskują energię użyteczną z składników odżywczych.",
+  "Thermochemistry, enthalpy and Hess's law": "Termochemia, entalpia i prawo Hessa",
+  "Thermodynamics determines whether a chemical transformation is energetically favourable. Chemical kinetics determines how quickly it occurs.": "Termodynamika określa, czy transformacja chemiczna jest korzystna energetycznie. Kinetyka chemiczna określa, jak szybko zachodzi.",
+  "Thermodynamics determines whether a transformation is energetically favourable. Kinetics determines how quickly it occurs. Understanding both is essential to controlling chemical reactions and biological metabolism.": "Termodynamika określa, czy transformacja jest korzystna energetycznie. Kinetyka określa, jak szybko to się dzieje. Zrozumienie obu jest niezbędne do kontrolowania reakcji chemicznych i biologicznego metabolizmu.",
+  "These ions enable electrical conduction, acid–base reactions, precipitation, electrochemical processes and the electrical activity of living cells.": "Jony te umożliwiają przewodzenie elektryczne, reakcje kwasowo-zasadowe, opady atmosferyczne, procesy elektrochemiczne oraz aktywność elektryczną żywych komórek.",
+  "They determine the properties of countless chemical substances, the activity of enzymes, the electrical charge of proteins, digestion and the maintenance of physiological homeostasis.": "Określają właściwości niezliczonych substancji chemicznych, aktywność enzymów, ładunek elektryczny białek, trawienie i utrzymanie fizjologicznej homeostazy.",
+  "This authentic examination question tests the crucial distinction between thermodynamics and kinetics. Both the question and its scoring criteria are available in the examination archive.": "To autentyczne pytanie testuje zasadnicze rozróżnienie pomiędzy termodynamiką a kinetyką. Zarówno pytanie, jak i kryteria oceny są dostępne w archiwum egzaminacyjnym.",
+  "This examination problem combines density, molar mass, weighted averages, combustion stoichiometry and thermochemistry. The question and scoring criteria were verified against the published examination archive.": "Ten problem badania łączy gęstość, masę molową, średnie ważone, stochiometria spalania i termochemia. Kryteria pytania i punktacji zostały zweryfikowane w stosunku do opublikowanego archiwum badania.",
+  "This is an authentic CKE preparation exercise rather than a question from a specific examination session.": "Jest to raczej autentyczne ćwiczenie przygotowujące CKE niż pytanie z konkretnej sesji egzaminacyjnej.",
+  "This lesson integrates equilibrium, logarithms, stoichiometry and physiological homeostasis.": "Lekcja ta integruje równowagę, logarytmy, stechiometrię i homeostazę fizjologiczną.",
+  "This lesson integrates logarithms, chemical equilibrium, electrolytic dissociation and stoichiometry.": "Lekcja ta integruje logarytmy, równowagę chemiczną, elektrolityczną dysocjację i stechiometrię.",
+  "Titrant": "Tytuł",
+  "Titration": "Dostosowanie",
+  "Titration curve": "Krzywa dawkowania",
+  "Today we connect thermodynamics from Lesson 33 with stoichiometry from Lesson 57 and the molecular foundations of metabolism.": "Dziś łączymy termodynamikę z Lekcji 33 z stechiometrią z Lekcji 57 i molekularnymi fundamentami metabolizmu.",
+  "Today we integrate thermochemistry, kinetics, stoichiometry and mathematical modelling.": "Dzisiaj integrujemy termochemię, kinetykę, stechiometrię i modelowanie matematyczne.",
+  "Total component concentration": "Całkowite stężenie składnika",
+  "Transition state": "Stan przejściowy",
+  "Trzykrotnym zwiększeniu stężenia B.": "Trójkrotny termin składania informacji B.",
+  "Udział molowy butanu": {
+    "pl": "Udział molowy butanu",
+    "en": "Molecular Butane Share"
+  },
+  "Udział molowy propanu": {
+    "pl": "Udział molowy propanu",
+    "en": "Molecular share of propane"
+  },
+  "Understanding electrolytes is essential before studying pH, chemical equilibrium and electrochemistry.": "Zrozumienie elektrolitów jest niezbędne przed badaniem pH, równowagi chemicznej i elektrochemii.",
+  "Understanding kinetics is fundamental to industrial chemistry, pharmaceutical development, enzymology, metabolism and biological ageing research.": "Zrozumienie kinetyki ma zasadnicze znaczenie dla chemii przemysłowej, rozwoju farmaceutycznego, enzymologii, metabolizmu i badań nad starzeniem się biologicznym.",
+  "Undissociated acid": "Kwas niezdysocjacyjny",
+  "Ustal, która zasada była miareczkowana. Uzasadnij odpowiedź na podstawie wykresu.": {
+    "pl": "Ustal, która zasada była miareczkowana. Uzasadnij odpowiedź na podstawie wykresu.",
+    "en": "Determine which rule was moderated. Justify the answer based on the graph."
+  },
+  "Usuwanie amoniaku z mieszaniny reakcyjnej.": "Zwykłe amoniaku z mieszaniny reakcyjnej.",
+  "Uwzględnij powierzchnię kontaktu, liczbę efektywnych zderzeń i wpływ rozdrobnienia na teoretyczną ilość produktu.": {
+    "pl": "Uwzględnij powierzchnię kontaktu, liczbę efektywnych zderzeń i wpływ rozdrobnienia na teoretyczną ilość produktu.",
+    "en": "Consider contact surface, number of effective collisions and the impact of fragmentation on the theoretical quantity of product."
+  },
+  "Uwzględnij zużywanie tlenu, produkcję CO₂ oraz wpływ pH na powinowactwo hemoglobiny do tlenu.": {
+    "pl": "Uwzględnij zużywanie tlenu, produkcję CO₂ oraz wpływ pH na powinowactwo hemoglobiny do tlenu.",
+    "en": "Consider oxygen consumption, CO2 production, and the effect of pH on the affinity of hemoglobin to oxygen."
+  },
+  "Uzasadnij każdą odpowiedź.": "UZASADNIJ KAŻDĄ ODWOŁAĆ.",
+  "Verification and limitations: both historical questions were checked against original examination page images and archived CKE scoring criteria. The other exercises are original. Calculations use dilute-solution concentration approximations at 25°C. The English dilution illustration is schematic and not drawn to the stated tenfold volume ratio. The full official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: oba pytania historyczne zostały sprawdzone pod kątem oryginalnych obrazów stron egzaminacyjnych i zarchiwizowanych kryteriów punktacji CKE. Pozostałe ćwiczenia są oryginalne. Obliczenia wykorzystują przybliżone stężenie rozcieńczalnika w 25 ° C. Angielska ilustracja rozcieńczania jest schematyczna i nie jest przypisana do określonego dziesięciokrotnego współczynnika głośności. Pełna oficjalna kontrola sylabusu CKE pozostaje nierozstrzygnięta.",
+  "Verification and limitations: historical task 12 and its scoring were verified directly against the examination and marking-scheme screenshots. Other exercises are original. Equilibrium calculations use school-level concentration approximations rather than a full thermodynamic activity model. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 12 i jego punktacja zostały zweryfikowane bezpośrednio przed zrzut ekranu badania i znakowania-schemat. Inne ćwiczenia są oryginalne. Równe obliczenia wykorzystują przybliżenia stężenia w szkołach, a nie pełny model aktywności termodynamicznej. Kompletny oficjalny audyt CKE sylabus pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical tasks 18.1–18.2 were checked against the original May 2022 examination page images and archived scoring criteria. The graphs are approximate educational reconstructions. Physiological calculations and buffer models use simplified assumptions. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 18.1, 18.2 zostały sprawdzone w stosunku do oryginalnych obrazków stron egzaminacyjnych z maja 2022 roku i zarchiwizowanych kryteriów punktowych. Grafy są przybliżone do rekonstrukcji edukacyjnej. Obliczenia fizjologiczne i modele buforowe wykorzystują uproszczone założenia.",
+  "Verification and limitations: historical tasks 9–10 were verified against original examination screenshots and official CKE scoring documents. The other exercises and illustrative graphs are original teaching models. Gibbs-energy and van 't Hoff calculations include supplementary university-level material. The full official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 9% 10 zostały zweryfikowane na podstawie oryginalnych zrzut ekranu egzaminacyjnego i oficjalnych dokumentów punktacji CKE. Inne ćwiczenia i ilustracyjne wykresy są oryginalnymi modelami nauczania. Obliczenia Gibbs- energy i van 't Hoff zawierają dodatkowe materiały university- level. Pełna oficjalna audyt CKE sylabus pozostaje nietknięty.",
+  "Verification and limitations: the June 2025 examination question and CKE preparation exercise were verified against their archived texts and solutions. I did not independently inspect the original PDF page images. Integrated rate laws, detailed Arrhenius calculations and quantitative enzyme kinetics include supplementary material. The full official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: pytanie egzaminacyjne z czerwca 2025 r. oraz ćwiczenie przygotowujące CKE zostały zweryfikowane w oparciu o ich archiwizowane teksty i rozwiązania. Nie sprawdziłem niezależnie oryginalnych obrazów strony PDF. Zintegrowane przepisy dotyczące stawek, szczegółowe obliczenia Arrhenius i ilościowe kinetyki enzym zawierają materiał uzupełniający.",
+  "Verification and limitations: the May 2025 historical question and scoring criteria were verified against the published BiologHelp examination archive; I did not independently inspect the original PDF. The remaining exercises are original. Thermochemical reference values are rounded, diagrams are schematic, and detailed Gibbs-energy calculations are supplementary. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: pytanie historyczne i kryteria punktowe z maja 2025 r. zostały zweryfikowane w stosunku do opublikowanego archiwum badania BilogHelp; nie niezależnie sprawdziłem oryginał pliku PDF. Pozostałe ćwiczenia są oryginalne. Termochemiczne wartości referencyjne są zaokrąglone, schematy są schematyczne, a szczegółowe obliczenia Gibbs- energy są uzupełniające. Kompletny oficjalny audyt sylabusu CKE pozostaje nierozstrzygnięty.",
+  "Verified against page 6 of the original examination and page 9 of the official marking scheme. This task tests the difference between electrolyte strength and concentration.": "Zweryfikowany na stronie 6 badania pierwotnego i stronie 9 urzędowego systemu znakowania. Zadanie to bada różnicę między wytrzymałością elektrolitów a stężeniem.",
+  "Verified against pages 14–15 of the original examination and archived scoring criteria.": "Zweryfikowane na podstawie stron 14 i 15 pierwotnego badania i zarchiwizowanych kryteriów punktowania.",
+  "Verified directly against pages 8–9 of the original examination and pages 6–7 of the official CKE marking scheme. These questions combine reaction quotient, kinetics and equilibrium calculations.": "Zweryfikowane bezpośrednio na stronach 8 i 9 pierwotnego badania oraz na stronach 6 i 7 oficjalnego schematu znakowania CKE. Pytania te łączą w sobie współczynnik reakcji, kinetykę i obliczenia równowagi.",
+  "W ciągu 20 sekund stężenie substratu A zmalało z 0,8 mol/dm³ do 0,3 mol/dm³.": {
+    "pl": "W ciągu 20 sekund stężenie substratu A zmalało z 0,8 mol/dm³ do 0,3 mol/dm³.",
+    "en": "In 20 seconds, substrate A concentrations decreased from 0.8 mol/dm3 to 0.3 mol/dm3."
+  },
+  "W kalorymetrze przeprowadzono reakcję, podczas której temperatura 250 g roztworu wzrosła o 4°C.": {
+    "pl": "W kalorymetrze przeprowadzono reakcję, podczas której temperatura 250 g roztworu wzrosła o 4°C.",
+    "en": "The calorimetre reacted, during which the temperature of 250 g of the solution increased by 4°C."
+  },
+  "W przyjętym modelu hydroliza jednego mola ATP posiada zmianę energii swobodnej:": "W przypadku modelu hydroliza jeden mola ATP posiada zmianę energii swobodej:",
+  "W punkcie połowicznego zmiareczkowania pH wynosiło 3,75.": {
+    "pl": "W punkcie połowicznego zmiareczkowania pH wynosiło 3,75.",
+    "en": "At the half-life point, the pH was 3.75."
+  },
+  "W reaktorze o objętości 1 dm³ umieszczono następujące ilości reagentów:": "W celu zapewnienia 1 dm ³ umieszni nastêpuj ± ce ilotno ¶ ci reagentów:",
+  "W uproszczonym modelu krwi stężenie wodorowęglanów wynosi 24 mmol/L.": {
+    "pl": "W uproszczonym modelu krwi stężenie wodorowęglanów wynosi 24 mmol/L.",
+    "en": "In a simplified blood model, bicarbonate levels are 24 mmol/L."
+  },
+  "We are moving from general chemical laws to systematic inorganic chemistry, applying the principles of equilibrium, acid–base reactions and stoichiometry to individual classes of compounds.": "Przechodzimy od ogólnych przepisów chemicznych do systematycznej chemii nieorganicznej, stosując zasady równowagi, kwaśnych reakcji i stoichiometrii do poszczególnych klas związków.",
+  "We will investigate how biological and chemical systems resist changes in pH and how acid–base reactions can be used to determine unknown concentrations experimentally.": "Zbadamy, w jaki sposób systemy biologiczne i chemiczne opierają się zmianom pH i jak kwaśne reakcje bazowe mogą być stosowane do określenia nieznanych stężeń doświadczalnie.",
+  "We will investigate how much energy chemical reactions release or absorb, why breaking bonds requires energy and how living organisms couple energetically favourable reactions to processes requiring energy.": "Zbadamy, jak wiele reakcji chemicznych energii uwalniać lub absorbować, dlaczego łamanie więzi wymaga energii i jak żywe organizmy łączą energetycznie korzystne reakcje na procesy wymagające energii.",
+  "We will now combine thermochemistry, kinetics and stoichiometry to predict the final composition of reversible chemical systems.": "Teraz połączymy termochemię, kinetykę i stechiometrię, aby przewidzieć ostateczny skład odwracalnych systemów chemicznych.",
+  "Weak acid approximation": "Niewielkie zbliżanie kwasu",
+  "Weak acid — HA": "Słabe kwas CHIHA",
+  "Weak base approximation": "Niewielkie zbliżenie podstawy",
+  "Weak electrolyte": "Słabe elektrolity",
+  "Weak-base approximation": "Zbliżenie podstawy niedoboru",
+  "Winter LPG": "LPG zimowy",
+  "Winter: CO₂ mass 1.6 kg": "Zima: masa CO2 1,6 kg",
+  "Winter: Energy 27.1 MJ": "Zima: Energia 27.1 MJ",
+  "Within the conventional effective buffering range.": "W konwencjonalnym, efektywnym zakresie buforowania.",
+  "Wiązanie": "Wiązanie",
+  "Wskaźnik": "Wskaźnik",
+  "Wskaźnik kwasowo-zasadowy": "Wskaźnik kwasowa- zasadowy",
+  "Wskaż minimalną liczbę moli ATP potrzebną w tym modelu do uzyskania ujemnej wartości": "Włączanie minimalnej liczby moli ATP potrąbruje w tym modelem do uzyskania własnej wartości",
+  "Wskaż mocniejszy kwas, uzasadnij wybór oraz określ wpływ rozcieńczania na stopień dysocjacji obu kwasów.": {
+    "pl": "Wskaż mocniejszy kwas, uzasadnij wybór oraz określ wpływ rozcieńczania na stopień dysocjacji obu kwasów.",
+    "en": "Indicate stronger acid, justify choice and determine the effect of dilution on the degree of dissociation of both acids."
+  },
+  "Wskaż optymalne pH obu enzymów. Określ, który enzym jest lepiej przystosowany do środowiska żołądka. Wyjaśnij, dlaczego zmiana pH może zmniejszać aktywność enzymatyczną.": {
+    "pl": "Wskaż optymalne pH obu enzymów. Określ, który enzym jest lepiej przystosowany do środowiska żołądka. Wyjaśnij, dlaczego zmiana pH może zmniejszać aktywność enzymatyczną.",
+    "en": "Specify which enzyme is better suited to the environment of the stomach. Explain why pH change can reduce enzyme activity."
+  },
+  "Wskaż reakcję egzotermiczną, reakcję endotermiczną oraz określ wpływ katalizatora na przedstawione wartości stałych równowagi.": {
+    "pl": "Wskaż reakcję egzotermiczną, reakcję endotermiczną oraz określ wpływ katalizatora na przedstawione wartości stałych równowagi.",
+    "en": "Indicate the exothermic reaction, the endothermic reaction and determine the effect of the catalyst on the steady equilibrium values presented."
+  },
+  "Wszystkie stężenia wyrażono w mol/dm³.": "Wszystkie stany wyliczone w mol / dm ³.",
+  "Wybierz wskaźnik umożliwiający dokładniejsze przeprowadzenie tego miareczkowania.": {
+    "pl": "Wybierz wskaźnik umożliwiający dokładniejsze przeprowadzenie tego miareczkowania.",
+    "en": "Select an indicator to allow more accurate titration."
+  },
+  "Wydajność równowagowa": "Wydajność równinowej",
+  "Wyjaśnij wpływ zwiększenia zawartości CO₂ na pH przy stałym stężeniu wodorowęglanów.": {
+    "pl": "Wyjaśnij wpływ zwiększenia zawartości CO₂ na pH przy stałym stężeniu wodorowęglanów.",
+    "en": "Explain the effect of increasing CO2 content on pH at constant bicarbonate concentrations."
+  },
+  "Wyjaśnij, dlaczego intensywnie pracujące mięśnie mogą otrzymywać więcej tlenu wskutek zmian miejscowych warunków chemicznych.": "Wyłącznie, zgodnie z intencjami, pracując nad tym, co może mieć wpływ na cały świat, jeśli mają one wpływ na środowisko chemiczne.",
+  "Wyjaśnij, dlaczego na podstawie tej wartości nie można bezpośrednio obliczyć liczby cząsteczek ATP syntetyzowanych przez komórkę.": "Wyłącznie, zgodnie na podstawie tej wartości nie może być pominięte ograniczenie liczenia przez część ATP syntetyzowanych przez Komisję.",
+  "Wyjaśnij, dlaczego rozdrobniony węglan wapnia reaguje szybciej z kwasem solnym niż duży kawałek tej samej substancji o jednakowej masie.": {
+    "pl": "Wyjaśnij, dlaczego rozdrobniony węglan wapnia reaguje szybciej z kwasem solnym niż duży kawałek tej samej substancji o jednakowej masie.",
+    "en": "Explain why crushed calcium carbonate reacts faster with hydrochloric acid than a large piece of the same substance of equal weight."
+  },
+  "Wysycenie enzymu": "Wysycenie enzymu",
+  "Wyznacz początkowy iloraz reakcji i porównaj szybkość syntezy XY z szybkością jego rozpadu.": {
+    "pl": "Wyznacz początkowy iloraz reakcji i porównaj szybkość syntezy XY z szybkością jego rozpadu.",
+    "en": "Determine the initial response quotient and compare the XY synthesis rate with the rate of decay."
+  },
+  "Wyznacz reagent pozostający w nadmiarze, końcowe stężenie odpowiednich jonów oraz pH.": {
+    "pl": "Wyznacz reagent pozostający w nadmiarze, końcowe stężenie odpowiednich jonów oraz pH.",
+    "en": "Determine the reagent remaining in excess, the final concentration of the respective ions and pH."
+  },
+  "Wyznacz równowagowe stężenia X₂ i Y₂.": {
+    "pl": "Wyznacz równowagowe stężenia X₂ i Y₂.",
+    "en": "Set the equilibrium concentrations of X2 and Y2."
+  },
+  "Wyznacz zmianę entalpii reakcji oraz energię aktywacji reakcji w kierunku prostym i odwrotnym, korzystając z podanych poziomów energetycznych.": {
+    "pl": "Wyznacz zmianę entalpii reakcji oraz energię aktywacji reakcji w kierunku prostym i odwrotnym, korzystając z podanych poziomów energetycznych.",
+    "en": "Determine the change in response enthalpy and the energy of activating the reaction in a straight and inverse direction, using the given energy levels."
+  },
+  "XY: Initial (mol/L) 3.5, Equilibrium (mol/L) 3.3": "XY: Początkowy (mol / L) 3,5, Równoważność (mol / L) 3.3",
+  "XY: Początkowa liczba moli 3.5 mol": "XY: Początkowa liczba moli 3,5 mol",
+  "X₂: Initial (mol/L) 1.5, Equilibrium (mol/L) 1.6": "X ∞: Początkowy (mol / l) 1,5, Równowaga (mol / l) 1.6",
+  "X₂: Początkowa liczba moli 1.5 mol": "X --------------------------------------------------: Początkowa liczba moli 1,5 mol",
+  "Y₂: Initial (mol/L) 1.5, Equilibrium (mol/L) 1.6": "Y RRRR: początkowy (mol / l) 1,5, równoważny (mol / l) 1,6",
+  "Y₂: Początkowa liczba moli 1.5 mol": "Y δ: Początkowa liczba moli 1,5 mol",
+  "Zadanie 10 — 2 pkt": {
+    "pl": "Zadanie 10 — 2 pkt",
+    "en": "Task 10 — 2 point"
+  },
+  "Zadanie 18.1 — 1 pkt": {
+    "pl": "Zadanie 18.1 — 1 pkt",
+    "en": "Task 18.1 — 1 point"
+  },
+  "Zadanie 18.2 — 1 pkt": {
+    "pl": "Zadanie 18.2 — 1 pkt",
+    "en": "Task 18.2 — 1 point"
+  },
+  "Zadanie 4. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 4. Chemia i matematyka [3 pkt]",
+    "en": "Task 4. Chemistry and mathematics [3 points]"
+  },
+  "Zadanie 4. Chemia i matematyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 4. Chemia i matematyka [ADV, 3 pkt]",
+    "en": "Task 4. Chemistry and mathematics [ADV, 3 points]"
+  },
+  "Zadanie 5. Fizyka i chemia [3 pkt]": {
+    "pl": "Zadanie 5. Fizyka i chemia [3 pkt]",
+    "en": "Task 5. Physics and chemistry [3 points]"
+  },
+  "Zadanie 7. Biologia i matematyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 7. Biologia i matematyka [ADV, 3 pkt]",
+    "en": "Task 7. Biology and Math [ADV, 3 points]"
+  },
+  "Zadanie 7. Chemia i matematyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 7. Chemia i matematyka [ADV, 3 pkt]",
+    "en": "Task 7. Chemistry and mathematics [ADV, 3 points]"
+  },
+  "Zadanie 8. Biochemia [ADV, 3 pkt]": {
+    "pl": "Zadanie 8. Biochemia [ADV, 3 pkt]",
+    "en": "Task 8. Biochemistry [ADV, 3 pt]"
+  },
+  "Zakres zmiany barwy": "Zakłady zmiany barwy",
+  "Zakładając addytywność objętości, oblicz, ile razy zmniejszyło się stężenie jonów hydroniowych.": {
+    "pl": "Zakładając addytywność objętości, oblicz, ile razy zmniejszyło się stężenie jonów hydroniowych.",
+    "en": "Assuming additive volume, calculate how many times the concentration of hydronium ions has decreased."
+  },
+  "Zapisz równania dysocjacji:": "Zapasz równinania dysocjacji:",
+  "Zapisz równania hydrolizy jonów tam, gdzie zachodzi ona w istotnym stopniu.": "Zapis równiania hydrolizy jonów tam, gdzie zachodzi ona w istotnym stopniu.",
+  "Zapisz równania jonowe skrócone reakcji zachodzących po zmieszaniu wodnych roztworów:": "Zapis równiania jednych skór reaktorów zachodzących po zstąpieniu własnych obrotów:",
+  "Zapisz równanie całkowitego zobojętniania oraz oblicz liczbę moli kwasu i jego stężenie.": {
+    "pl": "Zapisz równanie całkowitego zobojętniania oraz oblicz liczbę moli kwasu i jego stężenie.",
+    "en": "Write the total antacid equation and calculate the number of moles of acid and its concentration."
+  },
+  "Zapisz tabelę zmian stężeń, oblicz równowagowe stężenia reagentów oraz procent początkowej ilości A, który przereagował.": {
+    "pl": "Zapisz tabelę zmian stężeń, oblicz równowagowe stężenia reagentów oraz procent początkowej ilości A, który przereagował.",
+    "en": "Write down the concentration change table, calculate the equilibrium of the reaction concentrations, and the percentage of the initial A that he reacted to."
+  },
+  "Zapisz trzy kolejne równania dysocjacji kwasu ortofosforowego(V), uwzględniając cząsteczki wody i powstające jony hydroniowe.": "Zapisz trzy inne rodzaje dysocjacji kwasu ortofosforowego (V), uznając niektóre rodzaje wody i utrzymując ją w stanie wodnym.",
+  "Zapisz wyrażenia na stężeniowe stałe równowagi następujących reakcji:": {
+    "pl": "Zapisz wyrażenia na stężeniowe stałe równowagi następujących reakcji:",
+    "en": "Save the expressions to the concentration equilibrium constants of the following reactions:"
+  },
+  "Zasada": "Zasada",
+  "Zastosuj prawo Hessa.": "Zastosuj prawo Hessa.",
+  "Zderzenie efektywne": "Zderzenie efektowne",
+  "Zimowy LPG": "LPG zimowy",
+  "Zmieszano 100 cm³ roztworu HCl o stężeniu 0,1 mol/dm³ oraz 150 cm³ roztworu NaOH o stężeniu 0,1 mol/dm³.": {
+    "pl": "Zmieszano 100 cm³ roztworu HCl o stężeniu 0,1 mol/dm³ oraz 150 cm³ roztworu NaOH o stężeniu 0,1 mol/dm³.",
+    "en": "100 cm3 HCl solution of 0,1 mol/dm3 and 150 cc3 NaOH solution of 0,1 mol/dm3 were mixed."
+  },
+  "Zmieszano 20 cm³ roztworu HCl o pH 1,0 z 30 cm³ roztworu NaOH o stężeniu 0,060 mol/dm³.": "Zmieszano 20 cm ³ rożworu HCl o pH 1,0 z 30 cm ³ rożworu NaOH o stÄ żeniu 0,060 mol / dm ³.",
+  "Zmniejszenie objętości reaktora przy stałej temperaturze.": {
+    "pl": "Zmniejszenie objętości reaktora przy stałej temperaturze.",
+    "en": "Reduce reactor volume at constant temperature."
+  },
+  "Zobojętnianie": "Zbojętnianie",
+  "[A] (mol/L)": "[A] (mol / l)",
+  "[B] (mol/L)": "[B] (mol / l)",
+  "constant.": "Stała.",
+  "log₁₀([A⁻]/[HA])": "logarytmiczny ([A] / [HA])",
+  "mmol/L": "mmol / l",
+  "mol/L": "mol / l",
+  "oraz jego sprzężoną zasadę.": {
+    "pl": "oraz jego sprzężoną zasadę.",
+    "en": "And his coupled rule."
+  },
+  "oraz stałą dysocjacji kwasu.": {
+    "pl": "oraz stałą dysocjacji kwasu.",
+    "en": "and the constant dissociation of acid."
+  },
+  "pH relationship at 25°C": "Związek pH w 25 ° C",
+  "pOH": "pOH",
+  "pełnych cykli transportowych.": {
+    "pl": "pełnych cykli transportowych.",
+    "en": "complete transport cycles."
+  },
+  "sprzężonej zasady oraz jej stałą dysocjacji": {
+    "pl": "sprzężonej zasady oraz jej stałą dysocjacji",
+    "en": "the combined principle and its constant dissociation"
+  },
+  "stała równowagi wynosi 5.": {
+    "pl": "stała równowagi wynosi 5.",
+    "en": "the equilibrium constant is 5."
+  },
+  "stężenia równowagowe wynoszą:": "Istniejące również wymieniają:",
+  "van 't Hoff equation [ADV]": "równanie van 't Hoff [ADV]",
+  "vocostudy.com": "vococstudy.com",
+  "µmol/min": "µmol / min",
+  "– AgNO₃ i NaCl.": "XiagNO Xavi NaCl.",
+  "– BaCl₂ i Na₂SO₄.": "{C: $aaccff} Tłumaczenie:",
+  "– HCl i KOH.": "HANDLU I KOH."
 }

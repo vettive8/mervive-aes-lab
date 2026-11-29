@@ -54,10 +54,16 @@
   56:["n = m/M",["m (g)",0,100,1,36],["M (g/mol)",1,100,1,18]],
   57:["2 H₂ + O₂ → 2 H₂O",["n(H₂) (mol)",0,10,.5,3],["n(O₂) (mol)",0,5,.5,2]],
   58:["c = n/V",["n (mol)",0,2,.05,.5],["V (dm³)",.1,2,.1,1]],
+  59:["HA ⇌ H⁺ + A⁻ · [A⁻] = αc₀",["α (%)",0,100,1,20],["c₀ (mol/dm³)",.01,.1,.01,.05]],
+  60:["HCl · pH ≈ −log₁₀(c₀/D)",["D",1,100,1,10]],
+  61:["CH₃COOH / CH₃COO⁻ · pH ≈ pKₐ + log₁₀(r)",["r",.1,10,.1,1]],
+  62:["A → B → C · ΔH = ΔH₁ + ΔH₂",["ΔH₁ (kJ/mol)",-100,100,5,-40],["ΔH₂ (kJ/mol)",-100,100,5,15]],
+  63:["[A] = [A]₀ exp(−kt)",["t (s)",0,60,1,10],["k (s⁻¹)",.01,.2,.01,.1]],
+  64:["A ⇌ B · Q = [B]/[A]",["[B]/([A]+[B]) (%)",1,99,1,50],["K",.5,5,.5,2]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,45:/photon|foton/i,46:/de Broglie/i,47:/half.life|połowicznego/i,48:/time dilation|dylatac/i,49:/mixture|mieszanin/i,50:/isotop|izotop/i,51:/quantum number|liczb.*kwantow/i,52:/period|okres/i,53:/electronegativ|elektroujem/i,54:/VSEPR/i,55:/water|wod/i,56:/molar mass|masa molowa/i,57:/limiting|ograniczaj/i,58:/molar|molow/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,45:/photon|foton/i,46:/de Broglie/i,47:/half.life|połowicznego/i,48:/time dilation|dylatac/i,49:/mixture|mieszanin/i,50:/isotop|izotop/i,51:/quantum number|liczb.*kwantow/i,52:/period|okres/i,53:/electronegativ|elektroujem/i,54:/VSEPR/i,55:/water|wod/i,56:/molar mass|masa molowa/i,57:/limiting|ograniczaj/i,58:/molar|molow/i,59:/dissociation|dysocjac/i,60:/pH/i,61:/Henderson|bufor|buffer/i,62:/Hess/i,63:/first.order|pierwszego rzędu|kinetic|kinety/i,64:/quotient|iloraz/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -100,6 +106,12 @@
     56:[["Masa próbki","Masa molowa"],["Sample mass","Molar mass"]],
     57:[["Początkowa ilość wodoru","Początkowa ilość tlenu"],["Initial hydrogen","Initial oxygen"]],
     58:[["Ilość substancji rozpuszczonej","Objętość roztworu"],["Amount of solute","Solution volume"]],
+    59:[["Stopień dysocjacji","Początkowe stężenie kwasu"],["Degree of dissociation","Initial acid concentration"]],
+    60:[["Krotność rozcieńczenia"],["Dilution factor"]],
+    61:[["Stosunek stężeń octanu do kwasu"],["Acetate-to-acid concentration ratio"]],
+    62:[["Entalpia pierwszego etapu","Entalpia drugiego etapu"],["First-step enthalpy","Second-step enthalpy"]],
+    63:[["Czas","Stała szybkości reakcji pierwszego rzędu"],["Elapsed time","First-order rate constant"]],
+    64:[["Udział molowy B","Stała równowagi"],["Mole fraction of B","Equilibrium constant"]],
     50:[["Liczba masowa izotopu węgla"],["Carbon isotope mass number"]],
     38:[["Napięcie","Pojemność"],["Voltage","Capacitance"]],
     33:[["Ciepło dostarczone do układu","Praca wykonana przez układ"],["Heat added to the system","Work done by the system"]],
@@ -365,6 +377,28 @@
     case 58:
      xmin=0;xmax=2;ymin=0;ymax=2/b;fn=n=>n/b;dots=[[a,fn(a)]];
      result="c = "+format(fn(a))+" mol/dm³";break;
+    case 59:
+     xmin=0;xmax=100;ymin=0;ymax=b;fn=percent=>percent*b/100;dots=[[a,fn(a)]];
+     result="[A⁻] = "+format(fn(a))+" mol/dm³ · [HA] = "+format(b-fn(a))+" mol/dm³";break;
+    case 60:
+     xmin=0;xmax=100;ymin=0;ymax=4.3;fn=dilution=>dilution>=1?-Math.log10(.01/dilution):NaN;dots=[[a,fn(a)]];
+     result="c₀ = "+format(.01)+" mol/dm³ · pH ≈ "+format(fn(a));break;
+    case 61:
+     xmin=0;xmax=10;ymin=3.5;ymax=6;fn=ratio=>ratio>=.1?4.76+Math.log10(ratio):NaN;dots=[[a,fn(a)]];
+     result="pKₐ = "+format(4.76)+" · pH ≈ "+format(fn(a));break;
+    case 62:
+     xmin=0;xmax=2;ymin=Math.min(0,a,a+b)-10;ymax=Math.max(0,a,a+b)+10;
+     paths=[[[0,0],[1,a],[2,a+b]]];dots=[[0,0],[1,a],[2,a+b]];
+     result="ΔH(A → C) = "+format(a+b)+" kJ/mol";break;
+    case 63:
+     xmin=0;xmax=60;ymin=0;ymax=1;fn=t=>Math.exp(-b*t);dots=[[a,fn(a)]];
+     result="[A]₀ = 1 mol/dm³ · [A] ≈ "+format(fn(a))+" mol/dm³";break;
+    case 64:{
+     xmin=0;xmax=100;ymin=0;ymax=Math.max(6,a/(100-a)+1);
+     fn=percent=>percent<100?percent/(100-percent):NaN;dots=[[a,fn(a)]];paths=[[[0,b],[100,b]]];
+     const direction=Math.abs(fn(a)-b)<1e-9 ? (lang==="pl"?"równowaga":"at equilibrium") : (fn(a)<b?"A → B":"B → A");
+     result="Q = "+format(fn(a))+" · K = "+format(b)+" · "+direction;break;
+    }
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -374,7 +408,7 @@
     }
     case "wave":xmin=0;xmax=2;ymin=-3.5;ymax=3.5;fn=t=>a*Math.sin(2*Math.PI*b*t);result="A = "+format(a)+"   ·   T = "+format(1/b)+" s   ·   ω ≈ "+format(2*Math.PI*b)+" rad/s";break;
    }
-   if(dots.length===1 && fn){ymin=Math.min(ymin,dots[0][1]-1);ymax=Math.max(ymax,dots[0][1]+1)}
+   if(!(model>=59 && model<=64) && dots.length===1 && fn){ymin=Math.min(ymin,dots[0][1]-1);ymax=Math.max(ymax,dots[0][1]+1)}
    const X=x=>42+390*(x-xmin)/(xmax-xmin),Y=y=>178-155*(y-ymin)/(ymax-ymin);
    svg.replaceChildren();
    function node(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const [key,val] of Object.entries(attrs))n.setAttribute(key,val);if(text!==undefined)n.textContent=text;svg.append(n)}
@@ -411,7 +445,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"],45:["λ (nm)","E (eV)"],46:["v (10⁶ m/s)","λ (nm)"],47:["t (h)","N/N₀ (%)"],48:["β","γ"],49:["m₁ (g)","w₁ (%)"],50:["A","N"],51:["n","Nₘₐₓ"],52:["Z","e⁻ (n = 3)"],53:["χ₁","Δχ"],54:["E","θ (°)"],55:["n (mol)","Q (kJ)"],56:["m (g)","n (mol)"],57:["n(H₂) (mol)","n(H₂O) (mol)"],58:["n (mol)","c (mol/dm³)"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"],45:["λ (nm)","E (eV)"],46:["v (10⁶ m/s)","λ (nm)"],47:["t (h)","N/N₀ (%)"],48:["β","γ"],49:["m₁ (g)","w₁ (%)"],50:["A","N"],51:["n","Nₘₐₓ"],52:["Z","e⁻ (n = 3)"],53:["χ₁","Δχ"],54:["E","θ (°)"],55:["n (mol)","Q (kJ)"],56:["m (g)","n (mol)"],57:["n(H₂) (mol)","n(H₂O) (mol)"],58:["n (mol)","c (mol/dm³)"],59:["α (%)","[A⁻] (mol/dm³)"],60:["D","pH"],61:["r","pH"],62:["A → B → C","H − H(A) (kJ/mol)"],63:["t (s)","[A] (mol/dm³)"],64:["B (%)","Q, K"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);

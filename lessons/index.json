@@ -358,5 +358,41 @@
     "pl": "Lekcja 58 · Roztwory, rozpuszczalność i stężenie",
     "en": "Lesson 58 · Solutions, solubility and concentration",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-59",
+    "pl": "Lekcja 59 · Elektrolity i dysocjacja elektrolityczna",
+    "en": "Lesson 59 · Electrolytes and electrolytic dissociation",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-60",
+    "pl": "Lekcja 60 · Kwasy, zasady i pH",
+    "en": "Lesson 60 · Acids, bases and pH",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-61",
+    "pl": "Lekcja 61 · Roztwory buforowe, hydroliza soli i miareczkowanie kwasowo-zasadowe",
+    "en": "Lesson 61 · Buffer solutions, salt hydrolysis and acid–base titration",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-62",
+    "pl": "Lekcja 62 · Termochemia, entalpia i prawo Hessa",
+    "en": "Lesson 62 · Thermochemistry, enthalpy and Hess’s law",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-63",
+    "pl": "Lekcja 63 · Kinetyka chemiczna i kataliza",
+    "en": "Lesson 63 · Chemical kinetics and catalysis",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-64",
+    "pl": "Lekcja 64 · Równowaga chemiczna i reguła przekory",
+    "en": "Lesson 64 · Chemical equilibrium and Le Chatelier’s principle",
+    "prompt": "n"
   }
 ]
