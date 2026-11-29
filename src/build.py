@@ -41,7 +41,7 @@ for i,r in enumerate(ROWS):
     slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
     content=localize(content,translations)
     if slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
-    if slug in {f'lesson-{n}' for n in range(8,51)}:
+    if slug in {f'lesson-{n}' for n in range(8,59)}:
         content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
     nav=''
     for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:

@@ -46,10 +46,18 @@
   48:["γ = 1/√(1 − β²)",["β = v/c",0,.99,.01,.6]],
   49:["w = m₁/(m₁ + m₂)",["m₁ (g)",0,100,1,20],["m₂ (g)",1,100,1,80]],
   50:["ᴬ₆C · N = A − 6",["A",12,14,1,12]],
+  51:["Nₘₐₓ = 2n²",["n",1,7,1,2]],
+  52:["Na → Mg → Al → Si → P → S → Cl → Ar",["Z",11,18,1,11]],
+  53:["Δχ = |χ₁ − χ₂|",["χ₁",.8,4,.1,2.1],["χ₂",.8,4,.1,3.5]],
+  54:["CH₄ · NH₃ · H₂O",["E",0,2,1,0]],
+  55:["Q = n ΔHᵥₐₚ · H₂O (100 °C)",["n (mol)",0,4,.1,1]],
+  56:["n = m/M",["m (g)",0,100,1,36],["M (g/mol)",1,100,1,18]],
+  57:["2 H₂ + O₂ → 2 H₂O",["n(H₂) (mol)",0,10,.5,3],["n(O₂) (mol)",0,5,.5,2]],
+  58:["c = n/V",["n (mol)",0,2,.05,.5],["V (dm³)",.1,2,.1,1]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,45:/photon|foton/i,46:/de Broglie/i,47:/half.life|połowicznego/i,48:/time dilation|dylatac/i,49:/mixture|mieszanin/i,50:/isotop|izotop/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,45:/photon|foton/i,46:/de Broglie/i,47:/half.life|połowicznego/i,48:/time dilation|dylatac/i,49:/mixture|mieszanin/i,50:/isotop|izotop/i,51:/quantum number|liczb.*kwantow/i,52:/period|okres/i,53:/electronegativ|elektroujem/i,54:/VSEPR/i,55:/water|wod/i,56:/molar mass|masa molowa/i,57:/limiting|ograniczaj/i,58:/molar|molow/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -84,6 +92,14 @@
     47:[["Czas","Okres półtrwania"],["Elapsed time","Half-life"]],
     48:[["Prędkość jako ułamek prędkości światła"],["Speed as a fraction of light speed"]],
     49:[["Masa pierwszego składnika","Masa drugiego składnika"],["Mass of first component","Mass of second component"]],
+    51:[["Główna liczba kwantowa"],["Principal quantum number"]],
+    52:[["Liczba atomowa w trzecim okresie"],["Atomic number in period three"]],
+    53:[["Elektroujemność atomu 1","Elektroujemność atomu 2"],["Electronegativity of atom 1","Electronegativity of atom 2"]],
+    54:[["Liczba wolnych par na atomie centralnym"],["Lone pairs on the central atom"]],
+    55:[["Liczba moli odparowanej wody"],["Amount of water vaporized"]],
+    56:[["Masa próbki","Masa molowa"],["Sample mass","Molar mass"]],
+    57:[["Początkowa ilość wodoru","Początkowa ilość tlenu"],["Initial hydrogen","Initial oxygen"]],
+    58:[["Ilość substancji rozpuszczonej","Objętość roztworu"],["Amount of solute","Solution volume"]],
     50:[["Liczba masowa izotopu węgla"],["Carbon isotope mass number"]],
     38:[["Napięcie","Pojemność"],["Voltage","Capacitance"]],
     33:[["Ciepło dostarczone do układu","Praca wykonana przez układ"],["Heat added to the system","Work done by the system"]],
@@ -319,6 +335,36 @@
     case 50:
      xmin=11;xmax=15;ymin=0;ymax=9;
      dots=[[a,a-6]];result="C-"+a+"   ·   Z = 6   ·   N = "+(a-6);break;
+    case 51:
+     xmin=0;xmax=8;ymin=0;ymax=100;dots=[[a,2*a*a]];
+     result=lang==="pl" ? "Maksymalna liczba elektronów" : "Maximum number of electrons";
+     result+=" = "+2*a*a;break;
+    case 52:{
+     const element=["Na","Mg","Al","Si","P","S","Cl","Ar"][a-11];
+     xmin=10;xmax=19;ymin=0;ymax=9;dots=[[a,a-10]];
+     result=element+" · "+(lang==="pl"?"Elektrony na powłokach":"Electrons per shell")+" = 2, 8, "+(a-10);break;
+    }
+    case 53:
+     xmin=0;xmax=4;ymin=0;ymax=4;fn=chi=>Math.abs(chi-b);dots=[[a,fn(a)]];
+     result="Δχ = "+format(fn(a));break;
+    case 54:{
+     const molecules=["CH₄","NH₃","H₂O"], angles=[109.47,107,104.5];
+     const geometries=lang==="pl"?["tetraedryczna","piramidalna","kątowa"]:["tetrahedral","trigonal pyramidal","bent"];
+     xmin=-.2;xmax=2.2;ymin=100;ymax=111;dots=[[a,angles[a]]];
+     result=molecules[a]+" · "+geometries[a]+" · θ ≈ "+format(angles[a])+"°";break;
+    }
+    case 55:
+     xmin=0;xmax=4;ymin=0;ymax=165;fn=n=>40.65*n;dots=[[a,fn(a)]];
+     result="ΔHᵥₐₚ ≈ 40.65 kJ/mol · Q ≈ "+format(fn(a))+" kJ";break;
+    case 56:
+     xmin=0;xmax=100;ymin=0;ymax=100/b;fn=mass=>mass/b;dots=[[a,fn(a)]];
+     result="n = "+format(fn(a))+" mol";break;
+    case 57:
+     xmin=0;xmax=10;ymin=0;ymax=10;fn=h=>Math.min(h,2*b);dots=[[a,fn(a)]];
+     result="n(H₂O) = "+format(fn(a))+" mol · "+(lang==="pl"?"Pozostaje":"Remaining")+": H₂ = "+format(a-fn(a))+" mol, O₂ = "+format(b-fn(a)/2)+" mol";break;
+    case 58:
+     xmin=0;xmax=2;ymin=0;ymax=2/b;fn=n=>n/b;dots=[[a,fn(a)]];
+     result="c = "+format(fn(a))+" mol/dm³";break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -333,6 +379,24 @@
    svg.replaceChildren();
    function node(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const [key,val] of Object.entries(attrs))n.setAttribute(key,val);if(text!==undefined)n.textContent=text;svg.append(n)}
    function path(points,color,width){node("polyline",{points:points.map(([x,y])=>X(x)+","+Y(y)).join(" "),fill:"none",stroke:color,"stroke-width":width})}
+   if(model===54){
+    const centre=["C","N","O"][a];
+    // Two-dimensional projections of tetrahedral electron domains.
+    const bonds=[[[230,32],[144,135],[244,162],[305,133]],
+     [[142,130],[236,158],[309,130]],[[161,147],[299,147]]][a];
+    for(const [x,y] of bonds){
+     node("line",{x1:230,y1:87,x2:x,y2:y,stroke:"currentColor","stroke-width":3});
+     node("circle",{cx:x,cy:y,r:14,fill:"#5287be"});
+     node("text",{x,y:y+5,fill:"white","text-anchor":"middle"},"H");
+    }
+    node("circle",{cx:230,cy:87,r:20,fill:"#357e76"});
+    node("text",{x:230,y:93,fill:"white","font-size":17,"text-anchor":"middle"},centre);
+    for(let pair=0;pair<a;pair++){
+     const cx=a===1?230:207+46*pair;
+     for(const dx of [-4,4])node("circle",{cx:cx+dx,cy:55,r:3,fill:"currentColor"});
+    }
+    output.value=result;svg.setAttribute("aria-label",result);return;
+   }
    if(model===16){
     const radius=17*a, depth=radius*.24, bottom=172, top=bottom-16*b, cx=225;
     const pl=lang==="pl";
@@ -347,7 +411,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"],45:["λ (nm)","E (eV)"],46:["v (10⁶ m/s)","λ (nm)"],47:["t (h)","N/N₀ (%)"],48:["β","γ"],49:["m₁ (g)","w₁ (%)"],50:["A","N"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"],45:["λ (nm)","E (eV)"],46:["v (10⁶ m/s)","λ (nm)"],47:["t (h)","N/N₀ (%)"],48:["β","γ"],49:["m₁ (g)","w₁ (%)"],50:["A","N"],51:["n","Nₘₐₓ"],52:["Z","e⁻ (n = 3)"],53:["χ₁","Δχ"],54:["E","θ (°)"],55:["n (mol)","Q (kJ)"],56:["m (g)","n (mol)"],57:["n(H₂) (mol)","n(H₂O) (mol)"],58:["n (mol)","c (mol/dm³)"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);

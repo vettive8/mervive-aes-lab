@@ -310,5 +310,53 @@
     "pl": "Lekcja 50 · Budowa atomu, izotopy i jony",
     "en": "Lesson 50 · Atomic structure, isotopes and ions",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-51",
+    "pl": "Lekcja 51 · Konfiguracja elektronowa, orbitale i liczby kwantowe",
+    "en": "Lesson 51 · Electron configuration, orbitals and quantum numbers",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-52",
+    "pl": "Lekcja 52 · Układ okresowy i właściwości okresowe",
+    "en": "Lesson 52 · The periodic table and periodic trends",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-53",
+    "pl": "Lekcja 53 · Wiązania jonowe, kowalencyjne i metaliczne",
+    "en": "Lesson 53 · Ionic, covalent and metallic bonds",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-54",
+    "pl": "Lekcja 54 · Geometria cząsteczek, VSEPR i hybrydyzacja",
+    "en": "Lesson 54 · Molecular geometry, VSEPR and hybridization",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-55",
+    "pl": "Lekcja 55 · Oddziaływania międzycząsteczkowe i właściwości wody",
+    "en": "Lesson 55 · Intermolecular interactions and the properties of water",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-56",
+    "pl": "Lekcja 56 · Mol, masa molowa i stała Avogadra",
+    "en": "Lesson 56 · The mole, molar mass and Avogadro’s constant",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-57",
+    "pl": "Lekcja 57 · Równania reakcji chemicznych i stechiometria",
+    "en": "Lesson 57 · Chemical equations and stoichiometry",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-58",
+    "pl": "Lekcja 58 · Roztwory, rozpuszczalność i stężenie",
+    "en": "Lesson 58 · Solutions, solubility and concentration",
+    "prompt": "n"
   }
 ]

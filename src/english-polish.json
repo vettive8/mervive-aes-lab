@@ -8580,5 +8580,1217 @@
     "pl": "— Pochłonięcie fotonu powoduje wzbudzenie elektronowe barwnika. Energia wzbudzenia może zostać przekazana do centrum reakcji, w którym następuje rozdzielenie ładunków i inicjacja transportu elektronów, umożliwiającego dalsze przemiany energetyczne.",
     "en": "— The absorption of photon produces electron-like dye. The energy of excitation can be transferred to the reaction centre, where the loads are separated and the transport of electrons initiated, allowing further energy transformations."
   },
-  "— f₀=5·10¹⁴ Hz. Nachylenie wykresu: h≈3,315·10⁻¹⁹/(5·10¹⁴)=6,63·10⁻³⁴ J·s. W=hf₀≈3,315·10⁻¹⁹ J≈2,07 eV.": "Nachylenie: h = 3,315 · 10 = 6,63 · 10 = 10 = 3,3H · s. W = hf = 3,315 · 10 = 2,07 eV."
+  "— f₀=5·10¹⁴ Hz. Nachylenie wykresu: h≈3,315·10⁻¹⁹/(5·10¹⁴)=6,63·10⁻³⁴ J·s. W=hf₀≈3,315·10⁻¹⁹ J≈2,07 eV.": "Nachylenie: h = 3,315 · 10 = 6,63 · 10 = 10 = 3,3H · s. W = hf = 3,315 · 10 = 2,07 eV.",
+  "1. Do nonpolar molecules experience intermolecular attraction?": "1. Czy molekuły niepolarne doświadczają przyciągania międzymolekularnego?",
+  "1. Elektron walencyjny litu znajduje się bliżej czy dalej od jądra niż elektron walencyjny sodu?": "1. Elektron walencyjny litu zawiera bliską datę od dnia jego wejścia w życie?",
+  "1. How many electron domains does a triple bond represent?": "1. Ile domen elektronów reprezentuje potrójne wiązanie?",
+  "1. How many orbitals are present in a d subshell?": "1. Ile orbitali znajduje się w podpowłoce d?",
+  "1. How many particles are contained in one mole?": "1. Ile cząsteczek znajduje się w jednym pieprzyku?",
+  "1. Promień kationu w porównaniu z promieniem jego atomu.": "1. Przedstawienie kationu w porówniu z promocją jego atomu.",
+  "1. Rodzaj wiązań łączących sąsiednie cząsteczki wody w lodzie.": {
+    "pl": "1. Rodzaj wiązań łączących sąsiednie cząsteczki wody w lodzie.",
+    "en": "1. Type of bonds connecting adjacent water molecules in ice."
+  },
+  "1. What is the difference between solubility and mass percentage?": "1. Jaka jest różnica między rozpuszczalnością a masą procentową?",
+  "1. What may be changed when balancing an equation?": "1. Co może być zmienione podczas równoważenia równania?",
+  "1. Which atom is larger: Li or K?": "1. Który atom jest większy: Li czy K?",
+  "1. Why do stable chemical bonds form?": "1. Dlaczego tworzą się stabilne wiązania chemiczne?",
+  "10. At what temperature is liquid water approximately most dense?": "10. W jakiej temperaturze woda płynna jest w przybliżeniu najgęstsza?",
+  "10. Does fluorine release more energy than chlorine when accepting an isolated electron?": "10. Czy fluor uwalnia więcej energii niż chlor przy przyjmowaniu izolowanego elektronu?",
+  "10. Does molar volume depend on temperature?": "10. Czy objętość molowa zależy od temperatury?",
+  "10. Is CO₂ a polar molecule?": "10. Czy CO jest cząsteczką polarną?",
+  "10. Two consecutive reaction yields are 80% and 50%. Find overall yield for the same reaction pathway.": "10. Dwa kolejne wyniki reakcji wynoszą 80% i 50%. Znajdź ogólny wynik dla tej samej ścieżki reakcji.",
+  "10. What generally happens to gas solubility when its partial pressure increases?": "10. Co zazwyczaj dzieje się z rozpuszczalnością gazu, gdy jego ciśnienie częściowe wzrasta?",
+  "10. What is the abbreviated configuration of magnesium?": "10. Jaka jest skrócona konfiguracja magnezu?",
+  "10. What is the hybridization of carbon in ethene?": "10. Czym jest hybrydyzacja węgla w eten?",
+  "11. A major ionization-energy jump occurs after the third electron. How many valence electrons does the typical main-group atom possess?": "11. Duży skok jonizacja- energia następuje po trzecim elektronie. Ile elektronów walencyjnych posiada typowy atom grupy głównej?",
+  "11. How many moles of carbon atoms are represented by 3 mol of CO₂?": "11. Ile moli atomów węgla jest reprezentowanych przez 3 mol CO",
+  "11. How many unhybridized p orbitals remain on an sp carbon atom?": "11. Ile niezhybrydyzowanych orbitali p pozostaje na atomie węgla Sp?",
+  "11. What is the empirical formula of C₄H₈O₂?": "11. Jaka jest empiryczna formuła C YOH YOU?",
+  "11. What is the formal charge of nitrogen in NH₄⁺?": "11. Jaki jest formalny ładunek azotu w NH",
+  "11. What is the ideal osmolarity of a 0.2 mol/L NaCl solution?": "11. Jaka jest idealna osmolarność roztworu 0,2 mol / l NaCl?",
+  "11. Which block contains aluminium?": "11. Który blok zawiera aluminium?",
+  "11. Why does evaporation of sweat cool the body?": "11. Dlaczego odparowanie potu chłodzi ciało?",
+  "12. A compound has empirical formula CH₂ and molar mass 56 g/mol. Find its molecular formula.": "12. Związek ma wzór empiryczny CH ∞ i masę molową 56 g / mol. Znajdź jego wzór molekularny.",
+  "12. How many hydrogen bonds normally connect adenine and thymine?": "12. Ile wiązań wodorowych zwykle łączy adeninę i tyminę?",
+  "12. How many moles of hydrogen atoms are represented by 3 mol of H₂O?": "12. Ile moli atomów wodoru jest reprezentowanych przez 3 mol wodoru?",
+  "12. Is Al₂O₃ acidic, basic or amphoteric?": "12. Czy Al 'IO jest kwasowe, podstawowe czy amfoteryczne?",
+  "12. Is BF₃ a polar molecule?": "12. Czy BF jest cząsteczką polarną?",
+  "12. What happens to an animal cell in a hypotonic solution?": "12. Co się dzieje z komórkami zwierzęcymi w roztworze hipotonicznym?",
+  "12. What is a coordinate covalent bond?": "12. Czym jest współrzędna więzy kowalencyjne?",
+  "12. What is the ground-state configuration of chromium?": "12. Jaka jest konfiguracja chromu w stanie stacjonarnym?",
+  "13. Can Cl₂ oxidize Br⁻ to Br₂?": "13. Czy Cl można utlenić Br",
+  "13. Does BF₃ satisfy the octet rule at boron?": "13. Czy BF spełnia zasadę octetu w Boronie?",
+  "13. How many connect guanine and cytosine?": "13. Ile łączy guaninę z cytozyną?",
+  "13. How many moles of chloride ions result from complete dissociation of 2 mol of CaCl₂?": "13. Ile moli jonów chlorkowych jest wynikiem całkowitej dysocjacji 2 mol CaCl",
+  "13. Is CH₂Cl₂ nonpolar because it has tetrahedral geometry?": "13. Czy CH Cl jest niepolarna, ponieważ posiada geometrię tetrahedralną?",
+  "13. What happens in a hypertonic solution?": "13. Co się dzieje w roztworze hipertonicznym?",
+  "13. What is the ground-state configuration of copper?": "13. Jaka jest konfiguracja stanu gruntu miedzi?",
+  "13. When can gas-volume ratios be equated to molar ratios?": "13. Kiedy stosunek objętości gazu może być równy stosunku molowego?",
+  "14. Does protein denaturation normally break its peptide bonds?": "14. Czy denaturacja białka zwykle łamie jego wiązania peptydowe?",
+  "14. How many moles of oxygen are consumed during complete aerobic oxidation of one mole of glucose?": "14. Ile moli tlenu zużywa się podczas całkowitego utleniania tlenowego jednego mola glukozy?",
+  "14. Is electronegativity identical to electron affinity?": "14. Czy elektroujemność jest identyczna z powinowactwem elektronów?",
+  "14. What are the mobile charge carriers in metals?": "14. Jakie są przenośne nośniki opłat w metalach?",
+  "14. What is the conventional hybridization of nitrogen in NH₄⁺?": "14. Jaka jest konwencjonalna hybrydyzacja azotu w NH",
+  "14. What is the mass of 2 mmol of glucose?": "14. Jaka jest masa 2 mmol glukozy?",
+  "14. Which electrons are removed first when iron forms Fe²⁺?": "14. Które elektrony są najpierw usuwane, gdy żelazo tworzy Fe ²?",
+  "15. Are disulfide bridges noncovalent interactions?": "15. Czy mosty dwusiarczkowe są interakcjami niekowalencyjnymi?",
+  "15. Does melting ice require breaking the covalent O–H bonds in water molecules?": "15. Czy topnienie lodu wymaga zerwania kowalencyjnych wiązań O THORH w cząsteczkach wody?",
+  "15. What is the configuration of Fe³⁺?": "15. Jaka jest konfiguracja Fe ³ ewicza?",
+  "15. Why do NH₃ and H₂O have different molecular geometries despite the same steric number?": "15. Dlaczego NH YYI i H YYO mają różne geometrie molekularne pomimo tej samej liczby sterowej?",
+  "16. What covalent bond connects amino acid residues in proteins?": "16. Jakie wiązanie kowalencyjne łączy pozostałości aminokwasów w białkach?",
+  "16. What drives phospholipid bilayer formation in water?": "16. Co napędza powstawanie dwuwarstwowych fosfolipidów w wodzie?",
+  "16. What is the configuration of Cu⁺?": "16. Jaka jest konfiguracja Cu?",
+  "17. Is Cu²⁺ paramagnetic in the free-ion model?": "17. Czy Cu ² jest paramagnetyczny w modelu free- jonowym?",
+  "18. Does electronic excitation change the atomic number?": "18. Czy podniecenie elektroniczne zmienia liczbę atomową?",
+  "186.3 g water + 63.7 g KCl": "186,3 g wody + 63,7 g KCl",
+  "186.3 g water + 63.7 g original KCl + 11.2 g additional KCl": "186,3 g wody + 63,7 g oryginalnej KCl + 11,2 g dodatkowej KCl",
+  "2. Czy oderwanie elektronu walencyjnego litu jest łatwiejsze, czy trudniejsze?": {
+    "pl": "2. Czy oderwanie elektronu walencyjnego litu jest łatwiejsze, czy trudniejsze?",
+    "en": "2. Is it easier or harder to remove the lithium valence electron?"
+  },
+  "2. Does boiling water break covalent O–H bonds?": "2. Czy wrząca woda łamie kowalencyjne wiązania O THORH?",
+  "2. Does solid NaCl consist of individual NaCl molecules?": "2. Czy stały NaCl składa się z poszczególnych cząsteczek NaCl?",
+  "2. Geometria sieci tworzonej przez cząsteczki wody.": "2. Geometria sieci twórzonej przez część ciała.",
+  "2. How many electrons can occupy a 4f subshell?": "2. Ile elektronów może zająć podpowłokę 4f?",
+  "2. How many moles of oxygen are needed to completely combust 2 mol of methane?": "2. Ile moli tlenu jest potrzebnych do całkowitego podgrzania 2 mol metanu?",
+  "2. Promień anionu w porównaniu z promieniem jego atomu.": "2. Promień anionu w porównnaniu z promocją jego atomu.",
+  "2. Solubility is 50 g per 100 g water. Find the saturated solution's mass percentage.": "2. Rozpuszczalność wynosi 50 g na 100 g wody. Znajdź procent masy nasyconego roztworu.",
+  "2. What is the molar mass of O₂?": "2. Jaka jest masa cząsteczkowa O 'Rome?",
+  "2. Which atom is larger: Na or Cl?": "2. Który atom jest większy: Na czy Cl?",
+  "2. Which hybridization corresponds to two electron domains?": "2. Która hybrydyzacja odpowiada dwóm domenom elektronów?",
+  "3. Can ethanol molecules form hydrogen bonds with one another?": "3. Czy cząsteczki etanolu mogą tworzyć wiązania wodorowe?",
+  "3. Czy drugie energie jonizacji Be i Mg są niższe, czy wyższe od odpowiednich wartości Li i Na?": "3. Czy drugie energie jonization Be i Mg są niższe, czy wykaże się od momentu oddania wartości Li i Na?",
+  "3. Czy gęstość ciekłej wody w temperaturze zamarzania jest większa, czy mniejsza od gęstości lodu?": {
+    "pl": "3. Czy gęstość ciekłej wody w temperaturze zamarzania jest większa, czy mniejsza od gęstości lodu?",
+    "en": "3. Is the density of liquid water at freezing point higher or lower than ice density?"
+  },
+  "3. Does stirring generally increase equilibrium solubility?": "3. Czy mieszanie na ogół zwiększa rozpuszczalność równowagi?",
+  "3. How many moles are contained in 88 g of CO₂?": "3. Ile moli zawiera się w 88 g CO",
+  "3. How many moles of ammonia theoretically form from 3 mol of nitrogen with excess hydrogen?": "3. Ile moli amoniaku teoretycznie tworzy z 3 mol azotu z nadmiarem wodoru?",
+  "3. Promienie anionów w porównaniu z promieniami izoelektronowych kationów.": "3. Zaproszenie anionów w stosunku z promieniami izoelektronów kationów.",
+  "3. What is the maximum capacity of the third shell?": "3. Jaka jest maksymalna pojemność trzeciej powłoki?",
+  "3. Which has the greater first ionization energy: Li or Na?": "3. Która ma większą pierwszą energię jonizacyjną: Li czy Na?",
+  "3. Which hybridization corresponds to three electron domains?": "3. Która hybrydyzacja odpowiada trzem domenom elektronów?",
+  "3. Why does solid NaCl generally conduct electricity poorly?": "3. Dlaczego solidny NaCl zazwyczaj źle prowadzi prąd?",
+  "34,2 g/100 g wody": "34,2 g / 100 g wody",
+  "4. A solution contains 20 g of salt and 80 g of water. Find its mass percentage.": "4. Roztwór zawiera 20 g soli i 80 g wody.",
+  "4. Can a 2d subshell exist?": "4. Czy może istnieć podpowłoka 2d?",
+  "4. Can dimethyl ether accept hydrogen bonds from water?": "4. Czy eter dimetylowy może przyjmować wiązania wodorowe z wody?",
+  "4. Czy lód tonie, czy unosi się na powierzchni wody?": "4. Czy ktoś jest na wolności?",
+  "4. Do stoichiometric coefficients directly represent mass ratios?": "4. Czy współczynniki stechiometryczne reprezentują bezpośrednio stosunek masy?",
+  "4. How many moles of oxygen atoms are present in 2 mol of CO₂?": "4. Ile moli atomów tlenu jest obecnych w 2 mol CO",
+  "4. Konfiguracji którego gazu szlachetnego odpowiada konfiguracja Mg²⁺?": "4. Konfiguracja, która ma gazu szlachetnego odpowiada konfiguracja Mg ² --------------------------------------------------?",
+  "4. Promień jonu O²⁻ w porównaniu z promieniem jonu F⁻.": "4. Przedstawienie jonu O ² w porówniu z promocją jonu F.",
+  "4. What are the charge carriers in molten NaCl?": "4. Jakie są opłaty przewoźników w stopionym NaCl?",
+  "4. Which has the greater first ionization energy: Mg or Al?": "4. Która ma większą pierwszą energię jonizacyjną: Mg czy Al?",
+  "4. Which hybridization corresponds to four electron domains?": "4. Która hybrydyzacja odpowiada czterem domenom elektronów?",
+  "40,2 g/100 g wody": "40,2 g / 100 g wody",
+  "5. Find the amount of solute in 200 cm³ of a 0.5 mol/L solution.": "5. Należy znaleźć ilość roztworu 0,5 mol / l w 200 cm.",
+  "5. Find the formula of a compound containing Mg²⁺ and N³⁻.": "5. Znajdź formułę związku zawierającego Mg ² i N ³ ois.",
+  "5. Find the mass of 0.25 mol of NaCl.": "5. Znajdź masę 0,25 mol NaCl.",
+  "5. How do you identify the limiting reagent?": "5. Jak zidentyfikować odczynnik ograniczający?",
+  "5. What is the ideal tetrahedral angle?": "5. Jaki jest idealny kąt tetrahedralny?",
+  "5. What values of l are allowed for n=4?": "5. Jakie wartości dla l są dozwolone dla n = 4?",
+  "5. Which has the greater first ionization energy: N or O?": "5. Która ma większą pierwszą energię jonizacyjną: N lub O?",
+  "5. Why does iodine have a higher boiling point than chlorine?": "5. Dlaczego jod ma wyższą temperaturę wrzenia niż chlor?",
+  "6. Find the molar mass of H₂SO₄.": "6. Znaleźć masę molową H RRSO.",
+  "6. Find the molarity of 0.5 mol of solute in 250 cm³ of solution.": "6. Znaleźć molarność 0,5 mol mola molibdenu w 250 cm roztworu.",
+  "6. How many sigma and pi bonds form a triple bond?": "6. Ile obligacji sigma i pi tworzą potrójną więź?",
+  "6. What are the possible values of ml for a p subshell?": "6. Jakie są możliwe wartości ml dla podpowłoki p?",
+  "6. What does an excess reagent mean?": "6. Co oznacza nadmiar reagentu?",
+  "6. What is the molecular geometry of NH₃?": "6. Jaka jest geometria molekularna NH?",
+  "6. Which species is larger: Cl or Cl⁻?": "6. Który gatunek jest większy: Cl czy Cl?",
+  "6. Why does water have a much higher boiling point than H₂S?": "6. Dlaczego woda ma dużo wyższą temperaturę wrzenia niż H 'OS?",
+  "7. A 2 mol/L solution is diluted from 100 mL to 500 mL. Find final concentration.": "7. Roztwór 2 mol / l rozcieńcza się od 100 ml do 500 ml.",
+  "7. Find the molar mass of CaCO₃.": "7. Znajdź masę molową CaCO.",
+  "7. How many sigma and pi bonds are present in ethene, C₂H₄?": "7. Ile obligacji sigma i pi są obecne w eten, C RRH?",
+  "7. What is the electron-domain geometry of NH₃?": "7. Jaka jest geometria domeny elektronicznej NH?",
+  "7. What is the ground-state configuration of nitrogen?": "7. Jaka jest konfiguracja azotu w stanie gruntowym?",
+  "7. What is the theoretical yield?": "7. Jaka jest teoretyczna wydajność?",
+  "7. Which end of a water molecule generally faces Na⁺?": "7. Który koniec molekuły wodnej zwykle stoi Na?",
+  "7. Which species is smaller: Na or Na⁺?": "7. Który gatunek jest mniejszy: Na czy Na?",
+  "8. Actual yield is 30 g and theoretical yield is 40 g. Find percentage yield.": "8. Rzeczywista wydajność wynosi 30 g, a teoretyczna 40 g. Znajdź procent wydajności.",
+  "8. Find the number of molecules in 0.1 mol of water.": "8. Znajdź liczbę cząsteczek w 0,1 mol wody.",
+  "8. How many unpaired electrons does nitrogen possess?": "8. Ile niesparowanych elektronów posiada azot?",
+  "8. How many valence electrons does NH₃ possess?": "8. Ile elektronów walencyjnych posiada NH?",
+  "8. What is the approximate H–O–H angle in water?": "8. Jaki jest przybliżony kąt H XiO XiO H w wodzie?",
+  "8. What remains constant during ordinary dilution?": "8. Co pozostaje stałe podczas zwykłego rozcieńczania?",
+  "8. Which end generally faces Cl⁻?": "8. Który koniec na ogół stoi przed CI?",
+  "8. Which is smaller: Mg²⁺ or Na⁺?": "8. Co jest mniejsze: Mg ² lub Na ¶ l?",
+  "9. A 200 g sample is 85% pure. Find the pure substance mass.": "9. Próbka 200 g jest w 85% czysta. Znajdź czystą masę substancji.",
+  "9. How many lone pairs does oxygen possess in H₂O?": "9. Ile par tlenu posiada w H OO?",
+  "9. How many unpaired electrons does oxygen possess?": "9. Ile niesparowanych elektronów posiada tlen?",
+  "9. What is the hybridization of carbon in CO₂?": "9. Co to jest hybrydyzacja węgla w CO",
+  "9. What is the volume of 2 mol of an ideal gas under traditional normal conditions?": "9. Jaka jest objętość 2 mol idealnego gazu w tradycyjnych warunkach normalnych?",
+  "9. Which additional quantity is needed to convert mass percentage to molarity?": "9. Jaka dodatkowa ilość jest potrzebna do przeliczenia masy procentowej na molarność?",
+  "9. Which element has the highest Pauling electronegativity?": "9. Który element ma najwyższą elektroujemność Pauling?",
+  "9. Why does ordinary ice float?": "9. Dlaczego zwykły lód pływa?",
+  "91% yield": "91% wydajności",
+  "A molecular formula tells us which atoms are present. A structural formula tells us how they are connected. Molecular geometry tells us how they are arranged in three-dimensional space.": "Wzór molekularny mówi nam, które atomy są obecne. Wzór strukturalny mówi nam, jak są połączone. Geometria molekularna mówi nam, jak są one rozmieszczone w przestrzeni trójwymiarowej.",
+  "AES — Lesson 51/170": "AES Superior Lesson 51 / 170",
+  "AES — Lesson 52/170": "AES Superior Lesson 52 / 170",
+  "AES — Lesson 53/170": "AES Support Lesson 53 / 170",
+  "AES — Lesson 54/170": "AES Superior Lesson 54 / 170",
+  "AES — Lesson 55/170": "AES Support Lesson 55 / 170",
+  "AES — Lesson 56/170": "AES Superior Lesson 56 / 170",
+  "AES — Lesson 57/170": "AES Superior Lesson 57 / 170",
+  "AES — Lesson 58/170": "AES Superior Lesson 58 / 170",
+  "Across a period, left to right": "Przez okres, od lewej do prawej",
+  "Actual volume: 150 dm³": "Rzeczywista objętość: 150 dm ³",
+  "Additional CKE question bank — task 1": "Dodatkowe zadania banku zadawania pytań CKE 1",
+  "Adhesion": "Dostosowanie",
+  "Adhezja": "Adhezja",
+  "After heating and adding KCl — 261.2 g solution": "Po ogrzaniu i dodaniu roztworu KCl",
+  "Akceptor": "Konceptor",
+  "Akceptor wiązania wodorowego": "Aceptor wiązania wodorowego",
+  "Alkali metals": "Metale alkaliczne",
+  "Alkaline earth metals": "Metale ziem alkalicznych",
+  "All atoms and molecules": "Wszystkie atomy i molekuły",
+  "Ammonia synthesis: N₂ + 3H₂ ⇌ 2NH₃. Predict the limiting reagent before revealing each theoretical result.": "Synteza amoniaku: N przerastający2NH. Przed ujawnieniem każdego teoretycznego wyniku należy przewidzieć odczynnik ograniczający.",
+  "Amount from mass": "Ilość z masy",
+  "Amount from particle count": "Ilość z liczby cząstek",
+  "Amount of dissolved substance": "Ilość substancji rozpuszczonej",
+  "Amount of substance and the mole": "Ilość substancji i mola",
+  "Amphipathic molecule": "Cząsteczka amphipatyczna",
+  "Amphoteric oxide": "Tlenek amfoteryczny",
+  "An element's chemical properties emerge primarily from its electronic structure.": "Właściwości chemiczne pierwiastka powstają głównie z jego struktury elektronicznej.",
+  "An excited atom is not necessarily an ion.": "Podekscytowany atom niekoniecznie jest jonem.",
+  "An orbital is not an orbit.": "Orbital to nie orbita.",
+  "Analiza spaleniowa": "Analiza spaleniowa",
+  "Angular momentum quantum number": "Liczba kwantowa pędu kątowego",
+  "Approximate filling order": "Przybliżone zamówienie napełniania",
+  "Assign the supplied atomic radii to sulfur, chlorine, potassium and calcium. Sulfur's radius is already given as 102 pm.": "Przydziel dostarczony promień atomowy siarce, chloru, potasu i wapnia. Promień siarki jest już podany jako 102 pm.",
+  "Atom economy": "Gospodarka atomowa",
+  "Atomic and ionic radii": "Promienie atomowe i jonowe",
+  "Atomic orbital": "Orbital atomowy",
+  "Atomic radius": "Promień atomowy",
+  "Atoms and molecules are too small and numerous to count individually in ordinary chemical experiments. The mole connects microscopic particle numbers with measurable quantities of matter.": "Atomy i molekuły są zbyt małe i liczne, by liczyć się indywidualnie w zwykłych eksperymentach chemicznych. Mol łączy mikroskopijne liczby cząstek z mierzalnymi ilościami materii.",
+  "Atoms form chemical bonds when their interactions produce a more energetically favourable arrangement.": "Atomy tworzą wiązania chemiczne, gdy ich interakcje wytwarzają bardziej energetycznie korzystne rozwiązanie.",
+  "Avogadro's constant": "Stała Avogadro",
+  "Avogadro's constant and atomic-scale mass": "Stała masa Avogadro i masa atomiczno-skalowa",
+  "Balanced equation": "Równanie zrównoważone",
+  "Balancing chemical equations": "Równowaga równań chemicznych",
+  "Base stacking": "Umieszczanie bazy",
+  "Basic character of typical oxides": "Podstawowy charakter typowych tlenków",
+  "Before heating — 250 g solution": "Przed ogrzewaniem roztwór do nagrzewania 250 g",
+  "Bent": "Bent",
+  "Berylowce": "Berylowce Przewodniczący",
+  "Blok konfiguracyjny": "Blok konfiguracyjny",
+  "Bond angle": "Kąt wiązania",
+  "Bond dissociation energy": "Energia dysocjacji obligacji",
+  "Bond energy and electrostatic interactions": "Interakcje energetyczne i elektrostatyczne",
+  "Bond length": "Długość obligacji",
+  "Bonding pair": "Para łącząca",
+  "Both questions and their scoring were checked directly against the examination and official marking scheme.": "Zarówno pytania, jak i ich punkty zostały sprawdzone bezpośrednio pod kątem badania i urzędowego systemu znakowania.",
+  "Both questions were verified directly against the original examination and official marking scheme. They test mass ratios, gas-volume ratios and reaction yield.": "Oba pytania zostały zweryfikowane bezpośrednio w stosunku do pierwotnego badania i oficjalnego systemu znakowania. Badają one stosunek masy, stosunek objętości gazu i wydajność reakcji.",
+  "Both tasks were checked against page 2 of the original examination and page 3 of the official marking scheme. They test ground and excited states, chromium's exceptional configuration and classification into electronic blocks.": "Oba zadania zostały sprawdzone na stronie 2 oryginalnego badania i stronie 3 oficjalnego systemu znakowania. Testują one stan gruntu i podniecenia, wyjątkową konfigurację chromu i klasyfikację w bloki elektroniczne.",
+  "By-product": "Produkt uboczny",
+  "Błona selektywnie przepuszczalna": {
+    "pl": "Błona selektywnie przepuszczalna",
+    "en": "The membrane is selectively permeable"
+  },
+  "CH₃OCH₃": "CHCES YOOCH",
+  "CKE question bank — task 1": "CKE pytanie bank zadawanie zadania1",
+  "Calculate": "Oblicz",
+  "Carbon from combustion": "Węgiel ze spalania",
+  "Całkowitej dysocjacji uległo 0,2 mola CaCl₂.": {
+    "pl": "Całkowitej dysocjacji uległo 0,2 mola CaCl₂.",
+    "en": "The total dissociation was 0.2 moles of CaCl2."
+  },
+  "Całkowitemu utlenieniu uległo 9 g glukozy.": {
+    "pl": "Całkowitemu utlenieniu uległo 9 g glukozy.",
+    "en": "9 g of glucose was completely oxygenated."
+  },
+  "Changes relatively little": "Zmiany stosunkowo niewielkie",
+  "Charakter metaliczny": "Charakter metaliczny",
+  "Charge carrier": "Ładowarka",
+  "Charged particles": "Ładowane cząstki",
+  "Chemia — 10 czerwca 2015, Formuła 2015, zadania 2–3 (2 pkt)": {
+    "pl": "Chemia — 10 czerwca 2015, Formuła 2015, zadania 2–3 (2 pkt)",
+    "en": "Chemistry — June 10, 2015, Formula 2015, Tasks 2–3 (2 points)"
+  },
+  "Chemia — 10 czerwca 2015, Formuła 2015, zadanie 10 (2 pkt)": {
+    "pl": "Chemia — 10 czerwca 2015, Formuła 2015, zadanie 10 (2 pkt)",
+    "en": "Chemistry — June 10, 2015, Formula 2015, Task 10 (2 points)"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadania 5.1–5.2 (2 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadania 5.1–5.2 (2 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Tasks 5.1–5.2 (2 points)"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadania 8–9 (4 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadania 8–9 (4 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Tasks 8–9 (4 points)"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadanie 7 (1 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadanie 7 (1 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Task 7 (1 point)"
+  },
+  "Chemia — czerwiec 2016, Formuła 2015, zadanie 2 (2 pkt)": {
+    "pl": "Chemia — czerwiec 2016, Formuła 2015, zadanie 2 (2 pkt)",
+    "en": "Chemistry — June 2016, Formula 2015, Task 2 (2 points)"
+  },
+  "Chemical bond": "Związek chemiczny",
+  "Chemical bonds determine the internal structure of molecules. Intermolecular interactions determine how molecules interact with their surroundings and with one another.": "Wiązania chemiczne określają wewnętrzną strukturę cząsteczek. Interakcje międzymolekularne określają, w jaki sposób molekuły oddziałują ze swoim otoczeniem i ze sobą.",
+  "Chemical bonds in biological molecules": "Związki chemiczne w molekułach biologicznych",
+  "Chirality": "Chiralność",
+  "Chiralność": "Chiralnośc",
+  "Chromium and copper have exceptional ground-state configurations.": "Chrom i miedź mają wyjątkowe konfiguracje stanu gruntowego.",
+  "Ciepło właściwe": {
+    "pl": "Ciepło właściwe",
+    "en": "Specific heat"
+  },
+  "Ciśnienie osmotyczne": "Ciśnienie osmotywne",
+  "Ciśnienie turgorowe": "Cyśnienie turgorowe",
+  "Cohesion": "Spójność",
+  "Combined: 25 practice points.": "Razem: 25 punktów roboczych.",
+  "Combined: 26 practice points.": "Łącznie: 26 punktów praktycznych.",
+  "Combined: 28 practice points.": "Łącznie: 28 punktów praktycznych.",
+  "Combustion analysis": "Analiza spalania",
+  "Complete combustion": "Całkowite spalenie",
+  "Complete the following comparisons, adapted from the original question.": "Dopełnić następujących porównań, dostosowanych do pytania pierwotnego.",
+  "Complete the relationships:": "Ukończ relacje:",
+  "Concentration conversion": "Konwersja stężenia",
+  "Configuration": "Konfiguracja",
+  "Coordinate covalent bond": "Współrzędne wiązania kowalencyjne",
+  "Coordinate covalent bonds": "Obligacje współrzędne",
+  "Covalent bond": "Obligacje warunkowe",
+  "Crystal lattice": "Kryształowa krata",
+  "Czystość substancji": "Rodzaj substancii",
+  "Cząsteczka": "Częsteczka",
+  "Cząsteczka amfipatyczna": "Częsteczka amfipatyczna",
+  "Dane są elektroujemności:": {
+    "pl": "Dane są elektroujemności:",
+    "en": "The data are electronegative:"
+  },
+  "Dany jest liniowy szkielet cząsteczki:": {
+    "pl": "Dany jest liniowy szkielet cząsteczki:",
+    "en": "There's a linear skeleton of a molecule:"
+  },
+  "Dany jest związek:": {
+    "pl": "Dany jest związek:",
+    "en": "There's a relationship:"
+  },
+  "Decreases": "Zmniejszenie",
+  "Degree of dissociation and ionic concentrations": "Stopień dysocjacji i stężenia jonów",
+  "Delocalization": "Delokalizacja",
+  "Delokalizacja": "Delokalizacja",
+  "Denaturacja": "Denaturacja",
+  "Denaturation": "Denaturacja",
+  "Dilution and mixing solutions": "Rozcieńczanie i mieszanie roztworów",
+  "Dipole moment": "Moment dipole",
+  "Dipole–dipole": "Dipole digidipole",
+  "Dipole–dipole and ion–dipole interactions": "Interakcje dipolowe i dipolowe",
+  "Dla atomu węgla o hybrydyzacji sp, sp² oraz sp³ podaj liczbę orbitali zhybrydyzowanych i pozostałych niezhybrydyzowanych orbitali p.": {
+    "pl": "Dla atomu węgla o hybrydyzacji sp, sp² oraz sp³ podaj liczbę orbitali zhybrydyzowanych i pozostałych niezhybrydyzowanych orbitali p.",
+    "en": "For the sp, sp2 and sp3 hydrogenated carbon atom, specify the number of hybridized orbs and other non-hybridized p orbitals."
+  },
+  "Dla jonu NH₄⁺ oblicz całkowitą liczbę elektronów walencyjnych, ładunek formalny atomu azotu oraz liczbę wolnych par elektronowych na atomie azotu.": {
+    "pl": "Dla jonu NH₄⁺ oblicz całkowitą liczbę elektronów walencyjnych, ładunek formalny atomu azotu oraz liczbę wolnych par elektronowych na atomie azotu.",
+    "en": "For NH4+ ion, calculate the total number of valence electrons, the formal charge of the nitrogen atom and the number of free electron pairs on the nitrogen atom."
+  },
+  "Dla każdej cząsteczki określ liczbę steryczną atomu centralnego, typ hybrydyzacji i geometrię cząsteczki.": "Dla każdej części czasu liczenie systemowego atomu centralnego, tego hybrydacji i geometrii części.",
+  "Dla każdej substancji określ, czy jej cząsteczki mogą być donorami i akceptorami typowych wiązań wodorowych:": "Dla kazdej substancji okresl, czy jej czÄ Å ci moÅ ¼ e byÄ donorami i aktorami typowymi włodami:",
+  "Dla pewnego pierwiastka grupy głównej uzyskano następujące hipotetyczne wartości energii jonizacji:": {
+    "pl": "Dla pewnego pierwiastka grupy głównej uzyskano następujące hipotetyczne wartości energii jonizacji:",
+    "en": "For a certain element of the main group, the following hypothetical values of ionization energy were obtained:"
+  },
+  "Dla podpowłoki 4d określ główną i poboczną liczbę kwantową, wszystkie możliwe wartości magnetycznej liczby kwantowej oraz maksymalną liczbę elektronów.": {
+    "pl": "Dla podpowłoki 4d określ główną i poboczną liczbę kwantową, wszystkie możliwe wartości magnetycznej liczby kwantowej oraz maksymalną liczbę elektronów.",
+    "en": "For subshell 4d, specify the principal and lateral quantum number, all possible magnetic values of quantum number and the maximum number of electrons."
+  },
+  "Do 250 g roztworu nasyconego w temperaturze 20°C należy dodać odpowiednią ilość KCl, aby po ogrzaniu do 40°C ponownie otrzymać roztwór nasycony.": "Do 250 g roszworu nasycony w temperacji 20 ° C należy dodać odpowiednią ilość KCl, aby po ogrzaniu do 40 ° C ponoć rozwiązać wniosek Komisji.",
+  "Do reakcji syntezy amoniaku użyto 56 g azotu i 6 g wodoru.": "Do reakcji syntezy amoniaku uzyto 56 g azotu i 6 g wodoru.",
+  "Do reakcji z nadmiarem kwasu solnego użyto 50 g czystego CaCO₃.": "Do reakcji z nguiarem kwasu solnego uzyto 50 g wspólnego CaCO.",
+  "Do roztworu bromku potasu wprowadzono chlor.": "Do rożworu bromku potasu wprowadzono chlor.",
+  "Donor": "Dawca",
+  "Donor wiązania wodorowego": "Donosz wiązania woodorowego",
+  "Double bond": "Podwójna obligacja",
+  "Down a group": "W dół grupy",
+  "During ionization of first-row transition metals, remove 4s electrons before 3d electrons.": "Podczas jonizacji metali przechodzących w pierwszym rzędzie, usunąć 4 s elektronów przed elektronami 3d.",
+  "Długość wiązania": {
+    "pl": "Długość wiązania",
+    "en": "Binding length"
+  },
+  "Efekt hydrofobowy": "Efekt hydrofobowy",
+  "Efektywny ładunek jądra": {
+    "pl": "Efektywny ładunek jądra",
+    "en": "Effective kernel charge"
+  },
+  "Effective nuclear charge": "Skuteczne ładowanie jądrowe",
+  "Effective nuclear charge and electron shielding": "Skuteczne ładowanie jądrowe i ekranowanie elektronów",
+  "Ekonomia atomowa": "Ekonomia atomowa",
+  "Ekranowanie elektronowe": "Ekranacja elektronowa",
+  "Electrolytes and cellular homeostasis": "Elektrolity i homeostaza komórkowa",
+  "Electrolytes and electrolytic dissociation": "Elektrolity i dysocjacja elektrolityczna",
+  "Electrolytic dissociation equations": "Równania dysocjacji elektrolitycznej",
+  "Electron domain": "Domena elektronów",
+  "Electron number": "Liczba elektronów",
+  "Electron shell": "Osłonka elektronowa",
+  "Electron shielding": "Osłona elektronowa",
+  "Electron-domain geometry": "Geometria domeny elektronów",
+  "Electronegativity": "Elektroujemność",
+  "Electronegativity and metallic character": "Elektroujemność i charakter metaliczny",
+  "Electronegativity difference": "Różnica elektroujemna",
+  "Electronic block": "Blok elektroniczny",
+  "Electronic structure determines which bonds can form. Chemical bonding determines molecular structure, and molecular structure determines many of the properties of matter.": "Struktura elektroniczna określa, które wiązania mogą się tworzyć. Związanie chemiczne określa strukturę molekularną, a struktura molekularna określa wiele właściwości materii.",
+  "Elektron niesparowany": "Elektron niesparowanyunit description in lists",
+  "Elektroujemność": "Elektromemność",
+  "Elemental composition: C 74.07%, H 7.41%, N 8.64%, O 9.88%.": "Skład pierwiastkowy: C 74,07%, H 7,41%, N 8,64%, O 9,88%.",
+  "Empirical and molecular formula calculations": "Obliczenia wzoru empirycznego i molekularnego",
+  "Empirical formula": "Wzór empiryczny",
+  "Energia dysocjacji wiązania": "Energia dysocjacji wiązania",
+  "Entire integrated curriculum": "Całość zintegrowanego programu nauczania",
+  "Equilibrium bond length": "Długość wiązania wyrównawczego",
+  "Exam 1 — 16 May 2022, task 2 (1 point)": "Egzamin 16 maja 2022 r., zadanie 2 (1 punkt)",
+  "Exam 1 — Chemistry, 10 June 2019, Formuła 2015, task 2 (1 point)": {
+    "pl": "Exam 1 — Chemistry, 10 June 2019, Formuła 2015, task 2 (1 point)",
+    "en": "Exam 1 — Chemistry, 10 June 2019, Formula 2015, Task 2 (1 point)"
+  },
+  "Exam 2 — 8 June 2022, task 2 (2 points)": "Badanie 2 z 8 czerwca 2022 r., zadanie 2 (2 punkty)",
+  "Exam 2 — Chemistry, main session 2020, Formuła 2015, tasks 4.1–4.2 (2 points)": {
+    "pl": "Exam 2 — Chemistry, main session 2020, Formuła 2015, tasks 4.1–4.2 (2 points)",
+    "en": "Exam 2 — Chemistry, main session 2020, Formula 2015, Tasks 4.1–4.2 (2 points)"
+  },
+  "Exam 3 — 16 May 2017, task 2 (1 point)": "Egzamin nr 3 16 maj 2017 r., zadanie nr 2 (1 punkt)",
+  "Example": "Przykład",
+  "Excess reagent": "Nadmierny odczynnik",
+  "Excited state": "Podekscytowany stan",
+  "Fałdowanie białka": {
+    "pl": "Fałdowanie białka",
+    "en": "Protein fold"
+  },
+  "First ionization energy": "Pierwsza energia jonizacji",
+  "Five critical Matura distinctions:": "Pięć krytycznych różnic Matura:",
+  "Fluorowce": "Fluorowce",
+  "Formal charge": "Ładunek formalny",
+  "Formula unit": "Jednostka wzorcowa",
+  "Fragment dwuniciowego DNA zawiera 100 par zasad, spośród których 40% stanowią pary G–C.": "Fragment dwunicyowego DNA zawiera 100 par zasad, sposród którego 40% stanowi par G zab C.",
+  "Gas amount": "Ilość gazu",
+  "Gas molar volume": "Objętość molowa gazu",
+  "Gas volume": "Objętość gazu",
+  "General main-group trends, excluding important exceptions and differences in noble-gas radius and electronegativity conventions.": "Ogólne trendy w grupie głównej, z wyłączeniem ważnych wyjątków i różnic w konwencjach dotyczących promieni szlachetnych i elektroujemności.",
+  "Generally decreases": "Ogólne zmniejszenie",
+  "Generally increases": "Ogólne zwiększenie",
+  "Geometria": "Geometria",
+  "Geometria cząsteczki": "Geometria częściki",
+  "Ground state": "Stan naziemny",
+  "Główna liczba kwantowa": {
+    "pl": "Główna liczba kwantowa",
+    "en": "Main quantum number"
+  },
+  "HCl": "HCl",
+  "Halogens": "Halogeny",
+  "Helowce": "HelowceCity in Germany",
+  "Henry's law": "Prawo Henry 'ego",
+  "Hund's rule": "Zasada Hund 'a",
+  "Hybrid orbital": "Orbital hybrydowy",
+  "Hybridization": "Hybrydyzacja",
+  "Hybrydyzacja": "Hibrydyzacja",
+  "Hydratacja": "Hydratacja",
+  "Hydrated Na⁺": "Nawodniony Na",
+  "Hydration": "Nawodnienie",
+  "Hydrogen bond": "Wiązanie wodoru",
+  "Hydrogen bonding": "Złącza wodorowe",
+  "Hydrogen from combustion": "Wodór ze spalania",
+  "Hydrogen-bond acceptor": "Akcesoria do wiązania wodorowego",
+  "Hydrogen-bond donor": "Dawca obligacji wodorowych",
+  "Hydrophobic effect": "Efekt hydrofobowy",
+  "Important distinction: CKE asks about the supplied electronic representation. The actual bonding in SO₃ is delocalized, so you should not substitute a different Lewis representation and expect the same formal bond count.": "Ważne rozróżnienie: CKE pyta o dostarczoną reprezentację elektroniczną. Rzeczywista więź w SO jest przesunięta, więc nie należy zastępować innej reprezentacji Lewisa i oczekiwać tej samej formalnej liczby obligacji.",
+  "Impurity": "Czystość",
+  "Increases": "Wzrost",
+  "Increasing": "Zwiększenie",
+  "Interaction": "Interakcje",
+  "Intermolecular interactions and the properties of water": "Interakcje międzymolekularne i właściwości wody",
+  "Introduction to ionic reaction equations": "Wprowadzenie do równań reakcji jonowej",
+  "Ionic and covalent bonding": "Łączenie jonowe i kowalencyjne",
+  "Ionic bond": "Wiązanie jonowe",
+  "Ionic compound neutrality": "Ioniczna neutralność związków",
+  "Ionic electrical conductivity": "Jonowe przewodnictwo elektryczne",
+  "Ionic radius": "Promień jonowy",
+  "Ionic, covalent and metallic bonds": "Wiązania jonowe, kowalencyjne i metalowe",
+  "Ionization energy and electron affinity": "Energia jonizująca i powinowactwo elektronów",
+  "Ions and polar molecules": "Jony i molekuły polarne",
+  "Ion–dipole": "Ion Sudindipole",
+  "Ion–ion": "Ion virgion",
+  "It is the mathematical foundation of stoichiometry, chemical concentrations, reaction yields, pharmaceutical calculations and quantitative biochemistry.": "Jest to matematyczny fundament stochiometrii, stężeń chemicznych, wydajności reakcji, obliczeń farmaceutycznych i biochemii ilościowej.",
+  "Jednostka formalna": "Jednostka formalna",
+  "Jego masa molowa wynosi 46 g/mol.": {
+    "pl": "Jego masa molowa wynosi 46 g/mol.",
+    "en": "Its molar mass is 46 g/mol."
+  },
+  "Jonowe": "Jonowe Przewodniczący",
+  "Jony Fe²⁺ i Fe³⁺ uczestniczą w funkcjonowaniu licznych białek.": {
+    "pl": "Jony Fe²⁺ i Fe³⁺ uczestniczą w funkcjonowaniu licznych białek.",
+    "en": "Iony Fe2+ and Fe3+ participate in the operation of numerous proteins."
+  },
+  "Kohezja": "Kohezja",
+  "Komórkę roślinną umieszczono w roztworze hipertonicznym.": "Komora rodzynkowa umieszała w rozbudowanym hipertonicznym.",
+  "Konfiguracja": "Konfiguracja",
+  "Konfiguracja elektronowa": "Konfiguracja elektronowa",
+  "Kowalencyjne niespolaryzowane": "Kowalencyjne niespolaryzowane",
+  "Kąt między wiązaniami": "Kąt miesza wiązanie",
+  "Kątowa": "Kątowa",
+  "Lewis structures and formal charge": "Struktury Lewisa i opłaty formalne",
+  "LiH": "LiH",
+  "Liczba steryczna": "Liczba steryczna",
+  "Liczność materii": "Licencja materialna",
+  "Limiting and excess reagents": "Ograniczanie i nadmiar odczynników",
+  "Limiting reagent": "Ograniczenie odczynnika",
+  "Linear": "Liniowe",
+  "Liniowa": "Liniowa",
+  "Lipid bilayers": "Bilayery lipidowe",
+  "Litowce": "Litowce",
+  "London dispersion": "Londyn dispersion",
+  "London dispersion forces": "London dispersion forces",
+  "Lone pair": "Para samotnych",
+  "Magnetic quantum number": "Magnetyczna liczba kwantowa",
+  "Magnetyczna liczba kwantowa": "Magnetyczna licba kwanta",
+  "Magnetyczna spinowa liczba kwantowa": "Magnetyczna szpina licba kwantowa",
+  "Masa molowa": {
+    "pl": "Masa molowa",
+    "en": "Molar mass"
+  },
+  "Mass fraction": "Frakcja masowa",
+  "Mass from amount": "Masa od kwoty",
+  "Mass of one particle": "Masa jednej cząstki",
+  "Mass percentage": "Masa procentowa",
+  "Mass, molar mass and particle numbers": "Masa, masa molowa i liczba cząstek stałych",
+  "Maximum electrons per orbital": "Maksymalne elektrony na orbital",
+  "Maximum reaction extent": "Maksymalny zakres reakcji",
+  "Metallic bond": "Wiązanie metaliczne",
+  "Metallic bonding and electrical conductivity": "Wiązanie metaliczne i przewodnictwo elektryczne",
+  "Metallic character": "Znak metaliczny",
+  "Mieszanina zawiera 10 g CaCO₃ oraz 16,8 g NaHCO₃. Oba składniki reagują z nadmiarem kwasu solnego.": {
+    "pl": "Mieszanina zawiera 10 g CaCO₃ oraz 16,8 g NaHCO₃. Oba składniki reagują z nadmiarem kwasu solnego.",
+    "en": "The mixture contains 10 g CaCO3 and 16.8 g NaHCO3. Both ingredients react with excess hydrochloric acid."
+  },
+  "Mol": "Mol",
+  "Molality": "Molalność",
+  "Molality [ADV]": "Molalność [ADV]",
+  "Molar and percentage concentrations": "Stężenia molowe i procentowe",
+  "Molar concentration": "Stężenie moli",
+  "Molar mass of compound": "Masa cząsteczkowa związku",
+  "Molar volume of gases": "Objętość molowa gazów",
+  "Mole": "Kret",
+  "Molecular formula": "Wzór cząsteczkowy",
+  "Molecular formula multiplier": "Mnożnik formuły molekularnej",
+  "Molecular geometry": "Geometria molekularna",
+  "Molecular geometry and bond angles": "Geometria molekularna i kąty wiązania",
+  "Molecular geometry, VSEPR and hybridization": "Geometria molekularna, VSEPR i hybrydyzacja",
+  "Molecular molar mass: approximately 324 g/mol.": "Molekularna masa molowa: około 324 g / mol.",
+  "Molecular polarity": "Polaryzacja molekularna",
+  "Molecular symmetry": "Symetria molekularna",
+  "Moment dipolowy": "Chwilowa dipologia",
+  "Most chemical reactions in living organisms occur in aqueous environments. Understanding solutions allows us to predict how substances dissolve, how concentrations change and how molecules and ions move through biological systems.": "Większość reakcji chemicznych w żywych organizmach występuje w środowisku wodnym. Rozwiązania interpretacyjne pozwalają nam przewidzieć, jak rozpuszczają się substancje, jak zmieniają się stężenia oraz jak cząsteczki i jony przemieszczają się przez systemy biologiczne.",
+  "Na podstawie poniższych konfiguracji określ symbole pierwiastków, numery okresów oraz bloki konfiguracyjne.": {
+    "pl": "Na podstawie poniższych konfiguracji określ symbole pierwiastków, numery okresów oraz bloki konfiguracyjne.",
+    "en": "Based on the configurations below, specify the symbols of the elements, period numbers and configuration blocks."
+  },
+  "Napięcie powierzchniowe": "powiat miejski",
+  "Narysuj pełne wzory elektronowe Lewisa dla:": {
+    "pl": "Narysuj pełne wzory elektronowe Lewisa dla:",
+    "en": "Draw full Lewis electron patterns for:"
+  },
+  "Narysuj wzory Lewisa dla H₂O oraz NH₄⁺. Określ liczbę wolnych par elektronowych na atomach centralnych i wyjaśnij różnicę w geometrii obu układów.": {
+    "pl": "Narysuj wzory Lewisa dla H₂O oraz NH₄⁺. Określ liczbę wolnych par elektronowych na atomach centralnych i wyjaśnij różnicę w geometrii obu układów.",
+    "en": "Draw Lewis patterns for H2O and NH4+. Specify the number of free electron pairs on the central atoms and explain the difference in the geometry of both systems."
+  },
+  "Na⁺ and Cl⁻": "Na i Cl",
+  "Next lesson — Lesson 52/170": "Następna lekcja Lekcja 52 / 170",
+  "Next lesson — Lesson 53/170": "Następna lekcja Lekcja 53 / 170",
+  "Next lesson — Lesson 54/170": "Następna lekcja Lekcja 54 / 170",
+  "Next lesson — Lesson 55/170": "Następna lekcja Lekcja 55 / 170",
+  "Next lesson — Lesson 56/170": "Następna lekcja Lekcja 56 / 170",
+  "Next lesson — Lesson 57/170": "Następna lekcja Lekcja 57 / 170",
+  "Next lesson — Lesson 58/170": "Następna lekcja Lekcja 58 / 170",
+  "Next lesson — Lesson 59/170": "Następna lekcja Lekcja Kompetentna 59 / 170",
+  "Noble gas": "Gaz szlachetny",
+  "Noble gases": "Gazy szlachetne",
+  "Nonpolar surfaces in water": "Powierzchnia polarna w wodzie",
+  "Normal conditions": "Warunki normalne",
+  "Nośnik ładunku": {
+    "pl": "Nośnik ładunku",
+    "en": "Load carrier"
+  },
+  "Nuclear charge": "Ładunek jądrowy",
+  "Number of particles": "Liczba cząstek stałych",
+  "Objętość molowa": "Obszerność molowa",
+  "Objętość próbki ciekłej wody wynosi 100 cm³, a jej gęstość 1 g/cm³.": {
+    "pl": "Objętość próbki ciekłej wody wynosi 100 cm³, a jej gęstość 1 g/cm³.",
+    "en": "The volume of liquid water sample is 100 cm3 and its density is 1 g/cm3."
+  },
+  "Oblicz całkowitą liczbę moli, masę i objętość powstałego CO₂ w warunkach normalnych.": {
+    "pl": "Oblicz całkowitą liczbę moli, masę i objętość powstałego CO₂ w warunkach normalnych.",
+    "en": "Calculate the total number of moles, mass and volume of CO2 produced under normal conditions."
+  },
+  "Oblicz energię potrzebną do zwiększenia temperatury o 1°C.": {
+    "pl": "Oblicz energię potrzebną do zwiększenia temperatury o 1°C.",
+    "en": "Calculate the energy needed to increase the temperature by 1°C."
+  },
+  "Oblicz liczbę moli NaOH, stężenie molowe oraz liczbę moli NaOH w próbce 100 cm³ tego roztworu.": {
+    "pl": "Oblicz liczbę moli NaOH, stężenie molowe oraz liczbę moli NaOH w próbce 100 cm³ tego roztworu.",
+    "en": "Calculate the number of moles of NaOH, the molar concentration and the number of moles of NaOH in a sample of 100 cm3 of this solution."
+  },
+  "Oblicz liczbę moli glukozy, liczbę jej cząsteczek oraz liczbę moli zawartych w niej atomów węgla.": {
+    "pl": "Oblicz liczbę moli glukozy, liczbę jej cząsteczek oraz liczbę moli zawartych w niej atomów węgla.",
+    "en": "Calculate the number of molecules of glucose, the number of molecules and the number of moles of carbons contained in it."
+  },
+  "Oblicz liczbę moli glukozy, masę zużytego tlenu oraz masę powstałego dwutlenku węgla.": {
+    "pl": "Oblicz liczbę moli glukozy, masę zużytego tlenu oraz masę powstałego dwutlenku węgla.",
+    "en": "Calculate the number of molecules of glucose, the mass of oxygen consumed and the mass of carbon dioxide produced."
+  },
+  "Oblicz liczbę moli kationów, liczbę moli anionów oraz całkowitą liczbę powstałych jonów.": {
+    "pl": "Oblicz liczbę moli kationów, liczbę moli anionów oraz całkowitą liczbę powstałych jonów.",
+    "en": "Calculate the number of moles of cations, the number of moles of anions and the total number of ions produced."
+  },
+  "Oblicz liczbę moli metanu, masę próbki i liczbę cząsteczek.": {
+    "pl": "Oblicz liczbę moli metanu, masę próbki i liczbę cząsteczek.",
+    "en": "Calculate the number of moles of methane, the mass of the sample and the number of molecules."
+  },
+  "Oblicz liczbę moli wody, liczbę cząsteczek oraz liczbę atomów wodoru.": {
+    "pl": "Oblicz liczbę moli wody, liczbę cząsteczek oraz liczbę atomów wodoru.",
+    "en": "Calculate the number of water moles, the number of molecules and the number of hydrogen atoms."
+  },
+  "Oblicz liczbę moli węglanu wapnia, masę powstałego CO₂ oraz jego objętość w warunkach normalnych przy stuprocentowej wydajności.": {
+    "pl": "Oblicz liczbę moli węglanu wapnia, masę powstałego CO₂ oraz jego objętość w warunkach normalnych przy stuprocentowej wydajności.",
+    "en": "Calculate the number of moles of calcium carbonate, the mass of CO2 produced and its volume under normal conditions at 100% efficiency."
+  },
+  "Oblicz liczbę moli, masę próbki i liczbę atomów tlenu.": {
+    "pl": "Oblicz liczbę moli, masę próbki i liczbę atomów tlenu.",
+    "en": "Calculate the number of moles, the mass of the sample and the number of oxygen atoms."
+  },
+  "Oblicz liczbę par A–T oraz G–C, a następnie całkowitą liczbę wiązań wodorowych pomiędzy komplementarnymi zasadami w tym fragmencie.": {
+    "pl": "Oblicz liczbę par A–T oraz G–C, a następnie całkowitą liczbę wiązań wodorowych pomiędzy komplementarnymi zasadami w tym fragmencie.",
+    "en": "Calculate the number of A-T and G-C pairs and then the total number of hydrogen bonds between the complementary rules in this passage."
+  },
+  "Oblicz liczbę wiązań σ i π w każdej cząsteczce:": {
+    "pl": "Oblicz liczbę wiązań σ i π w każdej cząsteczce:",
+    "en": "Calculate the number of bonds of  ⁇  and  ⁇  per molecule:"
+  },
+  "Oblicz maksymalną masę substancji, którą można rozpuścić w 250 g wody, masę otrzymanego roztworu nasyconego oraz jego stężenie procentowe.": {
+    "pl": "Oblicz maksymalną masę substancji, którą można rozpuścić w 250 g wody, masę otrzymanego roztworu nasyconego oraz jego stężenie procentowe.",
+    "en": "Calculate the maximum mass of the substance that can be dissolved in 250 g of water, the mass of the saturated solution obtained and its percentage."
+  },
+  "Oblicz masy molowe następujących związków:": {
+    "pl": "Oblicz masy molowe następujących związków:",
+    "en": "Calculate the molar mass of the following compounds:"
+  },
+  "Oblicz masę czystego CaCO₃, teoretyczną objętość CO₂ oraz wydajność procesu.": {
+    "pl": "Oblicz masę czystego CaCO₃, teoretyczną objętość CO₂ oraz wydajność procesu.",
+    "en": "Calculate the mass of pure CaCO3, theoretical CO2 volume and process efficiency."
+  },
+  "Oblicz masę dodawanej soli z dokładnością do 0,1 g.": {
+    "pl": "Oblicz masę dodawanej soli z dokładnością do 0,1 g.",
+    "en": "Calculate the mass of added salt to the nearest 0,1 g."
+  },
+  "Oblicz masę jednego dm³ roztworu, masę zawartego w nim kwasu oraz stężenie molowe.": {
+    "pl": "Oblicz masę jednego dm³ roztworu, masę zawartego w nim kwasu oraz stężenie molowe.",
+    "en": "Calculate the mass of one dm3 solution, the mass of acid contained in it and the molar concentration."
+  },
+  "Oblicz masę próbki, objętość powstałego lodu oraz procentowy wzrost objętości.": {
+    "pl": "Oblicz masę próbki, objętość powstałego lodu oraz procentowy wzrost objętości.",
+    "en": "Calculate sample mass, ice volume and percentage volume increase."
+  },
+  "Oblicz masę wody, masę wydzielonych bezwodnych kryształów oraz końcową masę roztworu.": {
+    "pl": "Oblicz masę wody, masę wydzielonych bezwodnych kryształów oraz końcową masę roztworu.",
+    "en": "Calculate the mass of water, the mass of waterless crystals separated and the final mass of the solution."
+  },
+  "Oblicz objętość potrzebnego roztworu wyjściowego, liczbę moli substancji rozpuszczonej oraz współczynnik rozcieńczenia.": {
+    "pl": "Oblicz objętość potrzebnego roztworu wyjściowego, liczbę moli substancji rozpuszczonej oraz współczynnik rozcieńczenia.",
+    "en": "Calculate the volume of the solution needed, the number of moles of the dissolved substance and the dilution factor."
+  },
+  "Oblicz procentową wydajność procesu.": {
+    "pl": "Oblicz procentową wydajność procesu.",
+    "en": "Calculate the percentage process efficiency."
+  },
+  "Oblicz przybliżoną osmolarność następujących roztworów, zakładając idealne zachowanie i całkowitą dysocjację elektrolitów:": {
+    "pl": "Oblicz przybliżoną osmolarność następujących roztworów, zakładając idealne zachowanie i całkowitą dysocjację elektrolitów:",
+    "en": "Calculate the approximate osmolarity of the following solutions, assuming ideal behaviour and complete dissociation of electrolytes:"
+  },
+  "Oblicz różnice elektroujemności dla wiązań H–O oraz H–F. Wskaż silniej spolaryzowane wiązanie według tego kryterium.": {
+    "pl": "Oblicz różnice elektroujemności dla wiązań H–O oraz H–F. Wskaż silniej spolaryzowane wiązanie według tego kryterium.",
+    "en": "Calculate the differences in electronegativeity for H-O and H-F bonds. Indicate a more polarised bond according to this criterion."
+  },
+  "Oblicz wydajność całkowitą, rzeczywistą masę produktu końcowego, jeżeli masa teoretyczna wynosi 200 g, oraz różnicę między tymi masami.": {
+    "pl": "Oblicz wydajność całkowitą, rzeczywistą masę produktu końcowego, jeżeli masa teoretyczna wynosi 200 g, oraz różnicę między tymi masami.",
+    "en": "Calculate the total output, the actual weight of the final product, if the theoretical mass is 200 g, and the difference between these masses."
+  },
+  "Obszar elektronowy": "Obszar elektronowy",
+  "Occurrence": "Wystąpienie",
+  "Oceń poprawność przedstawionych konfiguracji.": "Ocenę rentowności przedstawioną przez władze belgijskie.",
+  "Octahedral": "Oktahedral",
+  "Oddziaływania międzycząsteczkowe": {
+    "pl": "Oddziaływania międzycząsteczkowe",
+    "en": "Intercranial effects"
+  },
+  "Oddziaływania warstwowe zasad": {
+    "pl": "Oddziaływania warstwowe zasad",
+    "en": "Layered Impacts of Principles"
+  },
+  "Official marking scheme": "Oficjalny system znakowania",
+  "Official marking scheme — page 3": "Oficjalny system znakowania strona 3",
+  "Official marking scheme — pages 6–7": "Oficjalny system znakowania strony 6",
+  "Official marking scheme — pages 6–8": "Oficjalny system znakowania strony 6",
+  "Official marking scheme, page 5": "Oficjalny system znakowania, strona 5",
+  "Official scoring: one point requires all four correct selections. An incomplete answer receives zero points.": "Oficjalne wyniki: jeden punkt wymaga wszystkich czterech poprawnych wyborów. Niekompletna odpowiedź otrzymuje zero punktów.",
+  "Often increases": "Często wzrasta",
+  "Określ charakter chemiczny tlenków:": "Określ character chemiczny holków:",
+  "Określ hybrydyzację orbitali atomu siarki oraz geometrię cząsteczki.": {
+    "pl": "Określ hybrydyzację orbitali atomu siarki oraz geometrię cząsteczki.",
+    "en": "Specify the hybridization of sulphur orbitals and the geometry of the molecule."
+  },
+  "Określ hybrydyzację wszystkich pięciu atomów węgla. Oblicz całkowitą liczbę wiązań σ oraz π.": {
+    "pl": "Określ hybrydyzację wszystkich pięciu atomów węgla. Oblicz całkowitą liczbę wiązań σ oraz π.",
+    "en": "Determine the hybridization of all five carbon atoms. Calculate the total number of bonds  ⁇  and  ⁇ ."
+  },
+  "Określ kierunek przepływu netto wody, zmianę objętości protoplastu oraz nazwę zjawiska polegającego na jego odstawaniu od ściany komórkowej.": {
+    "pl": "Określ kierunek przepływu netto wody, zmianę objętości protoplastu oraz nazwę zjawiska polegającego na jego odstawaniu od ściany komórkowej.",
+    "en": "Specify the direction of the net flow of water, change in the volume of the protoplast and the name of the phenomenon of its removal from the cell wall."
+  },
+  "Określ liczbę elektronów walencyjnych, numer grupy i przyczynę dużej różnicy między drugą a trzecią energią jonizacji.": "Określ liczną liczbę elektronów walencyjnych, liczbę grup i przychód należącą do innej grupy a trócję energetyczną jonizacji.",
+  "Określ liczbę wiązań σ i π w podanej strukturze.": "Określ liżę więdnie w podtnej budowli.",
+  "Określ polarność cząsteczek:": "OKRES POLARNOŚCI CZĄSTEK:",
+  "Określ rodzaj wiązania występującego pomiędzy atomami w:": "Określ środek więdnący wychodzący z atomami w:",
+  "Określ znaki ładunków cząstkowych atomów oraz związek tej właściwości z oddziaływaniem wody z jonami.": {
+    "pl": "Określ znaki ładunków cząstkowych atomów oraz związek tej właściwości z oddziaływaniem wody z jonami.",
+    "en": "Specify the signs of the atomic particles and the relationship of this property to the water's interaction with ions."
+  },
+  "Określ, który z wymienionych jonów nie posiada niesparowanych elektronów.": "Określ, który z wymienionów jonów nie posiada niesparowalnych elektronów.",
+  "Oktaedryczna": "Oktaedryczna",
+  "Once a reaction is described by a balanced chemical equation, mathematics allows us to determine how much of each reactant is consumed, how much product can form and which reactant limits the process.": "Gdy reakcja jest opisana przez zrównoważone równanie chemiczne, matematyka pozwala nam określić, ile każdego reagentu jest zużywane, ile może tworzyć produkt i który reagent ogranicza proces.",
+  "Once you understand nuclear charge, electron shielding and orbital occupation, many apparently unrelated chemical properties become predictable.": "Kiedy zrozumiecie ładunek jądrowy, osłony elektronowe i okupację orbitalną, wiele pozornie niepowiązanych właściwości chemicznych staje się przewidywalnych.",
+  "Orbital atomowy": "Atomia orbitalna",
+  "Orbital zhybrydyzowany": "Zhybrydyzowan orbitalny",
+  "Orbital-box diagram": "Schemat skrzynki orbitalnej",
+  "Organizm zawiera 50 kg wody. Przyjmij uproszczony model, w którym dostarczona energia powoduje wyłącznie zmianę temperatury tej wody.": {
+    "pl": "Organizm zawiera 50 kg wody. Przyjmij uproszczony model, w którym dostarczona energia powoduje wyłącznie zmianę temperatury tej wody.",
+    "en": "The body contains 50 kg of water. Take a simplified model, in which the energy supplied only causes a change in the temperature of this water."
+  },
+  "Original CKE examination, page 3": "Oryginalne badanie CKE, strona 3",
+  "Original examination — 2020, page 4": "Egzamin pierwotny DODATKO2020, strona 4",
+  "Original examination — June 2015": "Badanie pierwotne czerwiec 2015",
+  "Original examination — June 2015, page 2": "Egzamin oryginalny czerwiec 2015 r., strona 2",
+  "Original examination — June 2019, page 3": "Egzamin pierwotny w czerwcu 2019 r., str. 3",
+  "Original examination — June 2022, page 2": "Egzamin pierwotny w czerwcu 2022 r., strona 2",
+  "Original examination — May 2017, page 3": "Egzamin pierwotny w maju 2017 r., str. 3",
+  "Original examination — May 2022, page 2": "Egzamin pierwotny w maju 2022 r., str. 2",
+  "Original examination — page 4": "Egzamin pierwotny strona 4",
+  "Original examination — pages 4–5": "Egzamin pierwotny strony 4",
+  "Original exercises with proposed scoring. Use rounded school-level molar masses and a gas molar volume of 22.4 dm³/mol under normal conditions.": "Oryginalne ćwiczenia z proponowanym punktacji. Użyj zaokrąglonych mas molowych na poziomie szkolnym i pojemności molowej gazu 22,4 dm ³ / mol w normalnych warunkach.",
+  "Original practice: 24 points. Historical examination: 2 points. Additional CKE question-bank exercise.": "Oryginalna praktyka: 24 punktów. Historyczne badanie: 2 punktów. Dodatkowe CKE question- bank ćwiczenie.",
+  "Original practice: 24 points. Historical practice: 1 point.": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 1 punkt.",
+  "Original practice: 24 points. Historical practice: 2 points.": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 2 punktów.",
+  "Original practice: 24 points. Historical practice: 3 points.": "Pierwotna praktyka: 24 punktów. Praktyka historyczna: 3 punktów.",
+  "Original practice: 24 points. Historical practice: 4 points.": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 4 punktów.",
+  "Osmolarity and physiological solutions": "Osmolarność i rozwiązania fizjologiczne",
+  "Osmotic pressure": "Ciśnienie osmotyczne",
+  "Osmotic pressure [ADV]": "Ciśnienie osmotyczne [ADV]",
+  "Oxidizing agent": "Środek utleniający",
+  "Part III — Active recall": "Część III Aktywne wycofywanie",
+  "Part III — Comparison of intermolecular interactions": "Część III Porównanie interakcji międzymolekularnych",
+  "Part III — Consolidated geometry reference": "Część III Skonsolidowane odniesienie do geometrii",
+  "Part III — Periodic trends: consolidated map": "Część III Procentowe trendy okresowe: mapa skonsolidowana",
+  "Part IV — Active recall": "Część IV Aktywne wycofywanie",
+  "Part V — Actual historical CKE examination": "Część V Rzeczywiste historyczne badanie CKE",
+  "Part V — Actual historical CKE examinations": "Część V Rzeczywiste historyczne egzaminy CKE",
+  "Part V — Integrated Matura practice": "Część V Zintegrowana praktyka Matura",
+  "Part VI — Integrated Matura practice": "Część VI Wdrażanie zintegrowanej praktyki Matura",
+  "Part VII — Essential configuration reference": "Część VII Zasadnicze odniesienie do konfiguracji",
+  "Part VII — Essential reference": "Część VII Zasadnicze odniesienie",
+  "Part VII — Interactive limiting-reagent laboratory": "Część VII Interaktywny odczynnik ograniczający",
+  "Part VIII — Essential terminology": "Część VIII Zasadnicza terminologia",
+  "Pauli exclusion principle": "Zasada wyłączenia Pauli",
+  "Periodic changes in chemical reactivity": "Okresowe zmiany reaktywności chemicznej",
+  "Periodic law": "Prawo okresowe",
+  "Periods, groups and electronic blocks": "Okresy, grupy i bloki elektroniczne",
+  "Pewien związek organiczny posiada masę molową 88 g/mol oraz następujący skład procentowy:": {
+    "pl": "Pewien związek organiczny posiada masę molową 88 g/mol oraz następujący skład procentowy:",
+    "en": "One organic compound has a molar mass of 88 g/mol and the following percentage composition:"
+  },
+  "Piramida trygonalna": "Piramida trygonalna",
+  "Plasmolysis": "Plazmoliza",
+  "Plazmoliza": "Plazmoliza",
+  "Po ochłodzeniu rozpuszczalność zmniejszyła się do 20 g/100 g wody.": {
+    "pl": "Po ochłodzeniu rozpuszczalność zmniejszyła się do 20 g/100 g wody.",
+    "en": "After cooling, the solubility decreased to 20 g/100 g of water."
+  },
+  "Poboczna liczba kwantowa": "Podoczna licba kwanta",
+  "Podaj liczbę elektronów każdego układu i uzasadnij kolejność.": {
+    "pl": "Podaj liczbę elektronów każdego układu i uzasadnij kolejność.",
+    "en": "Enter the number of electrons of each system and justify the order."
+  },
+  "Podaj liczbę niesparowanych elektronów każdego atomu.": {
+    "pl": "Podaj liczbę niesparowanych elektronów każdego atomu.",
+    "en": "Enter the number of unpaired electrons of each atom."
+  },
+  "Podpowłoka": {
+    "pl": "Podpowłoka",
+    "en": "Subshell"
+  },
+  "Polar and nonpolar covalent bonds": "Polarne i niepolarne wiązania kowalencyjne",
+  "Polar covalent bond": "Wiązanie kowalencyjne polarne",
+  "Polar molecules": "Cząsteczki polarne",
+  "Polarizability": "Polaryzowalność",
+  "Polaryzowalność": "Polaryzowalność",
+  "Porównaj budowę etanolu i eteru dimetylowego:": "Porówna budowa etanolu i eteru dimetylowego:",
+  "Porównaj przewodnictwo elektryczne:": "Poręczna infrastruktura elektrotechniczna:",
+  "Powłoka elektronowa": {
+    "pl": "Powłoka elektronowa",
+    "en": "Electro-electronic coating"
+  },
+  "Prawo okresowości": "Prawo okresowość",
+  "Principal quantum number": "Główny numer kwantowy",
+  "Procent masowy": "Procent masy",
+  "Proces składa się z trzech kolejnych etapów o wydajnościach:": {
+    "pl": "Proces składa się z trzech kolejnych etapów o wydajnościach:",
+    "en": "The process consists of three successive steps with efficiency:"
+  },
+  "Product": "Produkt",
+  "Product yield": "Uzyskiem produktu",
+  "Produkt": "Produkt",
+  "Produkt uboczny": "Produkt uboczny",
+  "Promień atomowy": "Atomowy projekt",
+  "Promień jonowy": "Przedstawienie odpowiedzi",
+  "Properties of biologically essential elements": "Właściwości pierwiastków biologicznie istotnych",
+  "Property": "Własność",
+  "Protein folding": "Składanie białka",
+  "Protein folding, DNA stability and cellular membranes": "Składanie białka, stabilność DNA i błony komórkowe",
+  "Przyjmując addytywność objętości, oblicz całkowitą liczbę moli NaCl, końcowe stężenie molowe oraz masę NaCl.": {
+    "pl": "Przyjmując addytywność objętości, oblicz całkowitą liczbę moli NaCl, końcowe stężenie molowe oraz masę NaCl.",
+    "en": "When taking the additive volume, calculate the total number of moles of NaCl, the final molar concentration and the mass of NaCl."
+  },
+  "Przyporządkuj wszystkie pięć pierwiastków do bloków konfiguracyjnych s, p i d.": "Przywozowa całość pierwiastów do blogów konfiguracyjnych s, p i d.",
+  "Próbka biologiczna zawiera 18 mg glukozy.": "Przednia biologiczna 18 mg glukozy.",
+  "Próbka metanu zajmuje 5,6 dm³ w warunkach normalnych.": "Przekaz metanu zaajmuje 5,6 dm ³ w warunkach normalnych.",
+  "Próbka wapienia o masie 250 g zawiera 80% CaCO₃.": "Przednia racja o masie 250 g zawiera 80% CaCO.",
+  "Próbka zawiera": "Próbka zawiera",
+  "Próbka zawiera 45 g wody.": "Przedka zawiera 45 g wody.",
+  "Próbka związku zawierającego wyłącznie C, H i O ma masę 3 g. Po całkowitym spaleniu otrzymano 4,4 g CO₂ oraz 1,8 g H₂O.": {
+    "pl": "Próbka związku zawierającego wyłącznie C, H i O ma masę 3 g. Po całkowitym spaleniu otrzymano 4,4 g CO₂ oraz 1,8 g H₂O.",
+    "en": "A sample of compound containing only C, H and O has a weight of 3 g. After complete combustion, 4,4 g CO2 and 1,8 g H2O were obtained."
+  },
+  "Pure reagent mass": "Czysta masa odczynnika",
+  "Purity": "Czystość",
+  "Quantifying molecules in biological systems": "Cząsteczki ilościowe w systemach biologicznych",
+  "Quinine — chinina": "Chinina chińska",
+  "Reactant": "Środek reagentowy",
+  "Reaction yield and reagent purity": "Wydajność reakcji i czystość odczynnika",
+  "Reconstructed comparison using approximate tabulated values rather than the original examination graph.": "Zrekonstruowane porównanie przy użyciu przybliżonych wartości tabelarycznych, a nie pierwotnego wykresu badania.",
+  "Reducing agent": "Środek zmniejszający",
+  "Reduktor": "Reduktor",
+  "Reguła Hunda": {
+    "pl": "Reguła Hunda",
+    "en": "Hund Rule"
+  },
+  "Relationship": "Związek",
+  "Resonance": "Rezonans",
+  "Rezonans": "Rezonans",
+  "Rodzaj wiązania": "Powiat wiejski",
+  "Rozcieńczanie": "Rozcieńczenie",
+  "Rozpuszczalność": "Rozpuszczalność",
+  "Rozpuszczalność KCl": "Rozpuszczalność KCl",
+  "Rozpuszczalność chlorku potasu wynosi:": {
+    "pl": "Rozpuszczalność chlorku potasu wynosi:",
+    "en": "The solubility of potassium chloride is:"
+  },
+  "Rozpuszczalność pewnej substancji wynosi 60 g na 100 g wody.": {
+    "pl": "Rozpuszczalność pewnej substancji wynosi 60 g na 100 g wody.",
+    "en": "The solubility of a certain substance is 60 g per 100 g of water."
+  },
+  "Roztwór H₂SO₄ posiada stężenie 20% oraz gęstość 1,14 g/cm³.": {
+    "pl": "Roztwór H₂SO₄ posiada stężenie 20% oraz gęstość 1,14 g/cm³.",
+    "en": "The H2SO4 solution has a concentration of 20% and a density of 1.14 g/cm3."
+  },
+  "Roztwór nasycony": "Roztwór nasycony",
+  "Roztwór nasycony o masie 300 g przygotowano w temperaturze, w której rozpuszczalność substancji wynosiła 50 g/100 g wody.": {
+    "pl": "Roztwór nasycony o masie 300 g przygotowano w temperaturze, w której rozpuszczalność substancji wynosiła 50 g/100 g wody.",
+    "en": "The 300 g saturated solution was prepared at a temperature at which the solubility of the substance was 50 g/100 g of water."
+  },
+  "Roztwór nienasycony": "Roztwór nienasycony",
+  "Roztwór przesycony": "Roztwór przysycony",
+  "Roztwór wyjściowy": "Roztwór produkcji",
+  "Saturated and unsaturated solutions": "Roztwory nasycone i nienasycone",
+  "Saturated solution": "Roztwór nasycony",
+  "Saturated solution concentration": "Nasycone stężenie roztworu",
+  "Schemat klatkowy": "Schemat klatkowy",
+  "Selectively permeable membrane": "Przepuszczalna selektywnie membrana",
+  "Sequential reaction yield": "Uzyskiwanie reakcji sekwencyjnej",
+  "Shape": "Kształt",
+  "Shell capacity is not the same as actual shell occupation.": "Pojemność powłoki nie jest taka sama jak faktyczna okupacja powłoki.",
+  "Shell orbital capacity": "Pojemność orbitalna skorupy",
+  "Sieć krystaliczna": "Sieć krystaliczna",
+  "Single bond": "Obligacje pojedyncze",
+  "Siły dyspersyjne Londona": {
+    "pl": "Siły dyspersyjne Londona",
+    "en": "London Dispersive Forces"
+  },
+  "Solubility": "Rozpuszczalność",
+  "Solubility curves and crystallization": "Krzywe rozpuszczalności i krystalizacja",
+  "Solvation": "Zwolnienie",
+  "Solwatacja": "Solwatacja",
+  "Spalanie całkowite": {
+    "pl": "Spalanie całkowite",
+    "en": "Total combustion"
+  },
+  "Spin projection quantum number": "Liczba kwantowa projekcji zakręcenia",
+  "Spośród siedmiu substancji wybierz wszystkie tworzące kryształy jonowe oraz wszystkie tworzące kryształy metaliczne.": {
+    "pl": "Spośród siedmiu substancji wybierz wszystkie tworzące kryształy jonowe oraz wszystkie tworzące kryształy metaliczne.",
+    "en": "Of the seven substances, choose all ion crystals and all metallic crystals."
+  },
+  "Stan podstawowy": "Stan podstawowy",
+  "Stan wzbudzony": "Stan wsbudzony",
+  "Stała Avogadra": {
+    "pl": "Stała Avogadra",
+    "en": "Permanent Avogadra"
+  },
+  "Stechiometria": "Stechiometria",
+  "Steric number": "Numer sterylny",
+  "Stock solution": "Roztwór podstawowy",
+  "Stoichiometric coefficient": "Współczynnik stechiometryczny",
+  "Stoichiometric ratio": "Stosunek stechiometryczny",
+  "Stoichiometric ratios": "Współczynniki stechiometryczne",
+  "Stoichiometry is the quantitative study of chemical transformations.": "Stoichiometria jest ilościowym badaniem przemian chemicznych.",
+  "Stoichiometry of cellular respiration and photosynthesis": "Stoichiometria oddychania komórkowego i fotosyntezy",
+  "Stosunek stechiometryczny": "Stosunek stechiometryczny",
+  "Strong and weak electrolytes": "Silne i słabe elektrolity",
+  "Stężenie molalne": "Stążenie molalne",
+  "Stężenie molowe": "Stążenie molowe",
+  "Stężenie procentowe": "Stążenieprocesowe",
+  "Subshell": "Podpowłoka",
+  "Subshell electron capacity": "Pojemność elektronów podłużnych",
+  "Subshell orbital capacity": "Pojemność orbitalna podłużna",
+  "Substancja": "Substancja",
+  "Substrat": "Substrat",
+  "Substrat ograniczający": "Substrat ograniczający",
+  "Substrat w nadmiarze": "Substrat w nlogiarze",
+  "Suitable donors and acceptors": "Odpowiedni dawca i odbiorca",
+  "Supersaturated solution": "Roztwór suspersaturowany",
+  "Surface tension": "Napięcie powierzchniowe",
+  "Surface tension, boiling points and phase transitions": "Napięcie powierzchniowe, punkty wrzenia i przejścia fazowe",
+  "Symetria cząsteczki": "Symetria cząstkowa",
+  "Temperatura topnienia": "Temperatura topnienia",
+  "Temperature and pressure effects": "Wpływ temperatury i ciśnienia",
+  "Tetraedryczna": "Tetraedryczna",
+  "Tetrahedral": "Tetrahedral",
+  "The archived examination question and scoring criteria directly confirm the following problem.": "Archiwizowane pytanie egzaminacyjne i kryteria oceny bezpośrednio potwierdzają następujący problem.",
+  "The central mechanism to remember is the competition between nuclear attraction, electron shielding, electron–electron repulsion and the distance of electrons from the nucleus.": "Głównym mechanizmem do zapamiętania jest rywalizacja pomiędzy przyciąganiem nuklearnym, ekranowaniem elektronów, odpylaniem elektronów elektronów i odległością elektronów od jądra.",
+  "The essential Matura procedure is to establish the Lewis structure, count electron domains, determine conventional hybridization, establish molecular geometry and finally evaluate polarity.": "Zasadniczą procedurą Matura jest ustanowienie struktury Lewisa, liczenie domen elektronów, określenie konwencjonalnej hybrydyzacji, ustanowienie geometrii molekularnej i ostatecznie ocena polaryzacji.",
+  "The examination supplies a specific representation of sulfur trioxide, SO₃, containing one double bond and two coordinate bonds.": "Badanie dostarcza specyficzną reprezentację tritlenek siarki, SO, zawierający jedno podwójne wiązanie i dwa wiązania współrzędnych.",
+  "The mole, molar mass and Avogadro's constant": "Mol, masa molowa i stała Avogadro",
+  "The next lesson develops the quantitative framework for predicting how much of each substance is consumed or produced during chemical reactions. It is one of the highest-leverage topics for chemistry Matura.": "Następna lekcja rozwija ramy ilościowe dla przewidywania, ile każdej substancji jest spożywane lub produkowane podczas reakcji chemicznych. Jest to jeden z tematów najwyższej dźwigni dla chemii Matura.",
+  "The next lesson explains how molecules interact without necessarily forming new covalent bonds — the foundation of molecular recognition and biological self-organization.": "Następna lekcja wyjaśnia, jak molekuły oddziałują bez konieczności tworzenia nowych wiązań kowalencyjnych, co stanowi podstawę rozpoznawania molekularnego i samoorganizacji biologicznej.",
+  "The official Formuła 2015 preparation collection includes a similar problem involving quinine.": {
+    "pl": "The official Formuła 2015 preparation collection includes a similar problem involving quinine.",
+    "en": "The official Formula 2015 preparation collection includes a similar problem involving quinine."
+  },
+  "The original orbital-box diagrams are represented below as equivalent subshell configurations.": "Oryginalne schematy orbitalne są przedstawione poniżej jako równoważne konfiguracje podpowłoki.",
+  "The periodic table and periodic trends": "Okresowe tendencje w układzie okresowym i okresowym",
+  "The periodic table is not merely a catalogue of chemical elements. It represents the recurring patterns of electronic structure that determine their physical and chemical properties.": "Układ okresowy nie jest tylko katalogiem pierwiastków chemicznych, ale także powtarzającymi się wzorami struktury elektronicznej, które określają ich właściwości fizyczne i chemiczne.",
+  "The principal difficulty is recognizing that the initial 250 g represents the mass of the entire solution, not the mass of water.": "Główną trudnością jest uświadomienie sobie, że początkowe 250 g reprezentuje masę całego roztworu, a nie masę wody.",
+  "Theoretical volume: approximately 164.7 dm³": "Teoretyczna objętość: ok. 164,7 dm ³",
+  "Theoretical yield": "Wydajność teoretyczna",
+  "There is no universally valid ranking of interaction strengths. Their magnitudes depend on the interacting species, distances, orientation and environment.": "Nie ma uniwersalnego rankingu mocnych interakcji. Ich wielkości zależą od oddziałujących gatunków, odległości, orientacji i środowiska.",
+  "These interactions explain boiling points, solubility, surface tension, protein folding, DNA stability and the spontaneous formation of cellular membranes.": "Interakcje te wyjaśniają punkty wrzenia, rozpuszczalność, napięcie powierzchniowe, składanie białek, stabilność DNA i spontaniczne tworzenie się błon komórkowych.",
+  "This is one of the highest-leverage topics in chemistry Matura because it appears throughout inorganic chemistry, organic chemistry, electrochemistry and solution calculations.": "Jest to jeden z tematów najwyższej dźwigni w chemii Matura, ponieważ pojawia się w całej chemii nieorganicznej, chemii organicznej, elektrochemii i obliczeń rozwiązań.",
+  "This is one of the most important foundational lessons for chemistry Matura.": "Jest to jedna z najważniejszych lekcji podstawowych dla chemii Matura.",
+  "This lesson establishes the quantitative foundations of acid–base chemistry, chemical equilibrium, osmosis, blood chemistry and laboratory preparation of solutions.": "Lekcja ta ustanawia ilościowe fundamenty chemii kwasowej, równowagi chemicznej, osmozy, chemii krwi i laboratoryjnego przygotowania rozwiązań.",
+  "This question combines electron configuration with first and second ionization energies.": "To pytanie łączy konfigurację elektronów z pierwszą i drugą energią jonizacyjną.",
+  "This question tests the relationship between chemical bonding and melting temperature. Verified against page 3 of the original examination.": "To pytanie bada związek między wiązaniem chemicznym i temperaturą topnienia. Zweryfikowane na stronie 3 oryginalnego badania.",
+  "This question tests the relationship between hydrogen bonding, crystal structure, density and the physical properties of water. I checked page 4 of the original examination and page 6 of the official marking scheme.": "To pytanie bada związek między wiązaniem wodoru, struktura kryształu, gęstość i właściwości fizyczne wody. Sprawdziłem stronę 4 oryginalnego badania i stronę 6 urzędowego systemu znakowania.",
+  "This relationship is fundamental to chemistry, material science, biology and pharmaceutical development.": "Związek ten ma zasadnicze znaczenie dla chemii, nauk materialnych, biologii i rozwoju farmaceutycznego.",
+  "This third level determines molecular polarity, chemical reactivity, intermolecular interactions and the ability of biological molecules to recognize one another.": "Ten trzeci poziom określa polaryzację molekularną, reaktywność chemiczną, interakcje międzymolekularne i zdolność cząsteczek biologicznych do wzajemnego rozpoznawania się.",
+  "Three authentic Formuła 2015 examination questions, checked directly against the relevant PDF page images.": {
+    "pl": "Three authentic Formuła 2015 examination questions, checked directly against the relevant PDF page images.",
+    "en": "Three authentic Formula 2015 exhibition questions, checked directly against the relevant PDF page images."
+  },
+  "Three-dimensional molecular structure and biological function": "Trójwymiarowa struktura molekularna i funkcja biologiczna",
+  "Tlenek amfoteryczny": "Tlenek amfoteryczny",
+  "Treść zadania w parafrazie:": {
+    "pl": "Treść zadania w parafrazie:",
+    "en": "Content of the task in paraphrase:"
+  },
+  "Trigonal planar": "Płaszczyzna trójkątna",
+  "Trigonal pyramidal": "Piramidy trójkątne",
+  "Triple bond": "Potrójna więź",
+  "Trójkątna płaska": {
+    "pl": "Trójkątna płaska",
+    "en": "Flat triangle"
+  },
+  "Turgor pressure": "Ciśnienie w turgorze",
+  "Type": "Typ",
+  "Understanding electron configuration allows us to predict valency, ion formation, periodic trends, magnetic properties and chemical bonding rather than memorize them individually.": "Zrozumienie konfiguracji elektronów pozwala nam przewidywać walencję, tworzenie jonów, okresowe trendy, właściwości magnetyczne i wiązania chemiczne, a nie zapamiętywać je indywidualnie.",
+  "Unpaired electron": "Niesparowany elektron",
+  "Unsaturated solution": "Roztwór nienasycony",
+  "Uporządkuj CH₄, NH₃ oraz H₂O według rosnącej wartości kąta pomiędzy wiązaniami.": {
+    "pl": "Uporządkuj CH₄, NH₃ oraz H₂O według rosnącej wartości kąta pomiędzy wiązaniami.",
+    "en": "Order CH4, NH3 and H2O according to the rising value of the angle between bonds."
+  },
+  "Uporządkuj pierwiastki według rosnącego promienia atomowego:": {
+    "pl": "Uporządkuj pierwiastki według rosnącego promienia atomowego:",
+    "en": "Order the elements according to the rising atomic beam:"
+  },
+  "Uporządkuj substancje według rosnącej temperatury wrzenia:": {
+    "pl": "Uporządkuj substancje według rosnącej temperatury wrzenia:",
+    "en": "Order the substances according to the rising boiling temperature:"
+  },
+  "Uporządkuj układy według malejącego rozmiaru chmury elektronowej:": {
+    "pl": "Uporządkuj układy według malejącego rozmiaru chmury elektronowej:",
+    "en": "Order the systems according to the decreasing size of the electron cloud:"
+  },
+  "Utleniacz": "Utleniacz",
+  "Uwzględnij amfipatyczną budowę fosfolipidów, właściwości głów polarnych i efekt hydrofobowy.": {
+    "pl": "Uwzględnij amfipatyczną budowę fosfolipidów, właściwości głów polarnych i efekt hydrofobowy.",
+    "en": "Consider the amphipathic construction of phospholipids, polar head properties and hydrophobic effect."
+  },
+  "Uwzględnij polarność wody, znaki ładunków cząstkowych oraz oddziaływania jon–dipol.": {
+    "pl": "Uwzględnij polarność wody, znaki ładunków cząstkowych oraz oddziaływania jon–dipol.",
+    "en": "Take into account the polarity of water, the signs of partial loads and the effects of ion-dipol."
+  },
+  "Uwzględnij rozmieszczenie grup funkcyjnych, kształt miejsca aktywnego oraz oddziaływania molekularne.": {
+    "pl": "Uwzględnij rozmieszczenie grup funkcyjnych, kształt miejsca aktywnego oraz oddziaływania molekularne.",
+    "en": "Take into account the distribution of function groups, the shape of the active place and the molecular effects."
+  },
+  "Uzasadnij odpowiedź na podstawie ich geometrii oraz rozmieszczenia momentów dipolowych.": {
+    "pl": "Uzasadnij odpowiedź na podstawie ich geometrii oraz rozmieszczenia momentów dipolowych.",
+    "en": "Justify the response based on their geometry and distribution of dipole moments."
+  },
+  "Uzgodnij równania reakcji:": "Uzgodnij równinania reakcji:",
+  "Uzgodnione równanie reakcji": "Uzgodnione równinanie reakcji",
+  "Uzupełnij informacje dotyczące budowy lodu i jego właściwości.": {
+    "pl": "Uzupełnij informacje dotyczące budowy lodu i jego właściwości.",
+    "en": "Complete information about the construction of ice and its properties."
+  },
+  "Uzupełnij tabelę. Do wyboru pozostały temperatury topnienia: 692°C oraz −134°C.": {
+    "pl": "Uzupełnij tabelę. Do wyboru pozostały temperatury topnienia: 692°C oraz −134°C.",
+    "en": "Complete the table. The remaining melting temperatures are 692°C and −134°C."
+  },
+  "Uzupełnij wzór o wolne pary elektronowe. Określ hybrydyzację wszystkich atomów węgla oraz liczbę wiązań σ i π w tej strukturze.": {
+    "pl": "Uzupełnij wzór o wolne pary elektronowe. Określ hybrydyzację wszystkich atomów węgla oraz liczbę wiązań σ i π w tej strukturze.",
+    "en": "Complete the formula with free electron vapours. Specify the hybridization of all carbon atoms and the number of bonds of  ⁇  and  ⁇  in this structure."
+  },
+  "Ułamek masowy": {
+    "pl": "Ułamek masowy",
+    "en": "Mass fraction"
+  },
+  "VSEPR theory": "Teoria VSEPR",
+  "Verification and limitations: I checked the June 2019 task against the original examination page and the 2020 tasks against both the examination and official marking scheme. The 2019 solution was independently derived. Bond classifications and Lewis structures use simplified chemical models; detailed hypervalency and quantum bonding theory extend beyond the core syllabus. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: sprawdziłem zadanie z czerwca 2019 r. w stosunku do oryginalnej strony egzaminacyjnej oraz zadania z 2020 r. w stosunku do programu badań i urzędowego oznakowania. Rozwiązanie z 2019 r. było niezależne. Klasyfikacje obligacji i struktury Lewis wykorzystują uproszczone modele chemiczne; szczegółowa hiperwalencja i teoria łączenia kwantowego wykracza poza główny program. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: all three historical questions and their maximum point allocations were verified against screenshots of the original examination papers. Their solutions were independently derived; the official marking schemes were not separately checked. Numerical reference values are rounded, and periodic trends are generalizations rather than universal rules. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: wszystkie trzy pytania historyczne i ich maksymalne przydziały punktów zostały zweryfikowane na podstawie zrzutów ekranu oryginalnych dokumentów egzaminacyjnych. Ich rozwiązania były niezależne; oficjalne schematy znakowania nie były oddzielnie sprawdzane. Numeryczne wartości referencyjne są zaokrąglone, a okresowe trendy są raczej uogólnienia niż uniwersalne zasady.",
+  "Verification and limitations: historical task 10 and its official scoring were checked directly against both CKE PDF page images. The remaining exercises are original. Solubility data are approximate, while osmotic and colligative calculations assume idealized behaviour. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie historyczne 10 i jego oficjalne punktacja zostały sprawdzone bezpośrednio z obu obrazów strony CKE PDF. Pozostałe ćwiczenia są oryginalne. Dane o rozpuszczalności są przybliżone, podczas gdy osmotyczne i koligacyjne obliczenia zakładają wyidealizowane zachowanie. Kompletny oficjalny audyt CKE sylabus pozostaje niespotykany.",
+  "Verification and limitations: historical tasks 2–3 and their scoring were verified against screenshots of the original June 2015 examination and marking scheme. The original orbital diagrams were converted into equivalent subshell notation. The incorrect hypothetical chromium orbital arrangement in the English illustration was corrected in the text. Orbital node calculations and detailed magnetic behaviour include supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 2 sum 3 i ich punktacja zostały zweryfikowane na podstawie zrzutów ekranu z oryginalnego badania czerwca 2015 r. i schematu znakowania. Oryginalne schematy orbitalne zostały przekształcone w równoważną notację podłużną. Nieprawidłowy hipotetyczny układ orbitalny chromu w angielskiej ilustracji został poprawiony w tekście. Obliczenia węzłów orbitalnych i szczegółowe zachowanie magnetyczne zawierają materiał uzupełniający. Kompletny oficjalny audyt sylabusu CKE pozostaje nietknięty.",
+  "Verification and limitations: historical tasks 8–9 were checked against screenshots of the May 2015 examination and marking scheme. Remaining exercises are original. Calculations assume the stated reaction pathways and idealized conditions. Reaction extent and atom economy are supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 8 OBOWIĄZEK 9 zostały sprawdzone na podstawie zrzutów ekranu z planu badania i znakowania maja 2015. Pozostałe ćwiczenia są oryginalne. Obliczenia zakładają podane ścieżki reakcji i wyidealizowane warunki. Zakres reakcji i ekonomia atomu są materiałem uzupełniającym. Kompletny oficjalny audyt CKE syllabus pozostaje nietknięty.",
+  "Verification and limitations: the June 2016 examination question was checked against its archived text and scoring criteria. The quinine exercise comes from the official CKE preparation collection, not an actual examination session. Original PDF page images were not independently inspected. Calculations use rounded school-level atomic masses. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: pytanie egzaminacyjne z czerwca 2016 r. zostało sprawdzone w oparciu o jego zarchiwizowany tekst i kryteria punktowe. Ćwiczenie chininy pochodzi z oficjalnej kolekcji preparatów CKE, a nie rzeczywistej sesji egzaminacyjnej. Oryginalne obrazy strony PDF nie były niezależnie kontrolowane. Kalkulacje wykorzystują zaokrąglone masy atomowe poziomu szkolnego. Kompletny oficjalny audyt sylabus CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: the May 2015 examination tasks and their scoring were verified directly against the original PDF page images. The remaining exercises are original. Extended VSEPR geometries and orbital theory include supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania egzaminacyjne z maja 2015 r. oraz ich punktacja zostały zweryfikowane bezpośrednio w stosunku do oryginalnych obrazów na stronie PDF. Pozostałe ćwiczenia są oryginalne. Rozszerzone geometrie VSEPR i teoria orbitalna zawierają materiał uzupełniający. Kompletny oficjalny audyt sylabus CKE pozostaje niezastąpiony.",
+  "Verification and limitations: the historical May 2015 question and its scoring were checked directly against both original PDF page images. The remaining exercises are original. Physical reference values are rounded, and detailed interaction potentials and free-energy models include supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne pytanie z maja 2015 r. i jego punktacja zostały sprawdzone bezpośrednio w stosunku do obu oryginalnych obrazów stron PDF. Pozostałe ćwiczenia są oryginalne. Fizyczne wartości odniesienia są zaokrąglone, a szczegółowe potencjały interakcji i modele wolnej energii zawierają materiał uzupełniający. Kompletny oficjalny audyt sylabus CKE pozostaje niezmieniony.",
+  "Verified against page 3 of the original examination and page 5 of the official marking scheme.": "Zweryfikowane na stronie 3 pierwotnego badania i stronie 5 urzędowego systemu znakowania.",
+  "Verified directly against page 5 of the original examination and page 5 of the official marking scheme.": "Zweryfikowane bezpośrednio na stronie 5 pierwotnego badania i stronie 5 urzędowego systemu znakowania.",
+  "W 400 cm³ roztworu znajduje się 8 g NaOH.": "W 400 cm łrozu znosi się 8 g NaOH.",
+  "W arkuszu przedstawiono równanie:": "W Arkuszu przedstawiono równinie:",
+  "W odpowiedzi uwzględnij obecność i ruchliwość nośników ładunku.": {
+    "pl": "W odpowiedzi uwzględnij obecność i ruchliwość nośników ładunku.",
+    "en": "In response, consider the presence and mobility of cargo carriers."
+  },
+  "W przypadku wiązania spolaryzowanego określ znaki ładunków cząstkowych.": {
+    "pl": "W przypadku wiązania spolaryzowanego określ znaki ładunków cząstkowych.",
+    "en": "If polarised, specify the signs of the partial loads."
+  },
+  "W wyniku reakcji z nadmiarem HCl uzyskano 35,84 dm³ CO₂ w warunkach normalnych.": "W wyniku prac z nguiarem HCl uzyskano 35,84 dm ³ CO ¶ w warunkach normalnych.",
+  "W zamkniętym zbiorniku przeprowadzono reakcję wodoru z tlenem. Po całkowitym przereagowaniu obu gazów pozostało 0,9 g wody.": {
+    "pl": "W zamkniętym zbiorniku przeprowadzono reakcję wodoru z tlenem. Po całkowitym przereagowaniu obu gazów pozostało 0,9 g wody.",
+    "en": "In the closed tank, hydrogen and oxygen were reacted. After the two gases were completely reacted, 0.9 g of water was left."
+  },
+  "Warunki normalne": "Warunki normalne",
+  "Water, hydration and hydrophobic interactions": "Interakcje wody, nawodnienia i hydrofobii",
+  "We are moving from the qualitative understanding of molecular structure to quantitative chemistry — the foundation of stoichiometry, reaction calculations and experimental biochemistry.": "Przechodzimy od jakościowego zrozumienia struktury molekularnej do ilościowej chemii, co stanowi podstawę stoichiometrii, obliczeń reakcji i eksperymentalnej biochemii.",
+  "We have now covered approximately one-third of the integrated curriculum. The next lesson establishes the quantitative chemistry of solutions, essential for acid–base reactions, chemical equilibrium and biological fluid regulation.": "W następnej lekcji określono ilościową chemię rozwiązań, która jest niezbędna dla reakcji na bazie kwasów, równowagi chemicznej i regulacji płynów biologicznych.",
+  "We will investigate how dissolved substances produce ions, how those ions participate in chemical reactions and why their concentrations determine many physiological processes.": "Zbadamy, jak rozpuszczone substancje wytwarzają jony, jak jony te uczestniczą w reakcjach chemicznych i dlaczego ich stężenia określają wiele procesów fizjologicznych.",
+  "We will move from understanding which atoms are connected to understanding how their three-dimensional arrangement determines molecular properties and biological activity.": "Przejdziemy od zrozumienia, które atomy są połączone, aby zrozumieć, jak ich trójwymiarowy układ określa właściwości molekularne i aktywność biologiczną.",
+  "We will now investigate how the electronic properties of individual atoms lead to stable chemical structures and molecular complexity.": "Zbadamy teraz, w jaki sposób właściwości elektroniczne poszczególnych atomów prowadzą do stabilnych struktur chemicznych i złożoności molekularnej.",
+  "We will use electron configuration to derive the periodic properties of elements, reducing the amount of chemistry that needs to be memorized.": "Użyjemy konfiguracji elektronów, aby uzyskać okresowe właściwości pierwiastków, zmniejszając ilość chemii, która musi być zapamiętana.",
+  "Without them, biological organization as we know it would not exist.": "Bez nich, biologiczna organizacja, jak wiemy, nie istniałaby.",
+  "Wiązanie chemiczne": "Wiązanie chemii",
+  "Wiązanie jonowe": "Wiązanie jonowe",
+  "Wiązanie koordynacyjne": "Wiąże się koordynacyjne",
+  "Wiązanie kowalencyjne": "Wiązanie kolencyjne",
+  "Wiązanie kowalencyjne spolaryzowane": "Wiąże się to z konkretnymi prognozami",
+  "Wiązanie metaliczne": "Wiązanie metalowe",
+  "Wiązanie wodorowe": "Wiązanie wodorowe",
+  "Wiążąca para elektronowa": "Wiążyca para elektronowa",
+  "Wodę zamrożono. Przyjmij gęstość lodu równą 0,917 g/cm³.": "Wydanie załączone. Przyjemna budowa lodu równiny 0,917 g / cm ³.",
+  "Wolna para elektronowa": "Wolna para elektronowa",
+  "Wskaż donor i akceptor pary elektronowej oraz określ rodzaj tworzonego wiązania.": {
+    "pl": "Wskaż donor i akceptor pary elektronowej oraz określ rodzaj tworzonego wiązania.",
+    "en": "Indicate the donor and the electron vapour acceptor and specify the type of binding created."
+  },
+  "Wskaż substancję o wyższej temperaturze wrzenia oraz wyjaśnij przyczynę różnicy, pomimo jednakowych mas molowych.": {
+    "pl": "Wskaż substancję o wyższej temperaturze wrzenia oraz wyjaśnij przyczynę różnicy, pomimo jednakowych mas molowych.",
+    "en": "Indicate a substance with a higher boiling point and explain the cause of the difference, despite the same molar masses."
+  },
+  "Wskaż układ odpowiadający pierwiastkowi tworzącemu w typowych związkach jednododatnie kationy. Następnie wybierz wszystkie układy przedstawiające atomy w stanie podstawowym.": {
+    "pl": "Wskaż układ odpowiadający pierwiastkowi tworzącemu w typowych związkach jednododatnie kationy. Następnie wybierz wszystkie układy przedstawiające atomy w stanie podstawowym.",
+    "en": "Specify the system corresponding to the element forming in typical relationships one-positive cations. Then select all systems representing atoms in the primary state."
+  },
+  "Wskaż, które schematy odpowiadają stanom podstawowym. Uzasadnij odpowiedź na podstawie reguły Hunda.": {
+    "pl": "Wskaż, które schematy odpowiadają stanom podstawowym. Uzasadnij odpowiedź na podstawie reguły Hunda.",
+    "en": "Justify the answer based on Hund's rule."
+  },
+  "Współczynnik stechiometryczny": {
+    "pl": "Współczynnik stechiometryczny",
+    "en": "Stechiometric factor"
+  },
+  "Wydajność reakcji": "Wydajność reakcjiName",
+  "Wydajność teoretyczna": "Wydajność teoretyczna",
+  "Wyjaśnij kolejność, uwzględniając liczbę wolnych par elektronowych.": "Wyłącznie kolejność, uznająca ligę wolnych par elektronów.",
+  "Wyjaśnij mechanizm tworzenia jonu amonowego w reakcji amoniaku z protonem.": "Wyżej wymieniony mechanizm dotyczy jonu amonowego w reakcjach amoniaku z protonem.",
+  "Wyjaśnij przewodnictwo elektryczne metali w stanie stałym oraz stopionych związków jonowych. Wskaż odpowiednie nośniki ładunku.": {
+    "pl": "Wyjaśnij przewodnictwo elektryczne metali w stanie stałym oraz stopionych związków jonowych. Wskaż odpowiednie nośniki ładunku.",
+    "en": "Explain the electrical conductivity of the metals in solid state and the molten ion compounds."
+  },
+  "Wyjaśnij różnicę w orientacji cząsteczek wody wokół jonów Na⁺ i Cl⁻.": {
+    "pl": "Wyjaśnij różnicę w orientacji cząsteczek wody wokół jonów Na⁺ i Cl⁻.",
+    "en": "Explain the difference in the orientation of water molecules around Na+ and Cl− ions."
+  },
+  "Wyjaśnij tę zależność, uwzględniając liczbę powłok elektronowych i efektywny ładunek jądra.": {
+    "pl": "Wyjaśnij tę zależność, uwzględniając liczbę powłok elektronowych i efektywny ładunek jądra.",
+    "en": "Explain this dependence, taking into account the number of electron coatings and the effective kernel charge."
+  },
+  "Wyjaśnij zależność, uwzględniając polaryzowalność cząsteczek i oddziaływania dyspersyjne.": {
+    "pl": "Wyjaśnij zależność, uwzględniając polaryzowalność cząsteczek i oddziaływania dyspersyjne.",
+    "en": "Explain the dependence, taking into account the polarity of molecules and dispersion effects."
+  },
+  "Wyjaśnij znaczenie dużego ciepła właściwego wody dla homeostazy termicznej.": {
+    "pl": "Wyjaśnij znaczenie dużego ciepła właściwego wody dla homeostazy termicznej.",
+    "en": "Explain the importance of high heat of proper water for thermal homeostasis."
+  },
+  "Wyjaśnij znaczenie wiązań peptydowych oraz mostków disiarczkowych w strukturze białek. Określ, czy są to wiązania kowalencyjne, czy jonowe.": {
+    "pl": "Wyjaśnij znaczenie wiązań peptydowych oraz mostków disiarczkowych w strukturze białek. Określ, czy są to wiązania kowalencyjne, czy jonowe.",
+    "en": "Explain the meaning of peptide bonds and disulfide bridges in protein structure. Specify whether they are covalent or ionic bonds."
+  },
+  "Wyjaśnij, dlaczego elektroujemność tlenu wpływa na polarność wiązań O–H w wodzie.": {
+    "pl": "Wyjaśnij, dlaczego elektroujemność tlenu wpływa na polarność wiązań O–H w wodzie.",
+    "en": "Explain why electronegative oxygen affects the polarity of O-H bonds in water."
+  },
+  "Wyjaśnij, dlaczego fosfolipidy mogą samorzutnie tworzyć dwuwarstwy w środowisku wodnym.": "Wymiar, dzień fosfolipidy może być samolubnie twórzyć dwa razy w ciągu dnia.",
+  "Wyjaśnij, dlaczego pierwsza energia jonizacji azotu jest większa niż tlenu, pomimo większego ładunku jądra atomu tlenu.": {
+    "pl": "Wyjaśnij, dlaczego pierwsza energia jonizacji azotu jest większa niż tlenu, pomimo większego ładunku jądra atomu tlenu.",
+    "en": "Explain why the first energy of nitrogen ionization is greater than oxygen, despite the greater charge of the nucleus of oxygen."
+  },
+  "Wyjaśnij, dlaczego przestrzenna budowa cząsteczki substratu wpływa na jego zdolność do wiązania się z enzymem.": {
+    "pl": "Wyjaśnij, dlaczego przestrzenna budowa cząsteczki substratu wpływa na jego zdolność do wiązania się z enzymem.",
+    "en": "Explain why the spatial structure of the substrate molecule affects its ability to bind to the enzyme."
+  },
+  "Wyznacz masy poszczególnych pierwiastków w próbce i wzór empiryczny związku.": {
+    "pl": "Wyznacz masy poszczególnych pierwiastków w próbce i wzór empiryczny związku.",
+    "en": "Determine the mass of the individual elements in the sample and the empirical formula of the compound."
+  },
+  "Wyznacz najprostszy stosunek liczbowy atomów oraz wzór empiryczny związku.": {
+    "pl": "Wyznacz najprostszy stosunek liczbowy atomów oraz wzór empiryczny związku.",
+    "en": "Determine the simplest number ratio of atoms and the empirical formula of the compound."
+  },
+  "Wyznacz stosunek objętościowy i masowy substratów oraz początkową masę każdego gazu.": {
+    "pl": "Wyznacz stosunek objętościowy i masowy substratów oraz początkową masę każdego gazu.",
+    "en": "Determine the volume and mass ratio of the substrates and the initial mass of each gas."
+  },
+  "Wyznacz substrat ograniczający, teoretyczną masę amoniaku oraz masę substratu pozostającego w nadmiarze.": {
+    "pl": "Wyznacz substrat ograniczający, teoretyczną masę amoniaku oraz masę substratu pozostającego w nadmiarze.",
+    "en": "Determine a substrate limiting the theoretical mass of ammonia and the mass of the substrate remaining in excess."
+  },
+  "Wyznacz wzór empiryczny i rzeczywisty.": {
+    "pl": "Wyznacz wzór empiryczny i rzeczywisty.",
+    "en": "Determine the empirical and actual formula."
+  },
+  "Wyznacz wzór empiryczny oraz rzeczywisty chininy.": {
+    "pl": "Wyznacz wzór empiryczny oraz rzeczywisty chininy.",
+    "en": "Determine the empirical formula and the actual quinine."
+  },
+  "Wyznacz wzór rzeczywisty związku.": {
+    "pl": "Wyznacz wzór rzeczywisty związku.",
+    "en": "Specify the actual pattern of the relationship."
+  },
+  "Wzór cząsteczkowy": "Wódz częściowy",
+  "Wzór empiryczny": "Wzor empiryczny",
+  "Właściwość": {
+    "pl": "Właściwość",
+    "en": "Property"
+  },
+  "Z 1 kg czystego CaSO₄ uzyskano 150 dm³ SO₂ po przeliczeniu na warunki normalne.": "Z 1 kg masy ciała CaSO volduzyskano 150 dm ³ SO Bo po przeznaczeniu na warunki normalne.",
+  "Z roztworu o stężeniu 2,5 mol/dm³ należy przygotować 500 cm³ roztworu o stężeniu 0,4 mol/dm³.": "Z rosztowu o stążeniu 2,5 mol / dm ³ alleży przyzna ³ o 500 cm ³ ³ rosztowu o stwóniu 0,4 mol / dm ³.",
+  "Zadanie 3. Chemia [3 pkt]": {
+    "pl": "Zadanie 3. Chemia [3 pkt]",
+    "en": "Task 3. Chemistry [3 point]"
+  },
+  "Zadanie 4. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 4. Chemia i fizyka [3 pkt]",
+    "en": "Task 4. Chemistry and physics [3 points]"
+  },
+  "Zadanie 5. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 5. Chemia i matematyka [3 pkt]",
+    "en": "Task 5. Chemistry and mathematics [3 points]"
+  },
+  "Zadanie 5. Fizyka i biologia [3 pkt]": {
+    "pl": "Zadanie 5. Fizyka i biologia [3 pkt]",
+    "en": "Task 5. Physics and Biology [3 pt]"
+  },
+  "Zadanie 5.1 — 1 pkt": {
+    "pl": "Zadanie 5.1 — 1 pkt",
+    "en": "Task 5.1 — 1 point"
+  },
+  "Zadanie 5.2 — 1 pkt": {
+    "pl": "Zadanie 5.2 — 1 pkt",
+    "en": "Task 5.2 — 1 point"
+  },
+  "Zadanie 8 — 2 pkt": {
+    "pl": "Zadanie 8 — 2 pkt",
+    "en": "Task 8 — 2 point"
+  },
+  "Zakaz Pauliego": "Zakaz Pauliego",
+  "Zanieczyszczenie": "Zaniecznie",
+  "Zapisz ich konfiguracje elektronowe oraz wyjaśnij, czym różnią się pod względem liczby elektronów, mimo że posiadają jednakową liczbę protonów.": {
+    "pl": "Zapisz ich konfiguracje elektronowe oraz wyjaśnij, czym różnią się pod względem liczby elektronów, mimo że posiadają jednakową liczbę protonów.",
+    "en": "Write their electron configurations and explain how they differ in terms of electron number, even though they have the same proton number."
+  },
+  "Zapisz konfiguracje elektronowe elektronów walencyjnych atomów fosforu, siarki i chloru w formie schematów klatkowych.": "Zapis konfiguruje elektrony elektronów walencyjnych atomów fosforu, siarki i chloru w formie schematów klatkowych.",
+  "Zapisz konfiguracje elektronowe obu atomów.": "Zapis konfiguruje elektronowe obu atomów.",
+  "Zapisz pełne konfiguracje elektronowe atomów azotu, siarki i wapnia w stanach podstawowych.": {
+    "pl": "Zapisz pełne konfiguracje elektronowe atomów azotu, siarki i wapnia w stanach podstawowych.",
+    "en": "Save the full electron configurations of nitrogen, sulphur and calcium atoms in the primary states."
+  },
+  "Zapisz równanie jonowe skrócone reakcji, wskaż utleniacz oraz określ, który pierwiastek ulega utlenieniu.": {
+    "pl": "Zapisz równanie jonowe skrócone reakcji, wskaż utleniacz oraz określ, który pierwiastek ulega utlenieniu.",
+    "en": "Write the ion equation of the abbreviated reactions, point the oxidant and determine which element is oxidized."
+  },
+  "Zapisz skrócone konfiguracje elektronowe:": "Zapis skrócone konfiguracje elektronowe:",
+  "Zapisz wzory sumaryczne związków jonowych utworzonych z następujących par jonów:": "Zapisz wszystkie uznane deklaracje jednych autorów tekstów z najbliżej położonych par jonów:",
+  "Zaznacz wszystkie wiążące i niewiążące pary elektronowe.": "Zaznacz wszystkie związane i niewiążące pary elektronowe.",
+  "Zmieszano 100 cm³ roztworu NaCl o stężeniu 0,2 mol/dm³ oraz 300 cm³ roztworu NaCl o stężeniu 0,6 mol/dm³.": {
+    "pl": "Zmieszano 100 cm³ roztworu NaCl o stężeniu 0,2 mol/dm³ oraz 300 cm³ roztworu NaCl o stężeniu 0,6 mol/dm³.",
+    "en": "100 cm3 NaCl solution at a concentration of 0.2 mol/dm3 and 300 cm3 NaCl solution at a concentration of 0.6 mol/dm3 were mixed."
+  },
+  "Związek zawiera 52,17% węgla, 13,04% wodoru oraz 34,79% tlenu.": {
+    "pl": "Związek zawiera 52,17% węgla, 13,04% wodoru oraz 34,79% tlenu.",
+    "en": "The compound contains 52.17% carbon, 13.04% hydrogen and 34.79% oxygen."
+  },
+  "Związek zawiera 70% żelaza i 30% tlenu.": "Zwierzę zawiera 70% żelazy i 30% holu.",
+  "coachingmaterials.com": "coachingmaterials.com",
+  "cząsteczek CO₂.": "Częsteczek CO Ř.",
+  "for reactants": "dla środków reagentów",
+  "lbq.org": "lbq.org",
+  "mol H₂": "Mol H ∞",
+  "mol N₂ +": "Mol N ∞ +",
+  "nerd.wwnorton.com": "nerd.wwnorton.com",
+  "revistas.unam.mx": "revistas.unam.mx",
+  "sp, sp² and sp³ hybridization": "sp, sp ² i sp ³ hybrydyzacja",
+  "Ładunek formalny": {
+    "pl": "Ładunek formalny",
+    "en": "Formal cargo"
+  },
+  "– Stałego chlorku sodu.": {
+    "pl": "– Stałego chlorku sodu.",
+    "en": "- Solid sodium chloride."
+  },
+  "– Stałej miedzi.": {
+    "pl": "– Stałej miedzi.",
+    "en": "- Solid copper."
+  },
+  "– Stopionego chlorku sodu.": "\"Stopionego chlorku sodu\"."
 }
