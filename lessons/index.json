@@ -274,5 +274,41 @@
     "pl": "Lekcja 44 · Optyka falowa, interferencja i polaryzacja",
     "en": "Lesson 44 · Wave optics, interference and polarization",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-45",
+    "pl": "Lekcja 45 · Fotony i efekt fotoelektryczny",
+    "en": "Lesson 45 · Photons and the photoelectric effect",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-46",
+    "pl": "Lekcja 46 · Mechanika kwantowa i modele atomu",
+    "en": "Lesson 46 · Quantum mechanics and atomic models",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-47",
+    "pl": "Lekcja 47 · Fizyka jądrowa, promieniotwórczość i reakcje jądrowe",
+    "en": "Lesson 47 · Nuclear physics, radioactivity and nuclear reactions",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-48",
+    "pl": "Lekcja 48 · Teoria względności i cząstki elementarne",
+    "en": "Lesson 48 · Relativity and elementary particles",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-49",
+    "pl": "Lekcja 49 · Materia, pierwiastki, związki i mieszaniny",
+    "en": "Lesson 49 · Matter, elements, compounds and mixtures",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-50",
+    "pl": "Lekcja 50 · Budowa atomu, izotopy i jony",
+    "en": "Lesson 50 · Atomic structure, isotopes and ions",
+    "prompt": "n"
   }
 ]

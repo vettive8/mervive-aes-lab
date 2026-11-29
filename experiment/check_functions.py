@@ -12,7 +12,7 @@ with sync_playwright() as w:
     page.on('pageerror', lambda error: errors.append(str(error)))
     index = Path(__file__).resolve().parents[1] / "lessons/index.json"
     published = {row["slug"] for row in json.loads(index.read_text("utf-8"))}
-    for number in (n for n in range(8,45) if f"lesson-{n}" in published):
+    for number in (n for n in range(8,51) if f"lesson-{n}" in published):
         reply = page.goto(f'{base}/aes/science/lesson-{number}/',wait_until='domcontentloaded')
         assert reply.ok
         for language in ('pl','en'):

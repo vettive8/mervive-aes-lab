@@ -40,10 +40,16 @@
   42:["λ = c/f",["f (THz)",300,800,10,600]],
   43:["n₁ sin θ₁ = n₂ sin θ₂",["θ₁ (°)",0,85,1,30],["n₂",1,2,.05,1.5]],
   44:["Δy ≈ λL/d",["λ (nm)",400,700,10,500],["d (mm)",.1,1,.05,.5]],
+  45:["E = hc/λ · Kₘₐₓ = E − W",["λ (nm)",200,800,10,400],["W (eV)",1.5,5.5,.1,2.5]],
+  46:["λ = h/(mₑv)",["v (10⁶ m/s)",1,10,.1,2]],
+  47:["N/N₀ = 2⁻⁽ᵗ⁄ᵀ⁾",["t (h)",0,24,1,6],["T½ (h)",1,12,1,6]],
+  48:["γ = 1/√(1 − β²)",["β = v/c",0,.99,.01,.6]],
+  49:["w = m₁/(m₁ + m₂)",["m₁ (g)",0,100,1,20],["m₂ (g)",1,100,1,80]],
+  50:["ᴬ₆C · N = A − 6",["A",12,14,1,12]],
   growth:["N = N₀(1 + r/100)ⁿ",["N₀",1,500,1,100],["r (%)",-90,100,1,20],["n",0,20,1,10]],
   wave:["x(t) = A sin(2πft)",["A",.5,3,.5,2],["f (Hz)",.5,3,.5,1]]
  };
- const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,wave:/harmonic motion laboratory|laboratorium drgań/i};
+ const topics={8:/interactive graph transformation|przekształcenia wykresów/i,9:/interactive parabola laboratory|interaktywny model paraboli/i,10:/rational function|funkcj.*wymiern/i,11:/exponential functions|funkcj.*wykładnicz/i,12:/interactive dynamical|interaktywn.*(układ|model)|logistic|logistycz/i,13:/pythagor|pitagoras/i,14:/unit circle|okrąg jednostkowy|okręgu jednostkow/i,15:/cartesian|kartezja/i,16:/cylinders|walec/i,17:/^1\./,18:/^1\./,19:/^4\./,20:/^10\..*Bernoulli/i,21:/^6\./,22:/^3\./,23:/^3\./,24:/^3\./,25:/^1\./,26:/^2\./,27:/^4\./,28:/^3\./,29:/^2\./,30:/^3\./,31:/^4\./,32:/^4\./,33:/^3\./,34:/^3\./,35:/^4\./,36:/^2\./,37:/^4\./,38:/^9\./,39:/Ohm/i,40:/^4\./,41:/^3\./,42:/^3\./,43:/^4\./,44:/^3\./,45:/photon|foton/i,46:/de Broglie/i,47:/half.life|połowicznego/i,48:/time dilation|dylatac/i,49:/mixture|mieszanin/i,50:/isotop|izotop/i,wave:/harmonic motion laboratory|laboratorium drgań/i};
  const headings=[...root.querySelectorAll("h2,h3")];
  function insert(model,heading,lang){
   const config=configs[model],panel=document.createElement("section");
@@ -73,6 +79,12 @@
     42:[["Częstotliwość w próżni"],["Frequency in vacuum"]],
     43:[["Kąt padania","Współczynnik załamania drugiego ośrodka"],["Angle of incidence","Refractive index of second medium"]],
     44:[["Długość fali","Odległość między szczelinami"],["Wavelength","Slit separation"]],
+    45:[["Długość fali fotonu","Praca wyjścia metalu"],["Photon wavelength","Metal work function"]],
+    46:[["Prędkość elektronu"],["Electron speed"]],
+    47:[["Czas","Okres półtrwania"],["Elapsed time","Half-life"]],
+    48:[["Prędkość jako ułamek prędkości światła"],["Speed as a fraction of light speed"]],
+    49:[["Masa pierwszego składnika","Masa drugiego składnika"],["Mass of first component","Mass of second component"]],
+    50:[["Liczba masowa izotopu węgla"],["Carbon isotope mass number"]],
     38:[["Napięcie","Pojemność"],["Voltage","Capacitance"]],
     33:[["Ciepło dostarczone do układu","Praca wykonana przez układ"],["Heat added to the system","Work done by the system"]],
     31:[["Temperatura gazu doskonałego"],["Ideal gas temperature"]],
@@ -280,6 +292,33 @@
      xmin=0;xmax=700;ymin=0;ymax=7;fn=nm=>nm >= 400 ? 0.001 * nm / b : NaN;dots=[[a,fn(a)]];
      result="L = 1 m   ·   Δy ≈ "+format(fn(a))+" mm";
      break;
+    case 45:
+     xmin=0;xmax=800;ymin=0;ymax=7;
+     fn=nm=>nm>=200 ? 1239.841984/nm : NaN;
+     dots=[[a,fn(a)]];
+     paths.push([[200,b],[800,b]]);
+     result="E ≈ "+format(fn(a))+" eV   ·   W = "+format(b)+" eV   ·   ";
+     result+=fn(a)>=b ? "Kₘₐₓ ≈ "+format(fn(a)-b)+" eV   ·   Uₛ ≈ "+format(fn(a)-b)+" V" : (lang==="pl"?"Brak fotoemisji":"No photoemission");
+     break;
+    case 46:
+     xmin=0;xmax=10;ymin=0;ymax=.8;
+     fn=speed=>speed>=1 ? .7273895/speed : NaN;
+     dots=[[a,fn(a)]];result="λ ≈ "+format(fn(a))+" nm";break;
+    case 47:
+     xmin=0;xmax=24;ymin=0;ymax=100;
+     fn=t=>100*2**(-t/b);
+     dots=[[a,fn(a)]];result="N/N₀ = "+format(fn(a))+"%";break;
+    case 48:
+     xmin=0;xmax=.99;ymin=0;ymax=8;
+     fn=beta=>1/Math.sqrt(1-beta*beta);
+     dots=[[a,fn(a)]];result="γ ≈ "+format(fn(a));break;
+    case 49:
+     xmin=0;xmax=100;ymin=0;ymax=100;
+     fn=mass=>100*mass/(mass+b);
+     dots=[[a,fn(a)]];result="w₁ = "+format(fn(a))+"%";break;
+    case 50:
+     xmin=11;xmax=15;ymin=0;ymax=9;
+     dots=[[a,a-6]];result="C-"+a+"   ·   Z = 6   ·   N = "+(a-6);break;
     case "growth":{
      const factor=(1+b/100)**c,final=a*factor;
      xmin=0;xmax=Math.max(c,1);ymin=0;ymax=Math.max(a,final)*1.1;
@@ -308,7 +347,7 @@
    }
    path([[xmin,0],[xmax,0]],"currentColor",1);path([[0,ymin],[0,ymax]],"currentColor",1);
    for(const [x,y,v] of [[X(xmin),198,xmin],[X(xmax),198,xmax],[20,Y(ymax),ymax],[20,Y(ymin),ymin]])if(model!==20 || y!==198)node("text",{x,y,fill:"currentColor","font-size":11,"text-anchor":"middle"},format(v));
-   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"]};
+   const axes={22:["t (s)","x (m)"],23:["F (N)","a (m/s²)"],24:["N (N)","Fₖ (N)"],25:["v (m/s)","p (kg·m/s)"],26:["θ (°)","W (J)"],27:["v (m/s)","a (m/s²)"],28:["θ (°)","τ (N·m)"],29:["r / r₀","F / F₀"],30:["h (m)","Δp (kPa)"],31:["T (K)","⟨Eₖ⟩ (10⁻²¹ J)"],32:["V (L)","p (kPa)"],33:["Q (J)","ΔU (J)"],34:["t (s)","x (cm)"],35:["t (s)","y (cm)"],36:["f (Hz)","λ (m)"],37:["r (m)","Fᵣ (mN)"],38:["U (V)","E (mJ)"],39:["U (V)","I (A)"],40:["θ (°)","F (μN)"],41:["ΔΦ (mWb)","ε (V)"],42:["f (THz)","λ (nm)"],43:["θ₁ (°)","θ₂ (°)"],44:["λ (nm)","Δy (mm)"],45:["λ (nm)","E (eV)"],46:["v (10⁶ m/s)","λ (nm)"],47:["t (h)","N/N₀ (%)"],48:["β","γ"],49:["m₁ (g)","w₁ (%)"],50:["A","N"]};
    if(axes[model]){
     node("text",{x:230,y:198,fill:"currentColor","font-size":12,"text-anchor":"middle"},axes[model][0]);
     node("text",{x:42,y:15,fill:"currentColor","font-size":12},axes[model][1]);
@@ -342,7 +381,8 @@
  }
  for(const lang of ["en","pl"]){
   const local=headings.filter(h=>h.closest("."+lang));
-  const first=local.find(h=>topics[lesson].test(h.textContent))||local[0];
+  const photoLab=lesson===45 && [...root.querySelectorAll("h1")].find(h=>h.textContent.includes("Part VII — Interactive photoelectric laboratory"));
+  const first=photoLab || local.find(h=>topics[lesson].test(h.textContent))||local[0];
   if(first)insert(lesson,first,lang);
  }
  if(lesson===11){

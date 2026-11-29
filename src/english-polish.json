@@ -7536,5 +7536,1049 @@
   "Światło rozchodzi się w szkle o współczynniku załamania 1,5 i pada na granicę szkło–powietrze pod kątem 50°.": {
     "pl": "Światło rozchodzi się w szkle o współczynniku załamania 1,5 i pada na granicę szkło–powietrze pod kątem 50°.",
     "en": "The light spreads in glass with a break factor of 1,5 and falls to the glass-to-air boundary at an angle of 50°."
-  }
+  },
+  "% of initial": "% wartości początkowej",
+  ", including 3 supplementary quantum-computing points.": ", w tym 3 dodatkowe punkty kwantyfikacji.",
+  ", oblicz energię wiązania w MeV i dżulach oraz średnią energię wiązania na nukleon.": {
+    "pl": ", oblicz energię wiązania w MeV i dżulach oraz średnią energię wiązania na nukleon.",
+    "en": ", calculate the binding energy in MeV and joules and the average binding energy per nucleon."
+  },
+  ", promieniem orbity": ", promienim orbity",
+  ". Cząstka porusza się względem statku w tym samym kierunku z szybkością": ". Częstówka porwana jest wslędem stanu w tym samym kierunku z szybkościa",
+  ". Jego długość własna wynosi 150 m.": {
+    "pl": ". Jego długość własna wynosi 150 m.",
+    "en": ". Its own length is 150 m."
+  },
+  "0/10 correct": "0 / 10 poprawna",
+  "1. Find the Lorentz factor at v = 0.6c.": "1. Znajdź współczynnik Lorentz v = 0,6c",
+  "1. How many protons and neutrons does carbon-14 contain?": "1. Ile protonów i neutronów zawiera węgiel -14?",
+  "1. Is O₂ a compound or an elemental substance?": "1. Czy O 'Antara jest związkiem czy substancją żywicą?",
+  "1. Pure oxygen (O₂)": "1. Czysty tlen (O",
+  "1. Różnice strukturalne odmian alotropowych węgla wpływają na ich właściwości chemiczne, ale ich właściwości fizyczne pozostają jednakowe.": {
+    "pl": "1. Różnice strukturalne odmian alotropowych węgla wpływają na ich właściwości chemiczne, ale ich właściwości fizyczne pozostają jednakowe.",
+    "en": "1. Structural differences in carbon alotropi varieties affect their chemical properties, but their physical properties remain the same."
+  },
+  "1. Siła odpychania staje się coraz mniejsza.": {
+    "pl": "1. Siła odpychania staje się coraz mniejsza.",
+    "en": "1. The force of repulsiveness becomes less and less."
+  },
+  "1. What determines the identity of an element?": "1. Co decyduje o tożsamości elementu?",
+  "1. Which atomic model introduced the nuclear structure of the atom?": "1. Który model atomowy wprowadził strukturę atomową atomu?",
+  "10. A sample has an activity of 2000 Bq. Find its activity after two half-lives.": "10. Próbka ma aktywność 2000 Bq. Znajdź jej aktywność po dwóch połowicznych żywotności.",
+  "10. An element consists of 80% isotope 10 u and 20% isotope 11 u. Find its mean mass.": "10. Element składa się z 80% izotopu 10 u i 20% izotopu 11 u. Znajdź jego średnią masę.",
+  "10. Is boiling water a chemical reaction?": "10. Czy wrząca woda jest reakcją chemiczną?",
+  "10. Oil and water": "10. Olej i woda",
+  "10. What does |ψ|² represent?": "10. Co reprezentuje 124; 124; ²?",
+  "10. What is the charge of an up quark?": "10. Jaki jest zarzut kwarka?",
+  "11. A sample contains 12.5% of its original carbon-14. Estimate its age.": "11. Próbka zawiera 12,5% oryginalnego węgla -14. Szacuje się jej wiek.",
+  "11. Are Na⁺ and Mg²⁺ isoelectronic?": "11. Czy Na i Mg ² są izoelektroniczne?",
+  "11. How can sand be separated from water?": "11. Jak można oddzielić piasek od wody?",
+  "11. How many spatial orbitals exist in a p subshell?": "11. Ile orbitali przestrzennych istnieje w podpowłoce p?",
+  "11. Is an electron a quark or a lepton?": "11. Czy elektron jest kwarkiem czy leptonem?",
+  "12. Can ordinary filter paper remove dissolved salt from water?": "12. Czy zwykły papier filtracyjny może usunąć rozpuszczoną sól z wody?",
+  "12. How many electrons can occupy a d subshell?": "12. Ile elektronów może zająć podpowłokę d?",
+  "12. What does a large jump after the second ionization energy suggest?": "12. Co sugeruje duży skok po drugiej energii jonizacji?",
+  "12. What does one becquerel measure?": "12. Co mierzą bequerel?",
+  "12. Which interaction governs beta decay?": "12. Która interakcja reguluje rozkład beta?",
+  "13. How many electrons can occupy the shell n = 3?": "13. Ile elektronów może zająć powłokę n = 3?",
+  "13. What does one gray measure?": "13. Co mierzy jeden szary?",
+  "13. Which boson is associated with electromagnetism?": "13. Który bozon jest związany z elektromagnetyzmem?",
+  "13. Which method can separate dissolved plant pigments?": "13. Jaka metoda może oddzielić rozpuszczone pigmenty roślinne?",
+  "13. Which physical quantity is measured by mass spectrometry?": "13. Jaka ilość fizyczna jest mierzona spektrometrią masową?",
+  "14. A substance travels 3 cm while the solvent front travels 6 cm. Find Rf.": "14. Substancja podróżuje 3 cm, a rozpuszczalnik z przodu podróżuje 6 cm. Znajdź Rf.",
+  "14. What is the principal nuclear energy-producing process in ordinary stars?": "14. Jaki jest główny proces wytwarzania energii jądrowej w zwykłych gwiazdach?",
+  "14. Which fundamental interaction is absent from the Standard Model?": "14. Jakie podstawowe interakcje nie występują w standardowym modelu?",
+  "14. Which principle prevents two electrons from occupying the same complete quantum state?": "14. Jaka zasada uniemożliwia dwa elektrony zajmowanie tego samego pełnego stanu kwantowego?",
+  "14. Why can stable isotopes be used as metabolic tracers?": "14. Dlaczego stabilne izotopy mogą być stosowane jako znaczniki metaboliczne?",
+  "15. A qubit has amplitudes √3/2 and 1/2. What are its computational-basis measurement probabilities?": "15. Kwint ma amplitudy Ö 3 / 2 i 1 / 2. Jakie są jego prawdopodobieństwa pomiarów na podstawie obliczeń?",
+  "15. Find the mass percentage of salt in a solution containing 15 g of salt and 135 g of water.": "15. Odsetek masy soli znaleźć w roztworze zawierającym 15 g soli i 135 g wody.",
+  "15. Has internal quark substructure been experimentally established?": "15. Czy wewnętrzna struktura kwarku została ustalona eksperymentalnie?",
+  "15. What is the energy of each photon produced in ordinary electron–positron annihilation at rest?": "15. Jaka jest energia każdego fotonu wytwarzanego w zwykłym elektronowym unicestwieniu pozytronowym w spoczynku?",
+  "16. Is the Planck length a proven minimum possible length?": "16. Czy długość Plancka jest udowodniona minimalna możliwa długość?",
+  "16. What happens to particle-in-a-box energy levels if the box width triples?": "16. Co się dzieje z poziomami energetycznymi liter-in-a-box, jeśli szerokość pola się potroi?",
+  "16. Why does evaporation increase the concentration of a nonvolatile solute?": "16. Dlaczego odparowanie zwiększa stężenie nielotnej substancji?",
+  "2. Atom węgla w sieci krystalicznej diamentu jest połączony z czterema sąsiadami za pomocą wiązań σ.": {
+    "pl": "2. Atom węgla w sieci krystalicznej diamentu jest połączony z czterema sąsiadami za pomocą wiązań σ.",
+    "en": "2. The carbon atom in the diamond crystal network is connected to four neighbors using  ⁇  bonds."
+  },
+  "2. Find the Lorentz factor at v = 0.8c.": "2. Znajdź współczynnik Lorentz v = 0.8c.",
+  "2. How many neutrons does ³⁷Cl contain?": "2. Ile neutronów zawiera ³ ap ³ ynny Cl?",
+  "2. Is CO₂ an element or a compound?": "2. Czy CO jest elementem czy związkiem?",
+  "2. Oba jądra zwiększają swoją szybkość.": "2. Oba ¿a jêdra zwiêkszaj ¹ ca swoj ¹ s ¹ sabkoæ.",
+  "2. Pure carbon dioxide (CO₂)": "2. Czysty dwutlenek węgla (CO)",
+  "2. What distinguishes isotopes of the same element?": "2. Co odróżnia izotopy tego samego pierwiastka?",
+  "2. Which model introduced quantized circular electron orbits?": "2. Który model wprowadził kwantyfikowane okrągłe orbity elektronowe?",
+  "26 points.": "26 punktów.",
+  "27 points": "27 punktów",
+  "28.24% of the integrated curriculum presented": "28,24% prezentowanego zintegrowanego programu nauczania",
+  "3. A moving clock accumulates 3 years of proper time at 0.8c. Find the corresponding coordinate time.": "3. Poruszający się zegar gromadzi 3 lata odpowiedniego czasu w 0.8c. Znajdź odpowiedni czas współrzędnych.",
+  "3. Find the ground-state energy of hydrogen.": "3. Znajdź energię wodoru w stanie gruntowym.",
+  "3. Graphite": "3. Grafit",
+  "3. How many electrons does Al³⁺ contain?": "3. Ile elektronów zawiera Al ³ atan?",
+  "3. Is air a pure substance?": "3. Czy powietrze jest czystą substancją?",
+  "3. Suma wektorowa ich pędów nie zmienia się.": "3. Suma wektorowa ich pędów nie zmienia się.",
+  "3. What interaction primarily binds nucleons together?": "3. Jaka interakcja wiąże przede wszystkim jądra?",
+  "4. A nucleus has a mass defect of 0.01 u. Find its binding energy.": "4. Jądro ma ubytek masy 0.01 u. Znajdź jego energię wiążącą.",
+  "4. An object's proper length is 200 m. Find its length at 0.8c.": "4. Właściwa długość obiektu wynosi 200 m. Długość obiektu wynosi 0.8c.",
+  "4. Are diamond and graphite isotopes?": "4. Czy izotopy diamentów i grafitu?",
+  "4. Dry air": "4. Suche powietrze",
+  "4. Find hydrogen's energy at n = 2.": "4. Znajdź energię wodoru na n = 2.",
+  "4. How many electrons does S²⁻ contain?": "4. Ile elektronów zawiera S²?",
+  "48 / 170 lessons": "48 / 170 lekcji",
+  "5. Can a massive particle reach c with finite energy?": "5. Czy masywna cząsteczka może osiągnąć c z skończoną energią?",
+  "5. Does forming a cation change the nuclear charge?": "5. Czy tworzenie kationu zmienia ładunek jądrowy?",
+  "5. Find hydrogen's energy at n = 4.": "5. Znajdź energię wodoru na n = 4.",
+  "5. Fully dissolved salt in water": "5. W pełni rozpuszczona sól w wodzie",
+  "5. What happens to A and Z during alpha decay?": "5. Co się dzieje z A i Z podczas rozpadu alfa?",
+  "5. Why do diamond and graphite possess different properties?": "5. Dlaczego diament i grafit posiadają różne właściwości?",
+  "6. Can isotopes have different radioactive properties?": "6. Czy izotopy mogą mieć różne właściwości radioaktywne?",
+  "6. Find the photon energy emitted during transition from n = 2 to n = 1.": "6. Znajdź energię fotonową emitowaną podczas przejścia z n = 2 do n = 1.",
+  "6. How many hydrogen atoms are represented by 4H₂O?": "6. Ile atomów wodoru jest reprezentowanych przez 4H O.?",
+  "6. Sand and water": "6. Piasek i woda",
+  "6. What happens during beta-minus decay?": "6. Co się dzieje podczas rozkładu beta minus?",
+  "6. What is the rest energy of a particle of mass m?": "6. Jaka jest energia resztkowa cząstki masy m?",
+  "7. Can a particle with zero rest mass carry momentum?": "7. Czy cząsteczka z zerową masą odpoczynku może nieść pęd?",
+  "7. Find the approximate wavelength of this photon.": "7. Znajdź przybliżoną długość fali tego fotonu.",
+  "7. How many oxygen atoms are represented by 3Ca(OH)₂?": "7. Ile atomów tlenu jest reprezentowanych przez 3Ca (OH) OH?",
+  "7. Is mass number always an integer?": "7. Czy liczba masowa jest zawsze liczbą całkowitą?",
+  "7. Pure sodium chloride": "7. Czysty chlorek sodu",
+  "7. What happens to A and Z during gamma emission?": "7. Co się dzieje z A i Z podczas emisji gamma?",
+  "8. Find the ionization energy of hydrogen at n = 3.": "8. Znajdź energię jonizacyjną wodoru na n = 3.",
+  "8. Granite": "8. Granit",
+  "8. Is measured isotopic mass always an integer?": "8. Czy zmierzona masa izotopowa jest zawsze liczbą całkowitą?",
+  "8. What is the empirical formula of C₆H₁₂O₆?": "8. Jaka jest empiryczna formuła C XIH XIO XIO?",
+  "8. What is the valence-quark composition of a proton?": "8. Jaka jest kompozycja walentynkowego kwarku protonu?",
+  "8. What percentage of the original radioactive nuclei remains after four half-lives?": "8. Jaki procent oryginalnych jąder radioaktywnych pozostaje po czterech połowicznych życiach?",
+  "9. A sample initially contains 160 mg of a radioactive isotope. How much remains after three half-lives?": "9. Próbka zawiera początkowo 160 mg izotopu promieniotwórczego. Ile pozostaje po trzech połowicznych życiach?",
+  "9. How many possible downward transition pairs exist among six energy levels?": "9. Jak wiele par w dół istnieje wśród sześciu poziomów energii?",
+  "9. Pure copper": "9. Czysta miedź",
+  "9. Two isotopes have equal abundances and masses 20 u and 22 u. Find the mean mass.": "9. Dwa izotopy mają równe obfitości i masy 20 u i 22 u. Znajdź średnią masę.",
+  "9. What is the approximate hydrogen-to-oxygen mass ratio in water?": "9. Jaki jest przybliżony stosunek masy wodoru do tlenu w wodzie?",
+  "9. What is the valence-quark composition of a neutron?": "9. Jaka jest kompozycja kwarku walencyjnego neutronu?",
+  "AES — Lesson 46/170": "AES Superior Lesson 46 / 170",
+  "AES — Lesson 47/170": "AES DEFINICJA 47 / 170",
+  "AES — Lesson 48/170": "AES Superior Lesson 48 / 170",
+  "AES — Lesson 49/170": "AES Superior Lesson 49 / 170",
+  "AES — Lesson 50/170": "AES Superior Lesson 50 / 170",
+  "AES — Stage II completed": "AES OBOWIĄZUJĄCY Etap II ukończony",
+  "Allotropy": "Alotropia",
+  "Alotropia": "Alotropia",
+  "Anion": "Anion",
+  "Atom lub jon": "Atom lub jon",
+  "Atom wodoru znajduje się w stanie wzbudzonym": "Atom wondu znosi się w stanie wbudym",
+  "Atomic and mass numbers": "Numery atomowe i masowe",
+  "Atomic mass": "Masa atomowa",
+  "Atomic mass and mass spectrometry": "Masa atomowa i spektrometria masowa",
+  "Atomic mass conversion": "Przetwarzanie masy atomowej",
+  "Atomic mass unit": "Atomowa jednostka masy",
+  "Atomic number": "Numer atomowy",
+  "Atomic structure, isotopes and ions": "Konstrukcja atomowa, izotopy i jony",
+  "Average atomic mass": "Średnia masa atomowa",
+  "Binding energy": "Energia wiążąca",
+  "Binding energy per nucleon": "Energia wiążąca na nukleon",
+  "Bohr angular momentum": "Prędkość kątowa bohra",
+  "Bohr orbital radius": "Promień orbitalny bohra",
+  "Born rule [ADV]": "Urodzona zasada [ADV]",
+  "Both tasks were checked against page 5 of the original examination and page 6 of the official CKE marking scheme. They directly test the relationship between carbon's microscopic structure and macroscopic properties.": "Oba zadania zostały sprawdzone na stronie 5 oryginalnego badania oraz na stronie 6 oficjalnego systemu znakowania CKE. Bezpośrednio testują one związek pomiędzy strukturą mikroskopową węgla a właściwościami makroskopowymi.",
+  "CKE awards one point for both correct classifications.": "CKE przyznaje jeden punkt dla obu prawidłowych klasyfikacji.",
+  "CKE question bank — task 20 with solution": "CKE pytanie bank zadawanie 20 z rozwiązaniem",
+  "Cation": "Cation",
+  "Cations and anions": "Kationy i aniony",
+  "Chemia — 15 maja 2023, Formuła 2015, zadania 2–3 (2 pkt)": {
+    "pl": "Chemia — 15 maja 2023, Formuła 2015, zadania 2–3 (2 pkt)",
+    "en": "Chemistry — May 15, 2023, Formula 2015, Tasks 2–3 (2 points)"
+  },
+  "Chemia — czerwiec 2021, Formuła 2015, zadanie 1 (2 pkt)": {
+    "pl": "Chemia — czerwiec 2021, Formuła 2015, zadanie 1 (2 pkt)",
+    "en": "Chemistry — June 2021, Formula 2015, Task 1 (2 points)"
+  },
+  "Chemical compound": "Związki chemiczne",
+  "Chemical reactions rearrange electrons and chemical bonds. Nuclear reactions transform atomic nuclei themselves.": "Reakcje chemiczne zmieniają elektrony i wiązania chemiczne. Reakcje jądrowe przekształcają jądra atomowe same.",
+  "Chemistry and physics": "Chemia i fizyka",
+  "Chemistry connects quantum mechanics with the molecular complexity of living organisms.": "Chemia łączy mechanikę kwantową z molekularną złożonością żywych organizmów.",
+  "Chromatographic retention factor": "Współczynnik retencji chromatograficznej",
+  "Chromium and copper exceptions": "Wyjątki od chromu i miedzi",
+  "Circular orbital motion": "Ruch orbitalny okrągłego koła",
+  "Classical mechanics describes objects moving much slower than light. Special relativity extends that description to high velocities. General relativity explains gravitation through spacetime geometry. Quantum field theory describes elementary particles and their interactions.": "Mechanika klasyczna opisuje obiekty poruszające się znacznie wolniej niż światło. Specjalna względność rozszerza ten opis na wysokie prędkości. Ogólna względność wyjaśnia grawitację poprzez geometrię czasoprzestrzenną. Teoria pola kwantowego opisuje cząstki elementarne i ich interakcje.",
+  "Classify each material": "Klasyfikacja każdego materiału",
+  "Combined: 27 practice points.": "Łącznie: 27 punktów roboczych.",
+  "Complete June 2015 examination with downloadable paper": "Kompletny egzamin z czerwca 2015 z papieru do pobrania",
+  "Completion indicates material presented, not independently demonstrated mastery.": "Uzupełnienie wskazuje na prezentowane materiały, a nie niezależnie wykazane opanowanie.",
+  "Component mass fraction": "Frakcja masowa części",
+  "Crystallization": "Krystalizacja",
+  "Czoło rozpuszczalnika przebyło 20 cm, a barwniki odpowiednio 16 cm, 12 cm i 5 cm.": {
+    "pl": "Czoło rozpuszczalnika przebyło 20 cm, a barwniki odpowiednio 16 cm, 12 cm i 5 cm.",
+    "en": "The solvent forehead passed 20 cm, and the dyes 16 cm, 12 cm and 5 cm respectively."
+  },
+  "Decayed / Uległo rozpadowi": {
+    "pl": "Decayed / Uległo rozpadowi",
+    "en": "Decayed / Fallen"
+  },
+  "Delocalized electrons": "Elektrony zdelokalizowane",
+  "Destylacja": "Destylacja",
+  "Distillation": "Destylacja",
+  "Dla nieznanego pierwiastka otrzymano następujące, hipotetyczne wartości kolejnych energii jonizacji:": "Dla nieznanego pierwiasty otrzymano nastepujące, hipotiste wartości graniczne energii:",
+  "Dla obojętnego atomu izotopu:": "Dla obojętnego atomu izotopu:",
+  "Dla podpowłoki 3d podaj:": {
+    "pl": "Dla podpowłoki 3d podaj:",
+    "en": "For subshell 3d specify:"
+  },
+  "Dla związku:": "Dla związku:",
+  "Dodatkowo sklasyfikuj suche powietrze oraz mieszaninę piasku i wody.": {
+    "pl": "Dodatkowo sklasyfikuj suche powietrze oraz mieszaninę piasku i wody.",
+    "en": "Additionally, classify dry air and a mixture of sand and water."
+  },
+  "Długości fal": {
+    "pl": "Długości fal",
+    "en": "Wavelengths"
+  },
+  "EDUarkusze.pl": "EDUarkusze.pl",
+  "Ekstrakcja": "Ekstrakcja",
+  "Elapsed half-lives": "Okres półtrwania",
+  "Elapsed time / Czas": {
+    "pl": "Elapsed time / Czas",
+    "en": "Elapsed time / Time"
+  },
+  "Electric charge": "Ładunek elektryczny",
+  "Electron affinity": "powinowactwo elektronów",
+  "Electron configuration is one of the most important foundations of chemistry Matura. It explains periodic trends, valence, ion formation, oxidation states and the mechanisms of chemical bonding.": "Konfiguracja elektronowa jest jednym z najważniejszych fundamentów chemii Matura. Wyjaśnia ona okresowe trendy, walencję, tworzenie jonów, stany utleniania i mechanizmy wiązania chemicznego.",
+  "Electron configuration, orbitals and quantum numbers": "Konfiguracja elektronowa, orbitale i numery kwantowe",
+  "Electron configurations of ions": "Konfiguracje elektronowe jonów",
+  "Electron shells and subshells": "Pokrycia elektronowe i podpowłoki",
+  "Elektron i pozyton, początkowo znajdujące się w spoczynku, ulegają anihilacji, w wyniku której powstają dwa fotony.": "Elektron i pozyton, początko zstępujące się w spoczynku, dopuszczające anihilację, w przypadku którego staje się podstawą dla fotonów.",
+  "Elektron posiada energię spoczynkową 0,511 MeV i porusza się z szybkością": "Elektron posiada energię produkcyjną 0,511 MeV i poruje się z szybkośćmi",
+  "Elektron w atomie wodoru przechodzi z poziomu": "Elektron w atomie wodoru przechodni z pomozomu",
+  "Elektron walencyjny": "Elektron walencyjski",
+  "Elektrony": "Elektronika",
+  "Elektrony zdelokalizowane": "Elektroniczny zdelokalizowan",
+  "Element": "Element",
+  "Elemental mass fraction": "Frakcja masowa pierwiastków",
+  "Emission": "Emisja",
+  "Energia jonizacji": "Energia wiążąca",
+  "Energie fotonów": "Energia fotonów",
+  "Energy–momentum relation [ADV]": "Relacja dynamiki energetycznej [ADV]",
+  "English": "Angielski",
+  "Essential English–Polish terminology": "Podstawowa terminologia angielska",
+  "Extraction": "Ekstrakcja",
+  "Filtrate": "Filtrat",
+  "Filtration": "Filtracja",
+  "Final level / Poziom końcowy": "Poziom końcowy / Poziom końcowy",
+  "Fission, fusion and nuclear reactions": "Rozszczepienie, synteza jądrowa i reakcje jądrowe",
+  "Fizyka — 14 czerwca 2019, Formuła 2015, zadania 10.1–10.2 (3 pkt)": {
+    "pl": "Fizyka — 14 czerwca 2019, Formuła 2015, zadania 10.1–10.2 (3 pkt)",
+    "en": "Physics — June 14, 2019, Formula 2015, Tasks 10.1–10.2 (3 points)"
+  },
+  "Fizyka — 18 maja 2017, Formuła 2015, zadania 16.1–16.3 (5 pkt)": {
+    "pl": "Fizyka — 18 maja 2017, Formuła 2015, zadania 16.1–16.3 (5 pkt)",
+    "en": "Physics — May 18, 2017, Formula 2015, Tasks 16.1–16.3 (5 points)"
+  },
+  "Fizyka — czerwiec 2015, Formuła 2015, zadania 11.1, 11.3 i 11.4 (5 pkt)": {
+    "pl": "Fizyka — czerwiec 2015, Formuła 2015, zadania 11.1, 11.3 i 11.4 (5 pkt)",
+    "en": "Physics — June 2015, Formula 2015, Tasks 11.1, 11.3 and 11.4 (5 points)"
+  },
+  "FizykaMatura.pl": "FizykaMatura.pl",
+  "Four fundamental interactions": "Cztery podstawowe interakcje",
+  "Four quantum numbers": "Cztery liczby kwantowe",
+  "Full, abbreviated and orbital-box configurations": "Pełna, skrócona i orbitalna konfiguracja",
+  "Fundamental physics": "Fizyka podstawowa",
+  "Gwiazdy w pewnej galaktyce poruszają się po orbitach kołowych z szybkościami trzykrotnie większymi od przewidywanych na podstawie materii widocznej.": {
+    "pl": "Gwiazdy w pewnej galaktyce poruszają się po orbitach kołowych z szybkościami trzykrotnie większymi od przewidywanych na podstawie materii widocznej.",
+    "en": "The stars in a galaxy travel in circular orbits at speeds three times the rate predicted on the basis of visible matter."
+  },
+  "Główną i poboczną liczbę kwantową.": {
+    "pl": "Główną i poboczną liczbę kwantową.",
+    "en": "Main and lateral quantum numbers."
+  },
+  "Half-life": "Pół życia",
+  "Half-life / Czas połowicznego rozpadu": {
+    "pl": "Half-life / Czas połowicznego rozpadu",
+    "en": "Half-life / Half-life Time"
+  },
+  "Half-life and exponential decay": "Okres półtrwania i rozkład wykładniczy",
+  "Having established the mathematical and physical foundations, we now investigate how atoms combine, how substances acquire their properties and how chemical transformations occur.": "Po ugruntowaniu podstaw matematycznych i fizycznych, badamy jak atomy się łączą, jak substancje nabywają swoje właściwości i jak powstają przemiany chemiczne.",
+  "Heterogeneous mixture": "Mieszanina heterogenna",
+  "Hipotetyczny pierwiastek posiada trzy izotopy:": "Hipotetyczny pierwiastek posiada trzy izotopy:",
+  "Homogeneous mixture": "Mieszanina jednorodna",
+  "Hydrogen energy levels": "Poziomy energii wodorowej",
+  "Hydrogen-like ions": "Jony podobne do wodoru",
+  "I verified the question against pages 14–15 of the original CKE examination. It combines radioactive decay with Coulomb's law, momentum conservation and exponential functions.": "Zweryfikowałem pytanie w stosunku do stron 14, 15 oryginalnego badania CKE. Łączy radioaktywny rozkład z prawem Coulomba, zachowanie pędu i funkcje wykładnicze.",
+  "I. Mathematical foundations": "I. Podstawy matematyczne",
+  "I: Energia jonizacji 500 kJ/mol": "I: Energia jonizująca 500 kJ / mol",
+  "II. Physics": "II. Fizyka",
+  "II: Energia jonizacji 950 kJ/mol": "II: Energia jonizująca 950 kJ / mol",
+  "III. General and inorganic chemistry": "III. Chemia ogólna i nieorganiczna",
+  "III: Energia jonizacji 1.5K kJ/mol": "III: Energia wiążąca 1,5K kJ / mol",
+  "IV. Organic chemistry and biochemistry": "IV. Chemia organiczna i biochemia",
+  "IV: Energia jonizacji 11K kJ/mol": "IV: Energia jonizowania 11K kJ / mol",
+  "IX. Examination mastery": "IX. Mistrzostwa egzaminacyjne",
+  "Idealized hydrogen energy levels, neglecting fine structure, recoil and other small corrections. Selection rules for individual quantum states are not modelled.": "Idealny poziom energii wodorowej, zaniedbując drobną strukturę, odrzut i inne drobne korekty. Zasady wyboru dla poszczególnych stanów kwantowych nie są modelowane.",
+  "Independently reconstructed schematic, not to scale.": "Niezależnie odtworzony schemat, nie skala.",
+  "Initial level / Poziom początkowy": "Poziom początkowy / Poziom początkowy",
+  "Ion electron number": "Liczba elektronów jonowych",
+  "Ionization energy": "Energia jonizująca",
+  "Isoelectronic species": "Gatunki ISOelektroniczne",
+  "Isotopes and radioactive decay": "Izotopy i rozpady promieniotwórcze",
+  "Isotopic abundance": "Obfitość izotopowa",
+  "Isotopic abundance and weighted averages": "Objętość izotopowa i średnie ważone",
+  "It provides the foundation for atomic structure, the periodic table, chemical bonding, molecular interactions, semiconductor technology and quantum computing.": "Zapewnia podstawę dla struktury atomowej, układu okresowego, wiązania chemiczne, interakcji molekularnych, technologii półprzewodnikowej i kwantowej.",
+  "Izotop radu ²²⁴Ra ulega rozpadowi alfa. Jego czas połowicznego rozpadu wynosi około 3,7 dnia.": {
+    "pl": "Izotop radu ²²⁴Ra ulega rozpadowi alfa. Jego czas połowicznego rozpadu wynosi około 3,7 dnia.",
+    "en": "The isotope of radium 224Ra breaks down alpha. Its half-life is about 3.7 days."
+  },
+  "Izotop:": "Izotop:",
+  "Jon X²⁻ posiada 18 elektronów oraz 16 neutronów.": {
+    "pl": "Jon X²⁻ posiada 18 elektronów oraz 16 neutronów.",
+    "en": "Jon X2− has 18 electrons and 16 neutrons."
+  },
+  "Jądro atomowe": "Jądro atomowe",
+  "Jądro polonu:": "Jądro polonu:",
+  "Jądro zawierające 12 nukleonów posiada deficyt masy 0,099 u.": "Jądro zawierające 12 nukleonów znajdujących się na masywie 0,099 u.",
+  "Kation": "Kation",
+  "Kinetic energy [ADV]": "Energia kinetyczna [ADV]",
+  "Krystalizacja": "Krystalizacja",
+  "Length contraction [ADV]": "Skurcz długości [ADV]",
+  "Liczba atomowa": "Liczba atomowa",
+  "Liczba masowa": "Liczba masowa",
+  "Lorentz factor [ADV]": "Współczynnik Lorentz [ADV]",
+  "Magnetic-sector mass analysis [ADV]": "Analiza masy w sektorze magnetycznym [ADV]",
+  "Maksymalną liczbę elektronów.": "Maksymalna liż elektronów.",
+  "Masa (u)": {
+    "pl": "Masa (u)",
+    "en": "Weight (u)"
+  },
+  "Masa atomowa": {
+    "pl": "Masa atomowa",
+    "en": "Atomic mass"
+  },
+  "Masa izotopu (u)": {
+    "pl": "Masa izotopu (u)",
+    "en": "Isotope mass (u)"
+  },
+  "Masa lżejszego izotopu": {
+    "pl": "Masa lżejszego izotopu",
+    "en": "Weight of lighter isotope"
+  },
+  "Mass defect": "Uszkodzenie masy",
+  "Mass defect and nuclear binding energy": "Uszkodzenie masy i energia wiążąca energię jądrową",
+  "Mass number": "Numer wagowy",
+  "Mass spectrometry": "Spektrometria masowa",
+  "Materia": "Materia",
+  "Material presented, not independently demonstrated mastery.": "Przedstawiony materiał, nie niezależnie wykazany mistrzostwem.",
+  "Matter": "Treść",
+  "Matura technique:": "Technika Matura:",
+  "Mieszanina jednorodna": "Mieszanina jednorodna",
+  "Mieszanina niejednorodna": "Mieszanina niejedenorodna",
+  "Mieszanina zawiera opiłki żelaza, piasek i chlorek sodu.": {
+    "pl": "Mieszanina zawiera opiłki żelaza, piasek i chlorek sodu.",
+    "en": "The mixture contains iron, sand and sodium chloride."
+  },
+  "Mixing solutions": "Roztwory do mieszania",
+  "Mixture mass": "Masa mieszanki",
+  "Na podstawie diagramu zapisz konfigurację elektronową atomu, określ pierwiastek oraz liczbę niesparowanych elektronów.": {
+    "pl": "Na podstawie diagramu zapisz konfigurację elektronową atomu, określ pierwiastek oraz liczbę niesparowanych elektronów.",
+    "en": "Based on the diagram, write the electron configuration of the atom, specify the element and the number of unpaired electrons."
+  },
+  "Na podstawie wykresu z arkusza, dla odległości 10 kiloparseków od środka galaktyki, rzeczywista szybkość orbitalna jest około dwukrotnie większa niż przewidywana na podstawie samej materii widocznej.": {
+    "pl": "Na podstawie wykresu z arkusza, dla odległości 10 kiloparseków od środka galaktyki, rzeczywista szybkość orbitalna jest około dwukrotnie większa niż przewidywana na podstawie samej materii widocznej.",
+    "en": "Based on the sheet chart, for a distance of 10 kiloparsecs from the center of the galaxy, the actual orbital velocity is about twice as high as predicted by the apparent matter itself."
+  },
+  "Naturalny bor zawiera dwa izotopy o przybliżonych masach 10 u oraz 11 u. Średnia masa atomowa wynosi 10,8 u.": {
+    "pl": "Naturalny bor zawiera dwa izotopy o przybliżonych masach 10 u oraz 11 u. Średnia masa atomowa wynosi 10,8 u.",
+    "en": "Natural boron contains two isotopes with approximate mass of 10 u and 11 u. The mean atomic mass is 10.8 u."
+  },
+  "Naturalny chlor zawiera dwa izotopy. Lżejszy izotop posiada 18 neutronów i stanowi 75,78% wszystkich atomów chloru.": "Naturalny chlor zawiera dla izotopii. Lżejsze izotop posiada 18 neutronów i stanów 75,78% wszystkich atomów chloru.",
+  "Neutral atom electron number": "Liczba elektronów atomowych neutralnych",
+  "Neutron number": "Numer Neutronu",
+  "Neutrony": "Neutronia",
+  "Next lesson — Lesson 47/170": "Następna lekcja Lekcja 47 / 170",
+  "Next lesson — Lesson 48/170": "Następna lekcja Lekcja 48 / 170",
+  "Next lesson — Lesson 49/170": "Następna lekcja Lekcja 49 / 170",
+  "Next lesson — Lesson 50/170": "Następna lekcja Lekcja 50 / 170",
+  "Next lesson — Lesson 51/170": "Następna lekcja Lekcja Kompetentna 51 / 170",
+  "Nuclear physics explains radioactive decay, the energy production of stars, nuclear medicine, radiometric dating and the formation of chemical elements throughout the universe.": "Fizyka jądrowa wyjaśnia rozpad promieniotwórczy, wytwarzanie energii przez gwiazdy, medycynę jądrową, datowanie radiometryczne i tworzenie pierwiastków chemicznych w całym wszechświecie.",
+  "Nuclear physics, radioactivity and nuclear reactions": "Fizyka jądrowa, radioaktywność i reakcje jądrowe",
+  "Nuclear radius": "Promień jądrowy",
+  "Nuclear reaction energy": "Energia reakcji jądrowej",
+  "Nuclear structure and nuclear forces": "Struktura jądrowa i siły jądrowe",
+  "Number of neutrons": "Liczba neutronów",
+  "Oblicz całkowitą energię fotonów, energię każdego fotonu oraz przybliżoną długość jego fali.": {
+    "pl": "Oblicz całkowitą energię fotonów, energię każdego fotonu oraz przybliżoną długość jego fali.",
+    "en": "Calculate the total photon energy, the energy of each photon and the approximate wavelength of its wavelength."
+  },
+  "Oblicz czynnik Lorentza dla szybkości:": {
+    "pl": "Oblicz czynnik Lorentza dla szybkości:",
+    "en": "Calculate Lorentz factor for speed:"
+  },
+  "Oblicz czynnik Lorentza, energię całkowitą i energię kinetyczną elektronu.": {
+    "pl": "Oblicz czynnik Lorentza, energię całkowitą i energię kinetyczną elektronu.",
+    "en": "Calculate the Lorentz factor, total energy and electron kinetic energy."
+  },
+  "Oblicz długość statku w układzie obserwatora oraz czas zmierzony w tym układzie, jeżeli na statku upłynęło 12 lat.": {
+    "pl": "Oblicz długość statku w układzie obserwatora oraz czas zmierzony w tym układzie, jeżeli na statku upłynęło 12 lat.",
+    "en": "Calculate the length of the vessel in the observer system and the time measured in that system if the vessel has been on board for 12 years."
+  },
+  "Oblicz energię emitowanego fotonu w elektronowoltach, częstotliwość promieniowania oraz jego długość fali.": {
+    "pl": "Oblicz energię emitowanego fotonu w elektronowoltach, częstotliwość promieniowania oraz jego długość fali.",
+    "en": "Calculate the energy of the emitted photon in the electron volts, the radiation frequency and its wavelength."
+  },
+  "Oblicz energię fotonu emitowanego podczas przejścia elektronu w atomie wodoru z poziomu": {
+    "pl": "Oblicz energię fotonu emitowanego podczas przejścia elektronu w atomie wodoru z poziomu",
+    "en": "Calculate the energy of photon emitted during electron transition into the hydrogen atom from the level"
+  },
+  "Oblicz energię jonizacji He⁺ oraz graniczną długość fali umożliwiającej jego jonizację.": {
+    "pl": "Oblicz energię jonizacji He⁺ oraz graniczną długość fali umożliwiającej jego jonizację.",
+    "en": "Calculate the He+ ionization energy and the limit wavelength to allow ionization."
+  },
+  "Oblicz energię tego stanu, energię potrzebną do jonizacji oraz największą długość fali fotonu umożliwiającego jednofotonową jonizację z tego stanu.": {
+    "pl": "Oblicz energię tego stanu, energię potrzebną do jonizacji oraz największą długość fali fotonu umożliwiającego jednofotonową jonizację z tego stanu.",
+    "en": "Calculate the energy of this state, the energy needed for ionization and the largest wavelength of photon allowing single-photon ionization from this state."
+  },
+  "Oblicz liczbę wszystkich możliwych par przejść emisyjnych, liczbę przejść kończących się na poziomie": {
+    "pl": "Oblicz liczbę wszystkich możliwych par przejść emisyjnych, liczbę przejść kończących się na poziomie",
+    "en": "Calculate the number of all possible emission transition pairs, the number of transitions ending at the level"
+  },
+  "Oblicz masę cięższego izotopu z dokładnością do trzech miejsc po przecinku. Wyznacz jego liczbę masową i liczbę neutronów.": {
+    "pl": "Oblicz masę cięższego izotopu z dokładnością do trzech miejsc po przecinku. Wyznacz jego liczbę masową i liczbę neutronów.",
+    "en": "Calculate the mass of the heavier isotope to three decimal places."
+  },
+  "Oblicz masę soli, całkowitą masę roztworu oraz końcowe stężenie procentowe.": {
+    "pl": "Oblicz masę soli, całkowitą masę roztworu oraz końcowe stężenie procentowe.",
+    "en": "Calculate the weight of salt, the total mass of the solution and the final percentage concentration."
+  },
+  "Oblicz początkowe i końcowe stężenie procentowe roztworu oraz masę wody pozostałej w roztworze. Przyjmij, że sól nie wytrąca się ani nie zostaje utracona.": {
+    "pl": "Oblicz początkowe i końcowe stężenie procentowe roztworu oraz masę wody pozostałej w roztworze. Przyjmij, że sól nie wytrąca się ani nie zostaje utracona.",
+    "en": "Calculate the initial and final concentration of the solution and the water mass remaining in the solution. Take it that the salt does not precipitate or is not lost."
+  },
+  "Oblicz pozostałą masę po 18 godzinach, procent początkowej ilości, który uległ rozpadowi, oraz czas potrzebny do zmniejszenia masy do 15 mg.": {
+    "pl": "Oblicz pozostałą masę po 18 godzinach, procent początkowej ilości, który uległ rozpadowi, oraz czas potrzebny do zmniejszenia masy do 15 mg.",
+    "en": "Calculate the remaining mass after 18 hours, the percentage of the initial quantity that has broken down, and the time needed to reduce the mass to 15 mg."
+  },
+  "Oblicz stałą rozpadu, początkową aktywność oraz aktywność po 2000 s.": {
+    "pl": "Oblicz stałą rozpadu, początkową aktywność oraz aktywność po 2000 s.",
+    "en": "Calculate the decay constant, initial activity and activity after 2000 p."
+  },
+  "Oblicz szybkość cząstki względem Ziemi za pomocą relatywistycznego wzoru na składanie prędkości.": {
+    "pl": "Oblicz szybkość cząstki względem Ziemi za pomocą relatywistycznego wzoru na składanie prędkości.",
+    "en": "Calculate the velocity of a particle relative to the Earth using a relativistic formula for folding speed."
+  },
+  "Oblicz udział ciemnej materii w całkowitej masie zawartej wewnątrz rozpatrywanej kuli.": {
+    "pl": "Oblicz udział ciemnej materii w całkowitej masie zawartej wewnątrz rozpatrywanej kuli.",
+    "en": "Calculate the share of dark matter in the total mass contained inside the sphere under consideration."
+  },
+  "Oblicz współczynnik retencji każdego barwnika.": {
+    "pl": "Oblicz współczynnik retencji każdego barwnika.",
+    "en": "Calculate the retention coefficient of each dye."
+  },
+  "Oblicz zawartość procentową obu izotopów oraz stosunek liczby atomów lżejszego izotopu do liczby atomów cięższego izotopu.": {
+    "pl": "Oblicz zawartość procentową obu izotopów oraz stosunek liczby atomów lżejszego izotopu do liczby atomów cięższego izotopu.",
+    "en": "Calculate the percentage of both isotopes and the ratio of the number of atoms of the lighter isotope to the number of atoms of the heavier isotope."
+  },
+  "Oblicz średnią masę atomową oraz określ, dlaczego jest ona bliższa masie najlżejszego izotopu.": {
+    "pl": "Oblicz średnią masę atomową oraz określ, dlaczego jest ona bliższa masie najlżejszego izotopu.",
+    "en": "Calculate the mean atomic mass and determine why it is closer to the mass of the lightest isotope."
+  },
+  "Oblicz średnią masę atomową tego pierwiastka.": {
+    "pl": "Oblicz średnią masę atomową tego pierwiastka.",
+    "en": "Calculate the average atomic mass of this element."
+  },
+  "Observe how energy differences determine the colour or spectral region of the emitted radiation.": "Należy obserwować, jak różnice energetyczne określają kolor lub obszar widmowy emitowanego promieniowania.",
+  "Oceń prawdziwość dwóch stwierdzeń, przedstawionych w parafrazie.": "Ocena prawa dwóch stron postępowania, przedstawione w parafrazie.",
+  "Official CKE question bank — Formuła 2015, task 20 (1 point)": {
+    "pl": "Official CKE question bank — Formuła 2015, task 20 (1 point)",
+    "en": "Official CKE question bank — Formula 2015, task 20 (1 point)"
+  },
+  "Official marking scheme — page 6": "Oficjalny system znakowania strona 6",
+  "Określ liczbę elektronów walencyjnych, najbardziej prawdopodobną grupę układu okresowego w przypadku pierwiastka bloku głównego oraz wyjaśnij przyczynę dużej różnicy między trzecią a czwartą energią jonizacji.": {
+    "pl": "Określ liczbę elektronów walencyjnych, najbardziej prawdopodobną grupę układu okresowego w przypadku pierwiastka bloku głównego oraz wyjaśnij przyczynę dużej różnicy między trzecią a czwartą energią jonizacji.",
+    "en": "Specify the number of valence electrons, the most likely periodic system group in the case of the primary block element and explain the reason for the large difference between the third and fourth ionization energy."
+  },
+  "Orbital capacities and electron counting": "Zdolności orbitalne i liczenie elektronów",
+  "Orbitals in a subshell": "Orbitale w podskorupach",
+  "Original CKE examination — May 2017, pages 14–15": "Oryginalne badanie CKE maj 2017, s. 14",
+  "Original archived question and scoring criteria": "Oryginalne zarchiwizowane pytania i kryteria punktowania",
+  "Original examination — June 2019, page 17": "Egzamin pierwotny w czerwcu 2019 r., str. 17",
+  "Original examination — May 2023, page 5": "Egzamin pierwotny w maju 2023 r., str. 5",
+  "Original exercises with proposed scoring. Relativistic and particle-physics exercises are marked as supplementary where appropriate.": "Oryginalne ćwiczenia z proponowanym punktacji. Ćwiczenia relatywistyczne i fizyka cząstkowa są oznaczone jako dodatkowe, w stosownych przypadkach.",
+  "Original practice: 24 points, including 15 supplementary points. Historical practice: 5 points.": "Pierwotna praktyka: 24 punkty, w tym 15 punktów dodatkowych. Praktyka historyczna: 5 punktów.",
+  "Original practice: 24 points, including 3 supplementary points. Historical examination: 2 points. Official CKE question bank: 1 point.": "Pierwotna praktyka: 24 punktów, w tym 3 punkty uzupełniające. Historyczne badanie: 2 punktów. Oficjalny CKE bank pytań: 1 punkt.",
+  "Original practice: 24 points. Historical practice: 2 points. Combined:": "Oryginalna praktyka: 24 punktów. Praktyka historyczna: 2 punktów. Połączone:",
+  "Osad": "Osad",
+  "Oszacuj początkową masę tego izotopu.": "Oszacuj poczciwą masę tego izotopu.",
+  "Our objective is to understand chemistry as a consequence of physical laws rather than memorize disconnected chemical reactions.": "Naszym celem jest zrozumienie chemii jako konsekwencji praw fizycznych, a nie zapamiętywanie odłączonych reakcji chemicznych.",
+  "PET imaging and radiotherapy": "Obrazowanie PET i radioterapia",
+  "Part VII — Interactive classification exercise": "Część VII: Interaktywna klasyfikacja",
+  "Part VII — Interactive hydrogen atom laboratory": "Część VII Interaktywne laboratorium atomowe wodoru",
+  "Part VII — Interactive radioactive decay laboratory": "Część VII Interaktywne laboratorium rozpadu promieniotwórczego",
+  "Particle in a box [ADV]": "Cząsteczka w pudełku [ADV]",
+  "Pauli exclusion principle and Hund's rule": "Zasada wykluczenia Pauli i zasada Hund",
+  "Percentage concentration": "Stężenie procentowe",
+  "Pewna odmiana alotropowa węgla jest miękka, posiada metaliczny połysk i dobrze przewodzi prąd elektryczny.": {
+    "pl": "Pewna odmiana alotropowa węgla jest miękka, posiada metaliczny połysk i dobrze przewodzi prąd elektryczny.",
+    "en": "One alotropic carbon variety is soft, has metallic gloss and well conducts electric current."
+  },
+  "Photon momentum": "Pęd fotonowy",
+  "Physiological importance of ions": "Znaczenie fizjologiczne jonów",
+  "Pierwiastek": "Pierwiastek Przewodniczący",
+  "Pierwiastek X występuje w postaci dwóch izotopów o masach 10 u i 11 u. Zawartości izotopów wynoszą odpowiednio 60% i 40%.": "Pierwszy X wyciąga w postaciach dwóch izotopów o masach 10 u i 11 u. Zawarcie izotopów wypowie 60% i 40%.",
+  "Pierwiastek o liczbie atomowej 26 posiada cztery trwałe izotopy.": {
+    "pl": "Pierwiastek o liczbie atomowej 26 posiada cztery trwałe izotopy.",
+    "en": "The element of atomic number 26 has four permanent isotopes."
+  },
+  "Planck length [ADV]": "Długość plank [ADV]",
+  "Po 13 dniach od dostarczenia próbki do laboratorium pozostało 0,75 mg izotopu radu ²²⁴Ra.": {
+    "pl": "Po 13 dniach od dostarczenia próbki do laboratorium pozostało 0,75 mg izotopu radu ²²⁴Ra.",
+    "en": "13 days after the sample was delivered to the laboratory, 0.75 mg of radium 224Ra isotope remained."
+  },
+  "Początkowa masa izotopu promieniotwórczego wynosi 240 mg. Jego czas połowicznego rozpadu wynosi 6 godzin.": {
+    "pl": "Początkowa masa izotopu promieniotwórczego wynosi 240 mg. Jego czas połowicznego rozpadu wynosi 6 godzin.",
+    "en": "The initial mass of the radioactive isotope is 240 mg. Its half-life is 6 hours."
+  },
+  "Polish": "Polski",
+  "Porównaj długości fal oraz energie fotonów emitowanych podczas przejść:": {
+    "pl": "Porównaj długości fal oraz energie fotonów emitowanych podczas przejść:",
+    "en": "Compare wavelengths and photon energy emitted during transition:"
+  },
+  "Porównaj energie stanów podstawowych atomu wodoru i jonu He⁺.": "Porówna energia stanowi podstawowe atomu wodoru i jonu On.",
+  "Possible transition pairs": "Możliwe pary przejściowe",
+  "Powinowactwo elektronowe": "Powinowatwo elektronowe",
+  "Precipitate": "Precypitat",
+  "Proton number": "Liczba protonów",
+  "Protony": "Protony",
+  "Przesącz": "Przestaw",
+  "Przyjmując": "Przyjmując",
+  "Przyjmując niezależny dobór izotopów podczas tworzenia cząsteczek X₂, oblicz prawdopodobieństwa powstania wszystkich trzech kombinacji izotopowych.": {
+    "pl": "Przyjmując niezależny dobór izotopów podczas tworzenia cząsteczek X₂, oblicz prawdopodobieństwa powstania wszystkich trzech kombinacji izotopowych.",
+    "en": "When taking an independent selection of isotopes when creating X2 molecules, calculate the probability of all three isotope combinations."
+  },
+  "Przyjmując sferyczną symetrię i ten sam promień orbity, oblicz stosunek masy całkowitej do masy widocznej oraz procentowy udział dodatkowej masy.": {
+    "pl": "Przyjmując sferyczną symetrię i ten sam promień orbity, oblicz stosunek masy całkowitej do masy widocznej oraz procentowy udział dodatkowej masy.",
+    "en": "Accepting spherical symmetry and the same orbit radius, calculate the ratio of total mass to visible mass and the percentage of additional mass."
+  },
+  "Przyjmując, że na oddalające się od siebie produkty rozpadu działają wyłącznie ich wzajemne siły elektrostatyczne, oceń następujące stwierdzenia.": {
+    "pl": "Przyjmując, że na oddalające się od siebie produkty rozpadu działają wyłącznie ich wzajemne siły elektrostatyczne, oceń następujące stwierdzenia.",
+    "en": "Assuming that only their electrostatic forces work on the dispersing products of decay, evaluate the following statements."
+  },
+  "Przyporządkuj każdą substancję do jednej z kategorii: substancja prosta, związek chemiczny, mieszanina jednorodna lub mieszanina niejednorodna.": "Przywozowa kaźda substancja do jednej z kategorii: substancja prosta, związek chemiczny, mieszanina jednorna lub mieszanina niedernorodna.",
+  "Próbka zawiera początkowo": "Przedka zawiera początko",
+  "Pure substance": "Czysta substancja",
+  "Quantum fields, antimatter and the Standard Model": "Pola kwantowe, antymateria i model standardowy",
+  "Quantum gravity, dark matter and unresolved questions": "Grawitacja kwantowa, ciemna materia i nierozwiązane pytania",
+  "Quantum mechanics explains the behaviour of matter and radiation at microscopic scales.": "Mechanika kwantowa wyjaśnia zachowanie materii i promieniowania w skali mikroskopowej.",
+  "Quarks, leptons and bosons": "Kwarki, leptony i bozony",
+  "Qubit normalization [ADV]": "Normalizacja Qubit [ADV]",
+  "Radiation damage and DNA repair": "Uszkodzenie promieniowaniem i naprawa DNA",
+  "Radioactive activity": "Aktywność promieniotwórcza",
+  "Radioactive decay": "Rozpad promieniotwórczy",
+  "Relative formula mass": "Względna masa wzoru",
+  "Relativistic energy and momentum": "Energia i impet relatywizmu",
+  "Relativistic momentum [ADV]": "Pędu relatywistycznego [ADV]",
+  "Relativity, elementary particles and the fundamental structure of reality": "Względność, cząstki elementarne i podstawowa struktura rzeczywistości",
+  "Remaining / Pozostało": {
+    "pl": "Remaining / Pozostało",
+    "en": "Remaining / Remaining"
+  },
+  "Remaining activity": "Pozostała aktywność",
+  "Remaining radioactive nuclei": "Pozostałości jąder promieniotwórczych",
+  "Research frontier": "Granica badań",
+  "Rest energy": "Energia na odpoczynek",
+  "Reveal solution and scoring": "Roztwory i punkty odsłaniające",
+  "Rozpatrujemy przejścia elektronowe pomiędzy trzema najniższymi poziomami energetycznymi atomu wodoru.": "Rozpatruje energię elektryczną, która powoduje tręby najmniejsze ilości energii wytwarzanej przez atomu wodoru.",
+  "Rozpatrz następujące układy:": {
+    "pl": "Rozpatrz następujące układy:",
+    "en": "Consider the following arrangements:"
+  },
+  "Rozpuszczalnik": "Rozpuszczalnik",
+  "Rozpuszczono 30 g soli w 270 g wody. Następnie odparowano 100 g wody.": "Rozpuszczono 30 g soli w 270 g wody.",
+  "Rozstrzygnij, czy opis dotyczy grafitu, czy diamentu. Wyjaśnij przyczynę przewodnictwa elektrycznego tej substancji.": "Rozstrzygnij, czy opis dotuje grafitu, czy diamentu. Wyłącznie przynosić energię elektryczną tej subwencji.",
+  "Rozstrzygnij, która krzywa — uwzględniająca większe czy mniejsze szybkości orbitalne — odpowiada rzeczywistym pomiarom, jeżeli galaktyka zawiera również ciemną materię.": "Rozstrzygnij, którą krzywa reprezentuje więcej niż dwie osoby, które są zaangażowane w działalność gospodarczą, jeśli galaktyka zawiera również inne materiały.",
+  "Roztwór": "Roztwór",
+  "Rydberg formula": "Formuła Rydberga",
+  "Schrödinger equation [ADV]": "Równanie Schrödingera [ADV]",
+  "Select classification": "Wybierz klasyfikację",
+  "Shell electron capacity": "Pojemność elektronów łupkowych",
+  "Solute": "Rozpuszczalność",
+  "Solvent": "Rozpuszczalnik",
+  "Special relativity, time dilation and length contraction": "Specjalna względność, rozszerzenie czasu i skurcz długości",
+  "Spectral region": "Region spektralny",
+  "Spektrometria mas": "Spektrometria mas",
+  "Sprawdź normalizację stanu i oblicz prawdopodobieństwa otrzymania obu wyników pomiaru w bazie obliczeniowej.": {
+    "pl": "Sprawdź normalizację stanu i oblicz prawdopodobieństwa otrzymania obu wyników pomiaru w bazie obliczeniowej.",
+    "en": "Check state normalization and calculate the probability of receiving both measurement results in the calculation database."
+  },
+  "Stable isotope tracer": "Stabilny znacznik izotopów",
+  "Stable-isotope tracing in metabolic research": "Śledzenie izotopów stałych w badaniach metabolicznych",
+  "Stage III — General and inorganic chemistry": "Etap III: chemia ogólna i nieorganiczna",
+  "Stan kubitu opisano wzorem:": "Stan Kubitu opisano wsorem:",
+  "Statek kosmiczny porusza się z szybkością": "Statek kosmetyczny porusza się z szybkościa",
+  "Statek porusza się względem Ziemi z szybkością": "Statek sporza się wslędem Ziemi z szybkościa",
+  "Statistical decay model for a single radioactive isotope without replenishment.": "Statystyczny model rozpadu pojedynczego izotopu radioaktywnego bez uzupełniania.",
+  "Substancja czysta": "Substancja czasta",
+  "Substancja rozpuszczona": "Substancja rozpuszczona",
+  "Sum of isotope fractions": "Suma frakcji izotopów",
+  "Suspension": "Zawieszenie",
+  "Sączenie": "Sączenie",
+  "The energies involved in nuclear transformations are typically millions of times greater per event than those involved in ordinary chemical reactions.": "Energia związana z transformacjami jądrowymi jest zazwyczaj miliony razy większa na każde zdarzenie niż energia związana ze zwykłymi reakcjami chemicznymi.",
+  "The identity of an element depends on its number of protons. Its isotopic identity depends on its number of neutrons. Its electric charge depends on the balance between protons and electrons.": "Tożsamość pierwiastka zależy od liczby protonów. Tożsamość izotopowa zależy od liczby neutronów. Ładunek elektryczny zależy od równowagi protonów i elektronów.",
+  "The next 23 lessons will systematically cover atomic structure, the periodic table, chemical bonds, stoichiometry, solutions, acid–base chemistry, thermochemistry, reaction kinetics, equilibrium, redox reactions and electrochemistry.": "Następne 23 lekcje będą systematycznie obejmować strukturę atomową, układ okresowy, wiązania chemiczne, stoichiometria, roztwory, chemia bazowa kwasowa, termochemia, kinetyka reakcji, równowaga, reakcje redoksowe i elektrochemia.",
+  "These five points illustrate an important principle: we can infer the presence of otherwise undetected matter from quantitative observations of its gravitational effects.": "Te pięć punktów ilustruje ważną zasadę: możemy wywnioskować obecność niewykrytej materii z ilościowych obserwacji jej skutków grawitacyjnych.",
+  "These three relationships explain the structure of the periodic table, atomic masses, ion formation, radioactive tracers and the electrical properties of living cells.": "Te trzy związki wyjaśniają strukturę układu okresowego, masy atomowej, formację jonów, radioaktywne znaczniki i właściwości elektryczne żywych komórek.",
+  "This historical problem connects Newtonian mechanics, circular motion, gravitation and evidence for dark matter in the Triangulum Galaxy (M33).": "Ten historyczny problem łączy newtonowską mechanikę, ruch okrężny, grawitację i dowody na ciemną materię w galaktyce Triangulum (M33).",
+  "This historical task was verified against page 17 of the original examination paper. It directly tests hydrogen energy levels, photon energy and wavelength.": "To historyczne zadanie zostało zweryfikowane na stronie 17 oryginalnego papieru egzaminacyjnego. Bezpośrednio bada poziom energii wodorowej, energii fotonowej i długości fali.",
+  "This is an actual examination problem, verified through the archived question and published scoring criteria. It combines isotopic abundance, weighted averages and atomic structure.": "Jest to rzeczywisty problem z badaniem, zweryfikowany przez zarchiwizowane pytanie i opublikowane kryteria punktacji. Łączy on obfitość izotopową, średnie ważone i strukturę atomową.",
+  "This is an additional authentic CKE preparation task, rather than a question from a particular examination session.": "Jest to dodatkowe autentyczne zadanie w zakresie przygotowania do egzaminu, a nie pytanie z konkretnej sesji egzaminacyjnej.",
+  "This will complete our first systematic physics stage before Lesson 49 begins chemistry.": "To zakończy nasz pierwszy etap fizyki systematycznej przed Lekcją 49 zaczyna chemię.",
+  "Time dilation [ADV]": "Rozszerzenie czasu [ADV]",
+  "Today we investigate what matter is made of, how space and time behave, what exists below the atomic scale and where established scientific knowledge ends.": "Dziś badamy, jaka jest materia, jak zachowana jest przestrzeń i czas, co istnieje poniżej skali atomowej i gdzie kończy się wiedza naukowa.",
+  "Together, these theories constitute much of the foundation of modern physics.": "Razem te teorie stanowią wiele podstaw współczesnej fizyki.",
+  "Total energy [ADV]": "Energia ogółem [ADV]",
+  "Transition": "Przejście",
+  "Transition energy": "Energia przejściowa",
+  "Try one, two, three and five half-lives. Memorize the remaining fractions:": "Spróbuj jeden, dwa, trzy i pięć półżycia. Zapamiętaj pozostałe ułamki:",
+  "Try transitions": "Spróbuj przejść",
+  "Two physics lessons remain before systematic chemistry. We will now move from the quantum behaviour of electrons to the structure, stability and transformations of atomic nuclei.": "Dwie lekcje fizyki pozostają przed chemią systematyczną. Teraz przejdziemy od zachowania kwantowego elektronów do struktury, stabilności i przekształceń jąder atomowych.",
+  "Two-isotope abundance": "Obfitość dwuizotopów",
+  "Układy izoelektronowe": {
+    "pl": "Układy izoelektronowe",
+    "en": "Isoelectronic systems"
+  },
+  "Uncertainty principle [ADV]": "Zasada niepewności [ADV]",
+  "Understanding quantum mechanics is particularly valuable before beginning systematic chemistry because many chemical properties emerge from the quantum behaviour of electrons.": "Zrozumienie mechaniki kwantowej jest szczególnie cenne przed rozpoczęciem systematycznej chemii, ponieważ wiele właściwości chemicznych wyłania się z kwantowego zachowania elektronów.",
+  "Uwzględnij emisję pozytonu, anihilację z elektronem oraz rejestrację powstałych fotonów.": {
+    "pl": "Uwzględnij emisję pozytonu, anihilację z elektronem oraz rejestrację powstałych fotonów.",
+    "en": "Include positron emissions, electron annihilation and photons recording."
+  },
+  "Uwzględnij podobieństwo właściwości chemicznych izotopów węgla, różnicę ich mas i wykorzystanie spektrometrii mas.": {
+    "pl": "Uwzględnij podobieństwo właściwości chemicznych izotopów węgla, różnicę ich mas i wykorzystanie spektrometrii mas.",
+    "en": "Consider the similarity of the chemical properties of carbon isotopes, the difference in their mass and the use of mass spectrometry."
+  },
+  "Uwzględnij poziomy organizacji materii, oddziaływania chemiczne i złożoność sieci biologicznych.": {
+    "pl": "Uwzględnij poziomy organizacji materii, oddziaływania chemiczne i złożoność sieci biologicznych.",
+    "en": "Take into account the levels of matter organisation, chemical impact and complexity of biological networks."
+  },
+  "Uwzględnij rozmieszczenie atomów, liczbę wiązań σ tworzonych przez atom węgla i elektrony zdelokalizowane.": "Ujądniejące rozłożenie atomów, liczenie więdnięcia przez atom węgla i elektrony zdelokalizowane.",
+  "Uzasadnienie": "Uzasadnienie",
+  "Uzupełnij tabelę.": {
+    "pl": "Uzupełnij tabelę.",
+    "en": "Complete the table."
+  },
+  "V. Cellular and molecular biology": "V. Biologia komórkowa i molekularna",
+  "VI. Diversity of life": "VI. Różnorodność życia",
+  "VII. Human anatomy and physiology": "VII. Anatomia ludzka i fizjologia",
+  "VIII. Evolution, ecology and experiments": "VIII. Ewolucja, ekologia i eksperymenty",
+  "Valence electron": "Elektron walencyjny",
+  "Velocity addition [ADV]": "Dodatek prędkości [ADV]",
+  "Verification and limitations: I checked the historical examination questions using two examination archives, rather than independently inspecting the original PDF and official marking scheme. Most detailed relativity, particle physics and quantum gravity content is supplementary, despite the broader physics labels in the opening sections. The official syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: sprawdziłem pytania egzaminacyjne z wykorzystaniem dwóch archiwów egzaminacyjnych, a nie niezależnej kontroli oryginalnego PDF i oficjalnego systemu znakowania. Większość szczegółowości względności, fizyki cząstek stałych i grawitacyjnej jest uzupełniająca, pomimo szerszych etykiet fizyki w sekcjach otwarcia. Audyt urzędowy sylabusa pozostaje wybitny.",
+  "Verification and limitations: historical task 16 and its five-point allocation were visually verified against the original May 2017 examination. The solutions were independently calculated; the official marking scheme was not separately checked. Nuclear radius estimates, binding-energy graphs and medical applications are simplified educational descriptions. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: historyczne zadanie 16 i jego pięciopunktowa alokacja zostały zweryfikowane wizualnie w porównaniu z pierwotnym badaniem z maja 2017 r. Rozwiązania zostały obliczone niezależnie; oficjalny system znakowania nie został oddzielnie sprawdzony. Szacunki promienia jądrowego, wykresy wiązania energii i zastosowania medyczne są uproszczone opisy edukacyjne. Kompletny urzędowy audyt wymagań CKE pozostaje niezmieniony.",
+  "Verification and limitations: historical tasks 10.1–10.2 were verified visually against the June 2019 CKE examination paper; their solutions were independently derived rather than checked against the official marking scheme. The quantum-mechanical extensions are supplementary, and the complete CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 10.1 pkt 10.2 zostały zweryfikowane wizualnie w odniesieniu do papieru egzaminacyjnego CKE z czerwca 2019 r.; ich rozwiązania były niezależne, a nie sprawdzane w stosunku do urzędowego systemu znakowania. Rozszerzenia kwantowo-mechaniczne są dodatkowe, a kompletny audyt wymogów CKE pozostaje niezmieniony.",
+  "Verification and limitations: historical tasks 2–3 and their scoring were checked directly against the examination and official marking scheme. Particle-size boundaries are approximate, and calculations use simplified atomic masses and ideal mass-balance assumptions. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 2 zadania3 i ich punktacja zostały sprawdzone bezpośrednio w stosunku do badania i oficjalnego systemu znakowania. Granice wielkości cząstek są przybliżone, a obliczenia wykorzystują uproszczone masy atomowe i idealne założenia bilansu masy. Kompletny oficjalny audyt sylabusu CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: the June 2021 task and official question-bank exercise were checked against their archived texts and solutions. I did not independently inspect the original PDF page images. Molecular isotope distributions and metabolic tracing are supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie z czerwca 2021 r. oraz oficjalne ćwiczenia bankowe zostały sprawdzone pod kątem ich archiwizowanych tekstów i rozwiązań. Nie sprawdziłem niezależnie oryginalnych obrazów strony PDF. Rozkład izotopów molekularnych i śledzenie metaboliczne są materiałem uzupełniającym. Kompletny oficjalny audyt CKE sylabus pozostaje niezastąpiony.",
+  "Visible": "Widoczny",
+  "W doświadczeniu rozdzielono trzy barwniki roślinne A, B i C.": "W piśmie rozłożono trzy barwniki roklinne A, B i C",
+  "W uproszczonym modelu atomy wodoru mogą przechodzić pomiędzy pierwszymi siedmioma poziomami energetycznymi.": "W ramach modelu atomu można przedstawić pierwsze pierwsze sidemioma pozomami energetycznymi.",
+  "Wavelength": "Wavellendary",
+  "We are entering Stage III: general and inorganic chemistry.": "Wkraczamy na Etap III: chemia ogólna i nieorganiczna.",
+  "We have established the mathematical and physical foundations for the remaining scientific disciplines.": "Ustanowiliśmy podstawy matematyczne i fizyczne pozostałych dyscyplin naukowych.",
+  "We will now learn how to determine atomic composition, calculate isotopic abundances and understand the formation of ions — essential foundations for chemical bonding and biological transport.": "Nauczymy się teraz, jak określić skład atomowy, obliczyć ilości izotopowe i zrozumieć tworzenie jonów, co stanowi istotne fundamenty dla wiązania chemicznego i transportu biologicznego.",
+  "Weighted average": "Średnia ważona",
+  "Wszystkie dopuszczalne wartości magnetycznej liczby kwantowej.": "Wszystkie dopuszczalne wartości magnetycznej licznej kwantowej.",
+  "Wybierz prawidłowe zależności.": {
+    "pl": "Wybierz prawidłowe zależności.",
+    "en": "Select the correct dependencies."
+  },
+  "Wyjaśnij mechanizm wykorzystania rozpadu beta plus w obrazowaniu PET.": "Wymyślny mechanizm wykorzystanu rozpadu beta plus w obrazowaniu PET.",
+  "Wyjaśnij różnicę między wzbudzeniem elektronowym barwnika fotosyntetycznego a jego jonizacją. Określ, dlaczego absorpcja promieniowania o określonych długościach fal zależy od struktury elektronowej barwnika.": {
+    "pl": "Wyjaśnij różnicę między wzbudzeniem elektronowym barwnika fotosyntetycznego a jego jonizacją. Określ, dlaczego absorpcja promieniowania o określonych długościach fal zależy od struktury elektronowej barwnika.",
+    "en": "Explain the difference between electron excitation of photosynthetic dye and its ionization. Specify why the absorption of radiation with specified wavelengths depends on the electron color structure."
+  },
+  "Wyjaśnij, dlaczego grafit przewodzi prąd elektryczny, natomiast diament zazwyczaj nie.": "Wymyślna, dlaczego grafitu przedewszystkim przed elektroenergetycznym, natumiast diament zazwyż nie.",
+  "Wyjaśnij, dlaczego izotop ¹³C może być wykorzystany do badania metabolizmu glukozy.": "Wymiar, prawdziwy izotop ³ C mog ± byæ wykolowane do badania metabolitu glukozy.",
+  "Wyjaśnij, dlaczego krew jest mieszaniną niejednorodną. Określ, jaką metodę można wykorzystać do oddzielenia większości elementów morfotycznych od osocza i jakie właściwości fizyczne składników umożliwiają ich rozdzielenie.": {
+    "pl": "Wyjaśnij, dlaczego krew jest mieszaniną niejednorodną. Określ, jaką metodę można wykorzystać do oddzielenia większości elementów morfotycznych od osocza i jakie właściwości fizyczne składników umożliwiają ich rozdzielenie.",
+    "en": "Explain why blood is a heterogeneous mixture. Specify what method can be used to separate most morphotic elements from plasma and what physical properties of the components allow them to be separated."
+  },
+  "Wyjaśnij, dlaczego znajomość fizyki cząstek elementarnych nie jest wystarczająca do praktycznego opisania funkcjonowania całej komórki.": {
+    "pl": "Wyjaśnij, dlaczego znajomość fizyki cząstek elementarnych nie jest wystarczająca do praktycznego opisania funkcjonowania całej komórki.",
+    "en": "Explain why the knowledge of elementary particle physics is not sufficient to describe the function of the entire cell in practice."
+  },
+  "Wyjaśnij, w jaki sposób promieniowanie jonizujące może pośrednio uszkadzać DNA. Uwzględnij powstawanie reaktywnych form chemicznych, mechanizmy naprawy DNA i możliwość utrwalenia mutacji.": "Wymiar, w jaki sposób promocja jonizacji może prowadzić do wykorzystania DNA. Ustanowiona Powszechna forma chemiczna, mechanizm naprawy DNA i może prowadzić do mutacji.",
+  "Wykaż, że po rozpadzie początkowo nieruchomego jądra radu stosunek energii kinetycznych jądra helu i jądra radonu wynosi około 55.": {
+    "pl": "Wykaż, że po rozpadzie początkowo nieruchomego jądra radu stosunek energii kinetycznych jądra helu i jądra radonu wynosi około 55.",
+    "en": "Show that after the decay of the initially stationary radium nucleus the ratio of the kinetic energy of the helium nucleus and the radon nucleus is about 55."
+  },
+  "Wyprowadź zależność pomiędzy szybkością orbitalną gwiazdy": "Wywóz zalesionej pozycji powoduje konieczność orbitalnej gwizdy",
+  "Wyznacz całkowite ładunki elektryczne układów kwarków:": {
+    "pl": "Wyznacz całkowite ładunki elektryczne układów kwarków:",
+    "en": "Specify the total electrical charges of the quark systems:"
+  },
+  "Wyznacz liczbę atomową, liczbę masową i symbol pierwiastka.": {
+    "pl": "Wyznacz liczbę atomową, liczbę masową i symbol pierwiastka.",
+    "en": "Set atomic number, mass number and element symbol."
+  },
+  "Wyznacz liczbę elektronów każdego układu, wskaż układ o największym ładunku jądra i wyjaśnij tendencję zmian rozmiaru chmury elektronowej.": {
+    "pl": "Wyznacz liczbę elektronów każdego układu, wskaż układ o największym ładunku jądra i wyjaśnij tendencję zmian rozmiaru chmury elektronowej.",
+    "en": "Determine the number of electrons of each system, indicate the largest charge of the nucleus and explain the tendency to change the size of the electron cloud."
+  },
+  "Zadanie 1. Chemia [3 pkt]": {
+    "pl": "Zadanie 1. Chemia [3 pkt]",
+    "en": "Task 1. Chemistry [3 point]"
+  },
+  "Zadanie 1. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 1. Chemia i fizyka [3 pkt]",
+    "en": "Task 1. Chemistry and physics [3 points]"
+  },
+  "Zadanie 1. Matematyka i fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 1. Matematyka i fizyka [ADV, 3 pkt]",
+    "en": "Task 1. Mathematics and Physics [ADV, 3 points]"
+  },
+  "Zadanie 11.3 — 1 pkt": {
+    "pl": "Zadanie 11.3 — 1 pkt",
+    "en": "Task 11.3 — 1 point"
+  },
+  "Zadanie 11.4 — 2 pkt": {
+    "pl": "Zadanie 11.4 — 2 pkt",
+    "en": "Task 11.4 — 2 points"
+  },
+  "Zadanie 16.1 — 1 pkt": {
+    "pl": "Zadanie 16.1 — 1 pkt",
+    "en": "Task 16.1 — 1 point"
+  },
+  "Zadanie 16.2 — 2 pkt": {
+    "pl": "Zadanie 16.2 — 2 pkt",
+    "en": "Task 16.2 — 2 points"
+  },
+  "Zadanie 16.3 — 2 pkt": {
+    "pl": "Zadanie 16.3 — 2 pkt",
+    "en": "Task 16.3 — 2 points"
+  },
+  "Zadanie 2 — 1 pkt": {
+    "pl": "Zadanie 2 — 1 pkt",
+    "en": "Task 2 — 1 point"
+  },
+  "Zadanie 2. Chemia [3 pkt]": {
+    "pl": "Zadanie 2. Chemia [3 pkt]",
+    "en": "Task 2. Chemistry [3 point]"
+  },
+  "Zadanie 2. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 2. Chemia i matematyka [3 pkt]",
+    "en": "Task 2. Chemistry and mathematics [3 points]"
+  },
+  "Zadanie 2. Fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 2. Fizyka [ADV, 3 pkt]",
+    "en": "Task 2. Physics [ADV, 3 pt]"
+  },
+  "Zadanie 3 — 1 pkt": {
+    "pl": "Zadanie 3 — 1 pkt",
+    "en": "Task 3 — 1 point"
+  },
+  "Zadanie 3. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 3. Chemia i matematyka [3 pkt]",
+    "en": "Task 3. Chemistry and mathematics [3 points]"
+  },
+  "Zadanie 3. Fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 3. Fizyka [ADV, 3 pkt]",
+    "en": "Task 3. Physics [ADV, 3 points]"
+  },
+  "Zadanie 3. Matematyka i chemia [3 pkt]": {
+    "pl": "Zadanie 3. Matematyka i chemia [3 pkt]",
+    "en": "Task 3. Mathematics and Chemistry [3 points]"
+  },
+  "Zadanie 3. Matematyka i fizyka [3 pkt]": {
+    "pl": "Zadanie 3. Matematyka i fizyka [3 pkt]",
+    "en": "Task 3. Mathematics and Physics [3 pt]"
+  },
+  "Zadanie 4. Chemia [3 pkt]": {
+    "pl": "Zadanie 4. Chemia [3 pkt]",
+    "en": "Task 4. Chemistry [3 point]"
+  },
+  "Zadanie 4. Fizyka i chemia [3 pkt]": {
+    "pl": "Zadanie 4. Fizyka i chemia [3 pkt]",
+    "en": "Task 4. Physics and chemistry [3 points]"
+  },
+  "Zadanie 4. Matematyka i chemia [3 pkt]": {
+    "pl": "Zadanie 4. Matematyka i chemia [3 pkt]",
+    "en": "Task 4. Mathematics and chemistry [3 points]"
+  },
+  "Zadanie 4. Matematyka i fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 4. Matematyka i fizyka [ADV, 3 pkt]",
+    "en": "Task 4. Mathematics and Physics [ADV, 3 points]"
+  },
+  "Zadanie 5. Matematyka i chemia [3 pkt]": {
+    "pl": "Zadanie 5. Matematyka i chemia [3 pkt]",
+    "en": "Task 5. Mathematics and chemistry [3 points]"
+  },
+  "Zadanie 6. Fizyka cząstek [ADV, 3 pkt]": {
+    "pl": "Zadanie 6. Fizyka cząstek [ADV, 3 pkt]",
+    "en": "Task 6. Physics of particles [ADV, 3 pt]"
+  },
+  "Zadanie 7. Biologia i chemia [3 pkt]": {
+    "pl": "Zadanie 7. Biologia i chemia [3 pkt]",
+    "en": "Task 7. Biology and Chemistry [3 pt]"
+  },
+  "Zadanie 7. Chemia i biologia [3 pkt]": {
+    "pl": "Zadanie 7. Chemia i biologia [3 pkt]",
+    "en": "Task 7. Chemistry and Biology [3 pt]"
+  },
+  "Zadanie 7. Matematyka i chemia [ADV, 3 pkt]": {
+    "pl": "Zadanie 7. Matematyka i chemia [ADV, 3 pkt]",
+    "en": "Task 7. Mathematics and Chemistry [ADV, 3 points]"
+  },
+  "Zadanie 7. Matematyka i fizyka [3 pkt]": {
+    "pl": "Zadanie 7. Matematyka i fizyka [3 pkt]",
+    "en": "Task 7. Mathematics and Physics [3 pt]"
+  },
+  "Zadanie 8. Chemia i biologia [3 pkt]": {
+    "pl": "Zadanie 8. Chemia i biologia [3 pkt]",
+    "en": "Task 8. Chemistry and Biology [3 pt]"
+  },
+  "Zadanie 8. Matematyka i fizyka kwantowa [ADV, 3 pkt]": {
+    "pl": "Zadanie 8. Matematyka i fizyka kwantowa [ADV, 3 pkt]",
+    "en": "Task 8. Quantum Mathematics and Physics [ADV, 3 points]"
+  },
+  "Zapisz równanie przemiany i wyjaśnij zmianę liczby protonów oraz neutronów.": {
+    "pl": "Zapisz równanie przemiany i wyjaśnij zmianę liczby protonów oraz neutronów.",
+    "en": "Save the transformation equation and explain the change in protons and neutrons."
+  },
+  "Zapisz równanie przemiany, określ liczbę atomową i masową powstałego jądra oraz nazwij powstały pierwiastek.": {
+    "pl": "Zapisz równanie przemiany, określ liczbę atomową i masową powstałego jądra oraz nazwij powstały pierwiastek.",
+    "en": "Write the transformation equation, specify the atomic and mass numbers of the nucleus and name the element."
+  },
+  "Zaproponuj kolejność metod umożliwiających odzyskanie wszystkich trzech składników. Wyjaśnij, jakie właściwości fizyczne wykorzystujesz.": {
+    "pl": "Zaproponuj kolejność metod umożliwiających odzyskanie wszystkich trzech składników. Wyjaśnij, jakie właściwości fizyczne wykorzystujesz.",
+    "en": "Suggest the order of methods to recover all three ingredients. Explain what physical properties you are using."
+  },
+  "Zawartość": "Zawartość",
+  "Zawartość (% atomów)": "Zawartość (% atomów)",
+  "Zawartość izotopu": "Zawartość izotopu",
+  "Zawartość lżejszego izotopu": "Zawarcie lżejszego izotopu",
+  "Zawiesina": "Zawiesina",
+  "Zmieszano 200 g roztworu chlorku sodu o stężeniu 5% oraz 300 g roztworu o stężeniu 15%.": {
+    "pl": "Zmieszano 200 g roztworu chlorku sodu o stężeniu 5% oraz 300 g roztworu o stężeniu 15%.",
+    "en": "200 g sodium chloride solution of 5% and 300 g 15% solution were mixed."
+  },
+  "Znacznik izotopowy trwały": {
+    "pl": "Znacznik izotopowy trwały",
+    "en": "Isotope marker durable"
+  },
+  "Związek chemiczny": "Zwiazek chemiczny",
+  "do stanu podstawowego. Pomiń odrzut atomu.": "Do stanu podstawowego.",
+  "i masą": "i masa",
+  "jąder izotopu o czasie połowicznego rozpadu 1000 s.": {
+    "pl": "jąder izotopu o czasie połowicznego rozpadu 1000 s.",
+    "en": "isotope nucleus with half-life time of 1000 s."
+  },
+  "na poziom": "na pozaziom",
+  "oraz liczbę przejść kończących się na poziomie": {
+    "pl": "oraz liczbę przejść kończących się na poziomie",
+    "en": "and the number of transitions ending at the level"
+  },
+  "reportesquimica106a.blogspot.com": "reportsquimica106a.blogspot.com",
+  "ulega rozpadowi alfa.": "ulega rozpadowie alfa.",
+  "ulega rozpadowi beta minus.": "Ulega rozpadowie beta minus.",
+  "when explaining a material's property, identify the structural feature responsible for it and establish the causal relationship. Merely repeating the observed property is not an explanation.": "podczas wyjaśniania własności materiału, zidentyfikować cechę strukturalną za nią i ustalić związek przyczynowy. Tylko powtarzanie obserwowanej własności nie jest wyjaśnieniem.",
+  "wyznacz liczbę protonów, neutronów oraz elektronów.": {
+    "pl": "wyznacz liczbę protonów, neutronów oraz elektronów.",
+    "en": "determine the number of protons, neutrons and electrons."
+  },
+  "wyznacz wzór empiryczny, stosunek liczby atomów poszczególnych pierwiastków oraz procent masowy węgla.": {
+    "pl": "wyznacz wzór empiryczny, stosunek liczby atomów poszczególnych pierwiastków oraz procent masowy węgla.",
+    "en": "determine the empirical formula, the ratio of the number of atoms of individual elements and the mass percentage of carbon."
+  },
+  "zawartą wewnątrz tej orbity. Przyjmij sferyczną symetrię rozkładu masy.": {
+    "pl": "zawartą wewnątrz tej orbity. Przyjmij sferyczną symetrię rozkładu masy.",
+    "en": "Take the spherical symmetry of mass distribution."
+  },
+  "Średnia masa atomowa chloru": {
+    "pl": "Średnia masa atomowa chloru",
+    "en": "Average atomic mass of chlorine"
+  },
+  "Średnia ważona": "Świerdniaważona",
+  "28% produced collected electrons": "28% wytworzonych elektronów zebranych",
+  "72% did not": "72% pacjentów nie miało",
+  "A metal has a work function of 3 eV. Can 2 eV photons cause ordinary single-photon photoemission?": "Metal ma funkcję roboczą 3 eV. Czy 2 fotony eV mogą powodować zwykłą fotonową pojedynczą fotonową emisję?",
+  "A metal has a work function of 4 eV. Find its threshold wavelength.": "Metal ma funkcję pracy 4 eV. Znajdź jego długość fali progowej.",
+  "A nonrelativistic electron's speed doubles. How does its de Broglie wavelength change?": "Jak zmienia się długość fali de Broglie 'ego?",
+  "A photocell emits 10¹² collected electrons each second. Find its current.": "Fotokomórka emituje co sekundę 10 ± ² elektronów. Znajdź jej prąd.",
+  "A photon's frequency doubles. How does its energy change?": "Częstotliwość fotonu podwaja się.",
+  "A photon's wavelength doubles. How does its momentum change?": "Długość fali fotonu podwaja się, jak zmienia się jej pęd?",
+  "AES — Lesson 45/170": "AES Superior Lesson 45 / 170",
+  "Accelerated electron wavelength": "Przyspieszona długość fali elektronowej",
+  "An electron's accelerating voltage quadruples. How does its de Broglie wavelength change?": "Jak zmienia się długość fali de Broglie 'ego?",
+  "At what angle is the Compton wavelength shift greatest?": "Pod jakim kątem jest największa zmiana długości fali w Compton?",
+  "Atomic orbitals and electron probability density": "Orbitale atomowe i gęstość prawdopodobieństwa elektronowego",
+  "CKE": "CKE",
+  "Cez": "Cez",
+  "Classical physics describes light as an electromagnetic wave. Quantum physics reveals that its interactions with matter involve discrete quantities of energy and momentum.": "Fizyka klasyczna opisuje światło jako falę elektromagnetyczną. Fizyka kwantowa ujawnia, że jej interakcje z materią obejmują dyskretne ilości energii i pędu.",
+  "Compton scattering [ADV]": "Rozproszenie Compton [ADV]",
+  "Cynk": "Cynk",
+  "Dalszy wzrost napięcia nie zwiększa liczby zbieranych elektronów, dlatego natężenie osiąga wartość nasycenia.": "Dalszy wzrost liczby pasażerów nie oznacza liczby zmodernizowanych elektronów, dla kategorii istnienia wartości państwowej.",
+  "De Broglie wavelength": "Długość fali De Broglie",
+  "Electron rate": "Stawki elektronowe",
+  "Elektron o masie": "Elektron o masie",
+  "Energia fotonu:": "Energia fotonu:",
+  "Energia fotonu: 3,35 eV. Zielone słupki oznaczają metale spełniające warunek emisji.": {
+    "pl": "Energia fotonu: 3,35 eV. Zielone słupki oznaczają metale spełniające warunek emisji.",
+    "en": "Photon energy: 3,35 eV. Green poles are metals that meet the emission condition."
+  },
+  "Estimated photoelectron yield": "Szacunkowa wydajność fotelektronu",
+  "Etap 1 — Energia fotonu": "Etap 1 Buddenergia fotonu",
+  "Etap 2 — Liczba fotonów": "Estup 2 FixLiczba fotonów",
+  "Etap 3 — Liczba elektronów": "Estup 3 CommitZba Elektronów",
+  "Etap 4 — Wydajność kwantowa": "Estup 4 Reference Wydawność kwantowa",
+  "Find the approximate energy of a 620 nm photon.": "Znajdź przybliżoną energię fotonu 620 nm.",
+  "Find the corresponding stopping voltage.": "Znajdź odpowiednie napięcie stopu.",
+  "Fizyka — 11 maja 2015, Formuła 2015, zadania 15.1–15.3 (6 pkt)": {
+    "pl": "Fizyka — 11 maja 2015, Formuła 2015, zadania 15.1–15.3 (6 pkt)",
+    "en": "Physics — May 11, 2015, Formula 2015, Tasks 15.1–15.3 (6 points)"
+  },
+  "Foton posiada długość fali 250 nm.": {
+    "pl": "Foton posiada długość fali 250 nm.",
+    "en": "The photon has a wavelength of 250 nm."
+  },
+  "Glin": "Glin",
+  "Hipotetyczna cząsteczka posiada energię jonizacji 8 eV. Padają na nią kolejno fotony o długościach fal 100 nm oraz 200 nm.": {
+    "pl": "Hipotetyczna cząsteczka posiada energię jonizacji 8 eV. Padają na nią kolejno fotony o długościach fal 100 nm oraz 200 nm.",
+    "en": "The hypothetical molecule has an ionization energy of 8 eV. It is followed by photons with wavelengths of 100 nm and 200 nm."
+  },
+  "How does photoionization differ from electronic excitation?": "W jaki sposób fotonizacja różni się od pobudzenia elektronicznego?",
+  "Hydrogen spectrum and atomic transitions": "Widmo wodoru i przejścia atomowe",
+  "I verified the numerical data, question structure and point allocations directly against pages 15–16 of the original examination. This problem combines quantum physics, electric current, power and percentages.": "Zweryfikowałem dane liczbowe, strukturę pytań i przydziały punktów bezpośrednio na stronach 15 i 16 pierwotnego badania. Problem ten łączy fizykę kwantową, prąd elektryczny, moc i procenty.",
+  "Incident photons — 100%": "Fotony incydentów w 100%",
+  "Katoda fotokomórki jest oświetlana promieniowaniem o długości fali 370 nm i mocy 6,0 µW.": {
+    "pl": "Katoda fotokomórki jest oświetlana promieniowaniem o długości fali 370 nm i mocy 6,0 µW.",
+    "en": "The photocell cathode is illuminated with radiation with a wavelength of 370 nm and a power of 6.0 μW."
+  },
+  "Kobalt": "Kobalt",
+  "Liczba wybijanych elektronów w jednostce czasu jest ograniczona liczbą padających fotonów oraz wydajnością procesu fotoemisji.": {
+    "pl": "Liczba wybijanych elektronów w jednostce czasu jest ograniczona liczbą padających fotonów oraz wydajnością procesu fotoemisji.",
+    "en": "The number of electrons produced in the time unit is limited by the number of photons falling and the efficiency of the photo-mission process."
+  },
+  "Lit": "Lit",
+  "Maximum electron speed": "Maksymalna prędkość elektronowa",
+  "Metal": "Metal",
+  "Na podstawie danych określ, które materiały umożliwią wystąpienie zjawiska fotoelektrycznego przy podanym oświetleniu. Uzasadnij wybór obliczeniami.": {
+    "pl": "Na podstawie danych określ, które materiały umożliwią wystąpienie zjawiska fotoelektrycznego przy podanym oświetleniu. Uzasadnij wybór obliczeniami.",
+    "en": "Based on the data, specify which materials will allow photoelectric phenomena to occur at the given lighting. Justify the selection with calculations."
+  },
+  "Next lesson — Lesson 46/170": "Następna lekcja Lekcja 46 / 170",
+  "Oblicz energie obu fotonów i określ, które z nich mogą energetycznie umożliwiać jednofotonową jonizację cząsteczki.": {
+    "pl": "Oblicz energie obu fotonów i określ, które z nich mogą energetycznie umożliwiać jednofotonową jonizację cząsteczki.",
+    "en": "Calculate the energies of both photons and determine which of them can energize the single-photon ionization of the molecule."
+  },
+  "Oblicz energię fotonu, maksymalną energię kinetyczną fotoelektronów oraz napięcie hamowania.": {
+    "pl": "Oblicz energię fotonu, maksymalną energię kinetyczną fotoelektronów oraz napięcie hamowania.",
+    "en": "Calculate photon energy, maximum kinetic energy of photoelectronics and braking voltage."
+  },
+  "Oblicz energię pojedynczego fotonu, liczbę fotonów emitowanych w ciągu sekundy oraz prąd nasycenia fotokomórki, jeżeli wszystkie fotony padają na katodę, a wydajność kwantowa wynosi 20%.": {
+    "pl": "Oblicz energię pojedynczego fotonu, liczbę fotonów emitowanych w ciągu sekundy oraz prąd nasycenia fotokomórki, jeżeli wszystkie fotony padają na katodę, a wydajność kwantowa wynosi 20%.",
+    "en": "Calculate the energy of a single photon, the number of photons emitted within a second, and the saturation current of a photocell, if all photons fall on a cathode, and quantum efficiency is 20%."
+  },
+  "Oblicz jego częstotliwość, energię w dżulach oraz energię w elektronowoltach.": {
+    "pl": "Oblicz jego częstotliwość, energię w dżulach oraz energię w elektronowoltach.",
+    "en": "Calculate its frequency, energy in joules and energy in electron volts."
+  },
+  "Oblicz jego energię kinetyczną, szybkość oraz długość fali de Broglie'a. Zastosuj przybliżenie nierelatywistyczne.": {
+    "pl": "Oblicz jego energię kinetyczną, szybkość oraz długość fali de Broglie'a. Zastosuj przybliżenie nierelatywistyczne.",
+    "en": "Calculate its kinetic energy, the speed and wavelength of de Broglie. Apply a nonrelativistic approximation."
+  },
+  "Odpowiedź: cez i lit.": "Oddział: cez i lit.",
+  "Original CKE examination — May 2015, pages 15–16": "Oryginalne badanie CKE maj 2015, strony 15 październik 16",
+  "Part VII — Interactive photoelectric laboratory": "Część VII Interaktywne laboratorium fotoelektryczne",
+  "Photoelectric equation": "Równanie fotowoltaiczne",
+  "Photon rate": "Stopa fotonowa",
+  "Photons of energy 5 eV illuminate that metal. Find maximum electron kinetic energy.": "Fotony energii 5 eV oświetlają ten metal. Znajdź maksymalną energię kinetyczną elektronów.",
+  "Praca wyjścia (eV)": "Praca wyjscia (eV)",
+  "Praca wyjścia elektronów z metalu wynosi 2,5 eV. Powierzchnię metalu oświetlono światłem o długości fali 400 nm.": {
+    "pl": "Praca wyjścia elektronów z metalu wynosi 2,5 eV. Powierzchnię metalu oświetlono światłem o długości fali 400 nm.",
+    "en": "The work of the output of electrons from metal is 2.5 eV. The metal surface was illuminated by a 400 nm wavelength light."
+  },
+  "Predict whether photoemission occurs and determine the maximum kinetic energy before changing the controls.": "Przed zmianą układu sterowania należy przewidzieć, czy następuje fotoemisja i określić maksymalną energię kinetyczną.",
+  "Przedstawiono zależność maksymalnej energii kinetycznej fotoelektronów od częstotliwości promieniowania.": "Przedkłada się zalegalizowaną maksymalną energię kinetyczną fotowoltaicznych od części promowanych.",
+  "Przy odpowiednio dużym napięciu praktycznie wszystkie elektrony wyemitowane z katody docierają do anody.": "Przewozy związane z nabyciem praw własności elektrycznej wyemitowane z katody dochodzącej do anody.",
+  "Quantized energy levels and probability distributions": "Ilościowe poziomy energii i rozkład prawdopodobieństwa",
+  "Quantum efficiency": "Efektywność kwantowa",
+  "Quantum states, superposition and qubits": "Stan kwantowy, superpozycja i qubity",
+  "Schematic reconstruction of the examination graph; voltage scale is unspecified.": "Schematyczna rekonstrukcja wykresu badania; skala napięcia nie jest określona.",
+  "Schrödinger equation and uncertainty principle": "Zasada równania i niepewności Schrödingera",
+  "Spośród podanych metali jedynie cez i lit posiadają pracę wyjścia mniejszą od 3,35 eV.": "Sposród podanych metali tylko cez i lit posiadają pracę wychodzącą od 3,35 eV.",
+  "Srebro": "Srebro",
+  "Stopping voltage": "Napięcie zatrzymujące",
+  "The intensity of above-threshold light doubles at fixed frequency. Does maximum photoelectron kinetic energy change?": "Intensywność światła progowego podwaja się przy stałej częstotliwości. Czy maksymalna energia kinetyczna fotelektronów zmienia się?",
+  "The photoelectric effect, Compton scattering and single-photon interference expose the limitations of classical physics and establish the foundations of quantum mechanics.": "Efekt fotoelektryczny, rozpraszanie Compton i zakłócenia jednofotonowe demaskują ograniczenia fizyki klasycznej i tworzą fundamenty mechaniki kwantowej.",
+  "These principles are essential to understanding atomic structure, chemical bonding, photosynthesis, vision, semiconductor devices and quantum computing.": "Zasady te są niezbędne do zrozumienia struktury atomowej, wiązania chemicznego, fotosyntezy, wizji, urządzeń półprzewodnikowych i kwantowych obliczeń.",
+  "This single six-point problem represents 10% of the full 60-point examination.": "Ten pojedynczy problem sześciu punktów stanowi 10% pełnego 60 punktów badania.",
+  "Thomson, Rutherford and Bohr atomic models": "Modele atomowe Thomson, Rutherford i Bohr",
+  "Three lessons remain before we begin systematic chemistry. Quantum mechanics will provide the foundation for understanding why atoms possess particular properties, why chemical bonds form and how molecular complexity emerges from fundamental physical laws.": "Mechanika kwantowa zapewni podstawę do zrozumienia, dlaczego atomy posiadają szczególne właściwości, dlaczego tworzą się wiązania chemiczne i jak złożoność molekularna powstaje z podstawowych praw fizycznych.",
+  "Threshold frequency": "Częstotliwość progów",
+  "Threshold wavelength": "Długość fali progowej",
+  "Try a work function of 3 eV and wavelengths of 300, 400, 500 and 600 nm.": "Spróbuj funkcji pracy 3 eV i długości fal 300, 400, 500 i 600 nm.",
+  "Use:": "Zastosowanie:",
+  "Verification and limitations: historical task 15 was checked against both relevant page images of the original May 2015 CKE examination. The solutions were independently calculated; the official marking scheme was not separately checked. Compton scattering, semiconductor band theory and detailed quantum interpretations include supplementary material. The complete official CKE requirement audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie historyczne 15 zostało sprawdzone w oparciu o oba istotne obrazy stron oryginalnego badania CKE maja 2015 r. Rozwiązania zostały obliczone niezależnie; oficjalny schemat oznakowania nie był oddzielnie sprawdzany. Kompton rozpraszania, teoria pasma półprzewodnikowego i szczegółowe interpretacje kwantowe obejmują materiał uzupełniający. Kompletny oficjalny audyt wymagań CKE pozostaje nierozstrzygnięty.",
+  "W ciągu jednej sekundy na katodę pada energia:": "W ciągu jednej sekundy na kacie pada energia:",
+  "Warunek energetyczny emisji:": "Warunek energetyczny emisji:",
+  "Why does photocurrent reach saturation?": "Dlaczego fotokourrent osiąga nasycenie?",
+  "Wraz ze wzrostem napięcia prąd fotokomórki osiąga wartość nasycenia 0,5 µA.": "Wraz ze środowiska napiecia przed fotokomorami osiądującymi wartość nasycenia 0,5 µA.",
+  "Wyjaśnij przyczynę występowania tej granicznej wartości natężenia prądu.": "Wyłącznie przynosić poza tą graniczną wartość wartości krajowej.",
+  "Wyjaśnij rolę fotonów i wzbudzenia elektronowego barwników fotosyntetycznych w inicjowaniu reakcji fazy zależnej od światła.": {
+    "pl": "Wyjaśnij rolę fotonów i wzbudzenia elektronowego barwników fotosyntetycznych w inicjowaniu reakcji fazy zależnej od światła.",
+    "en": "Explain the role of photons and electron excitation of photosynthetic dyes in initiating the light-dependent phase reaction."
+  },
+  "Wyjaśnij związek pomiędzy pochłonięciem fotonu przez barwnik wzrokowy, zmianą konfiguracji retinalu oraz powstawaniem sygnału elektrycznego w fotoreceptorze.": {
+    "pl": "Wyjaśnij związek pomiędzy pochłonięciem fotonu przez barwnik wzrokowy, zmianą konfiguracji retinalu oraz powstawaniem sygnału elektrycznego w fotoreceptorze.",
+    "en": "Explain the relationship between the absorption of photon by the eye dye, the modification of the configuration of retinal and the formation of an electrical signal in the photoreceptor."
+  },
+  "Wyznacz częstotliwość graniczną, pracę wyjścia elektronu oraz stałą Plancka na podstawie współczynnika kierunkowego wykresu.": {
+    "pl": "Wyznacz częstotliwość graniczną, pracę wyjścia elektronu oraz stałą Plancka na podstawie współczynnika kierunkowego wykresu.",
+    "en": "Determine the limit frequency, electron output operation and Planck constant based on the directional coefficient of the graph."
+  },
+  "Wyznacz liczbę fotonów padających na katodę w ciągu sekundy, liczbę elektronów przepływających przez obwód w tym czasie przy prądzie nasycenia oraz oszacuj, jaka część padających fotonów wywołała emisję elektronu.": {
+    "pl": "Wyznacz liczbę fotonów padających na katodę w ciągu sekundy, liczbę elektronów przepływających przez obwód w tym czasie przy prądzie nasycenia oraz oszacuj, jaka część padających fotonów wywołała emisję elektronu.",
+    "en": "Determine the number of photons falling on the cathode in seconds, the number of electrons passing through the circuit at that time at the saturation current and estimate what part of the falling photons caused the electron to emit."
+  },
+  "Zadanie 15.1 — 2 pkt": {
+    "pl": "Zadanie 15.1 — 2 pkt",
+    "en": "Task 15.1 — 2 points"
+  },
+  "Zadanie 15.2 — 1 pkt": {
+    "pl": "Zadanie 15.2 — 1 pkt",
+    "en": "Task 15.2 — 1 point"
+  },
+  "Zadanie 15.3 — 3 pkt": {
+    "pl": "Zadanie 15.3 — 3 pkt",
+    "en": "Task 15.3 — 3 points"
+  },
+  "Zadanie 3. Fizyka i matematyka [3 pkt]": {
+    "pl": "Zadanie 3. Fizyka i matematyka [3 pkt]",
+    "en": "Task 3. Physics and mathematics [3 pt]"
+  },
+  "kg zostaje przyspieszony ze spoczynku napięciem 400 V.": "kg zostaje przywieziony ze społeczeństwa na rynek 400 V.",
+  "Źródło emituje monochromatyczne światło o długości fali 500 nm i mocy 2 mW.": {
+    "pl": "Źródło emituje monochromatyczne światło o długości fali 500 nm i mocy 2 mW.",
+    "en": "The source emits a monochrome light with a wavelength of 500 nm and a power of 2 mW."
+  },
+  "— Approximately 0.160 µA.": "Około 0, 160 µA.",
+  "— Approximately 310 nm.": "Około 310 nm.",
+  "— E=hc/λ≈3,976·10⁻¹⁹ J. Liczba fotonów na sekundę: około 5,03·10¹⁵. Prąd nasycenia: 0,2·5,03·10¹⁵·e≈1,61·10⁻⁴ A=161 µA.": {
+    "pl": "— E=hc/λ≈3,976·10⁻¹⁹ J. Liczba fotonów na sekundę: około 5,03·10¹⁵. Prąd nasycenia: 0,2·5,03·10¹⁵·e≈1,61·10⁻⁴ A=161 µA.",
+    "en": "— E=hc/ ⁇ 3,976·10−19 J. Number of photons per second: approximately 5,03·1015. Saturation current: 0,2·5,03·1015·e ⁇ 1,61·10−4 A=161 μA."
+  },
+  "— Essentially all emitted photoelectrons are collected; increasing voltage does not substantially increase their emission rate.": "Zasadniczo gromadzone są wszystkie emitowane fotelektrony; zwiększenie napięcia nie powoduje znacznego zwiększenia ich szybkości emisji.",
+  "— E₁≈12,4 eV; E₂≈6,2 eV. Tylko foton o długości fali 100 nm posiada wystarczającą energię do jednofotonowej jonizacji.": {
+    "pl": "— E₁≈12,4 eV; E₂≈6,2 eV. Tylko foton o długości fali 100 nm posiada wystarczającą energię do jednofotonowej jonizacji.",
+    "en": "— E1.12.4 eV; E2.6.2 eV. Only 100 nm wavelength photon has sufficient energy for single-photon ionization."
+  },
+  "— E≈1240/400=3,10 eV. Ek,max=3,10−2,5=0,60 eV. Napięcie hamowania: 0,60 V.": "Ex, max = 3,10 − 2,5 = 0,60 eV. Napiecie hamoganiowe: 0,60 V.",
+  "— It doubles.": "To się dubluje.",
+  "— It halves, in the nonrelativistic model.": "W modelu nonrelatywistycznym jest o połowę mniejszy.",
+  "— It halves.": "To się zmniejsza o połowę.",
+  "— No, in the ordinary single-photon model.": "Nie, w zwykłym modelu jednofotonowym.",
+  "— Photoionization removes a bound electron; excitation leaves the electron bound in a higher-energy state.": "Photoionizacja usuwa związany elektron; pobudzenie pozostawia elektron związany w stanie wysokoenergetycznym.",
+  "— Pochłonięcie fotonu powoduje izomeryzację 11-cis-retinalu do all-trans-retinalu. Zmiana aktywności barwnika wzrokowego uruchamia kaskadę sygnalizacyjną, prowadzącą do zamykania odpowiednich kanałów jonowych i hiperpolaryzacji fotoreceptora.": {
+    "pl": "— Pochłonięcie fotonu powoduje izomeryzację 11-cis-retinalu do all-trans-retinalu. Zmiana aktywności barwnika wzrokowego uruchamia kaskadę sygnalizacyjną, prowadzącą do zamykania odpowiednich kanałów jonowych i hiperpolaryzacji fotoreceptora.",
+    "en": "— The absorption of photon results in the isomerisation of 11-cis-retinal to all-trans-retinal. The change in the activity of the eye dye triggers a signal cascade, leading to the closure of the corresponding ion channels and photoreceptor hyperpolarisation."
+  },
+  "— Pochłonięcie fotonu powoduje wzbudzenie elektronowe barwnika. Energia wzbudzenia może zostać przekazana do centrum reakcji, w którym następuje rozdzielenie ładunków i inicjacja transportu elektronów, umożliwiającego dalsze przemiany energetyczne.": {
+    "pl": "— Pochłonięcie fotonu powoduje wzbudzenie elektronowe barwnika. Energia wzbudzenia może zostać przekazana do centrum reakcji, w którym następuje rozdzielenie ładunków i inicjacja transportu elektronów, umożliwiającego dalsze przemiany energetyczne.",
+    "en": "— The absorption of photon produces electron-like dye. The energy of excitation can be transferred to the reaction centre, where the loads are separated and the transport of electrons initiated, allowing further energy transformations."
+  },
+  "— f₀=5·10¹⁴ Hz. Nachylenie wykresu: h≈3,315·10⁻¹⁹/(5·10¹⁴)=6,63·10⁻³⁴ J·s. W=hf₀≈3,315·10⁻¹⁹ J≈2,07 eV.": "Nachylenie: h = 3,315 · 10 = 6,63 · 10 = 10 = 3,3H · s. W = hf = 3,315 · 10 = 2,07 eV."
 }
