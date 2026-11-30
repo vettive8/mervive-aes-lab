@@ -10773,5 +10773,773 @@
   "µmol/min": "µmol / min",
   "– AgNO₃ i NaCl.": "XiagNO Xavi NaCl.",
   "– BaCl₂ i Na₂SO₄.": "{C: $aaccff} Tłumaczenie:",
-  "– HCl i KOH.": "HANDLU I KOH."
+  "– HCl i KOH.": "HANDLU I KOH.",
+  "0,400 mol/dm³": "0,400 mol / dm ³",
+  "0,800 mol/dm³": "0,800 mol / dm ³",
+  "1. Does oxidation involve electron loss or gain?": "1. Czy utlenianie wiąże się z utratą elektronów lub zyskiem?",
+  "1. What is the formula of aluminium sulfate?": "1. Jaka jest formuła siarczanu glinu?",
+  "1. What is the usual oxidation state of oxygen in oxides?": "1. Jaki jest typowy stan utleniania tlenu w tlenkach?",
+  "1. Where does oxidation occur?": "1. Gdzie dochodzi do utleniania?",
+  "1. Why do metals generally conduct electricity?": "1. Dlaczego metale na ogół przewodzą energię elektryczną?",
+  "1. X wykazuje najsilniejsze właściwości redukujące spośród tych metali.": {
+    "pl": "1. X wykazuje najsilniejsze właściwości redukujące spośród tych metali.",
+    "en": "1. X displays the strongest reducing properties among these metals."
+  },
+  "10. Are electrode potentials multiplied by stoichiometric coefficients?": "10. Czy potencjał elektrod jest mnożony przez współczynniki stechiometryczne?",
+  "10. What colour is copper(II) hydroxide?": "10. Jakiego koloru jest wodorotlenek miedzi (II)?",
+  "10. What colour is permanganate?": "10. Jakiego koloru jest nadmanganian?",
+  "10. What is the relationship for AB₂?": "10. Jaki jest związek między AB 'C?",
+  "10. Which halogen is the strongest oxidizing agent?": "10. Który halogen jest najsilniejszym czynnikiem utleniającym?",
+  "11. Can chlorine oxidize bromide ions?": "11. Czy chlor może utlenić jony bromku?",
+  "11. What colour is iron(III) hydroxide?": "11. Jaki kolor ma wodorotlenek żelaza (III)?",
+  "11. What colour is manganese dioxide precipitate?": "11. Jaki kolor ma dwutlenek manganu?",
+  "11. What is the standard Daniell cell voltage?": "11. Jakie jest standardowe napięcie komórek Daniella?",
+  "11. When is precipitation thermodynamically favoured?": "11. Kiedy sprzyjają termodynamicznym opadom?",
+  "12. Does a smaller Ks always imply smaller molar solubility?": "12. Czy mniejsze K zawsze oznaczają mniejszą rozpuszczalność molową?",
+  "12. What are the principal constituents of brass?": "12. Jakie są główne składniki mosiądzu?",
+  "12. What colour is aluminium hydroxide?": "12. Jakiego koloru jest wodorotlenek glinu?",
+  "12. What is disproportionation?": "12. Czym jest rozczarowanie?",
+  "12. What is the reversible cell voltage at chemical equilibrium?": "12. Jakie jest odwracalne napięcie komórek przy równowadze chemicznej?",
+  "13. Is NADH the reduced or oxidized form?": "13. Czy NADH jest formą zredukowaną czy utlenioną?",
+  "13. What generally happens to solubility when a common ion is added?": "13. Co zazwyczaj dzieje się z rozpuszczalnością, gdy dodawany jest jon wspólny?",
+  "13. What happens when excess NaOH is added to Al(OH)₃?": "13. Co się dzieje, gdy nadmiar NaOH jest dodawany do Al (OH)?",
+  "13. Which equation describes concentration-dependent electrode potentials?": "13. Które równanie opisuje zależne od koncentracji potencjały elektrodowe?",
+  "13. Which metal is found at the centre of chlorophyll?": "13. Który metal znajduje się w centrum chlorofilu?",
+  "14. How many formal electron equivalents are transferred during complete glucose oxidation?": "14. Ile formalnych odpowiedników elektronów jest przenoszonych podczas całkowitego utleniania glukozy?",
+  "14. Is potassium's equilibrium potential necessarily identical to the membrane potential?": "14. Czy potencjał równowagi potasu jest koniecznie identyczny z potencjałem membrany?",
+  "14. What is the charge of tetrahydroxozincate?": "14. Jaki jest ładunek tetrahydroksyozynkatu?",
+  "14. Which metal is found in haem?": "14. Który metal znajduje się w haemie?",
+  "14. Why can calcium carbonate dissolve in acid?": "14. Dlaczego węglan wapnia może rozpuścić się w kwasie?",
+  "15. What is its coordination number?": "15. Jaki jest jego numer koordynacji?",
+  "15. Which enzyme decomposes hydrogen peroxide into water and oxygen?": "15. Który enzym rozkłada nadtlenek wodoru w wodę i tlen?",
+  "15. Which enzyme uses the mitochondrial proton gradient to synthesize ATP?": "15. Który enzym wykorzystuje gradient protonów mitochondrialnych do syntezy ATP?",
+  "15. Which metal is present in vitamin B₁₂?": "15. Który metal jest obecny w witaminie B?",
+  "15. Why can silver chloride dissolve in ammonia?": "15. Dlaczego chlorek srebra może rozpuszczać się w amoniaku?",
+  "16. Are all reactive oxygen species harmful?": "16. Czy wszystkie reaktywne gatunki tlenu są szkodliwe?",
+  "16. Does increasing the oxidation state of a metal often increase the acidic character of its oxide?": "16. Czy zwiększenie stanu utleniania metalu często zwiększa kwaśny charakter jego tlenku?",
+  "2. Does a metal undergo oxidation when it loses electrons?": "2. Czy metal ulega utlenieniu, gdy traci elektrony?",
+  "2. Does reduction increase or decrease oxidation state?": "2. Czy redukcja zwiększa lub zmniejsza stopień utleniania?",
+  "2. Jon A²⁺ jest najsilniejszym utleniaczem spośród wymienionych kationów.": {
+    "pl": "2. Jon A²⁺ jest najsilniejszym utleniaczem spośród wymienionych kationów.",
+    "en": "2. Jon A2+ is the strongest oxidiser among the cations mentioned."
+  },
+  "2. What is the formula of calcium phosphate?": "2. Jaka jest formuła fosforanu wapnia?",
+  "2. What is the oxidation state of iron in Fe₂O₃?": "2. Jaki jest stopień utleniania żelaza w Fe RRRR?",
+  "2. Where does reduction occur?": "2. Gdzie następuje redukcja?",
+  "3. Are nitrates generally soluble in water?": "3. Czy azotany są ogólnie rozpuszczalne w wodzie?",
+  "3. Jedynie w probówce III nie zachodzi reakcja wypierania metalu.": "3. Tylko w ramach III nie zakosztują pracy wydobywczej metalu.",
+  "3. What happens to the oxidizing agent?": "3. Co się dzieje z czynnikiem utleniającym?",
+  "3. What is the chemical character of CaO?": "3. Jaki jest chemiczny charakter CaO?",
+  "3. Which electrode is negative in a galvanic cell?": "3. Która elektroda jest ujemna w komórce galwanicznej?",
+  "3. Which is the stronger metallic reducing agent: Zn or Cu?": "3. Który jest silniejszym metalicznym środkiem redukującym: Zn czy Cu?",
+  "4. Can zinc displace copper from CuSO₄ solution?": "4. Czy cynk może wypierać miedź z roztworu CuSO?",
+  "4. What colour is AgCl?": "4. Jakiego koloru jest AgCl?",
+  "4. What happens to the reducing agent?": "4. Co się dzieje z czynnikiem redukującym?",
+  "4. What is the chemical character of SO₃?": "4. Jaki jest chemiczny charakter SOL?",
+  "4. Which electrode loses mass in a Daniell cell?": "4. Która elektroda traci masę w komórce Daniela?",
+  "5. Can copper displace zinc from ZnSO₄ solution?": "5. Czy miedź może wyparować cynk z roztworu ZnSO?",
+  "5. What colour is AgBr?": "5. Jakiego koloru jest AgBr?",
+  "5. What is the chemical character of Al₂O₃?": "5. Jaki jest chemiczny charakter Al 'IO?",
+  "5. What is the oxidation state of Mn in KMnO₄?": "5. Jaki jest stopień utleniania Mn w KMnO?",
+  "5. Which electrode gains mass?": "5. Która elektroda zyskuje masę?",
+  "6. What colour is AgI?": "6. Jaki kolor ma AGI?",
+  "6. What gas forms when magnesium reacts with hydrochloric acid?": "6. Jakie formy gazu, gdy magnez reaguje z kwasem solnym?",
+  "6. What is the chemical character of CO?": "6. Jaki jest chemiczny charakter CO?",
+  "6. What is the function of a salt bridge?": "6. Jaka jest funkcja mostu solnego?",
+  "6. What is the oxidation state of Cr in K₂Cr₂O₇?": "6. Jaki jest stan utleniania Cr w K RRRR?",
+  "7. Do electrons travel through the salt bridge?": "7. Czy elektrony podróżują przez mostek solny?",
+  "7. Does copper ordinarily react with dilute HCl?": "7. Czy miedź zazwyczaj reaguje z rozcieńczonym HCl?",
+  "7. Must an acidic oxide react directly with water?": "7. Czy kwaśny tlenek musi reagować bezpośrednio z wodą?",
+  "7. What is oxygen's oxidation state in H₂O₂?": "7. Jaki jest stan utleniania tlenu w H RRO?",
+  "7. Write the net ionic equation for BaSO₄ precipitation.": "7. Napisz równanie jonowe netto dla opadów atmosferycznych BaSO.",
+  "8. What forms when CaO reacts with water?": "8. Jakie formy powstają, gdy CaO reaguje z wodą?",
+  "8. What is hydrogen's oxidation state in NaH?": "8. Jaki jest stan utleniania wodoru w NaH?",
+  "8. What is the solubility-product expression for CaF₂?": "8. Jakie jest wyrażenie rozpuszczalności - produkt dla CaF",
+  "8. What is the standard hydrogen electrode potential?": "8. Jaki jest standardowy potencjał elektrody wodorowej?",
+  "8. Why can aluminium resist corrosion despite its high reactivity?": "8. Dlaczego aluminium może oprzeć się korozji pomimo wysokiej reaktywności?",
+  "9. Does electrode potential directly determine reaction speed?": "9. Czy potencjał elektrody bezpośrednio określa prędkość reakcji?",
+  "9. How is standard cell voltage calculated?": "9. W jaki sposób oblicza się standardowe napięcie komórkowe?",
+  "9. How many electrons does Mn(VII) accept when reduced to Mn(II)?": "9. Ile elektronów akceptuje Mn (VII) po zredukowaniu do Mn (II)?",
+  "9. What forms when SO₃ reacts with water?": "9. Jakie formy, gdy SO reaguje z wodą?",
+  "9. What is the relationship between Ks and molar solubility for a simple AB salt?": "9. Jaki jest związek pomiędzy Ks a rozpuszczalnością molową dla prostej soli AB?",
+  "A particularly important examination distinction: a formal oxidation-state balance is not sufficient when the question explicitly requires complete ionic half-reactions.": "Szczególnie ważne rozróżnienie badań: formalna równowaga stanu utleniającego nie jest wystarczająca, gdy pytanie wyraźnie wymaga kompletnych reakcji jonicznych.",
+  "A spontaneous redox reaction can generate electrical energy when its oxidation and reduction processes are spatially separated.": "Samoistna reakcja redoksowa może generować energię elektryczną, gdy jej procesy utleniania i redukcji są przestrzennie oddzielone.",
+  "AES — Lesson 65/170": "AES Support Lesson 65 / 170",
+  "AES — Lesson 66/170": "AES Superior Lesson 66 / 170",
+  "AES — Lesson 67/170": "AES Superior Lesson 67 / 170",
+  "AES — Lesson 68/170": "AES Consignificted Lesson 68 / 170",
+  "AES — Lesson 69/170": "AES Superior Lesson 69 / 170",
+  "Acidic oxide": "Tlenek acydowy",
+  "Acidic oxide + base": "Tlenek acydowy + podstawa",
+  "Additional quantitative analysis": "Dodatkowa analiza ilościowa",
+  "AgBr": "AgBr",
+  "AgBr: −log₁₀[Ag⁺] 6.1": "AgBr: − log < [Ag < =] 6.1",
+  "AgCl": "AgCl",
+  "AgCl: −log₁₀[Ag⁺] 4.9": "AgCl: − log [Ag] 4.9",
+  "AgI": "AGI",
+  "AgI: −log₁₀[Ag⁺] 7.9": "AGI: − log [Ag] 7.9",
+  "AgNO₃": "AgNO",
+  "Akceptor elektronów": "Akceptor elektronów",
+  "Aktywność trzech metali wzrasta w kolejności A, Z, X.": "Aktywność trzech metali wstrasta w kolejnosci A, Z, X.",
+  "Akumulator": "Akumulator",
+  "Alloy": "Stop",
+  "Amfoteryczność": "Amfoteryczność",
+  "Amphoteric hydroxide + excess strong base": "Wodorotlenek amfoteryczny + nadmiar silnej podstawy",
+  "Amphoteric oxide + acid": "Tlenek amfoteryczny + kwas",
+  "Amphoteric oxide + aqueous strong base": "Tlenek amfoteryczny + wodnista podstawa mocna",
+  "Amphoterism": "Amfoteryzm",
+  "Analiza jakościowa": "Analiza jakościowa",
+  "Anhydrous salt": "Sól bezwodna",
+  "Anoda": "Anoda",
+  "Anode": "Anod",
+  "Anodes, cathodes and salt bridges": "Anody, katody i mosty solne",
+  "Archived examination question and scoring criteria": "Zatwierdzone kryteria egzaminacyjne i kryteria oceny",
+  "Archived question and scoring criteria": "Archiwizacja kryteriów pytań i punktowania",
+  "Balancing redox reactions in acidic and alkaline environments": "Zbilansowanie reakcji redoksowych w środowisku kwasowym i alkalicznym",
+  "Basic oxide": "Tlenek podstawowy",
+  "Basic oxide + acid": "Tlenek zasadowy + kwas",
+  "Basic salt": "Sól zasadowa",
+  "Batteries and energy storage": "Baterie i magazynowanie energii",
+  "Behaviour in water": "Zachowanie w wodzie",
+  "Bilans elektronowy": "Bilans elektronowy",
+  "Biomineralizacja": "Biominalizacja",
+  "Biomineralization": "Biomineralizacja",
+  "Biomineralization and calcium phosphate": "Biomineralizacja i fosforan wapnia",
+  "Both questions and their scoring criteria were verified against the BiologHelp examination archive.": "Zarówno pytania, jak i ich kryteria oceny zostały zweryfikowane w archiwum egzaminacyjnym BiologiHelp.",
+  "Brass": "Mosiądz",
+  "Bronze": "Brąz",
+  "CKE awards one point for all three correct selections: P, P, F.": "CKE przyznaje jeden punkt za wszystkie trzy poprawne selekcje: P, P, F.",
+  "Calculated brass composition": "Obliczona zawartość mosiądzu",
+  "Carbon": "Węgiel",
+  "Cathode": "Katoda",
+  "Chemia — 13 maja 2016, Formuła 2015, zadanie 19 (1 pkt)": {
+    "pl": "Chemia — 13 maja 2016, Formuła 2015, zadanie 19 (1 pkt)",
+    "en": "Chemistry — May 13, 2016, Formula 2015, Task 19 (1 point)"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadanie 23 (4 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadanie 23 (4 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Task 23 (4 points)"
+  },
+  "Chemia — 16 maja 2017, Formuła 2015, zadania 15–16 (3 pkt)": {
+    "pl": "Chemia — 16 maja 2017, Formuła 2015, zadania 15–16 (3 pkt)",
+    "en": "Chemistry — May 16, 2017, Formula 2015, Tasks 15–16 (3 points)"
+  },
+  "Chemia — czerwiec 2016, Formuła 2015, zadania 15–16 (3 pkt)": {
+    "pl": "Chemia — czerwiec 2016, Formuła 2015, zadania 15–16 (3 pkt)",
+    "en": "Chemistry — June 2016, Formula 2015, Tasks 15–16 (3 points)"
+  },
+  "Chemia — maj 2018, Formuła 2007, zadania 20.1–20.2 (2 pkt)": {
+    "pl": "Chemia — maj 2018, Formuła 2007, zadania 20.1–20.2 (2 pkt)",
+    "en": "Chemistry — May 2018, Formula 2007, Tasks 20.1–20.2 (2 points)"
+  },
+  "Chromium": "Chrom",
+  "Classification and nomenclature of salts": "Klasyfikacja i nazewnictwo soli",
+  "Common-ion approximation for AB": "Przybliżanie jonów dla AB",
+  "Common-ion effect": "Efekt jonu",
+  "Comproportionation": "Kompensacja",
+  "Concentration after dilution": "Stężenie po rozcieńczeniu",
+  "Conclusion": "Wniosek",
+  "Conversion of electrical energy into chemical energy": "Przekształcenie energii elektrycznej w energię chemiczną",
+  "Coordination complex": "Kompleks koordynacji",
+  "Coordination number": "Numer koordynacji",
+  "Copper: 2.04 g": "Miedź: 2,04 g",
+  "Corrosion": "Korozja",
+  "Corrosion protection": "Ochrona przed korozją",
+  "CrO₄²⁻": "CRO",
+  "CuSO₄": "KUSO",
+  "Curriculum presented, not independently demonstrated mastery.": "Przedstawienie programu nauczania, nie niezależnie wykazane opanowanie.",
+  "Dane są trzy tlenki chromu:": {
+    "pl": "Dane są trzy tlenki chromu:",
+    "en": "The data are three chrome oxides:"
+  },
+  "Dichromate": "Dichromian",
+  "Dichromian(VI)": "Dichromian (VI)",
+  "Displacement reaction": "Reakcja wypierania",
+  "Displacement reactions": "Reakcje wypierania",
+  "Disproportionation": "Dysproporcje",
+  "Disproportionation and comproportionation": "Dysproporcje i zestawienie",
+  "Dla jonu Na⁺ przyjmij:": "Dla jonu Na British Przyjemnej:",
+  "Dla ogniwa Daniella w temperaturze 25°C:": "Dla ogniwa Daniella w temporaturze 25 ° C:",
+  "Do 3 cm³ roztworu AgNO₃ o tym samym stężeniu należy dodać stechiometryczną ilość jednego odczynnika.": "Do 3 cm krzyża AgNO bello tym samym stąpaniu należ dodać stechiometryczną ilość jednego odczynnika.",
+  "Do dyspozycji są roztwory KCl, KBr i KI o stężeniu 0,1 mol/dm³.": "Do dyspozycji są rozbudowane KCl, KBr i KI o zawartości 0,1 mol / dm ³.",
+  "Donor elektronów": "Donator elektronów",
+  "Dysproporcjonowanie": "Dysproporcjonowanie",
+  "Efekt wspólnego jonu": "Fekt wsród jonu",
+  "Electrical potential and electromotive force": "Potencjał elektryczny i siła elektromotywu",
+  "Electrochemical corrosion": "Korozja elektrochemiczna",
+  "Electrochemical gradient": "Gradient elektrochemiczny",
+  "Electrochemical gradients": "Gradienty elektrochemiczne",
+  "Electrochemical series": "Seria elektrochemiczna",
+  "Electrochemistry": "Elektrochemia",
+  "Electrode potential": "Potencjał elektrod",
+  "Electrolysis and corrosion [ADV]": "Elektrolizę i korozję [ADV]",
+  "Electrolytic cells": "Ogniwa elektrolityczne",
+  "Electromotive force": "Siła elektromotywu",
+  "Electron acceptor": "Elektroniczny kompensator",
+  "Electron balance": "Waga elektronowa",
+  "Electron donor": "Dawca elektronów",
+  "Electron transfer is one of the fundamental mechanisms of chemical transformation.": "Transfer elektronów jest jednym z podstawowych mechanizmów transformacji chemicznej.",
+  "Electron transport chain": "Łańcuch transportowy elektronów",
+  "Electroplating and metal refining": "Usługi galwanizacji i rafinacji metali",
+  "Elektrochemia": "Elektrochemia",
+  "English–Polish terminology": "Angielska terminologia polska",
+  "Equilibrium [Ag⁺]": "Równoważność [Ag",
+  "Equilibrium potential": "Potencjał wyrównawczy",
+  "Essential metals and trace elements": "Metale podstawowe i pierwiastki śladowe",
+  "Faraday's laws": "Prawa Faradaya",
+  "Fuel cell": "Ogniwo paliwowe",
+  "Galvanic cell": "Komórka galwaniczna",
+  "Galvanic cells": "Ogniwa galwaniczne",
+  "Gibbs free energy and electrical work": "Gibbs free energy and electrical work",
+  "Gradient elektrochemiczny": "Gradient elektrochemiczny",
+  "HCHO": "HCHO",
+  "HCOOH": "HCOOH",
+  "HNO₂": "HNO",
+  "HNO₃": "HNO",
+  "Half-cell": "Komórka półkomórkowa",
+  "Half-reaction": "Reakcja połowiczna",
+  "Hydrat": "Hydrat",
+  "Hydrated salt": "Sól hydratyzowana",
+  "Hydrogen salt": "Sól wodorowa",
+  "Hydroksosól": "Hydroksosól",
+  "Hydroxide": "Hydroksyd",
+  "Hydroxide precipitate, if insoluble": "Otręby hydroksydowe, jeżeli nierozpuszczalne",
+  "Hydroxo complex": "Kompleks hydroxo",
+  "I verified all three subtasks against page 12 of the original examination and page 17 of the official CKE marking scheme. The task directly tests the half-reaction method covered in this lesson.": "Zweryfikowałem wszystkie trzy podzadania w stosunku do strony 12 pierwotnego badania i strony 17 oficjalnego systemu znakowania CKE. Zadanie to bezpośrednio bada metodę pół-reakcji opisaną w tej lekcji.",
+  "Iloczyn jonowy": "Iloczyn jonowy",
+  "Iloczyn rozpuszczalności": "Ilocyn rozpuszczalność",
+  "Iloczyn rozpuszczalności AgCl wynosi:": {
+    "pl": "Iloczyn rozpuszczalności AgCl wynosi:",
+    "en": "The soluble product of AgCl is:"
+  },
+  "Iloczyn rozpuszczalności BaSO₄ wynosi:": {
+    "pl": "Iloczyn rozpuszczalności BaSO₄ wynosi:",
+    "en": "The solubility of BaSO4 is:"
+  },
+  "Insoluble": "Nierozpuszczalny",
+  "Ion equilibrium potential": "Potencjał równowagi jonów",
+  "Ionic charge balance": "Ioniczna równowaga ładunków",
+  "Ionic product": "Produkt jonowy",
+  "Katoda": "Katoda",
+  "Klucz elektrolityczny": "Klucz elektrolitowy",
+  "Komproporcjonowanie": "Komorancjowanie",
+  "Korozja": "Korozja",
+  "Końcowe stężenie jonów H⁺": "Koñcowe st ± ¿enie jonów H",
+  "Liczba koordynacyjna": "Liczba koordynacyjna",
+  "Ligand": "Ligand",
+  "Manganese": "Mangan",
+  "Manganian(VII)": "Manganian (VII)",
+  "Manganian(VII) potasu reaguje z kwasem szczawiowym w środowisku kwasowym.": "Manganian (VII) potasu reaguje z kwasem szczawiowym w środku kwasowemu.",
+  "Mass solubility": "Rozpuszczalność masowa",
+  "Materials science": "Materiały naukowe",
+  "Membrane potential": "Potencjał membrany",
+  "Metal ion + hydroxide ion": "Jon metalowy + jon wodorotlenku",
+  "Metal reactivity series": "Seria reaktywności metali",
+  "Metal-containing enzymes": "Enzymy zawierające metal",
+  "Metallic bonding": "Łączenie metalowe",
+  "Metalloid": "Metaloid",
+  "Metals, nonmetals and chemical reactivity": "Metale, niemetale i reaktywność chemiczna",
+  "Methods of salt preparation": "Metody przygotowania soli",
+  "MnO₂": "MnO",
+  "MnO₄²⁻": "MnO",
+  "MnO₄⁻": "{C: $aaccff} Tłumaczenie:",
+  "Molar solubility": "Rozpuszczalność molowa",
+  "Molar solubility of AB": "Rozpuszczalność molaru AB",
+  "Molar solubility of AB₂": "Rozpuszczalność molaru AB",
+  "Mosiądz": "Mosiądz",
+  "N w każdym z dwóch jonów": "N w kazdym z dwóch jonów",
+  "NAD⁺, NADH, FAD and FADH₂": "NAD, NADH, FAD i FADH",
+  "Nernst equation": "Równanie Nernst",
+  "Neutral oxide": "Tlenek neutralny",
+  "Next lesson — Lesson 66/170": "Następna lekcja Lekcja 66 / 170",
+  "Next lesson — Lesson 67/170": "Następna lekcja Lekcja 67 / 170",
+  "Next lesson — Lesson 68/170": "Następna lekcja Lekcja 68 / 170",
+  "Next lesson — Lesson 69/170": "Następna lekcja Lekcja 69 / 170",
+  "Next lesson — Lesson 70/170": "Następna lekcja Lekcja 70 / 170",
+  "Niemetal": "Niemetal",
+  "Nitrogen": "Azot",
+  "Nonmetal": "Niemetalowe",
+  "Objętość po reakcji i rozcieńczeniu": "Objęcie po wejściu i rozcieńczeniu",
+  "Oblicz całkowitą liczbę moli wydzielonego wodoru, jego masę i objętość w warunkach normalnych.": {
+    "pl": "Oblicz całkowitą liczbę moli wydzielonego wodoru, jego masę i objętość w warunkach normalnych.",
+    "en": "Calculate the total number of moles of hydrogen separated, its mass and volume under normal conditions."
+  },
+  "Oblicz iloraz reakcji, wartość jego logarytmu dziesiętnego oraz napięcie ogniwa, korzystając z równania Nernsta.": {
+    "pl": "Oblicz iloraz reakcji, wartość jego logarytmu dziesiętnego oraz napięcie ogniwa, korzystając z równania Nernsta.",
+    "en": "Calculate the reaction quotient, the value of its decimal log and the cell voltage, using the Nernst equation."
+  },
+  "Oblicz jego przybliżoną rozpuszczalność molową:": {
+    "pl": "Oblicz jego przybliżoną rozpuszczalność molową:",
+    "en": "Calculate its approximate molar solubility:"
+  },
+  "Oblicz jego rozpuszczalność molową w czystej wodzie, rozpuszczalność wyrażoną w g/dm³ oraz masę substancji rozpuszczonej w 500 cm³ nasyconego roztworu.": {
+    "pl": "Oblicz jego rozpuszczalność molową w czystej wodzie, rozpuszczalność wyrażoną w g/dm³ oraz masę substancji rozpuszczonej w 500 cm³ nasyconego roztworu.",
+    "en": "Calculate its molar solubility in pure water, the solubility expressed in g/dm3 and the mass of the dissolved substance in 500 cm3 of the saturated solution."
+  },
+  "Oblicz liczbę moli Mg(OH)₂ zawartych w próbce o masie 0,58 g, liczbę moli HCl potrzebnych do całkowitego zobojętnienia oraz masę tego kwasu.": {
+    "pl": "Oblicz liczbę moli Mg(OH)₂ zawartych w próbce o masie 0,58 g, liczbę moli HCl potrzebnych do całkowitego zobojętnienia oraz masę tego kwasu.",
+    "en": "Calculate the number of moles Mg(OH)2 contained in a sample of 0.58 g, the number of moles HCl needed for complete antacidisation and the weight of that acid."
+  },
+  "Oblicz liczbę moli pobranych elektronów, liczbę moli jonów Fe²⁺ potrzebnych do przeprowadzenia tej reakcji oraz odpowiadającą im masę żelaza.": {
+    "pl": "Oblicz liczbę moli pobranych elektronów, liczbę moli jonów Fe²⁺ potrzebnych do przeprowadzenia tej reakcji oraz odpowiadającą im masę żelaza.",
+    "en": "Calculate the number of moles of electrons taken, the number of moles of Fe2+ ions needed to perform this reaction and the corresponding iron mass."
+  },
+  "Oblicz liczbę moli tlenku glinu, ilość potrzebnego do reakcji HCl oraz teoretyczną masę otrzymanego bezwodnego AlCl₃.": {
+    "pl": "Oblicz liczbę moli tlenku glinu, ilość potrzebnego do reakcji HCl oraz teoretyczną masę otrzymanego bezwodnego AlCl₃.",
+    "en": "Calculate the number of alumina moles, the amount needed for the HCl reaction and the theoretical mass of the obtained anhydrous AlCl3."
+  },
+  "Oblicz masę cynku, masę miedzi oraz procentową zawartość cynku w stopie.": {
+    "pl": "Oblicz masę cynku, masę miedzi oraz procentową zawartość cynku w stopie.",
+    "en": "Calculate the zinc mass, copper mass and the percentage of zinc content in the alloy."
+  },
+  "Oblicz masę miedzi w próbce z dokładnością do dwóch miejsc po przecinku.": {
+    "pl": "Oblicz masę miedzi w próbce z dokładnością do dwóch miejsc po przecinku.",
+    "en": "Calculate the mass of copper in the sample to two decimal places."
+  },
+  "Oblicz masę molową hydratu, masę zawartej w nim wody krystalizacyjnej oraz procentową zawartość wody.": {
+    "pl": "Oblicz masę molową hydratu, masę zawartej w nim wody krystalizacyjnej oraz procentową zawartość wody.",
+    "en": "Calculate the molar weight of the hydrate, the weight of the crystallisation water contained in it and the percentage of water content."
+  },
+  "Oblicz potencjał równowagowy sodu w temperaturze 37°C.": {
+    "pl": "Oblicz potencjał równowagowy sodu w temperaturze 37°C.",
+    "en": "Calculate the sodium equilibrium potential at 37°C."
+  },
+  "Oblicz przepływający ładunek, moc elektryczną oraz dostarczoną energię.": {
+    "pl": "Oblicz przepływający ładunek, moc elektryczną oraz dostarczoną energię.",
+    "en": "Calculate the current charge, electrical power and energy supplied."
+  },
+  "Oblicz siłę elektromotoryczną ogniwa w warunkach standardowych.": {
+    "pl": "Oblicz siłę elektromotoryczną ogniwa w warunkach standardowych.",
+    "en": "Calculate the electrical power of the cell under standard conditions."
+  },
+  "Oblicz stopnie utlenienia chromu i określ charakter chemiczny poszczególnych tlenków.": {
+    "pl": "Oblicz stopnie utlenienia chromu i określ charakter chemiczny poszczególnych tlenków.",
+    "en": "Calculate chrome oxidation levels and determine the chemical nature of the individual oxides."
+  },
+  "Oblicz stężenia odpowiednich jonów bezpośrednio po zmieszaniu, przed rozpoczęciem strącania. Oblicz iloczyn jonowy i ustal, czy strącanie osadu jest korzystne termodynamicznie.": {
+    "pl": "Oblicz stężenia odpowiednich jonów bezpośrednio po zmieszaniu, przed rozpoczęciem strącania. Oblicz iloczyn jonowy i ustal, czy strącanie osadu jest korzystne termodynamicznie.",
+    "en": "Calculate the concentrations of the respective ions immediately after mixing, before the precipitation begins. Calculate the ion product and determine whether the precipitation of the sediment is thermodynamically beneficial."
+  },
+  "Observation": "Obserwacja",
+  "Obserwacja": "Obserwacja",
+  "Oceń prawdziwość stwierdzeń, przedstawionych poniżej w parafrazie.": "Ocenę prawną postępowania, przedstawioną po raz pierwszy w parafrazie.",
+  "Official CKE marking scheme — page 17": "Oficjalny system znakowania CKE strona 17",
+  "Ogniwo dostarcza prąd o natężeniu 0,5 A przez 120 sekund przy stałym napięciu 1,1 V.": {
+    "pl": "Ogniwo dostarcza prąd o natężeniu 0,5 A przez 120 sekund przy stałym napięciu 1,1 V.",
+    "en": "The cell delivers a current of 0,5 A for 120 seconds at a constant voltage of 1,1 V."
+  },
+  "Ogniwo galwaniczne": "Ogniwo galwanicne",
+  "Ogniwo paliwowe": "Ogniwo paliwowe",
+  "Ogniwo składa się z półogniw cynkowego i srebrowego.": {
+    "pl": "Ogniwo składa się z półogniw cynkowego i srebrowego.",
+    "en": "The cell consists of a zinc and silver half-cell."
+  },
+  "Określ charakter chemiczny każdego tlenku:": "Określ character chemiczny kazdego holu:",
+  "Określ kierunek biernego przepływu jonów sodu przez otwarte kanały, jeżeli potencjał błonowy wynosi −70 mV.": {
+    "pl": "Określ kierunek biernego przepływu jonów sodu przez otwarte kanały, jeżeli potencjał błonowy wynosi −70 mV.",
+    "en": "Determine the direction of passive flow of sodium ions through open channels if the membrane potential is −70 mV."
+  },
+  "Określ kierunek przepływu elektronów podczas pracy ogniwa Daniella. Podaj zmiany mas obu elektrod i wyjaśnij funkcję klucza elektrolitycznego.": {
+    "pl": "Określ kierunek przepływu elektronów podczas pracy ogniwa Daniella. Podaj zmiany mas obu elektrod i wyjaśnij funkcję klucza elektrolitycznego.",
+    "en": "Specify the direction of electron flow during the operation of the Daniell cell. Enter the mass changes of both electrodes and explain the function of the electrolytic key."
+  },
+  "Określ stopnie utlenienia tlenu przed reakcją i po reakcji. Nazwij typ reakcji redoks oraz wyjaśnij, dlaczego H₂O₂ pełni funkcję zarówno utleniacza, jak i reduktora.": {
+    "pl": "Określ stopnie utlenienia tlenu przed reakcją i po reakcji. Nazwij typ reakcji redoks oraz wyjaśnij, dlaczego H₂O₂ pełni funkcję zarówno utleniacza, jak i reduktora.",
+    "en": "Specify the oxygen oxidation levels before and after the reaction. Name the redox reaction type and explain why H2O2 acts as both an oxidizer and a reducer."
+  },
+  "Określ, czy zachodzi reakcja wypierania metalu w podanych układach. Jeżeli zachodzi, zapisz równanie jonowe skrócone.": {
+    "pl": "Określ, czy zachodzi reakcja wypierania metalu w podanych układach. Jeżeli zachodzi, zapisz równanie jonowe skrócone.",
+    "en": "Determine whether there is a metal displacement reaction in the given systems. If there is, write down the ion abbreviated equation."
+  },
+  "Original archived task 15 and marking scheme": "Oryginalne zarchiwizowane zadanie 15 i schemat znakowania",
+  "Original archived task 16 and marking scheme": "Oryginalne zarchiwizowane zadanie 16 i schemat znakowania",
+  "Original examination — May 2015, page 12": "Egzamin oryginalny maj 2015, strona 12",
+  "Original exercises with proposed scoring. Assume ideal dilute solutions, additive volumes and no significant secondary equilibria unless specified.": "Oryginalne ćwiczenia z proponowanym punktacji. Przyjmij idealne roztwory rozcieńczające, objętości addytywne i bez znaczących drugorzędnych odpowiedników, o ile nie określono.",
+  "Original practice: 24 points. Historical supplementary practice: 2 points.": "Pierwotna praktyka: 24 punktów. Historyczna praktyka uzupełniająca: 2 punktów.",
+  "Otrzymywania Al(OH)₃ z roztworu AlCl₃.": "Otrzymywania Al (OH) Xiz roztworu AlCl",
+  "Oxalic acid — kwas szczawiowy": "Kwas szczawiowy był szczawiowy",
+  "Oxidation": "Otlenianie",
+  "Oxidation and reduction": "Otlenianie i redukcja",
+  "Oxidation state": "Stan utleniania",
+  "Oxidation states": "Stany utleniania",
+  "Oxidation–reduction reactions": "Reakcje na zmniejszenie stężenia utleniania",
+  "Oxidative stress": "Stres oksydacyjny",
+  "Oxide": "Tlenek",
+  "Oxide + water": "Tlenek + woda",
+  "Oxide I": "Tlenek I",
+  "Oxide II": "Tlenek II",
+  "Oxide III": "Tlenek III",
+  "Oxide III produces clear, colourless solutions in both acid and base.": "Tlenek III wytwarza przejrzyste, bezbarwne roztwory zarówno w kwasie, jak i w bazie.",
+  "Parametr": "Parametr",
+  "Part IV — Authentic historical examination practice": "Część IV Autentyczna praktyka egzaminacyjna",
+  "Part V — Integrated practice": "Część V Zintegrowana praktyka",
+  "Part VII — Essential reaction patterns": "Część VII Wzory reakcji zasadniczych",
+  "Part VII — Essential terminology": "Część VII Zasadnicza terminologia",
+  "Part VII — Oxidation-state reference": "Odniesienie do części VII \"Oksydacja - państwo\"",
+  "Passivation": "Oddalenie",
+  "Pasywacja": "Pasywacja",
+  "Permanganate": "Tlenganian",
+  "Pierwiastek śladowy": "Pierwszy wiek",
+  "Początkowa objętość HCl": "Poczętna działalność HCl",
+  "Początkowe stężenie HCl": "Pocztowe stwardnienie HCl",
+  "Podaj wzory utleniacza i reduktora.": {
+    "pl": "Podaj wzory utleniacza i reduktora.",
+    "en": "Give me the oxidant and reducer patterns."
+  },
+  "Podczas całkowitej reakcji cynku z nadmiarem HCl wydzieliło się 1,12 dm³ wodoru w warunkach normalnych.": {
+    "pl": "Podczas całkowitej reakcji cynku z nadmiarem HCl wydzieliło się 1,12 dm³ wodoru w warunkach normalnych.",
+    "en": "During the total zinc reaction with excess HCl, 1.12 dm3 hydrogen was separated under normal conditions."
+  },
+  "Potencjał błonowy": {
+    "pl": "Potencjał błonowy",
+    "en": "Diphtheria potential"
+  },
+  "Potencjał elektrodowy": {
+    "pl": "Potencjał elektrodowy",
+    "en": "Electrode potential"
+  },
+  "Potencjał równowagowy": {
+    "pl": "Potencjał równowagowy",
+    "en": "Balance potential"
+  },
+  "Potencjał standardowy": {
+    "pl": "Potencjał standardowy",
+    "en": "Standard potential"
+  },
+  "Precipitation condition": "Stan opadów",
+  "Precipitation reaction": "Reakcja precyzyjna",
+  "Precipitation reactions": "Reakcje związane z opadami",
+  "Probówka I": "Probówka I",
+  "Probówka II": "Probówka II",
+  "Probówka III": "Probówka III",
+  "Przeprowadzono doświadczenie:": "Przekazano doniesienia:",
+  "Przeprowadzono reakcję 10,2 g Al₂O₃ z nadmiarem HCl.": "Przeprowadziły one reakcję 10,2 g Al 'IO' Iz nguiarem HCl.",
+  "Przyporządkuj pierwiastki Fe, Mg i Co odpowiednim związkom biologicznym:": "Przywozowa pierwsza strona Fe, Mg i Co odpowiada za biologikę:",
+  "Próbka CuSO₄·5H₂O posiada masę 25 g.": "Przewka CuSO · 5H RRO posiada masa 25 g.",
+  "Próbka mosiądzu o masie 10 g zawiera wyłącznie cynk i miedź.": {
+    "pl": "Próbka mosiądzu o masie 10 g zawiera wyłącznie cynk i miedź.",
+    "en": "A sample of brass weighing 10 g contains only zinc and copper."
+  },
+  "Próbka mosiądzu, czyli stopu miedzi z cynkiem, posiada masę 4,00 g.": "Przewód mosiądzu, czyli stop miedziany z cynkiem, posiada masa 4,00 g.",
+  "Próbka zawiera 4,8 g magnezu oraz 5,6 g żelaza. Oba metale reagują całkowicie z nadmiarem rozcieńczonego HCl, tworząc jony Mg²⁺ i Fe²⁺.": {
+    "pl": "Próbka zawiera 4,8 g magnezu oraz 5,6 g żelaza. Oba metale reagują całkowicie z nadmiarem rozcieńczonego HCl, tworząc jony Mg²⁺ i Fe²⁺.",
+    "en": "The sample contains 4.8 g of magnesium and 5.6 g of iron. Both metals react completely with excess diluted HCl, forming Mg2+ and Fe2+ ions."
+  },
+  "Półmetal": {
+    "pl": "Półmetal",
+    "en": "Semi-metal"
+  },
+  "Półogniwo": {
+    "pl": "Półogniwo",
+    "en": "Half-cell"
+  },
+  "Qualitative analysis": "Analiza jakościowa",
+  "Qualitative identification of ions": "Identyfikacja jakościowa jonów",
+  "Reaction": "Reakcja",
+  "Reaction with concentrated NaOH": "Reakcja ze stężonym NaOH",
+  "Reaction with sulfuric acid": "Reakcja z kwasem siarkowym",
+  "Reactions with acids, water and oxygen": "Reakcje z kwasami, wodą i tlenem",
+  "Reactive acidic oxide + water": "Reaktywny tlenek kwasowy + woda",
+  "Reactive basic oxide + water": "Reaktywny tlenek podstawowy + woda",
+  "Reactive oxygen species": "Reaktywne gatunki tlenowe",
+  "Reactive oxygen species and antioxidants": "Reaktywne gatunki tlenowe i przeciwutleniacze",
+  "Reactivity series": "Seria reaktywności",
+  "Reacts": "Reakcje",
+  "Reakcja strąceniowa": "Reakcja strątowa",
+  "Reakcja wypierania": "Reakcja wypierania",
+  "Reakcji Al(OH)₃ z kwasem solnym.": "Reakcji Al (OH) Xiz kwasem solnym.",
+  "Reakcji Al(OH)₃ z nadmiarem NaOH.": "Reakcji Al (OH)",
+  "Reaktywne formy tlenu": "Reaktywne dla mojego holu",
+  "Rechargeable battery": "Akumulator zwrotny",
+  "Reconstruction of the experimental arrangement from the CKE examination.": "Przebudowa układu doświadczalnego z badania CKE.",
+  "Redox chemistry is the foundation of cellular respiration, photosynthesis, batteries, corrosion and numerous molecular mechanisms involved in biological ageing.": "Chemia Redox jest fundamentem oddychania komórkowego, fotosyntezy, baterii, korozji i licznych mechanizmów molekularnych związanych z starzeniem się biologicznym.",
+  "Redox reactions power cellular respiration, photosynthesis, batteries and numerous industrial processes. They also participate in corrosion, immune responses, oxidative stress and molecular damage associated with ageing.": "Reakcje Redox zasilają oddychanie komórkowe, fotosyntezę, baterie i liczne procesy przemysłowe. Uczestniczą również w korozji, odpowiedzi immunologiczne, stres oksydacyjny i uszkodzenia molekularne związane ze starzeniem się.",
+  "Reduction": "Redukcja",
+  "Redukcja": "Redukcja",
+  "Reveal CKE solution": "Roztwór objawiający CKE",
+  "Rozkład termiczny": {
+    "pl": "Rozkład termiczny",
+    "en": "Thermal distribution"
+  },
+  "Rozpatrz modelową reakcję zobojętniania kwasu solnego przez wodorotlenek magnezu.": "Rozpatruje się, co oznacza, że mamy do czynienia z kwasem solnym przez wodorotlenek magnezu.",
+  "Rozpatrz ogniwo zbudowane z półogniwa manganowego i niklowego.": {
+    "pl": "Rozpatrz ogniwo zbudowane z półogniwa manganowego i niklowego.",
+    "en": "Consider a link made of manganese and nickel half-cells."
+  },
+  "Rozpuszczalność molowa": "Rozpuszczalność molowa",
+  "Równanie połówkowe": {
+    "pl": "Równanie połówkowe",
+    "en": "Half-time equation"
+  },
+  "Salt": "Sól",
+  "Salt + water": "Sól + woda",
+  "Salt bridge": "Most solny",
+  "Salt, often water": "Sól, często woda",
+  "Salts, precipitation and solubility equilibria": "Sole, opady atmosferyczne i rozpuszczalność",
+  "Saturation condition": "Stan nasycenia",
+  "Schemat reakcji:": "Schemat reakcii:",
+  "Selected important oxidation states, not exhaustive lists.": "Wybrane ważne stany utleniania, a nie wyczerpujące listy.",
+  "Selective precipitation": "Opady selektywne",
+  "Siła elektromotoryczna": {
+    "pl": "Siła elektromotoryczna",
+    "en": "Electromotor force"
+  },
+  "Solubility product": "Produkt rozpuszczalności",
+  "Solubility product calculations": "Obliczenia produktu rozpuszczalności",
+  "Solubility product of AB": "Produkt rozpuszczalności AB",
+  "Stal": "Stal",
+  "Standard cell potential calculations": "Obliczenia standardowego potencjału ogniw",
+  "Standard cell voltage": "Standardowe napięcie komórkowe",
+  "Standard electrode potential": "Standardowy potencjał elektrody",
+  "Standard hydrogen electrode": "Standardowa elektroda wodorowa",
+  "Standardowa elektroda wodorowa": "Standardowa elektroda wodorowa",
+  "Standardowa siła elektromotoryczna ogniwa wynosi 1,5 V. W jednym molu reakcji przekazywane są dwa mole elektronów.": {
+    "pl": "Standardowa siła elektromotoryczna ogniwa wynosi 1,5 V. W jednym molu reakcji przekazywane są dwa mole elektronów.",
+    "en": "The standard electromotor power of the cell is 1.5 V. In one mole of the reaction two moles of electrons are transmitted."
+  },
+  "Standardowy potencjał elektrodowy": {
+    "pl": "Standardowy potencjał elektrodowy",
+    "en": "Standard electrode potential"
+  },
+  "Stała Faradaya": {
+    "pl": "Stała Faradaya",
+    "en": "Faraday's Constant"
+  },
+  "Steel": "Stal",
+  "Stop": "Stop",
+  "Stopień utlenienia": "Zatrzymanie utlenii",
+  "Stopień utlenienia każdego atomu węgla: +III.": "Stopień wykorzystania każdego atomu węgla: + III.",
+  "Stres oksydacyjny": "Stres oksydacyjny",
+  "Strącanie selektywne": "Strątka selektywna",
+  "Sulfur": "Siarka",
+  "Szereg aktywności metali": "Szereg aktówności metali",
+  "Szereg elektrochemiczny": "Szereg elektrochemiczny",
+  "Sól bezwodna": "Sól bezwodna",
+  "Task 15 — archived marking criteria": "Zadanie 15 Znaczące zarchiwizowane kryteria oznakowania",
+  "Task 16 — archived marking criteria": "Zadanie 16 Znaczniejsze zarchiwizowane kryteria znakowania",
+  "The answers emerge from electronic structure, oxidation states, thermodynamics, kinetics and chemical bonding.": "Odpowiedzi pojawiają się ze struktury elektronicznej, stanów utleniania, termodynamiki, kinetyki i wiązania chemicznego.",
+  "The following calculations go beyond what the original examination requires.": "Poniższe obliczenia wykraczają poza to, czego wymaga pierwotne badanie.",
+  "The higher the bar, the lower the remaining free silver-ion concentration in the simplified model.": "Im wyższy pręt, tym niższe pozostające stężenie wolnego jonu srebra w modelu uproszczonym.",
+  "The next lesson establishes the relationship between electronic structure and chemical reactivity, preparing us for oxidation–reduction reactions and electrochemistry.": "Następna lekcja określa związek między strukturą elektroniczną a reaktywnością chemiczną, przygotowując nas do reakcji redukcji utleniania i elektrochemii.",
+  "The next lesson explains how spontaneous chemical reactions generate electrical energy, connecting electron transfer, thermodynamics, electricity and biological energy conversion.": "Następna lekcja wyjaśnia, jak spontaniczne reakcje chemiczne generują energię elektryczną, łącząc transfer elektronów, termodynamikę, elektryczność i biologiczną konwersję energii.",
+  "The next lesson integrates ionic reactions, solubility, equilibrium and stoichiometry to explain when dissolved ions form solid compounds.": "Następna lekcja integruje reakcje jonowe, rozpuszczalność, równowagę i stechiometrię, aby wyjaśnić, kiedy rozpuszczone jony jony tworzą związki stałe.",
+  "The properties of inorganic compounds emerge from their electronic structure, chemical bonding and interactions with other substances.": "Właściwości związków nieorganicznych powstają z ich struktury elektronicznej, wiązania chemicznego i interakcji z innymi substancjami.",
+  "The same principles explain mineral formation, laboratory identification of ions, water hardness, kidney stone formation and the mineral structure of bones and teeth.": "Te same zasady wyjaśniają powstawanie minerałów, laboratoryjną identyfikację jonów, twardość wody, powstawanie kamieni nerkowych oraz strukturę mineralną kości i zębów.",
+  "Their experimental properties can be summarized as follows:": "Ich właściwości eksperymentalne można podsumować w następujący sposób:",
+  "Thermal decomposition": "Rozkład termiczny",
+  "Thermal decomposition of many hydroxides": "Termiczny rozkład wielu wodorotlenków",
+  "These processes are governed by ionic interactions, hydration, entropy and chemical equilibrium.": "Procesy te są regulowane przez interakcje jonowe, nawilżenie, entropię i równowagę chemiczną.",
+  "These two questions combine metal reactivity, stoichiometry, acid concentrations and electron-transfer reasoning. I verified the questions against page 10 of the original examination and their archived marking criteria.": "Te dwa pytania łączą w sobie reaktywność metalu, stechiometrię, stężenie kwasu i rozumowanie elektrotransferu. Zweryfikowałem pytania ze strony 10 pierwotnego badania i ich zarchiwizowane kryteria oznakowania.",
+  "This is an authentic historical electrochemistry question from the older examination formula, not Formuła 2015. It is included as supplementary practice because the concepts are relevant to our interdisciplinary curriculum.": {
+    "pl": "This is an authentic historical electrochemistry question from the older examination formula, not Formuła 2015. It is included as supplementary practice because the concepts are relevant to our interdisciplinary curriculum.",
+    "en": "This is an authentic historical electrochemistry question from the older examination formula, not Formula 2015. It is included as a supplemental practice because the concepts are relevant to our interdisciplinarycurriculum."
+  },
+  "This lesson prepares us for oxidation–reduction reactions, electrochemistry and biological electron transfer.": "Lekcja ta przygotowuje nas do utleniania reakcji redukcji utleniania, elektrochemii i biologicznego transferu elektronów.",
+  "This principle connects batteries, electrical circuits, corrosion, mitochondrial respiration and the electrical activity of neurons.": "Zasada ta łączy baterie, obwody elektryczne, korozję, oddychanie mitochondrialne i aktywność elektryczną neuronów.",
+  "Three oxides were selected from:": "Trzy tlenki zostały wybrane z:",
+  "Tlenek": "Tlenek",
+  "Tlenek kwasowy": "Tlenek kwasowy",
+  "Tlenek obojętny": "Tlenek obojetny",
+  "Tlenek zasadowy": "Tlenek zamkowy",
+  "Today we establish a systematic method for understanding, predicting and balancing these reactions.": "Dziś ustanawiamy systematyczną metodę rozumienia, przewidywania i równoważenia tych reakcji.",
+  "Today we integrate electron transfer, thermodynamics, electric potential and chemical equilibrium.": "Dzisiaj integrujemy transfer elektronów, termodynamikę, potencjał elektryczny i równowagę chemiczną.",
+  "Trace element": "Element śladowy",
+  "Typical products": "Typowe produkty",
+  "Understanding oxides and hydroxides allows us to predict reactions between metals, nonmetals, acids, bases and water without memorizing every reaction individually.": "Zrozumienie tlenków i wodorotlenków pozwala nam przewidzieć reakcje pomiędzy metalami, niemetalami, kwasami, podstawami i wodą bez zapamiętywania każdej reakcji indywidualnie.",
+  "Uszereguj metale Mg, Zn, Fe, Cu i Ag według malejących właściwości redukujących, korzystając z szeregu elektrochemicznego.": {
+    "pl": "Uszereguj metale Mg, Zn, Fe, Cu i Ag według malejących właściwości redukujących, korzystając z szeregu elektrochemicznego.",
+    "en": "Order Mg, Zn, Fe, Cu and Ag metals according to decreasing reducing properties, using an electrochemical range."
+  },
+  "Utlenianie": "Utlenianie",
+  "Uwzględnij obecność hydroksyapatytu, reakcje protonowania jonów oraz zmianę równowagi rozpuszczania minerału.": {
+    "pl": "Uwzględnij obecność hydroksyapatytu, reakcje protonowania jonów oraz zmianę równowagi rozpuszczania minerału.",
+    "en": "Consider the presence of hydroxyapatite, protonation reactions of ions, and changing the balance of mineral dissolving."
+  },
+  "Uwzględnij skład warstwy ochronnej, jej wpływ na szybkość reakcji oraz różnicę między właściwościami termodynamicznymi i kinetycznymi.": {
+    "pl": "Uwzględnij skład warstwy ochronnej, jej wpływ na szybkość reakcji oraz różnicę między właściwościami termodynamicznymi i kinetycznymi.",
+    "en": "Take into account the composition of the protective layer, its impact on reaction rate and the difference between thermodynamic and kinetic properties."
+  },
+  "Uwzględnij transport protonów, gradient elektrochemiczny i funkcję syntazy ATP.": "Uzłądnij protony transportowe, gradient elektrochemiczny i funkcje syntazy ATP.",
+  "Uzgodnij równanie reakcji w środowisku kwasowym metodą jonowo-elektronową:": "Należy również uwzględnić w środku koszty metodyczne jedną i jedną elektronową:",
+  "Uzgodnij współczynniki stechiometryczne równania sumarycznego.": {
+    "pl": "Uzgodnij współczynniki stechiometryczne równania sumarycznego.",
+    "en": "Agree the stoichiometric ratios of the sum total equation."
+  },
+  "Verification and limitations: I confirmed the curriculum distinction against CKE information and the Ministry of Education's 2019 curriculum commentary. The historical exercise is from Formuła 2007 and was checked against its archived text and scoring, not the original PDF. The English Daniell-cell diagram is schematic; a properly connected voltmeter measures the potential difference with negligible current, while sustained electron flow requires a closed conducting circuit. Detailed electrochemistry remains supplementary to Formuła 2015.": {
+    "pl": "Verification and limitations: I confirmed the curriculum distinction against CKE information and the Ministry of Education's 2019 curriculum commentary. The historical exercise is from Formuła 2007 and was checked against its archived text and scoring, not the original PDF. The English Daniell-cell diagram is schematic; a properly connected voltmeter measures the potential difference with negligible current, while sustained electron flow requires a closed conducting circuit. Detailed electrochemistry remains supplementary to Formuła 2015.",
+    "en": "Verification and limits: I confirm the curriculum destination against CKE information and the Ministry of Education's 2019curriculum commentary. The historical exercise is from Formula 2007 and was checked against its archived text and coordinating, not the original PDF. The English Daniell-cell diagram is schematic; a properly connected voltmeter measures the potential difference with negligible current, while sustained electron flow requires a closed conducting circuit."
+  },
+  "Verification and limitations: historical task 19 was checked against the original May 2016 examination screenshot and archived scoring criteria. The other exercises are original. Solubility calculations use concentration-based approximations, neglecting activity corrections, secondary equilibria and kinetic barriers to crystallization. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie historyczne 19 zostało sprawdzone pod kątem oryginalnych kryteriów zrzut ekranu z maja 2016 roku i archiwizowane kryteria punktowe. Pozostałe ćwiczenia są oryginalne. Obliczenia rozpuszczalności wykorzystują przybliżone koncentracje, zaniedbywanie korekt aktywności, drugorzędne bariery równowagi i kinetyczne do krystalizacji. Kompletny oficjalny audyt sylabusu CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical task 23.1–23.3 and its scoring were verified directly against both original CKE PDF page images. The remaining exercises are original. Biological reaction equations use simplified biochemical notation. Detailed redox signalling is supplementary material, and the complete CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadanie historyczne 23.1 XXX23.3 i jego punktacja zostały zweryfikowane bezpośrednio w stosunku do obu oryginalnych obrazów strony CKE PDF. Pozostałe ćwiczenia są oryginalne. Równania reakcji biologicznej wykorzystują uproszczoną notację biochemiczną. Szczegółowa sygnalizacja redox jest materiałem uzupełniającym, a kompletny audyt CKE sylabus pozostaje nietknięty.",
+  "Verification and limitations: historical tasks 15–16 and their scoring were verified against the archived examination text, not independently against the original PDF. Reaction conditions and coordination species use conventional school-level models. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 15 i ich punktacja zostały zweryfikowane w porównaniu z archiwizowanym tekstem badania, nie niezależnie od oryginalnego PDF. Warunki reakcji i koordynacji gatunków używają konwencjonalnych modeli poziomu szkolnego. Kompletny oficjalny audyt sylabusu CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: historical tasks 15–16 were checked against the original May 2017 CKE examination screenshot and archived scoring criteria. Electrode potentials are rounded reference values. Reaction predictions assume conventional aqueous conditions unless specified; actual reaction rates may be affected by passivation and other kinetic factors. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zadania historyczne 15 węzłów 16 zostały sprawdzone pod kątem oryginalnego zrzut ekranu z badania CKE z maja 2017 roku i zarchiwizowane kryteria punktacji. Potencjały elektrody są zaokrąglonymi wartościami referencyjnymi. Przewidywania reakcji zakładają konwencjonalne warunki wodne, chyba że zostały określone; faktyczne wskaźniki reakcji mogą być naruszone przez pasywność i inne czynniki kinetyczne.",
+  "Verified against page 12 of the original examination and the archived scoring criteria.": "Zweryfikowane na podstawie strony 12 pierwotnego badania i zarchiwizowanych kryteriów punktowania.",
+  "W komórkach organizmów tlenowych powstaje nadtlenek wodoru.": "W komorkach organizacji holowniczych powstaje nadtlenek woodoru.",
+  "W probówkach znajdują się Zn(OH)₂, Cu(OH)₂ i Fe(OH)₃.": "W przypadku najróżniejszej pozycji Zn (OH), Cu (OH) Ohi Fe (OH) OH.",
+  "W temperaturze 298 K podano następujące wartości iloczynów rozpuszczalności:": "W temperacji 298 K pod nastepującą wartością iloczyn rozdzielczości:",
+  "W wyniku redukcji jonów MnO₄⁻ otrzymano trzy różne produkty.": "W przypadku zmniejszenia liczby członków MnO lub innego rodzaju produktów.",
+  "W środowisku kwasowym całkowitej redukcji do Mn²⁺ uległo 0,02 mola jonów MnO₄⁻.": {
+    "pl": "W środowisku kwasowym całkowitej redukcji do Mn²⁺ uległo 0,02 mola jonów MnO₄⁻.",
+    "en": "In the acidic environment, the total reduction to Mn2+ was 0.02 moles of MnO4 ions."
+  },
+  "W środowisku obojętnym zachodzi reakcja:": "W środku obchodzonym przez osoby odpowiedzialne za:",
+  "Water of crystallization": "Woda krystalizacji",
+  "We will cover this supplementary material efficiently before completing general chemistry and beginning organic chemistry.": "Przed ukończeniem ogólnej chemii i rozpoczęciem chemii organicznej będziemy efektywnie obejmować ten materiał uzupełniający.",
+  "Why do some salts dissolve readily in water while others form nearly insoluble crystals? Why does mixing two transparent solutions sometimes produce a solid immediately?": "Dlaczego niektóre sole rozpuszczają się łatwo w wodzie, podczas gdy inne tworzą prawie nierozpuszczalne kryształy? Dlaczego mieszanie dwóch przezroczystych roztworów powoduje, że czasami natychmiast wytwarza się ciało stałe?",
+  "Why does sodium react vigorously with water while gold remains relatively unreactive? Why does aluminium resist corrosion despite being a reactive metal? Why do organisms require iron, magnesium and zinc?": "Dlaczego sól sodowa reaguje energicznie z wodą, podczas gdy złoto pozostaje stosunkowo niereaktywne? Dlaczego aluminium opiera się korozji, mimo że jest metalem reaktywnym? Dlaczego organizmy wymagają żelaza, magnezu i cynku?",
+  "Wniosek": "Wniosek",
+  "Woda krystalizacyjna": "Woda krystalizacyjna",
+  "Wodorosól": "Wodorozol",
+  "Wodorotlenek": "Wororotlenek",
+  "Wskaż anodę i katodę, zapisz schemat ogniwa oraz oblicz SEM.": {
+    "pl": "Wskaż anodę i katodę, zapisz schemat ogniwa oraz oblicz SEM.",
+    "en": "Point out the anode and the cathode, save the cell diagram and calculate the SEM."
+  },
+  "Wskaż najsilniejszy reduktor oraz najsilniejszy utleniacz spośród odpowiadających im kationów dwudodatnich, z wyjątkiem srebra występującego jako Ag⁺.": {
+    "pl": "Wskaż najsilniejszy reduktor oraz najsilniejszy utleniacz spośród odpowiadających im kationów dwudodatnich, z wyjątkiem srebra występującego jako Ag⁺.",
+    "en": "Indicate the strongest reducer and the strongest oxidant among the corresponding two-positive cationics, except for the silver present as Ag+."
+  },
+  "Wskaż najsilniejszy utleniacz spośród Cl₂, Br₂ i I₂.": "Wskaż najsilniejsze utleniacze sposród Cl řev, Br řei I řez.",
+  "Wybierz odczynnik, po którego zastosowaniu pozostanie najmniejsze stężenie jonów Ag⁺. Uzasadnij wybór.": "Wybierz odczynek, po którym zastąpi się najmniejsze spośród nowych jonów Ag. Uzasadnij wyb.",
+  "Wyjaśnij różnicę między wynikami.": "Wyłącznie róznica miejêdzi wynikami.",
+  "Wyjaśnij, dlaczego glin może wykazywać odporność na korozję mimo znacznej aktywności chemicznej.": "Wyłącznie, dlaczego glina może wystawić odporność na koronę mimo znamienną aktywnościach chemicznych.",
+  "Wyjaśnij, dlaczego obniżenie pH środowiska jamy ustnej może sprzyjać demineralizacji szkliwa.": "Wyłącznie, zgodnie z zakresem pH środka jamy można wykorzystać demineralizację szkliwy.",
+  "Wyjaśnij, w jaki sposób transport elektronów w mitochondrialnym łańcuchu oddechowym umożliwia syntezę ATP.": {
+    "pl": "Wyjaśnij, w jaki sposób transport elektronów w mitochondrialnym łańcuchu oddechowym umożliwia syntezę ATP.",
+    "en": "Explain how electron transport in the mitochondrial respiratory chain enables the synthesis of ATP."
+  },
+  "Wyznacz stopnie utlenienia wskazanych pierwiastków:": {
+    "pl": "Wyznacz stopnie utlenienia wskazanych pierwiastków:",
+    "en": "Determine the oxidation levels of the specified elements:"
+  },
+  "Yes": "Tak.",
+  "Yes, upon heating": "Tak, przy ogrzewaniu",
+  "Zadanie 15 — 1 pkt": {
+    "pl": "Zadanie 15 — 1 pkt",
+    "en": "Task 15 — 1 point"
+  },
+  "Zadanie 15 — 2 pkt": {
+    "pl": "Zadanie 15 — 2 pkt",
+    "en": "Task 15 — 2 point"
+  },
+  "Zadanie 16 — 1 pkt": {
+    "pl": "Zadanie 16 — 1 pkt",
+    "en": "Task 16 — 1 point"
+  },
+  "Zadanie 16 — 2 pkt": {
+    "pl": "Zadanie 16 — 2 pkt",
+    "en": "Task 16 — 2 point"
+  },
+  "Zadanie 20.1 — 1 pkt": {
+    "pl": "Zadanie 20.1 — 1 pkt",
+    "en": "Task 20.1 — 1 point"
+  },
+  "Zadanie 20.2 — 1 pkt": {
+    "pl": "Zadanie 20.2 — 1 pkt",
+    "en": "Task 20.2 — 1 point"
+  },
+  "Zadanie 23.1 — 2 pkt": {
+    "pl": "Zadanie 23.1 — 2 pkt",
+    "en": "Task 23.1 — 2 points"
+  },
+  "Zadanie 23.2 — 1 pkt": {
+    "pl": "Zadanie 23.2 — 1 pkt",
+    "en": "Task 23.2 — 1 point"
+  },
+  "Zadanie 23.3 — 1 pkt": {
+    "pl": "Zadanie 23.3 — 1 pkt",
+    "en": "Task 23.3 — 1 point"
+  },
+  "Zadanie 4. Chemia i fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 4. Chemia i fizyka [ADV, 3 pkt]",
+    "en": "Task 4. Chemistry and physics [ADV, 3 points]"
+  },
+  "Zadanie 5. Chemia i matematyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 5. Chemia i matematyka [ADV, 3 pkt]",
+    "en": "Task 5. Chemistry and mathematics [ADV, 3 points]"
+  },
+  "Zadanie 6. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 6. Chemia i matematyka [3 pkt]",
+    "en": "Task 6. Chemistry and mathematics [3 points]"
+  },
+  "Zadanie 7. Biologia i fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 7. Biologia i fizyka [ADV, 3 pkt]",
+    "en": "Task 7. Biology and Physics [ADV, 3 points]"
+  },
+  "Zadanie 7. Chemia i matematyka [3 pkt]": {
+    "pl": "Zadanie 7. Chemia i matematyka [3 pkt]",
+    "en": "Task 7. Chemistry and mathematics [3 points]"
+  },
+  "Zapisz oba równania jonowo-elektronowe i uzgodnij równanie sumaryczne.": "Zapisz oba równiny jonowo-elektronowe i uzgodnij równinie sumaryczne.",
+  "Zapisz oba równania połówkowe oraz równanie sumaryczne.": {
+    "pl": "Zapisz oba równania połówkowe oraz równanie sumaryczne.",
+    "en": "Write both half equations and total equation."
+  },
+  "Zapisz równania jonowe skrócone reakcji chloru z jonami bromkowymi oraz bromu z jonami jodkowymi.": {
+    "pl": "Zapisz równania jonowe skrócone reakcji chloru z jonami bromkowymi oraz bromu z jonami jodkowymi.",
+    "en": "Write down the ion equations of the abbreviated reaction of chlorine with bromide ions and bromine with iodine ions."
+  },
+  "Zapisz równania jonowe skrócone reakcji tlenku III z kwasem siarkowym(VI) i wodorotlenkiem potasu. Powstający jon kompleksowy ma liczbę koordynacyjną równą cztery.": "Zapis równiny jednego skórka reakcji olku III z kwasem siarkowym (VI) i worolotlenkiem potasu. Powołując się na kompleksy ma liżę koordynacyjną równinę cztery.",
+  "Zapisz równania jonowe skrócone reakcji tlenków MgO, CuO oraz Fe₂O₃ z kwasem solnym.": {
+    "pl": "Zapisz równania jonowe skrócone reakcji tlenków MgO, CuO oraz Fe₂O₃ z kwasem solnym.",
+    "en": "Save the ionic short reaction equations of MgO oxides, CuO and Fe2O3 with hydrochloric acid."
+  },
+  "Zapisz równania jonowe skrócone reakcji zachodzących po zmieszaniu roztworów:": "Zapis równiania jednych skór reaktorów zachodzących po zmieszczeniu roszworów:",
+  "Zapisz równania jonowe skrócone:": "Zapis równiania jonowe skrócone:",
+  "Zapisz równania połówkowe redukcji i utleniania w formie jonowo-elektronowej.": {
+    "pl": "Zapisz równania połówkowe redukcji i utleniania w formie jonowo-elektronowej.",
+    "en": "Save half equations of reduction and oxidation in ion-electronic form."
+  },
+  "Zapisz równania połówkowe utleniania i redukcji. Wskaż utleniacz oraz reduktor.": {
+    "pl": "Zapisz równania połówkowe utleniania i redukcji. Wskaż utleniacz oraz reduktor.",
+    "en": "Save half equations for oxidation and reduction. Point the oxidant and reducer."
+  },
+  "Zapisz równania reakcji następujących tlenków z wodą:": "Zapisz również prace nad nastepujacymi udziałami z powrotem:",
+  "Zapisz równania reakcji:": "Zapis równinania reakcji:",
+  "Zapisz równania utleniania i redukcji. Wskaż utleniacz oraz reduktor.": {
+    "pl": "Zapisz równania utleniania i redukcji. Wskaż utleniacz oraz reduktor.",
+    "en": "Save oxidation and reduction equations. Point the oxidant and reducer."
+  },
+  "Zapisz równanie jonowe skrócone reakcji zachodzącej podczas pracy ogniwa.": "Zapisz również jedno słowo \"jedyne\", które zawiera podręcznik dotyczący postępowania ogólnego.",
+  "Zapisz równanie reakcji katalizowanej przez katalazę, określ funkcję biologiczną enzymu oraz wyjaśnij, dlaczego nadmierne nagromadzenie nadtlenku wodoru może prowadzić do uszkodzeń struktur komórkowych.": {
+    "pl": "Zapisz równanie reakcji katalizowanej przez katalazę, określ funkcję biologiczną enzymu oraz wyjaśnij, dlaczego nadmierne nagromadzenie nadtlenku wodoru może prowadzić do uszkodzeń struktur komórkowych.",
+    "en": "Write the catalysed reaction equation, define the biological function of the enzyme, and explain why excessive accumulation of hydrogen peroxide can lead to damage to cellular structures."
+  },
+  "Zapisz wyrażenia na iloczyny rozpuszczalności:": "Zapisz wypowiedź na iloczynu rozdzielczości:",
+  "Zapisz wzory sumaryczne:": "Zapisz wszystko o sumarycznym:",
+  "Zidentyfikuj produkty na podstawie barwy, określ stopień utlenienia manganu i liczbę elektronów pobranych przez jeden atom manganu.": "Określ produkt na podstanie barwy, okres zatrzymania utleniania manganu i liczenie elektronów podbranych przez jeden atom manganu.",
+  "Zidentyfikuj trzy tlenki i określ ich charakter chemiczny.": "Zidentyfikuj trzy tryby i okres ich character chemiczny.",
+  "Zidentyfikuj związki na podstawie barwy osadów. Wskaż osad, który może ulec roztworzeniu w nadmiarze NaOH. Zapisz równanie jonowe skrócone tej reakcji.": "Zidentyfikowała zgłoszoną na podstawie barwnych Osadów. Włączanie, które może mieć wpływ na rozwój NaOH. Zapis jednego z tych przepisów tego rodzaju.",
+  "Zinc: 1.96 g": "Cynk: 1,96 g",
+  "Zmieszano 100 cm³ roztworu CaCl₂ o stężeniu 0,01 mol/dm³ oraz 100 cm³ roztworu NaF o stężeniu 0,02 mol/dm³.": {
+    "pl": "Zmieszano 100 cm³ roztworu CaCl₂ o stężeniu 0,01 mol/dm³ oraz 100 cm³ roztworu NaF o stężeniu 0,02 mol/dm³.",
+    "en": "100 cm3 CaCl2 solution with a concentration of 0,01 mol/dm3 and 100 cm3 NaF solution with a concentration of 0,02 mol/dm3 were mixed."
+  },
+  "ZnSO₄": "ZnSO",
+  "Związek kompleksowy": "Zniesienie kompletu",
+  "Związek lub jon": "Zwierzzek lub Jon",
+  "maturabiolchem.pl": "maturabiolchem.pl",
+  "Łańcuch transportu elektronów": {
+    "pl": "Łańcuch transportu elektronów",
+    "en": "Electron transport chain"
+  },
+  "– AgNO₃ i KBr.": "XiagNO Xavi KBr.",
+  "– CaCl₂ i Na₂CO₃.": "CaCl Egzi Na Egzamin.",
+  "– Chlorofil.": "Chlorofil.",
+  "– Fosforanu(V) magnezu.": "XenoForanu (V) magnezu.",
+  "– Glinu z tlenem.": "Glinu z holem.",
+  "– Hem.": "Hem.",
+  "– Magnezu z kwasem solnym.": "Xavier Magnezu z kwasem solnym.",
+  "– Maksymalną odwracalną pracę elektryczną.": "Maksymalne odwracalanie pracy elektrycznej.",
+  "– Siarczanu(VI) glinu.": "Siarczanu (VI)",
+  "– Sodu z wodą.": "Sodu z wodą.",
+  "– Standardową zmianę energii swobodnej Gibbsa.": "Standard zmiany energii swobodej Gibbsa.",
+  "– W czystej wodzie.": "W końcu wszystko się zmieniło.",
+  "– W roztworze NaCl o stężeniu 0,01 mol/dm³.": "W rozkładzie NaCl o stanie 0,01 mol / dm ³.",
+  "– Witamina B₁₂.": "Witamina B",
+  "– Węglanu amonu.": "XenWęglanu amonu.",
+  "– Ładunek odpowiadający jednemu molowi reakcji.": {
+    "pl": "– Ładunek odpowiadający jednemu molowi reakcji.",
+    "en": "– Charge corresponding to one mole of reaction."
+  }
 }

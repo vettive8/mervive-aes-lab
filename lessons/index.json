@@ -394,5 +394,35 @@
     "pl": "Lekcja 64 · Równowaga chemiczna i reguła przekory",
     "en": "Lesson 64 · Chemical equilibrium and Le Chatelier’s principle",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-65",
+    "pl": "Lekcja 65 · Tlenki, wodorotlenki i amfoteryczność",
+    "en": "Lesson 65 · Oxides, hydroxides and amphoterism",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-66",
+    "pl": "Lekcja 66 · Sole, strącanie osadów i równowagi rozpuszczalności",
+    "en": "Lesson 66 · Salts, precipitation and solubility equilibria",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-67",
+    "pl": "Lekcja 67 · Metale, niemetale i reaktywność chemiczna",
+    "en": "Lesson 67 · Metals, nonmetals and chemical reactivity",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-68",
+    "pl": "Lekcja 68 · Reakcje utleniania i redukcji",
+    "en": "Lesson 68 · Oxidation–reduction reactions",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-69",
+    "pl": "Lekcja 69 · Elektrochemia i ogniwa galwaniczne",
+    "en": "Lesson 69 · Electrochemistry and galvanic cells",
+    "prompt": "n"
   }
 ]
