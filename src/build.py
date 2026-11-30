@@ -13,6 +13,9 @@ def href(p):return '/aes/'+p
 def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
+matura_path = 'matura-2015/'
+matura_labels = ('Matura rozszerzona · Formuła 2015', 'Extended Matura · Formuła 2015')
+matura_card = card(matura_path, *matura_labels)
 track_rows={'science/':ROWS}
 motion_scripts = ['circular-motion.js', 'torque-lab.js', 'centre-of-mass.js']
 trig_scripts = ['trig-circle.js', 'trig-triangle.js', 'trig-models.js', 'trig-harmonic.js', 'trig-progress.js']
@@ -23,7 +26,8 @@ for route,_,_ in tracks[1:]:
 def page(path,title,content,math=False):
     p=OUT/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
     extras='<link rel="stylesheet" href="/aes/katex/katex.min.css"><script defer src="/aes/katex/katex.min.js"></script><script defer src="/aes/katex/auto-render.min.js"></script><script defer src="/aes/math.js"></script>' if math else ''
-    links = []
+    current = ' aria-current="page"' if path == matura_path else ''
+    links = [f'<a href="{href(matura_path)}"{current}>{bi(*matura_labels)}</a>']
     for route, pl, en in tracks:
         current = ' aria-current="page"' if path == route else ''
         links.append(f'<a href="{href(route)}"{current}>{bi(pl,en)}</a>')
@@ -40,11 +44,12 @@ def page(path,title,content,math=False):
 <button class="prev" aria-label="Poprzednie zdjęcie / Previous image">←</button><button class="next" aria-label="Następne zdjęcie / Next image">→</button>
 <div class="credit"><output aria-live="polite"></output><a target="_blank" rel="noopener noreferrer"></a></div></dialog>
 <script src="/aes/reader.js"></script></body></html>""",'utf8')
-page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the extended Matura. Start with the four-subject curriculum.')+'</p>'+directories)
+page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the extended Matura. Start with the four-subject curriculum.')+'</p>'+matura_card+directories)
+page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('utf8'), math=True)
 for path,pl,en in tracks:
     rows=track_rows[path]
     material=''.join(card(path+r['slug']+'/',r['pl'],r['en']) for r in rows)
-    page(path,pl,'<h1>'+bi(pl,en)+'</h1>'+material)
+    page(path,pl,'<h1>'+bi(pl,en)+'</h1>'+matura_card+material)
     directory=ROOT/'lessons' if path=='science/' else ROOT/'lessons'/path
     for i,r in enumerate(rows):
         slug=r['slug'];content=(directory/f'{slug}.html').read_text('utf8')
