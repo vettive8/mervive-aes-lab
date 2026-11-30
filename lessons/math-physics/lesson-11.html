@@ -6,10 +6,180 @@
 [MF] — Both examinations<br/>
 [ADV] — Beyond Matura</p>
 <p>Kinematics describes how objects move without investigating the forces responsible for their motion. Dynamics, which we will study next, explains why that motion occurs.</p>
+
 <h1>Part I — English</h1>
+
 <h2>1. Reference frames [F]</h2>
 <p>Motion is a change in position relative to a chosen reference frame.</p>
+<p>A passenger sitting inside a train travelling at 100 km/h is stationary relative to the train but moving at 100 km/h relative to the ground.</p>
+<p>Both descriptions are correct.</p>
+<p>A reference frame establishes a coordinate system and a way of measuring time.</p>
+<p>In classical mechanics, there is no universally preferred stationary reference frame.</p>
+
+<h2>2. Position, trajectory, distance and displacement [F]</h2>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Position</td>
+<td>Location relative to the coordinate system</td>
+</tr>
+<tr>
+<td>Trajectory</td>
+<td>Path followed by an object</td>
+</tr>
+<tr>
+<td>Distance</td>
+<td>Total length of the path</td>
+</tr>
+<tr>
+<td>Displacement</td>
+<td>Vector connecting initial and final positions</td>
+</tr>
+</tbody>
+</table>
+<p>In one dimension:</p>
+<p><span data-tex="\Delta x=x_f-x_i">\[
+\Delta x=x_f-x_i
+\]</span></p>
+<p>Suppose an object travels 100 m east and subsequently 40 m west.</p>
+<p>Distance:</p>
+<p><span data-tex="s=100+40=140\text{ m}">\[
+s=100+40=140\text{ m}
+\]</span></p>
+<p>Displacement, taking east as positive:</p>
+<p><span data-tex="\Delta x=100-40=60\text{ m}">\[
+\Delta x=100-40=60\text{ m}
+\]</span></p>
+<p>Distance cannot decrease during motion. The magnitude of displacement can.</p>
+
+<h2>3. Average speed and average velocity [F]</h2>
+<p>Average speed:</p>
+<p><span data-tex="v_{\text{speed}}=\frac{s}{\Delta t}">\[
+v_{\text{speed}}=\frac{s}{\Delta t}
+\]</span></p>
+<p>Average velocity:</p>
+<p><span data-tex="\vec v_{\text{avg}}=\frac{\Delta\vec r}{\Delta t}">\[
+\vec v_{\text{avg}}=\frac{\Delta\vec r}{\Delta t}
+\]</span></p>
+<p>Consider an athlete completing one 400 m lap in 50 seconds.</p>
+<p>Average speed:</p>
+<p><span data-tex="\frac{400}{50}=8\text{ m/s}">\[
+\frac{400}{50}=8\text{ m/s}
+\]</span></p>
+<p>Average velocity:</p>
+<p><span data-tex="\frac0{50}=0\text{ m/s}">\[
+\frac0{50}=0\text{ m/s}
+\]</span></p>
+<p>The athlete returns to the initial position, so displacement is zero.</p>
+
+<h3>Average speed over multiple stages</h3>
+<p>A car travels 60 km at 60 km/h and another 60 km at 120 km/h.</p>
+<p>Total time:</p>
+<p><span data-tex="t=\frac{60}{60}+\frac{60}{120}=1.5\text{ h}">\[
+t=\frac{60}{60}+\frac{60}{120}=1.5\text{ h}
+\]</span></p>
+<p>Average speed:</p>
+<p><span data-tex="v_{\text{avg}}=\frac{120}{1.5}=80\text{ km/h}">\[
+v_{\text{avg}}=\frac{120}{1.5}=80\text{ km/h}
+\]</span></p>
+<p>Not 90 km/h.</p>
+<p>For two equal distances travelled at speeds <span data-tex="v_1,v_2">\(v_1,v_2\)</span>:</p>
+<p><span data-tex="\boxed{v_{\text{avg}}=\frac{2v_1v_2}{v_1+v_2}}">\[
+\boxed{v_{\text{avg}}=\frac{2v_1v_2}{v_1+v_2}}
+\]</span></p>
+
+<h2>4. Instantaneous velocity [MF]</h2>
+<p>Average velocity describes motion over a time interval. Instantaneous velocity describes motion at a particular moment.</p>
+<p>Mathematically:</p>
+<p><span data-tex="v(t)=\lim_{\Delta t\to0}
+\frac{x(t+\Delta t)-x(t)}{\Delta t}">\[
+v(t)=\lim_{\Delta t\to0}
+\frac{x(t+\Delta t)-x(t)}{\Delta t}
+\]</span></p>
+<p>This is the derivative of position:</p>
+<p><span data-tex="\boxed{v(t)=x'(t)}">\[
+\boxed{v(t)=x'(t)}
+\]</span></p>
+<p>For example:</p>
+<p><span data-tex="x(t)=3t^2">\[
+x(t)=3t^2
+\]</span></p>
+<p>The instantaneous velocity is:</p>
+<p><span data-tex="v(t)=6t">\[
+v(t)=6t
+\]</span></p>
+<p>At <span data-tex="t=4\text{ s}">\(t=4\text{ s}\)</span>:</p>
+<p><span data-tex="v(4)=24\text{ m/s}">\[
+v(4)=24\text{ m/s}
+\]</span></p>
+<p>We will study differentiation formally in the calculus module.</p>
+
+<h2>5. Acceleration [MF]</h2>
+<p>Acceleration describes the rate of change of velocity.</p>
+<p>Average acceleration:</p>
+<p><span data-tex="\vec a_{\text{avg}}=\frac{\Delta\vec v}{\Delta t}">\[
+\vec a_{\text{avg}}=\frac{\Delta\vec v}{\Delta t}
+\]</span></p>
+<p>Instantaneous acceleration:</p>
+<p><span data-tex="\vec a(t)=\frac{d\vec v}{dt}">\[
+\vec a(t)=\frac{d\vec v}{dt}
+\]</span></p>
+<p>The SI unit is:</p>
+<p><span data-tex="\text{m/s}^2">\[
+\text{m/s}^2
+\]</span></p>
+<p>An acceleration of 3 m/s² means that the velocity component changes by 3 m/s every second when acceleration is constant.</p>
+<p>Acceleration does not necessarily mean increasing speed.</p>
+<table>
+<thead>
+<tr>
+<th>Velocity</th>
+<th>Acceleration</th>
+<th>Speed behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive</td>
+<td>Positive</td>
+<td>Increasing</td>
+</tr>
+<tr>
+<td>Positive</td>
+<td>Negative</td>
+<td>Decreasing</td>
+</tr>
+<tr>
+<td>Negative</td>
+<td>Positive</td>
+<td>Decreasing</td>
+</tr>
+<tr>
+<td>Negative</td>
+<td>Negative</td>
+<td>Increasing</td>
+</tr>
+</tbody>
+</table>
+<p>In two-dimensional motion, acceleration can change the direction of velocity without changing its magnitude. Uniform circular motion is an example.</p>
+
+<h2>6. Uniform rectilinear motion [F]</h2>
+<p>In uniform rectilinear motion:</p>
+<p><span data-tex="v=\text{constant},\qquad a=0">\[
+v=\text{constant},\qquad a=0
+\]</span></p>
+<p>The position equation is:</p>
+<p><span data-tex="\boxed{x=x_0+vt}">\[
+\boxed{x=x_0+vt}
+\]</span></p>
 <p>Position changes linearly with time. Velocity remains constant.</p>
+
 <h2>7. Uniformly accelerated motion [MF]</h2>
 <p>For constant acceleration:</p>
 <p><span data-tex="\boxed{v=v_0+at}">\[
@@ -30,6 +200,7 @@
 {@body const [time11,setTime11]=DIL.useState(5)}
 {@body const vel11=initial11+acc11<em>time11}
 {@body const pos11=initial11</em>time11+.5<em>acc11</em>time11**2}</p>
+
 <h2>8. Deriving the equations of motion [MF]</h2>
 <p>Start with the definition of constant acceleration:</p>
 <p><span data-tex="a=\frac{v-v_0}{t}">\[
@@ -73,6 +244,7 @@ t=\frac{v-v_0}{a}
 \boxed{v^2=v_0^2+2a\Delta x}
 \]</span></p>
 <p>This is why algebraic mastery directly improves physics performance.</p>
+
 <h2>9. Position, velocity and acceleration graphs [MF]</h2>
 <p>Consider an object starting from rest with constant acceleration of 2 m/s².</p>
 <p><span data-tex="x(t)=t^2,\quad v(t)=2t,\quad a(t)=2">\[
@@ -105,6 +277,7 @@ x(t)=t^2,\quad v(t)=2t,\quad a(t)=2
 </tbody>
 </table>
 <p>Graph interpretation is a central examination competency.</p>
+
 <h2>10. Braking and stopping distance [F]</h2>
 <p>A car travels at 30 m/s and brakes with constant acceleration of −6 m/s².</p>
 <p>Stopping time:</p>
@@ -133,9 +306,117 @@ t=5\text{ s}
 {@body const bd11=bs11**2/(2</em>decel11)}</p>
 <p>Doubling initial speed quadruples braking distance if deceleration remains constant.</p>
 <p>Reaction distance, however, only doubles.</p>
+
 <h2>11. Free fall [F]</h2>
 <p>Free fall occurs when gravity is the only significant force acting on an object.</p>
+<p>Near Earth's surface:</p>
+<p><span data-tex="g\approx9.81\text{ m/s}^2">\[
+g\approx9.81\text{ m/s}^2
+\]</span></p>
+<p>For an object released from rest, taking downward as positive:</p>
+<p><span data-tex="v=gt">\[
+v=gt
+\]</span></p>
+<p><span data-tex="s=\frac12gt^2">\[
+s=\frac12gt^2
+\]</span></p>
+<p><span data-tex="v^2=2gs">\[
+v^2=2gs
+\]</span></p>
+<p>Assume <span data-tex="g=10\text{ m/s}^2">\(g=10\text{ m/s}^2\)</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Distance fallen</th>
+<th>Speed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 s</td>
+<td>5 m</td>
+<td>10 m/s</td>
+</tr>
+<tr>
+<td>2 s</td>
+<td>20 m</td>
+<td>20 m/s</td>
+</tr>
+<tr>
+<td>3 s</td>
+<td>45 m</td>
+<td>30 m/s</td>
+</tr>
+<tr>
+<td>4 s</td>
+<td>80 m</td>
+<td>40 m/s</td>
+</tr>
+<tr>
+<td>5 s</td>
+<td>125 m</td>
+<td>50 m/s</td>
+</tr>
+</tbody>
+</table>
+<p>The distance travelled during successive one-second intervals follows:</p>
+<p><span data-tex="5,\quad15,\quad25,\quad35,\quad45">\[
+5,\quad15,\quad25,\quad35,\quad45
+\]</span></p>
+<p>These are proportional to successive odd integers.</p>
+
+<h2>12. Vertical projectile motion [F]</h2>
+<p>An object thrown upwards experiences downward gravitational acceleration throughout its flight.</p>
+<p>Taking upwards as positive:</p>
+<p><span data-tex="v=v_0-gt">\[
+v=v_0-gt
+\]</span></p>
+<p><span data-tex="y=y_0+v_0t-\frac12gt^2">\[
+y=y_0+v_0t-\frac12gt^2
+\]</span></p>
+<p>At maximum height:</p>
+<p><span data-tex="v=0">\[
+v=0
+\]</span></p>
+<p>Therefore:</p>
+<p><span data-tex="t_{\max}=\frac{v_0}{g}">\[
+t_{\max}=\frac{v_0}{g}
+\]</span></p>
+<p>Maximum height above the launch point:</p>
+<p><span data-tex="\boxed{H=\frac{v_0^2}{2g}}">\[
+\boxed{H=\frac{v_0^2}{2g}}
+\]</span></p>
+<p>For return to the original height:</p>
+<p><span data-tex="\boxed{T=\frac{2v_0}{g}}">\[
+\boxed{T=\frac{2v_0}{g}}
+\]</span></p>
+<p>A critical distinction: velocity is zero at the highest point, but acceleration remains <span data-tex="g">\(g\)</span> downwards.</p>
+
+<h2>13. Horizontal projectile motion [MF]</h2>
+<p>A projectile launched horizontally has independent horizontal and vertical components of motion.</p>
+<p>Horizontal motion:</p>
+<p><span data-tex="x=v_0t">\[
+x=v_0t
+\]</span></p>
+<p>Vertical distance fallen:</p>
+<p><span data-tex="y=\frac12gt^2">\[
+y=\frac12gt^2
+\]</span></p>
+<p>For launch height <span data-tex="h">\(h\)</span>:</p>
+<p><span data-tex="T=\sqrt{\frac{2h}{g}}">\[
+T=\sqrt{\frac{2h}{g}}
+\]</span></p>
+<p>Horizontal range:</p>
+<p><span data-tex="\boxed{R=v_0\sqrt{\frac{2h}{g}}}">\[
+\boxed{R=v_0\sqrt{\frac{2h}{g}}}
+\]</span></p>
+<p>{@body const [launchH,setLaunchH]=DIL.useState(20)}
+{@body const [launchV,setLaunchV]=DIL.useState(15)}
+{@body const launchT=Math.sqrt(2<em>launchH/9.81)}
+{@body const launchR=launchV</em>launchT}</p>
 <p>Increasing horizontal velocity does not change flight time when launch height remains constant and air resistance is negligible.</p>
+
 <h2>14. Oblique projectile motion [MF]</h2>
 <p>An object is launched with speed <span data-tex="v_0">\(v_0\)</span> at angle <span data-tex="\theta">\(\theta\)</span>.</p>
 <p>Decompose the initial velocity:</p>
@@ -172,6 +453,7 @@ R=\frac{v_0^2\sin2\theta}{g}
 \]</span></p>
 <p>Complementary launch angles, such as 30° and 60°, produce the same range under these idealized conditions.</p>
 <p>The maximum range occurs at 45°.</p>
+
 <h2>15. Multi-stage motion [F]</h2>
 <p>Real motion frequently consists of several stages.</p>
 <p>A vehicle accelerates from rest to 20 m/s over five seconds, travels at constant speed for ten seconds and then brakes uniformly to rest over four seconds.</p>
@@ -199,13 +481,17 @@ v_{\text{avg}}=\frac{290}{19}
 \]</span></p>
 <p>Multi-stage problems require combining equations, graphs and geometric areas.</p>
 <hr/>
+
 <h1>Part II — Polish</h1>
+
 <h1>Lekcja 11: Kinematyka — matematyczny opis ruchu</h1>
+
 <h2>1. Układ odniesienia [F]</h2>
 <p>Ruch jest zmianą położenia ciała względem wybranego układu odniesienia.</p>
 <p>Pasażer siedzący w pociągu jadącym z szybkością 100 km/h pozostaje w spoczynku względem pociągu, ale porusza się względem ziemi.</p>
 <p>Oba opisy są poprawne.</p>
 <p>Układ odniesienia obejmuje układ współrzędnych oraz sposób pomiaru czasu.</p>
+
 <h2>2. Położenie, tor, droga i przemieszczenie [F]</h2>
 <table>
 <thead>
@@ -247,6 +533,7 @@ s=140\text{ m}
 \Delta x=60\text{ m}
 \]</span></p>
 <p>Droga nie może maleć podczas ruchu, natomiast wartość przemieszczenia może.</p>
+
 <h2>3. Średnia szybkość i średnia prędkość [F]</h2>
 <p>Średnia szybkość:</p>
 <p><span data-tex="v_{\text{śr}}=\frac{s}{\Delta t}">\[
@@ -265,6 +552,7 @@ v_{\text{śr}}=\frac{s}{\Delta t}
 <p><span data-tex="\frac0{50}=0\text{ m/s}">\[
 \frac0{50}=0\text{ m/s}
 \]</span></p>
+
 <h3>Średnia szybkość na kilku odcinkach</h3>
 <p>Samochód pokonuje 60 km z szybkością 60 km/h, a następnie 60 km z szybkością 120 km/h.</p>
 <p>Całkowity czas:</p>
@@ -279,6 +567,7 @@ v_{\text{śr}}=\frac{120}{1{,}5}=80\text{ km/h}
 <p><span data-tex="\boxed{v_{\text{śr}}=\frac{2v_1v_2}{v_1+v_2}}">\[
 \boxed{v_{\text{śr}}=\frac{2v_1v_2}{v_1+v_2}}
 \]</span></p>
+
 <h2>4. Prędkość chwilowa [MF]</h2>
 <p>Prędkość średnia opisuje ruch w pewnym przedziale czasu, natomiast prędkość chwilowa opisuje ruch w określonym momencie.</p>
 <p><span data-tex="v(t)=\lim_{\Delta t\to0}
@@ -302,6 +591,7 @@ v(t)=6t
 v(4)=24\text{ m/s}
 \]</span></p>
 <p>Rachunek różniczkowy omówimy szczegółowo w kolejnych modułach.</p>
+
 <h2>5. Przyspieszenie [MF]</h2>
 <p>Przyspieszenie określa tempo zmiany prędkości.</p>
 <p><span data-tex="\vec a_{\text{śr}}=\frac{\Delta\vec v}{\Delta t}">\[
@@ -347,6 +637,7 @@ v(4)=24\text{ m/s}
 </tbody>
 </table>
 <p>W ruchu po okręgu przyspieszenie może zmieniać kierunek prędkości bez zmiany jej wartości.</p>
+
 <h2>6. Ruch jednostajny prostoliniowy [F]</h2>
 <p><span data-tex="v=\text{const},\qquad a=0">\[
 v=\text{const},\qquad a=0
@@ -356,6 +647,7 @@ v=\text{const},\qquad a=0
 \boxed{x=x_0+vt}
 \]</span></p>
 <p>Położenie zmienia się liniowo w czasie, natomiast prędkość pozostaje stała.</p>
+
 <h2>7. Ruch jednostajnie zmienny [MF]</h2>
 <p>Przy stałym przyspieszeniu:</p>
 <p><span data-tex="\boxed{v=v_0+at}">\[
@@ -371,6 +663,7 @@ v=\text{const},\qquad a=0
 \boxed{\Delta x=\frac{v_0+v}{2}t}
 \]</span></p>
 <p>Wzory te pozwalają opisywać ruch jednostajnie przyspieszony oraz jednostajnie opóźniony.</p>
+
 <h2>8. Wyprowadzanie równań ruchu [MF]</h2>
 <p>Z definicji stałego przyspieszenia:</p>
 <p><span data-tex="a=\frac{v-v_0}{t}">\[
@@ -409,6 +702,7 @@ t=\frac{v-v_0}{a}
 <p><span data-tex="\boxed{v^2=v_0^2+2a\Delta x}">\[
 \boxed{v^2=v_0^2+2a\Delta x}
 \]</span></p>
+
 <h2>9. Wykresy położenia, prędkości i przyspieszenia [MF]</h2>
 <p>Dla ciała rozpoczynającego ruch ze spoczynku z przyspieszeniem 2 m/s²:</p>
 <p><span data-tex="x(t)=t^2,\quad v(t)=2t,\quad a(t)=2">\[
@@ -441,6 +735,7 @@ x(t)=t^2,\quad v(t)=2t,\quad a(t)=2
 </tbody>
 </table>
 <p>Interpretacja wykresów stanowi jedną z kluczowych umiejętności maturalnych.</p>
+
 <h2>10. Hamowanie i droga zatrzymania [F]</h2>
 <p>Samochód porusza się z szybkością 30 m/s i hamuje ze stałym przyspieszeniem −6 m/s².</p>
 <p>Czas hamowania:</p>
@@ -464,9 +759,113 @@ s=75\text{ m}
 <p>gdzie <span data-tex="a_h">\(a_h\)</span> jest dodatnią wartością przyspieszenia podczas hamowania.</p>
 <p>Dwukrotny wzrost szybkości powoduje czterokrotny wzrost drogi hamowania przy stałej wartości opóźnienia.</p>
 <p>Droga przebyta podczas reakcji kierowcy wzrasta jedynie dwukrotnie.</p>
+
 <h2>11. Spadek swobodny [F]</h2>
 <p>Spadek swobodny zachodzi, gdy jedyną istotną siłą działającą na ciało jest siła grawitacji.</p>
+<p>W pobliżu powierzchni Ziemi:</p>
+<p><span data-tex="g\approx9{,}81\text{ m/s}^2">\[
+g\approx9{,}81\text{ m/s}^2
+\]</span></p>
+<p>Dla ciała puszczonego bez prędkości początkowej:</p>
+<p><span data-tex="v=gt">\[
+v=gt
+\]</span></p>
+<p><span data-tex="s=\frac12gt^2">\[
+s=\frac12gt^2
+\]</span></p>
+<p><span data-tex="v^2=2gs">\[
+v^2=2gs
+\]</span></p>
+<p>Przyjmując <span data-tex="g=10\text{ m/s}^2">\(g=10\text{ m/s}^2\)</span>:</p>
+<table>
+<thead>
+<tr>
+<th>Czas</th>
+<th>Droga</th>
+<th>Szybkość</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 s</td>
+<td>5 m</td>
+<td>10 m/s</td>
+</tr>
+<tr>
+<td>2 s</td>
+<td>20 m</td>
+<td>20 m/s</td>
+</tr>
+<tr>
+<td>3 s</td>
+<td>45 m</td>
+<td>30 m/s</td>
+</tr>
+<tr>
+<td>4 s</td>
+<td>80 m</td>
+<td>40 m/s</td>
+</tr>
+<tr>
+<td>5 s</td>
+<td>125 m</td>
+<td>50 m/s</td>
+</tr>
+</tbody>
+</table>
+<p>Drogi przebywane w kolejnych sekundach wynoszą:</p>
+<p><span data-tex="5,\quad15,\quad25,\quad35,\quad45">\[
+5,\quad15,\quad25,\quad35,\quad45
+\]</span></p>
+<p>Są proporcjonalne do kolejnych liczb nieparzystych.</p>
+
+<h2>12. Rzut pionowy [F]</h2>
+<p>Ciało wyrzucone pionowo w górę przez cały czas podlega przyspieszeniu grawitacyjnemu skierowanemu w dół.</p>
+<p>Przy dodatnim zwrocie osi skierowanym w górę:</p>
+<p><span data-tex="v=v_0-gt">\[
+v=v_0-gt
+\]</span></p>
+<p><span data-tex="y=y_0+v_0t-\frac12gt^2">\[
+y=y_0+v_0t-\frac12gt^2
+\]</span></p>
+<p>W najwyższym punkcie:</p>
+<p><span data-tex="v=0">\[
+v=0
+\]</span></p>
+<p>Czas wznoszenia:</p>
+<p><span data-tex="t_{\max}=\frac{v_0}{g}">\[
+t_{\max}=\frac{v_0}{g}
+\]</span></p>
+<p>Maksymalna wysokość względem punktu wyrzutu:</p>
+<p><span data-tex="\boxed{H=\frac{v_0^2}{2g}}">\[
+\boxed{H=\frac{v_0^2}{2g}}
+\]</span></p>
+<p>Czas powrotu do wysokości początkowej:</p>
+<p><span data-tex="\boxed{T=\frac{2v_0}{g}}">\[
+\boxed{T=\frac{2v_0}{g}}
+\]</span></p>
+<p>W najwyższym punkcie prędkość jest zerowa, ale przyspieszenie nadal jest skierowane w dół i ma wartość <span data-tex="g">\(g\)</span>.</p>
+
+<h2>13. Rzut poziomy [MF]</h2>
+<p>Rzut poziomy jest złożeniem ruchu jednostajnego w poziomie oraz ruchu jednostajnie przyspieszonego w pionie.</p>
+<p>Ruch poziomy:</p>
+<p><span data-tex="x=v_0t">\[
+x=v_0t
+\]</span></p>
+<p>Droga spadania w pionie:</p>
+<p><span data-tex="y=\frac12gt^2">\[
+y=\frac12gt^2
+\]</span></p>
+<p>Dla wysokości początkowej <span data-tex="h">\(h\)</span>:</p>
+<p><span data-tex="T=\sqrt{\frac{2h}{g}}">\[
+T=\sqrt{\frac{2h}{g}}
+\]</span></p>
+<p>Zasięg rzutu:</p>
+<p><span data-tex="\boxed{R=v_0\sqrt{\frac{2h}{g}}}">\[
+\boxed{R=v_0\sqrt{\frac{2h}{g}}}
+\]</span></p>
 <p>Przy pomijalnym oporze powietrza prędkość pozioma nie wpływa na czas spadania z określonej wysokości.</p>
+
 <h2>14. Rzut ukośny [MF]</h2>
 <p>Rozkładamy prędkość początkową na składowe:</p>
 <p><span data-tex="v_{0x}=v_0\cos\theta">\[
@@ -504,6 +903,7 @@ R=\frac{v_0^2\sin2\theta}{g}
 \]</span></p>
 <p>Kąty dopełniające się do 90°, na przykład 30° oraz 60°, zapewniają jednakowy zasięg przy tej samej szybkości początkowej.</p>
 <p>Największy zasięg uzyskujemy dla kąta 45°, przy założeniu braku oporu powietrza i jednakowej wysokości początkowej oraz końcowej.</p>
+
 <h2>15. Ruch wieloetapowy [F]</h2>
 <p>Pojazd przyspiesza od spoczynku do 20 m/s w ciągu pięciu sekund, następnie porusza się przez dziesięć sekund ze stałą prędkością i hamuje przez cztery sekundy aż do zatrzymania.</p>
 <p>Etap pierwszy:</p>
@@ -530,6 +930,7 @@ v_{\text{śr}}=\frac{290}{19}
 \]</span></p>
 <p>Zadania wieloetapowe wymagają łączenia równań ruchu, interpretacji wykresów oraz obliczania pól figur geometrycznych.</p>
 <hr/>
+
 <h1>Part III — Practical exercises</h1>
 <p>Assume <span data-tex="g=10\text{ m/s}^2">\(g=10\text{ m/s}^2\)</span> and negligible air resistance wherever applicable.</p>
 <table>
@@ -575,11 +976,14 @@ v_{\text{śr}}=\frac{290}{19}
 </tbody>
 </table>
 <hr/>
+
 <h1>Part IV — Matura rozszerzona practice</h1>
 <p>These are original examination-style tasks, with proposed point allocations.</p>
+
 <h2>Zadanie 1 [F] — 3 pkt</h2>
 <p>Samochód porusza się przez pierwszą połowę drogi z szybkością 40 km/h, a przez drugą połowę z szybkością 80 km/h.</p>
 <p>Oblicz średnią szybkość samochodu na całej trasie. Wyprowadź odpowiedni wzór.</p>
+
 <h2>Zadanie 2 [F] — 4 pkt</h2>
 <p>Na wykresie przedstawiono zależność prędkości ciała od czasu.</p>
 <p>Oblicz:</p>
@@ -587,13 +991,16 @@ v_{\text{śr}}=\frac{290}{19}
 <p>b) Przemieszczenie po 16 sekundach.</p>
 <p>c) Całkowitą przebytą drogę.</p>
 <p>d) Średnią szybkość ciała.</p>
+
 <h2>Zadanie 3 [F] — 3 pkt</h2>
 <p>Ciało puszczono swobodnie z wysokości 125 m.</p>
 <p>Oblicz drogę przebytą przez ciało w ostatniej sekundzie spadania.</p>
 <p>Przyjmij <span data-tex="g=10\text{ m/s}^2">\(g=10\text{ m/s}^2\)</span>.</p>
+
 <h2>Zadanie 4 [MF] — 4 pkt</h2>
 <p>Z wysokości 20 m wyrzucono ciało pionowo w górę z szybkością początkową 15 m/s.</p>
 <p>Wyznacz maksymalną wysokość nad ziemią, czas lotu oraz szybkość w chwili uderzenia o ziemię.</p>
+
 <h2>Zadanie 5 [F] — 4 pkt</h2>
 <p>Z wysokości 80 m wyrzucono poziomo ciało z szybkością 15 m/s.</p>
 <p>Oblicz:</p>
@@ -601,10 +1008,12 @@ v_{\text{śr}}=\frac{290}{19}
 <p>b) Zasięg rzutu.</p>
 <p>c) Wartość pionowej składowej prędkości tuż przed uderzeniem o ziemię.</p>
 <p>d) Szybkość tuż przed uderzeniem o ziemię.</p>
+
 <h2>Zadanie 6 [MF] — 4 pkt</h2>
 <p>Dwa samochody poruszają się w tym samym kierunku. W chwili początkowej samochód B znajduje się 100 m przed samochodem A.</p>
 <p>Samochód A porusza się ze stałą szybkością 30 m/s. Samochód B rozpoczyna ruch ze spoczynku z przyspieszeniem 2 m/s².</p>
 <p>Wyznacz wszystkie chwile, w których samochody znajdują się w tym samym położeniu, przy założeniu nieograniczonego trwania opisanego ruchu.</p>
+
 <h2>Answer verification</h2>
 <p>{#each [{n:1,a:"160/3 km/h ≈ 53,33 km/h."},{n:2,a:"a=3 m/s²; przemieszczenie=80 m; droga=112 m; średnia szybkość=7 m/s."},{n:3,a:"45 m. Całkowity czas spadania wynosi 5 s, a droga w ostatniej sekundzie: 125−80=45 m."},{n:4,a:"Maksymalna wysokość: 31,25 m. Czas lotu: 4 s. Szybkość przy uderzeniu: 25 m/s."},{n:5,a:"Czas: 4 s. Zasięg: 60 m. Pionowa składowa: 40 m/s. Szybkość: 5√73 m/s ≈ 42,72 m/s."},{n:6,a:"30t=100+t². Rozwiązania: t=15−5√5 oraz t=15+5√5, czyli około 3,82 s i 26,18 s."}] as item}
 &lt;row align="center"&gt;
@@ -617,9 +1026,11 @@ v_{\text{śr}}=\frac{290}{19}
 &lt;/row&gt;
 {/each}</p>
 <hr/>
+
 <h1>Part V — Mastery assessment</h1>
 <p>{@body const competencies11=["Reference frames","Distance and displacement","Average speed and velocity","Instantaneous velocity","Acceleration and signed quantities","Uniform rectilinear motion","Constant-acceleration equations","Deriving motion equations","Interpreting motion graphs","Braking and stopping distance","Free fall","Vertical projectiles","Horizontal projectiles","Oblique projectiles","Multi-stage motion"]}
 {@body const [done11,setDone11]=DIL.useState([])}</p>
+
 <h2>Essential formula selection</h2>
 <table>
 <thead>
@@ -660,8 +1071,8 @@ v_{\text{śr}}=\frac{290}{19}
 </tbody>
 </table>
 <p>Historical CKE tasks were not independently verified for this lesson. Lesson 9 also remains incomplete, and its remaining trigonometric material must be recovered before we can claim complete curriculum coverage.</p>
+
 <h1>Next lesson</h1>
 <p><strong>Lesson 12 — Dynamics and Newton's laws [F]</strong></p>
-<p>&lt;AsyncImageGroup query={["Newton three laws of motion scientific educational diagrams","Atwood machine two masses pulley physics free body diagram","inclined plane friction forces physics free body diagram","elevator apparent weight normal force acceleration physics diagram"]} aspectRatio="4:3" layout="bento"/&gt;</p>
 <p>We will investigate inertia, mass, force, Newton's three laws, friction, tension, normal forces, connected bodies, pulleys, elevators, inertial reference frames and apparent weight.</p>
 <p>Kinematics describes motion. Dynamics explains its causes.</p>
