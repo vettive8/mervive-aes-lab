@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 import json,sys
 from bs4 import BeautifulSoup
 from import_lesson import import_file
@@ -80,6 +81,27 @@ names.update({
  16:('Geometria przestrzenna i stereometria','Spatial geometry and stereometry'),
  15:('Wektory i geometria analityczna','Vectors and analytic geometry'),
 })
+def check_continuation(soup, n):
+ elements=soup.select('h1,h2,h3,h4,h5,h6')
+ headings=[' '.join(h.stripped_strings) for h in elements]
+ expected=[rf'AES\s*[—–-]\s*Lesson {n}/170']+[rf'Part {part}\b.*' for part in 'I II III IV V VI VII VIII IX X'.split()]+[r'AES\s*[—–-]\s*Progress']
+ if n<170:expected.append(rf'Next lesson\s*[—–-]\s*Lesson {n+1}/170')
+ cursor=0
+ for pattern in expected:
+  while cursor<len(headings) and not re.fullmatch(pattern,headings[cursor],re.I):cursor+=1
+  if cursor==len(headings):raise ValueError(f'Incomplete lesson {n}: missing or out-of-order heading {pattern}')
+  if re.fullmatch(r'AES\s*[—–-]\s*Progress',headings[cursor],re.I):progress=elements[cursor]
+  cursor+=1
+ footer=' '.join(progress.find_all_next(string=True))
+ footer=re.split(r'Next lesson\s*[—–-]',footer,maxsplit=1,flags=re.I)[0]
+ if not re.search(rf'Entire integrated curriculum\s*[:—–-]?\s*{n}\s*/\s*170\b',footer,re.I):
+  raise ValueError(f'Incomplete lesson {n}: missing curriculum count in progress footer')
+
+# Validate the entire batch before replacing any saved lesson.
+for n in names:
+ p=d/f'lesson-{n}.html'
+ if n>=77 and p.exists():check_continuation(BeautifulSoup(p.read_text('utf-8-sig'),'html.parser'),n)
+
 for n,(pl,en) in names.items():
  p=d/f'lesson-{n}.html'
  if not p.exists():continue
