@@ -14,6 +14,7 @@ def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
 track_rows={'science/':ROWS}
+motion_scripts = ['circular-motion.js', 'torque-lab.js', 'centre-of-mass.js']
 for route,_,_ in tracks[1:]:
     track_rows[route]=json.loads((ROOT/'lessons'/route/'index.json').read_text('utf8'))
 
@@ -49,6 +50,8 @@ for path,pl,en in tracks:
         if path=='science/' and slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
         if path=='science/' and slug in {f'lesson-{n}' for n in range(8,80)}:
             content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
+        if path == 'math-physics/' and slug == 'lesson-17':
+            content += ''.join(f'<script defer src="/aes/{name}"></script>' for name in motion_scripts)
         nav=''
         for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
             if 0<=n<len(rows):nav+=card(path+rows[n]['slug']+'/',pl+' · '+rows[n]['pl'],en+' · '+rows[n]['en'])
@@ -58,7 +61,7 @@ for path,pl,en in tracks:
             prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
         body=card(path,'Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
         page(path+slug,r['pl'],body,True)
-for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js']:shutil.copy(ROOT/'src'/name,OUT/name)
+for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js',*motion_scripts]:shutil.copy(ROOT/'src'/name,OUT/name)
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')

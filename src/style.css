@@ -105,3 +105,34 @@ article .equation-block, article p:has(.katex-display) { max-width:none; margin:
 }
 .polynomial-examples > div { text-align: center; line-height: 1.35; }
 .polynomial-examples .lesson-plot { max-width: 160px; margin: 0 auto .35rem; }
+
+/* Keep a lesson's diagram, controls and measurements within one reading area. */
+.motion-lab {
+  container-type: inline-size;
+  max-width: 43rem;
+  margin: 1.3rem 0 2rem;
+  padding: clamp(.85rem, 2vw, 1.3rem);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.motion-lab h3 { margin: 0 0 .75rem; font-size: 1.1rem; }
+.motion-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1rem; }
+.motion-figure { margin: 0; min-width: 0; }
+.motion-figure > svg, svg.motion-figure { display: block; width: 100%; max-width: 16rem; max-height: 14rem; height: auto; margin: auto; }
+.motion-hint, .motion-figure figcaption { font-size: .84rem; line-height: 1.4; margin: .65rem 0 0; }
+.motion-controls { display: grid; gap: .7rem; min-width: 0; }
+.motion-controls label { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .1rem .5rem; font-size: .9rem; }
+.motion-controls output, .motion-results dd { font-variant-numeric: tabular-nums; }
+.motion-controls input[type=range] { grid-column: 1 / -1; width: 100%; height: 1.4rem; margin: 0; accent-color: var(--accent); }
+.motion-controls button { justify-self: start; padding: .3rem .85rem; }
+.circular-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem .65rem; font-size: .8rem; }
+.motion-results { display: flex; gap: .7rem 1.6rem; flex-wrap: wrap; padding-top: .75rem; margin: .8rem 0 0; border-top: 1px solid var(--line); }
+.motion-results dt { font-size: .82rem; }
+.motion-results dd { margin: .15rem 0 0; font-weight: 600; }
+@container (max-width: 28rem) {
+  .motion-layout { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+  .motion-figure > svg, svg.motion-figure { max-height: 11rem; }
+}
