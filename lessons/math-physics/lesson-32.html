@@ -1,0 +1,1470 @@
+<h1>AES — Lesson 32/33: Mathematical proofs, experiments and uncertainties</h1>
+<p>Dowody matematyczne, doświadczenia i niepewności pomiarowe — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 120–180 minutes.</p>
+<p>[M] — Mathematics<br/>
+[F] — Physics<br/>
+[MF] — Both disciplines<br/>
+[ADV] — Supplementary knowledge</p>
+<p>Mathematics establishes conclusions through deductive reasoning. Physics tests mathematical models against empirical observations.</p>
+<p>Understanding this distinction is fundamental to scientific research: a mathematical theorem can be proved, while a physical model must remain subject to experimental verification.</p>
+<h1>Part I — English</h1>
+<h2>1. Mathematical logic [M]</h2>
+<p>A mathematical proof demonstrates that a conclusion follows necessarily from accepted premises.</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="P\land Q">P\land Q</span></td>
+<td>P and Q</td>
+</tr>
+<tr>
+<td><span data-tex="P\lor Q">P\lor Q</span></td>
+<td>P or Q</td>
+</tr>
+<tr>
+<td><span data-tex="\neg P">\neg P</span></td>
+<td>Not P</td>
+</tr>
+<tr>
+<td><span data-tex="P\implies Q">P\implies Q</span></td>
+<td>P implies Q</td>
+</tr>
+<tr>
+<td><span data-tex="P\iff Q">P\iff Q</span></td>
+<td>P is equivalent to Q</td>
+</tr>
+<tr>
+<td><span data-tex="\forall">\forall</span></td>
+<td>For every</td>
+</tr>
+<tr>
+<td><span data-tex="\exists">\exists</span></td>
+<td>There exists</td>
+</tr>
+</tbody>
+</table>
+<p>An implication and its converse are not generally equivalent.</p>
+<p>For example, every integer divisible by 4 is divisible by 2. The converse is false: 6 is divisible by 2 but not by 4.</p>
+<p>A single counterexample disproves a universal mathematical statement. Testing many examples cannot, by itself, prove such a statement.</p>
+<h2>2. Direct proof [M]</h2>
+<p>Start with the assumptions and derive the required conclusion using valid transformations.</p>
+<p>Theorem: the sum of two odd integers is even.</p>
+<p>Let:</p>
+<p><span data-tex="a=2k+1,\qquad b=2l+1">a=2k+1,\qquad b=2l+1</span></p>
+<p>where <span data-tex="k,l\in\mathbb Z">k,l\in\mathbb Z</span>.</p>
+<p>Then:</p>
+<p><span data-tex="a+b=2k+2l+2=2(k+l+1)">a+b=2k+2l+2=2(k+l+1)</span></p>
+<p>Since <span data-tex="k+l+1">k+l+1</span> is an integer, the sum is divisible by 2.</p>
+<p>This proves the theorem for every pair of odd integers.</p>
+<h2>3. Proof by contradiction [M]</h2>
+<p>Assume the negation of the conclusion and demonstrate that it leads to a contradiction.</p>
+<h3>Example: irrationality of <span data-tex="\sqrt2">\sqrt2</span></h3>
+<p>Suppose:</p>
+<p><span data-tex="\sqrt2=\frac ab">\sqrt2=\frac ab</span></p>
+<p>where <span data-tex="a,b">a,b</span> are coprime positive integers.</p>
+<p>Squaring gives:</p>
+<p><span data-tex="a^2=2b^2">a^2=2b^2</span></p>
+<p>Therefore, <span data-tex="a^2">a^2</span> is even, so <span data-tex="a">a</span> is even.</p>
+<p>Write <span data-tex="a=2k">a=2k</span>:</p>
+<p><span data-tex="4k^2=2b^2">4k^2=2b^2</span></p>
+<p><span data-tex="b^2=2k^2">b^2=2k^2</span></p>
+<p>Hence <span data-tex="b">b</span> is also even.</p>
+<p>Both <span data-tex="a">a</span> and <span data-tex="b">b</span> are divisible by 2, contradicting their assumed coprimality.</p>
+<p><span data-tex="\boxed{\sqrt2\notin\mathbb Q}">\boxed{\sqrt2\notin\mathbb Q}</span></p>
+<h2>4. Proof by contraposition [M]</h2>
+<p>An implication is logically equivalent to its contrapositive:</p>
+<p><span data-tex="(P\implies Q)\iff(\neg Q\implies\neg P)">(P\implies Q)\iff(\neg Q\implies\neg P)</span></p>
+<p>Theorem: if <span data-tex="n^2">n^2</span> is even, then <span data-tex="n">n</span> is even.</p>
+<p>Prove the contrapositive. If <span data-tex="n">n</span> is odd:</p>
+<p><span data-tex="n=2k+1">n=2k+1</span></p>
+<p><span data-tex="n^2=4k^2+4k+1
+=2(2k^2+2k)+1">n^2=4k^2+4k+1
+=2(2k^2+2k)+1</span></p>
+<p>Thus <span data-tex="n^2">n^2</span> is odd.</p>
+<p>This proves the original implication.</p>
+<h2>5. Mathematical induction [M]</h2>
+<p>Mathematical induction proves statements indexed by natural numbers.</p>
+<p>The method requires a base case and an inductive step: assuming <span data-tex="P(k)">P(k)</span>, demonstrate <span data-tex="P(k+1)">P(k+1)</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 105","width":"100%"},[["call",["get",["arr",0,1,2,3,4,5],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",20,["*",52,["var","i"]]],"y":"30","width":"40","height":"45","rx":"4","fill":["?",["===",["var","i"],0],"#2563eb","#0d9488"],"fillOpacity":".15","stroke":["?",["===",["var","i"],0],"#2563eb","#0d9488"]},[]],["el","text",{"x":["+",40,["*",52,["var","i"]]],"y":"57","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["P(",["+",["var","i"],1],")"]],["?",["&lt;",["var","i"],5],["el","fragment",{},[["el","path",{"d":["str","M",["+",60,["*",52,["var","i"]]]," 52 h12 l-4 -4 m4 4 l-4 4"],"stroke":"currentColor","fill":"none"},[]]]],null]]]]],["el","text",{"x":"40","y":"20","fontSize":"11","textAnchor":"middle","fill":"#2563eb"},["Base"]],["el","text",{"x":"195","y":"96","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Each case establishes the next."]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Example: sum of the first <span data-tex="n">n</span> odd numbers</h3>
+<p>Prove:</p>
+<p><span data-tex="1+3+5+\cdots+(2n-1)=n^2">1+3+5+\cdots+(2n-1)=n^2</span></p>
+<p>Base case:</p>
+<p><span data-tex="n=1:\quad 1=1^2">n=1:\quad 1=1^2</span></p>
+<p>Inductive assumption:</p>
+<p><span data-tex="1+3+\cdots+(2k-1)=k^2">1+3+\cdots+(2k-1)=k^2</span></p>
+<p>Add the next odd number:</p>
+<p><span data-tex="k^2+(2k+1)=(k+1)^2">k^2+(2k+1)=(k+1)^2</span></p>
+<p>The statement follows by induction.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":2},[["el","title",{},["Geometrical induction"]],["el","svg",{"viewBox":"0 0 340 255","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["r"],["el","fragment",{},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["c"],["el","fragment",{},[["el","rect",{"x":["+",["-",170,["*",["var","square32"],12]],["*",["var","c"],24]],"y":["+",12,["*",["var","r"],24]],"width":"22","height":"22","rx":"2","fill":["get",["arr","#64748b","#2563eb","#0d9488","#b45309"],["%",["call",["get",["var","Math"],"max"],["var","r"],["var","c"]],4]],"fillOpacity":".8"},[]]]]]]]]]],["el","text",{"x":"170","y":"245","textAnchor":"middle","fontSize":"13","fill":"currentColor"},[["var","square32"]," × ",["var","square32"]," = ",["**",["var","square32"],2]," squares"]]]],["el","row",{},[["el","label",{},["Number of layers"]],["el","spacer",{},[]],["el","text",{},[["var","square32"]]]]],["el","slider",{"min":1,"max":9,"step":1,"value":["var","square32"],"onChange":["var","setSquare32"]},[]],["el","math",{"block":true,"value":["str",["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["+",["*",2,["var","i"]],1]]],"join"],"+"],"=",["**",["var","square32"],2]]},[]]]],"vars":[["square32",5,"setSquare32"]]}' data-widget-language="en"></figure>
+<p>For five layers, the successive additions are 1, 3, 5, 7 and 9 squares, giving 25 squares.</p>
+<p>Induction is a useful general proof technique; not every Matura proof requires it.</p>
+<h2>6. Algebraic inequalities [M]</h2>
+<p>The most useful inequality in elementary mathematics is:</p>
+<p><span data-tex="\boxed{x^2\geq0}">\boxed{x^2\geq0}</span></p>
+<p>Many difficult inequalities can be transformed into sums or products of nonnegative quantities.</p>
+<h3>Example: arithmetic and geometric means</h3>
+<p>For <span data-tex="a,b\geq0">a,b\geq0</span>:</p>
+<p><span data-tex="(\sqrt a-\sqrt b)^2\geq0">(\sqrt a-\sqrt b)^2\geq0</span></p>
+<p>Expand:</p>
+<p><span data-tex="a+b-2\sqrt{ab}\geq0">a+b-2\sqrt{ab}\geq0</span></p>
+<p>Hence:</p>
+<p><span data-tex="\boxed{\frac{a+b}{2}\geq\sqrt{ab}}">\boxed{\frac{a+b}{2}\geq\sqrt{ab}}</span></p>
+<p>Equality holds exactly when <span data-tex="a=b">a=b</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 185","width":"100%"},[["el","path",{"d":"M25 155 H315 M25 155 V12","stroke":"currentColor","opacity":".45"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","a",["/",["*",4,["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",290,["var","i"]],200]],",",["-",155,["/",["*",40,["+",["var","a"],1]],2]]]]]],"join"]," "],"stroke":"#2563eb","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","a",["/",["*",4,["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",290,["var","i"]],200]],",",["-",155,["*",40,["call",["get",["var","Math"],"sqrt"],["var","a"]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"97.5","cy":"115","r":"4","fill":"#d97706"},[]],["el","text",{"x":"105","y":"107","fontSize":"11","fill":"#d97706"},["Equality"]],["el","text",{"x":"210","y":"47","fontSize":"12","fill":"#2563eb"},["(a+1)/2"]],["el","text",{"x":"240","y":"91","fontSize":"12","fill":"#0d9488"},["√a"]],["el","text",{"x":"170","y":"180","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["a, with b = 1"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The arithmetic mean never lies below the geometric mean.</p>
+<p>Other powerful techniques include completing the square, factorization, studying the sign of a derivative and applying known inequalities.</p>
+<h2>7. Geometrical proof [M]</h2>
+<p>Consider a right triangle with legs <span data-tex="a,b">a,b</span> and hypotenuse <span data-tex="c">c</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["el","rect",{"x":"70","y":"15","width":"200","height":"200","stroke":"currentColor","strokeWidth":"1.5","fill":"none"},[]],["el","path",{"d":"M70 15 H190 L70 95 Z M270 15 V135 L190 15 Z M270 215 H150 L270 135 Z M70 215 V95 L150 215 Z","fill":"#2563eb","fillOpacity":".17","stroke":"#2563eb"},[]],["el","path",{"d":"M190 15 L270 135 L150 215 L70 95 Z","fill":"#0d9488","fillOpacity":".2","stroke":"#0d9488","strokeWidth":"2"},[]],["el","text",{"x":"130","y":"12","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["a"]],["el","text",{"x":"230","y":"12","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["b"]],["el","text",{"x":"170","y":"120","textAnchor":"middle","fontSize":"22","fill":"#0d9488"},["c²"]],["el","text",{"x":"170","y":"232","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Outer square: (a+b)²"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The large square contains four identical right triangles and a central square.</p>
+<p><span data-tex="(a+b)^2=4\frac{ab}{2}+c^2">(a+b)^2=4\frac{ab}{2}+c^2</span></p>
+<p>Expanding:</p>
+<p><span data-tex="a^2+2ab+b^2=2ab+c^2">a^2+2ab+b^2=2ab+c^2</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{a^2+b^2=c^2}">\boxed{a^2+b^2=c^2}</span></p>
+<p>A geometrical proof can use area relationships, similarity, congruence, angle relationships or analytical coordinates.</p>
+<p>The diagram supports the argument, but the logical relationships establish the proof.</p>
+<h2>8. Dimensional analysis [MF]</h2>
+<p>Every physically meaningful equation must be dimensionally consistent.</p>
+<p>The principal mechanical dimensions are mass <span data-tex="M">M</span>, length <span data-tex="L">L</span> and time <span data-tex="T">T</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Dimensions</th>
+<th>SI unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Velocity</td>
+<td><span data-tex="LT^{-1}">LT^{-1}</span></td>
+<td>m/s</td>
+</tr>
+<tr>
+<td>Acceleration</td>
+<td><span data-tex="LT^{-2}">LT^{-2}</span></td>
+<td>m/s²</td>
+</tr>
+<tr>
+<td>Force</td>
+<td><span data-tex="MLT^{-2}">MLT^{-2}</span></td>
+<td>N</td>
+</tr>
+<tr>
+<td>Energy</td>
+<td><span data-tex="ML^2T^{-2}">ML^2T^{-2}</span></td>
+<td>J</td>
+</tr>
+<tr>
+<td>Power</td>
+<td><span data-tex="ML^2T^{-3}">ML^2T^{-3}</span></td>
+<td>W</td>
+</tr>
+<tr>
+<td>Pressure</td>
+<td><span data-tex="ML^{-1}T^{-2}">ML^{-1}T^{-2}</span></td>
+<td>Pa</td>
+</tr>
+</tbody>
+</table>
+<p>Example: suppose the period of a mathematical pendulum depends on its length <span data-tex="l">l</span> and gravitational acceleration <span data-tex="g">g</span>:</p>
+<p><span data-tex="T_p=C l^\alpha g^\beta">T_p=C l^\alpha g^\beta</span></p>
+<p>Compare dimensions:</p>
+<p><span data-tex="[T]=L^{\alpha+\beta}T^{-2\beta}">[T]=L^{\alpha+\beta}T^{-2\beta}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="-2\beta=1,\quad \alpha+\beta=0">-2\beta=1,\quad \alpha+\beta=0</span></p>
+<p><span data-tex="\beta=-\frac12,\qquad\alpha=\frac12">\beta=-\frac12,\qquad\alpha=\frac12</span></p>
+<p>Thus:</p>
+<p><span data-tex="\boxed{T_p=C\sqrt{\frac lg}}">\boxed{T_p=C\sqrt{\frac lg}}</span></p>
+<p>Dimensional analysis determines the scaling relationship, but not the dimensionless constant <span data-tex="C">C</span>. The full physical derivation gives <span data-tex="C=2\pi">C=2\pi</span> for small oscillations.</p>
+<p>Dimensional consistency is necessary, but it does not prove that a physical formula is correct.</p>
+<h2>9. Experimental design [F]</h2>
+<p>A good experiment isolates the relationship being investigated.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":1},[["call",["get",["arr",["obj",{"n":"1","t":"Hypothesis","d":"Predict a measurable relationship."}],["obj",{"n":"2","t":"Experimental design","d":"Select independent, dependent and controlled variables."}],["obj",{"n":"3","t":"Measurements","d":"Collect observations using suitable instruments."}],["obj",{"n":"4","t":"Analysis","d":"Calculate uncertainties, construct graphs and compare models."}],["obj",{"n":"5","t":"Conclusion","d":"Determine what the evidence supports and what remains uncertain."}]],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"start","gap":3},[["el","box",{"size":"32px","background":"surface-tertiary","radius":"md","align":"center","justify":"center"},[["el","text",{"weight":"medium"},[["get",["var","p"],"n"]]]]],["el","box",{"flex":1,"gap":1},["**",["get",["var","p"],"t"],"**",["el","caption",{},[["get",["var","p"],"d"]]]]]]],["?",["!==",["get",["var","p"],"n"],"5"],["el","fragment",{},[["el","divider",{},[]]]],null]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>For an experiment investigating Hooke's law:</p>
+<table>
+<thead>
+<tr>
+<th>Variable type</th>
+<th>Quantity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Independent</td>
+<td>Applied force <span data-tex="F">F</span></td>
+</tr>
+<tr>
+<td>Dependent</td>
+<td>Spring extension <span data-tex="x">x</span></td>
+</tr>
+<tr>
+<td>Controlled</td>
+<td>Spring, temperature, measurement procedure</td>
+</tr>
+</tbody>
+</table>
+<p>The hypothesis is:</p>
+<p><span data-tex="F=kx">F=kx</span></p>
+<p>A graph of <span data-tex="F(x)">F(x)</span> should be approximately linear within the spring's elastic range.</p>
+<h2>10. Measurement uncertainty [F]</h2>
+<p>A measurement is incomplete without information about its uncertainty.</p>
+<p><span data-tex="\boxed{x=x_m\pm\Delta x}">\boxed{x=x_m\pm\Delta x}</span></p>
+<p>Example:</p>
+<p><span data-tex="l=(20.0\pm0.1)\text{ cm}">l=(20.0\pm0.1)\text{ cm}</span></p>
+<p>Here the stated measurement interval extends from 19.9 cm to 20.1 cm.</p>
+<p>Relative uncertainty:</p>
+<p><span data-tex="\boxed{\delta_x=\frac{\Delta x}{|x_m|}}">\boxed{\delta_x=\frac{\Delta x}{|x_m|}}</span></p>
+<p>Percentage uncertainty:</p>
+<p><span data-tex="\boxed{\delta_x[\%]=100\frac{\Delta x}{|x_m|}}">\boxed{\delta_x[\%]=100\frac{\Delta x}{|x_m|}}</span></p>
+<p>For the previous measurement:</p>
+<p><span data-tex="\delta_l=\frac{0.1}{20.0}\cdot100\%">\delta_l=\frac{0.1}{20.0}\cdot100\%</span></p>
+<p><span data-tex="\boxed{\delta_l=0.5\%}">\boxed{\delta_l=0.5\%}</span></p>
+<p>The appropriate uncertainty depends on the instrument, measurement procedure and stated uncertainty convention. A digital instrument's display resolution is not necessarily its total measurement uncertainty.</p>
+<h2>11. Accuracy, precision and systematic errors [F]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["call",["get",["arr",["obj",{"dx":0,"dy":0,"s":5,"t":"Accurate and precise"}],["obj",{"dx":25,"dy":["-",18],"s":5,"t":"Precise but biased"}],["obj",{"dx":0,"dy":0,"s":24,"t":"Accurate on average, imprecise"}],["obj",{"dx":18,"dy":["-",16],"s":24,"t":"Biased and imprecise"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 150 135","width":"100%"},[["call",["get",["arr",15,30,45,59],"map"],["fn",["r"],["el","fragment",{},[["el","circle",{"cx":"75","cy":"67","r":["var","r"],"fill":"none","stroke":"currentColor","opacity":".3"},[]]]]]],["el","circle",{"cx":"75","cy":"67","r":"3","fill":"currentColor"},[]],["call",["get",["arr",["arr",["-",0.8],0.2],["arr",0.7,0.4],["arr",0.3,["-",0.9]],["arr",["-",0.2],0.7],["arr",0.1,["-",0.2]]],"map"],["fn",["q"],["el","fragment",{},[["el","circle",{"cx":["+",["+",75,["get",["var","p"],"dx"]],["*",["get",["var","p"],"s"],["get",["var","q"],0]]],"cy":["+",["+",67,["get",["var","p"],"dy"]],["*",["get",["var","p"],"s"],["get",["var","q"],1]]],"r":"4","fill":"#0d9488"},[]]]]]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Random errors produce variation between repeated measurements. Systematic errors produce persistent bias.</p>
+<p>Repeated measurements can reduce the influence of independent random fluctuations, but do not automatically eliminate systematic errors.</p>
+<p>The standard error of the mean for independent observations is estimated by:</p>
+<p><span data-tex="\boxed{u_{\bar x}=\frac{s}{\sqrt n}}">\boxed{u_{\bar x}=\frac{s}{\sqrt n}}</span></p>
+<p>where <span data-tex="s">s</span> is the sample standard deviation.</p>
+<p>This connects directly with Lesson 30.</p>
+<h2>12. Propagation of uncertainty [MF]</h2>
+<p>For small absolute uncertainty bounds, conservative first-order estimates are:</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Uncertainty estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="z=x+y">z=x+y</span></td>
+<td><span data-tex="\Delta z\approx\Delta x+\Delta y">\Delta z\approx\Delta x+\Delta y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x-y">z=x-y</span></td>
+<td><span data-tex="\Delta z\approx\Delta x+\Delta y">\Delta z\approx\Delta x+\Delta y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=xy">z=xy</span></td>
+<td><span data-tex="\delta_z\approx\delta_x+\delta_y">\delta_z\approx\delta_x+\delta_y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x/y">z=x/y</span></td>
+<td><span data-tex="\delta_z\approx\delta_x+\delta_y">\delta_z\approx\delta_x+\delta_y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x^n">z=x^n</span></td>
+<td><span data-tex="\delta_z\approx |n|\delta_x">\delta_z\approx |n|\delta_x</span></td>
+</tr>
+</tbody>
+</table>
+<p>For a function of one variable:</p>
+<p><span data-tex="\Delta y\approx|f'(x)|\Delta x">\Delta y\approx|f'(x)|\Delta x</span></p>
+<p>These are linearized bounds, not general formulas for combining statistical standard uncertainties.</p>
+<p>For independent standard uncertainties, contributions are normally combined in quadrature. For example, for <span data-tex="z=xy">z=xy</span>:</p>
+<p><span data-tex="\frac{u_z}{|z|}\approx
+\sqrt{\left(\frac{u_x}{x}\right)^2+
+\left(\frac{u_y}{y}\right)^2}">\frac{u_z}{|z|}\approx
+\sqrt{\left(\frac{u_x}{x}\right)^2+
+\left(\frac{u_y}{y}\right)^2}</span></p>
+<h3>Pendulum uncertainty laboratory</h3>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Experimental determination of gravity"]],["el","row",{},[["el","label",{},["Pendulum length"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","ell32"],"toFixed"],2]," m"]]]],["el","slider",{"min":0.5,"max":2,"step":0.05,"value":["var","ell32"],"onChange":["var","setEll32"]},[]],["el","row",{},[["el","label",{},["Measured period"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","period32"],"toFixed"],2]," s"]]]],["el","slider",{"min":1.4,"max":3,"step":0.05,"value":["var","period32"],"onChange":["var","setPeriod32"]},[]],["el","row",{},[["el","label",{},["Length uncertainty"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["*",["var","uncL32"],1000],"toFixed"],0]," mm"]]]],["el","slider",{"min":0.001,"max":0.02,"step":0.001,"value":["var","uncL32"],"onChange":["var","setUncL32"]},[]],["el","row",{},[["el","label",{},["Period uncertainty"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","uncT32"],"toFixed"],3]," s"]]]],["el","slider",{"min":0.005,"max":0.1,"step":0.005,"value":["var","uncT32"],"onChange":["var","setUncT32"]},[]],["el","caption",{},["Estimated gravitational acceleration"]],["el","title",{"size":"2xl"},[["call",["get",["var","g32"],"toFixed"],3]," ± ",["call",["get",["var","ug32"],"toFixed"],3]," m/s²"]],["el","caption",{},["Relative uncertainty: ",["call",["get",["/",["*",100,["var","ug32"]],["var","g32"]],"toFixed"],2],"%. Conservative first-order propagation."]]]],"vars":[["ell32",1,"setEll32"],["period32",2,"setPeriod32"],["uncL32",0.005,"setUncL32"],["uncT32",0.02,"setUncT32"],["g32",["/",["*",["*",4,["**",["get",["var","Math"],"PI"],2]],["var","ell32"]],["**",["var","period32"],2]]],["ug32",["*",["var","g32"],["+",["/",["var","uncL32"],["var","ell32"]],["/",["*",2,["var","uncT32"]],["var","period32"]]]]]]}' data-widget-language="en"></figure>
+<p>Initial inputs:</p>
+<p><span data-tex="l=(1.000\pm0.005)\text{ m}">l=(1.000\pm0.005)\text{ m}</span></p>
+<p><span data-tex="T_p=(2.000\pm0.020)\text{ s}">T_p=(2.000\pm0.020)\text{ s}</span></p>
+<p><span data-tex="g=\frac{4\pi^2l}{T_p^2}\approx9.870\text{ m/s}^2">g=\frac{4\pi^2l}{T_p^2}\approx9.870\text{ m/s}^2</span></p>
+<p><span data-tex="\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T_p}{T_p}">\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T_p}{T_p}</span></p>
+<p><span data-tex="=0.005+2(0.01)=0.025">=0.005+2(0.01)=0.025</span></p>
+<p><span data-tex="\Delta g\approx0.247\text{ m/s}^2">\Delta g\approx0.247\text{ m/s}^2</span></p>
+<p>Rounded appropriately:</p>
+<p><span data-tex="\boxed{g=(9.87\pm0.25)\text{ m/s}^2}">\boxed{g=(9.87\pm0.25)\text{ m/s}^2}</span></p>
+<p>The uncertainty contribution from period measurement is twice its relative uncertainty because the period is squared in the denominator.</p>
+<h2>13. Graphical linearization [MF]</h2>
+<p>Many nonlinear physical relationships become linear after transforming one or both variables.</p>
+<table>
+<thead>
+<tr>
+<th>Physical law</th>
+<th>Variables to plot</th>
+<th>Gradient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="F=kx">F=kx</span></td>
+<td><span data-tex="F">F</span> versus <span data-tex="x">x</span></td>
+<td><span data-tex="k">k</span></td>
+</tr>
+<tr>
+<td><span data-tex="U=RI">U=RI</span></td>
+<td><span data-tex="U">U</span> versus <span data-tex="I">I</span></td>
+<td><span data-tex="R">R</span></td>
+</tr>
+<tr>
+<td><span data-tex="T_p^2=4\pi^2l/g">T_p^2=4\pi^2l/g</span></td>
+<td><span data-tex="T_p^2">T_p^2</span> versus <span data-tex="l">l</span></td>
+<td><span data-tex="4\pi^2/g">4\pi^2/g</span></td>
+</tr>
+<tr>
+<td><span data-tex="s=at^2/2">s=at^2/2</span>, from rest</td>
+<td><span data-tex="s">s</span> versus <span data-tex="t^2">t^2</span></td>
+<td><span data-tex="a/2">a/2</span></td>
+</tr>
+<tr>
+<td><span data-tex="F=GMm/r^2">F=GMm/r^2</span></td>
+<td><span data-tex="F">F</span> versus <span data-tex="1/r^2">1/r^2</span></td>
+<td><span data-tex="GMm">GMm</span></td>
+</tr>
+<tr>
+<td><span data-tex="N=N_0e^{-\lambda t}">N=N_0e^{-\lambda t}</span></td>
+<td><span data-tex="\ln(N/N_0)">\ln(N/N_0)</span> versus <span data-tex="t">t</span></td>
+<td><span data-tex="-\lambda">-\lambda</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Length (m)","series":["arr",["obj",{"dataKey":"t","label":"Period (s)"}]],"data":["arr",["obj",{"l":0.25,"t":1.003}],["obj",{"l":0.5,"t":1.419}],["obj",{"l":1,"t":2.006}],["obj",{"l":1.5,"t":2.457}],["obj",{"l":2,"t":2.837}]]}]},[]],["el","caption",{},["Original pendulum relationship."]]]],["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Length (m)","series":["arr",["obj",{"dataKey":"t","label":"Period squared (s²)"}]],"data":["arr",["obj",{"l":0.25,"t":1.006}],["obj",{"l":0.5,"t":2.012}],["obj",{"l":1,"t":4.024}],["obj",{"l":1.5,"t":6.036}],["obj",{"l":2,"t":8.048}]]}]},[]],["el","caption",{},["Linearized relationship."]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>These are theoretical data for <span data-tex="g=9.81\text{ m/s}^2">g=9.81\text{ m/s}^2</span>, rounded for illustration.</p>
+<p>Linearization allows physical constants to be estimated from the slope and intercept of an experimental graph.</p>
+<h2>14. Regression, residuals and model verification [MF/ADV]</h2>
+<p>A straight-line model has the form:</p>
+<p><span data-tex="y=ax+b">y=ax+b</span></p>
+<p>The least-squares method minimizes:</p>
+<p><span data-tex="\boxed{S=\sum_{i=1}^{n}(y_i-ax_i-b)^2}">\boxed{S=\sum_{i=1}^{n}(y_i-ax_i-b)^2}</span></p>
+<p>Each difference between an observed value and a model prediction is called a residual.</p>
+<p>A well-fitted line does not necessarily establish a correct physical theory. Different models may explain the same limited observations.</p>
+<p>A scientific conclusion should account for uncertainty, assumptions, competing explanations and the range over which the model has actually been tested.</p>
+<p>This is the foundation of experimental physics, scientific machine learning and empirical research.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 32/33: Dowody matematyczne, doświadczenia i niepewności pomiarowe</h1>
+<p>Matematyka pozwala wyprowadzać wnioski na podstawie przyjętych założeń. Fizyka wykorzystuje matematykę do tworzenia modeli, których zgodność z rzeczywistością sprawdzamy eksperymentalnie.</p>
+<h2>1. Logika matematyczna [M]</h2>
+<p>Dowód matematyczny wykazuje, że określona teza wynika logicznie z przyjętych założeń.</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Znaczenie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="P\land Q">P\land Q</span></td>
+<td>Koniunkcja</td>
+</tr>
+<tr>
+<td><span data-tex="P\lor Q">P\lor Q</span></td>
+<td>Alternatywa</td>
+</tr>
+<tr>
+<td><span data-tex="\neg P">\neg P</span></td>
+<td>Negacja</td>
+</tr>
+<tr>
+<td><span data-tex="P\implies Q">P\implies Q</span></td>
+<td>Implikacja</td>
+</tr>
+<tr>
+<td><span data-tex="P\iff Q">P\iff Q</span></td>
+<td>Równoważność</td>
+</tr>
+<tr>
+<td><span data-tex="\forall">\forall</span></td>
+<td>Dla każdego</td>
+</tr>
+<tr>
+<td><span data-tex="\exists">\exists</span></td>
+<td>Istnieje</td>
+</tr>
+</tbody>
+</table>
+<p>Implikacja nie jest automatycznie równoważna implikacji odwrotnej.</p>
+<p>Każda liczba całkowita podzielna przez 4 jest podzielna przez 2. Nie każda liczba podzielna przez 2 jest podzielna przez 4.</p>
+<p>Liczba 6 stanowi kontrprzykład dla implikacji odwrotnej.</p>
+<h2>2. Dowód bezpośredni [M]</h2>
+<p>Wyprowadzamy tezę bezpośrednio z założeń.</p>
+<p>Twierdzenie: suma dwóch liczb całkowitych nieparzystych jest parzysta.</p>
+<p><span data-tex="a=2k+1,\qquad b=2l+1">a=2k+1,\qquad b=2l+1</span></p>
+<p><span data-tex="a+b=2(k+l+1)">a+b=2(k+l+1)</span></p>
+<p>Ponieważ <span data-tex="k+l+1\in\mathbb Z">k+l+1\in\mathbb Z</span>, suma jest podzielna przez 2.</p>
+<p>Tym samym udowodniliśmy twierdzenie.</p>
+<h2>3. Dowód nie wprost [M]</h2>
+<p>Zakładamy zaprzeczenie tezy i wykazujemy sprzeczność.</p>
+<p>Udowodnijmy niewymierność <span data-tex="\sqrt2">\sqrt2</span>.</p>
+<p>Załóżmy:</p>
+<p><span data-tex="\sqrt2=\frac ab">\sqrt2=\frac ab</span></p>
+<p>gdzie <span data-tex="a,b">a,b</span> są względnie pierwszymi dodatnimi liczbami całkowitymi.</p>
+<p><span data-tex="a^2=2b^2">a^2=2b^2</span></p>
+<p>Zatem <span data-tex="a">a</span> jest parzyste. Podstawiamy <span data-tex="a=2k">a=2k</span>:</p>
+<p><span data-tex="4k^2=2b^2">4k^2=2b^2</span></p>
+<p><span data-tex="b^2=2k^2">b^2=2k^2</span></p>
+<p>Liczba <span data-tex="b">b</span> również jest parzysta.</p>
+<p>Otrzymujemy sprzeczność z założeniem względnej pierwszości <span data-tex="a">a</span> i <span data-tex="b">b</span>.</p>
+<p><span data-tex="\boxed{\sqrt2\notin\mathbb Q}">\boxed{\sqrt2\notin\mathbb Q}</span></p>
+<h2>4. Dowód przez kontrapozycję [M]</h2>
+<p><span data-tex="(P\implies Q)\iff(\neg Q\implies\neg P)">(P\implies Q)\iff(\neg Q\implies\neg P)</span></p>
+<p>Twierdzenie: jeżeli <span data-tex="n^2">n^2</span> jest parzyste, to <span data-tex="n">n</span> jest parzyste.</p>
+<p>Jeżeli <span data-tex="n">n</span> jest nieparzyste:</p>
+<p><span data-tex="n=2k+1">n=2k+1</span></p>
+<p><span data-tex="n^2=2(2k^2+2k)+1">n^2=2(2k^2+2k)+1</span></p>
+<p>Kwadrat liczby nieparzystej jest nieparzysty. Udowodniliśmy kontrapozycję, a tym samym twierdzenie wyjściowe.</p>
+<h2>5. Indukcja matematyczna [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 105","width":"100%"},[["call",["get",["arr",0,1,2,3,4,5],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",20,["*",52,["var","i"]]],"y":"30","width":"40","height":"45","rx":"4","fill":["?",["===",["var","i"],0],"#2563eb","#0d9488"],"fillOpacity":".15","stroke":["?",["===",["var","i"],0],"#2563eb","#0d9488"]},[]],["el","text",{"x":["+",40,["*",52,["var","i"]]],"y":"57","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["P(",["+",["var","i"],1],")"]],["?",["&lt;",["var","i"],5],["el","fragment",{},[["el","path",{"d":["str","M",["+",60,["*",52,["var","i"]]]," 52 h12 l-4 -4 m4 4 l-4 4"],"stroke":"currentColor","fill":"none"},[]]]],null]]]]],["el","text",{"x":"40","y":"20","fontSize":"10","textAnchor":"middle","fill":"#2563eb"},["Początek"]],["el","text",{"x":"195","y":"96","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Krok indukcyjny"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Indukcja matematyczna wymaga udowodnienia przypadku początkowego oraz wykazania, że prawdziwość twierdzenia dla <span data-tex="n=k">n=k</span> pociąga za sobą jego prawdziwość dla <span data-tex="n=k+1">n=k+1</span>.</p>
+<p>Przykład:</p>
+<p><span data-tex="1+3+5+\cdots+(2n-1)=n^2">1+3+5+\cdots+(2n-1)=n^2</span></p>
+<p>Dla <span data-tex="n=1">n=1</span> zależność jest prawdziwa.</p>
+<p>Zakładamy:</p>
+<p><span data-tex="1+3+\cdots+(2k-1)=k^2">1+3+\cdots+(2k-1)=k^2</span></p>
+<p>Dodajemy kolejny wyraz:</p>
+<p><span data-tex="k^2+2k+1=(k+1)^2">k^2+2k+1=(k+1)^2</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":2},[["el","title",{},["Geometryczna interpretacja indukcji"]],["el","svg",{"viewBox":"0 0 340 255","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["r"],["el","fragment",{},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["c"],["el","fragment",{},[["el","rect",{"x":["+",["-",170,["*",["var","square32"],12]],["*",["var","c"],24]],"y":["+",12,["*",["var","r"],24]],"width":"22","height":"22","rx":"2","fill":["get",["arr","#64748b","#2563eb","#0d9488","#b45309"],["%",["call",["get",["var","Math"],"max"],["var","r"],["var","c"]],4]],"fillOpacity":".8"},[]]]]]]]]]],["el","text",{"x":"170","y":"245","textAnchor":"middle","fontSize":"13","fill":"currentColor"},[["var","square32"]," × ",["var","square32"]," = ",["**",["var","square32"],2]," kwadratów"]]]],["el","row",{},[["el","label",{},["Liczba warstw"]],["el","spacer",{},[]],["el","text",{},[["var","square32"]]]]],["el","slider",{"min":1,"max":9,"step":1,"value":["var","square32"],"onChange":["var","setSquare32"]},[]],["el","math",{"block":true,"value":["str",["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","square32"]}],["fn",["_","i"],["+",["*",2,["var","i"]],1]]],"join"],"+"],"=",["**",["var","square32"],2]]},[]]]],"vars":[["square32",5,"setSquare32"]]}' data-widget-language="pl"></figure>
+<p>Dla pięciu warstw:</p>
+<p><span data-tex="1+3+5+7+9=25">1+3+5+7+9=25</span></p>
+<h2>6. Dowodzenie nierówności [M]</h2>
+<p>Podstawowa własność:</p>
+<p><span data-tex="\boxed{x^2\geq0}">\boxed{x^2\geq0}</span></p>
+<p>Dla <span data-tex="a,b\geq0">a,b\geq0</span>:</p>
+<p><span data-tex="(\sqrt a-\sqrt b)^2\geq0">(\sqrt a-\sqrt b)^2\geq0</span></p>
+<p><span data-tex="a+b-2\sqrt{ab}\geq0">a+b-2\sqrt{ab}\geq0</span></p>
+<p>Otrzymujemy nierówność pomiędzy średnią arytmetyczną i geometryczną:</p>
+<p><span data-tex="\boxed{\frac{a+b}{2}\geq\sqrt{ab}}">\boxed{\frac{a+b}{2}\geq\sqrt{ab}}</span></p>
+<p>Równość zachodzi wtedy i tylko wtedy, gdy <span data-tex="a=b">a=b</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["el","path",{"d":"M25 145 H315 M25 145 V12","stroke":"currentColor","opacity":".45"},[]],["el","path",{"d":"M25 127.5 L315 57.5","stroke":"#2563eb","strokeWidth":"2.5"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",290,["var","i"]],200]],",",["-",145,["*",35,["call",["get",["var","Math"],"sqrt"],["/",["*",4,["var","i"]],200]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"97.5","cy":"110","r":"4","fill":"#d97706"},[]],["el","text",{"x":"105","y":"101","fontSize":"11","fill":"#d97706"},["Równość"]],["el","text",{"x":"235","y":"48","fontSize":"12","fill":"#2563eb"},["Średnia arytm."]],["el","text",{"x":"235","y":"92","fontSize":"12","fill":"#0d9488"},["Średnia geom."]],["el","text",{"x":"170","y":"170","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["a, przy b = 1"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Najważniejsze techniki: rozkład na czynniki, wyłączanie wspólnego czynnika, dopełnianie kwadratu, badanie znaku pochodnej i wykorzystanie znanych nierówności.</p>
+<p>W przypadku nierówności ostrych należy dodatkowo wykazać, że równość jest niemożliwa przy danych założeniach.</p>
+<h2>7. Dowody geometryczne [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["el","rect",{"x":"70","y":"15","width":"200","height":"200","stroke":"currentColor","strokeWidth":"1.5","fill":"none"},[]],["el","path",{"d":"M70 15 H190 L70 95 Z M270 15 V135 L190 15 Z M270 215 H150 L270 135 Z M70 215 V95 L150 215 Z","fill":"#2563eb","fillOpacity":".17","stroke":"#2563eb"},[]],["el","path",{"d":"M190 15 L270 135 L150 215 L70 95 Z","fill":"#0d9488","fillOpacity":".2","stroke":"#0d9488","strokeWidth":"2"},[]],["el","text",{"x":"130","y":"12","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["a"]],["el","text",{"x":"230","y":"12","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["b"]],["el","text",{"x":"170","y":"120","textAnchor":"middle","fontSize":"22","fill":"#0d9488"},["c²"]],["el","text",{"x":"170","y":"232","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Pole dużego kwadratu: (a+b)²"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Duży kwadrat składa się z czterech jednakowych trójkątów prostokątnych oraz wewnętrznego kwadratu o boku <span data-tex="c">c</span>.</p>
+<p><span data-tex="(a+b)^2=4\frac{ab}{2}+c^2">(a+b)^2=4\frac{ab}{2}+c^2</span></p>
+<p><span data-tex="a^2+2ab+b^2=2ab+c^2">a^2+2ab+b^2=2ab+c^2</span></p>
+<p><span data-tex="\boxed{a^2+b^2=c^2}">\boxed{a^2+b^2=c^2}</span></p>
+<p>Jest to geometryczny dowód twierdzenia Pitagorasa.</p>
+<h2>8. Analiza wymiarowa [MF]</h2>
+<p>Każde poprawne równanie fizyczne musi być zgodne wymiarowo.</p>
+<table>
+<thead>
+<tr>
+<th>Wielkość</th>
+<th>Wymiar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prędkość</td>
+<td><span data-tex="LT^{-1}">LT^{-1}</span></td>
+</tr>
+<tr>
+<td>Przyspieszenie</td>
+<td><span data-tex="LT^{-2}">LT^{-2}</span></td>
+</tr>
+<tr>
+<td>Siła</td>
+<td><span data-tex="MLT^{-2}">MLT^{-2}</span></td>
+</tr>
+<tr>
+<td>Energia</td>
+<td><span data-tex="ML^2T^{-2}">ML^2T^{-2}</span></td>
+</tr>
+<tr>
+<td>Moc</td>
+<td><span data-tex="ML^2T^{-3}">ML^2T^{-3}</span></td>
+</tr>
+<tr>
+<td>Ciśnienie</td>
+<td><span data-tex="ML^{-1}T^{-2}">ML^{-1}T^{-2}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Zakładamy zależność okresu wahadła od długości oraz przyspieszenia grawitacyjnego:</p>
+<p><span data-tex="T_p=Cl^\alpha g^\beta">T_p=Cl^\alpha g^\beta</span></p>
+<p>Porównujemy wymiary:</p>
+<p><span data-tex="T=L^{\alpha+\beta}T^{-2\beta}">T=L^{\alpha+\beta}T^{-2\beta}</span></p>
+<p>Otrzymujemy układ:</p>
+<p><span data-tex="\begin{cases}
+\alpha+\beta=0\\
+-2\beta=1
+\end{cases}">\begin{cases}
+\alpha+\beta=0\\
+-2\beta=1
+\end{cases}</span></p>
+<p><span data-tex="\boxed{T_p=C\sqrt{\frac lg}}">\boxed{T_p=C\sqrt{\frac lg}}</span></p>
+<p>Analiza wymiarowa nie pozwala wyznaczyć bezwymiarowej stałej <span data-tex="C">C</span>. Z pełnego modelu wahadła dla małych wychyleń wynika <span data-tex="C=2\pi">C=2\pi</span>.</p>
+<h2>9. Projektowanie doświadczeń [F]</h2>
+<section class="gallery"><figure><img alt="Force-Extension Graphs | OCR A Level Physics Revision Notes 2015" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ZecVQAHYjRsxc9bnd6XNiTiCRn0LBR4_PqWu29Nmywu3cqGHUmyD5wiTKdkKTWpZ39PbdsS-bdUxu6Xchkp4dwZaplz6UFfyFy48wMSN3Mtqt1SXyv2R-4ErG23DUQSg_1bwURX-rlWyOwakbwt7AiMEFyJKn4oAzGCKogv-8Td1Rom2_O3WKui-R7aqPtMF?purpose=fullsize"/><figcaption><a href="https://www.savemyexams.com/a-level/physics/ocr/17/revision-notes/3-forces-and-motion/3-7-materials/3-7-3-force-extension-graphs/" rel="noopener noreferrer">Force-Extension Graphs | OCR A Level Physics Revision Notes 2015</a></figcaption></figure><figure><img alt="Hooke's Law | Teaching Resources" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/FQ73BSy-puUZTR-zG6x-9ZONb81Nha65Lg5Z4SSWXN6T4NPzLKTUzuuecPWfoM2_ORgdye6cYI44Gai56NZQHle1ytkgeoG9NBbBfFyv0sm3r4_pG9SsgGf0U_hhXg7JAkU_zcnxNc0iESBiC3u0Tzs7eqjU7NxQ5_UDMzTQdnLA8y22vKAt3TOmj82ikdpi?purpose=fullsize"/><figcaption><a href="https://www.tes.com/teaching-resource/hooke-s-law-13388994" rel="noopener noreferrer">Hooke's Law | Teaching Resources</a></figcaption></figure><figure><img alt="Povzetek" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/8k4MkWzstt6GnBXYS0B8bOM-KQXmbgwWtYJU9MtrmVD-sbJz_YfFQcJrZyYZILTqX7uZAxJJcH3vL3jplX1pc3Odq3Xim6mpiYwEgxNtELm3jjfoIinefSfuWy9gBXM3rt5tAfa_1V_mgx-PMVyiD1OkjR5UMwnNrguqzNMT624ZqFniBO_P4GJZYfWZR0F2?purpose=fullsize"/><figcaption><a href="https://eucbeniki.sio.si/fizika8/218/index3.html" rel="noopener noreferrer">Povzetek</a></figcaption></figure><figure><img alt="required practicals - p2 Flashcards | Quizlet" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/XSj3YEnLhCITkWPIGYC_W5rG37mWRfrh1ElwFW_jugg1mGsGPwObyFV2Peg8ilm28Zp_sa0eHrL8_egNi1h9yfr-IfI_40KQMkHsC0VCPh__iAdb1SDx2pAzjkDlzhlYIVW0LLcU01YktUibBzyFzrquBZBjEDOXqzGbdqEwBcW83RoothT1NfkX-tM9k4Vz?purpose=fullsize"/><figcaption><a href="https://quizlet.com/gb/1012486238/required-practicals-p2-flash-cards/" rel="noopener noreferrer">required practicals - p2 Flashcards | Quizlet</a></figcaption></figure><figure><img alt="OLCreate: OpenSTEM Africa: Ghana: Background (Simple harmonic motion) | OLCreate" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/RTZtK5e5uYCkVchVnn_oZD9cjAAUwqJMucGGEU-Cf2BOnqZv1jjZyL-rzeslwweNttIqM5Y78qtisrZBsueoyh1emrJsecFffWkLEz6Cqr_4383zxtEvQe4kLhtZjUbN1k_eAt_uYKADY7is_vp5XPgBLIsx4FbLmpiigHrwTctDOIfeL1x_cuvzbO2MkhxX?purpose=fullsize"/><figcaption><a href="https://www.open.edu/openlearncreate/mod/page/view.php?id=191453" rel="noopener noreferrer">OLCreate: OpenSTEM Africa: Ghana: Background (Simple harmonic motion) | OLCreate</a></figcaption></figure><figure><img alt="Springs Set - Arbor Scientific" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/qn1Hx8DICvn_MuvC3zTsQzBHNeU4FT18vP7pz2gDgL-giQKWlblOFB7Swf82_vj4F5jCIaWbDp17VKECfA-eeeakqZNp-E1QSfZ6XO_TfMuyGo-7vJiz2tqBFGvT-lXdUv5SerA2fYhdMYhA34lu82Uyz46Bv_cS54mmm4gNxQE3vc1hpJXAQmKus_8-c7zC?purpose=fullsize"/><figcaption><a href="https://www.arborsci.com/products/springs-set" rel="noopener noreferrer">Springs Set - Arbor Scientific</a></figcaption></figure><figure><img alt="Project Links | Forced Spring Mass Module" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/MTq8FT2NiFslGpmn-k8mOfOqFqYeHIsuvhfwhL3vrLIMro4z-hf_cceg1wWt0ZP9KdA5zYqSoXkpp_GUWnOmWPhmSr60A32I_WZp96y9H6UBeoAumoYmV9Evv4GV8I9RTLlmtS2nHTVGKcPVbIeg5P_hY-OlGL3q35GwMtcMZ0bRq_VVh6YVimrbkyxErOR4?purpose=fullsize"/><figcaption><a href="https://www.ibiblio.org/links/devmodules/forcedsm/html/physicalmod_spring_discuss1.html" rel="noopener noreferrer">Project Links | Forced Spring Mass Module</a></figcaption></figure><figure><img alt="1.2 La medida de las fuerzas | PAC_FI - U1 T3: Fuerzas y movimientos: Dinámica" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/1OryEdiMmEF56hJMQK79NIT3lgtddulCqniu9Brnayb7L7HTepr5wqt436aPxFofyRbp6gYjKMOHH89PSFacgrBam7w05YiKgf_nyKOcXCRQqD0XBUQO-lJASJ-JO_6VNksmqVnHfOD8x-4o6ES-RCft_zfPaj8OaPTaFNDvByN5tGIKGzfZqfGq5LPQyJIL?purpose=fullsize"/><figcaption><a href="https://edea.juntadeandalucia.es/bancorecursos/file/4788ff36-c8d9-416e-80b6-48e5433e8664/1/es-an_2020062312_9202940.zip/12_la_medida_de_las_fuerzas.html?temp.hb=true&amp;temp.hn=true" rel="noopener noreferrer">1.2 La medida de las fuerzas | PAC_FI - U1 T3: Fuerzas y movimientos: Dinámica</a></figcaption></figure><figure><img alt="Physics hook w14-l27 | PPTX" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/hpt7VOym-9gp-XlBe9jcf3KEEzuUuoAUyXacHdzk6WUJu26M3zcrpIHCm0WIXIR-d4IDl9uQSxnEhIjYdiofL60ocI87pS32ssqpdH95T_tHDkM_fhHsvtqDby_sABFhsDVJkt1KiG6R5Nk8pymQkYq-N6p2ngein2VdZNYg21BMuSxTIMSH4_5oXAW74Bhe?purpose=fullsize"/><figcaption><a href="https://www.slideshare.net/slideshow/physics-hook-w14l27/250827687" rel="noopener noreferrer">Physics hook w14-l27 | PPTX</a></figcaption></figure></section>
+<p>Dla doświadczenia sprawdzającego prawo Hooke'a:</p>
+<table>
+<thead>
+<tr>
+<th>Rodzaj zmiennej</th>
+<th>Wielkość</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Niezależna</td>
+<td>Przyłożona siła</td>
+</tr>
+<tr>
+<td>Zależna</td>
+<td>Wydłużenie sprężyny</td>
+</tr>
+<tr>
+<td>Kontrolowana</td>
+<td>Rodzaj sprężyny, temperatura, sposób pomiaru</td>
+</tr>
+</tbody>
+</table>
+<p>Hipoteza:</p>
+<p><span data-tex="F=kx">F=kx</span></p>
+<p>W granicach stosowalności prawa Hooke'a oczekujemy zależności liniowej.</p>
+<p>Należy dobrać zakres pomiarów, wykonać powtórzenia, oszacować niepewność, sporządzić wykres oraz porównać wyniki z przewidywaniami modelu.</p>
+<h2>10. Niepewność pomiarowa [F]</h2>
+<p>Wynik pomiaru zapisujemy wraz z niepewnością:</p>
+<p><span data-tex="\boxed{x=x_m\pm\Delta x}">\boxed{x=x_m\pm\Delta x}</span></p>
+<p>Przykład:</p>
+<p><span data-tex="l=(20{,}0\pm0{,}1)\text{ cm}">l=(20{,}0\pm0{,}1)\text{ cm}</span></p>
+<p>Niepewność względna:</p>
+<p><span data-tex="\delta_x=\frac{\Delta x}{|x_m|}">\delta_x=\frac{\Delta x}{|x_m|}</span></p>
+<p>Niepewność procentowa:</p>
+<p><span data-tex="\boxed{\delta_x[\%]=100\frac{\Delta x}{|x_m|}}">\boxed{\delta_x[\%]=100\frac{\Delta x}{|x_m|}}</span></p>
+<p>Dla powyższego przykładu:</p>
+<p><span data-tex="\boxed{\delta_l=0{,}5\%}">\boxed{\delta_l=0{,}5\%}</span></p>
+<p>Rozdzielczość przyrządu nie jest automatycznie równa jego całkowitej niepewności pomiarowej.</p>
+<h2>11. Dokładność, precyzja i błędy systematyczne [F]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["call",["get",["arr",["obj",{"dx":0,"dy":0,"s":5,"t":"Dokładne i precyzyjne"}],["obj",{"dx":25,"dy":["-",18],"s":5,"t":"Precyzyjne z przesunięciem"}],["obj",{"dx":0,"dy":0,"s":24,"t":"Mało precyzyjne"}],["obj",{"dx":18,"dy":["-",16],"s":24,"t":"Mało dokładne i precyzyjne"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 150 135","width":"100%"},[["call",["get",["arr",15,30,45,59],"map"],["fn",["r"],["el","fragment",{},[["el","circle",{"cx":"75","cy":"67","r":["var","r"],"fill":"none","stroke":"currentColor","opacity":".3"},[]]]]]],["el","circle",{"cx":"75","cy":"67","r":"3","fill":"currentColor"},[]],["call",["get",["arr",["arr",["-",0.8],0.2],["arr",0.7,0.4],["arr",0.3,["-",0.9]],["arr",["-",0.2],0.7],["arr",0.1,["-",0.2]]],"map"],["fn",["q"],["el","fragment",{},[["el","circle",{"cx":["+",["+",75,["get",["var","p"],"dx"]],["*",["get",["var","p"],"s"],["get",["var","q"],0]]],"cy":["+",["+",67,["get",["var","p"],"dy"]],["*",["get",["var","p"],"s"],["get",["var","q"],1]]],"r":"4","fill":"#0d9488"},[]]]]]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Błędy przypadkowe powodują rozrzut wyników pomiarów.</p>
+<p>Błędy systematyczne powodują trwałe przesunięcie wyników względem wartości odniesienia.</p>
+<p>Zwiększenie liczby niezależnych pomiarów może zmniejszać niepewność średniej wynikającą z efektów przypadkowych:</p>
+<p><span data-tex="u_{\bar x}=\frac{s}{\sqrt n}">u_{\bar x}=\frac{s}{\sqrt n}</span></p>
+<p>Nie usuwa jednak automatycznie błędów systematycznych.</p>
+<h2>12. Propagacja niepewności [MF]</h2>
+<p>Dla małych niepewności granicznych stosujemy przybliżenia pierwszego rzędu:</p>
+<table>
+<thead>
+<tr>
+<th>Działanie</th>
+<th>Niepewność</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="z=x+y">z=x+y</span></td>
+<td><span data-tex="\Delta z\approx\Delta x+\Delta y">\Delta z\approx\Delta x+\Delta y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x-y">z=x-y</span></td>
+<td><span data-tex="\Delta z\approx\Delta x+\Delta y">\Delta z\approx\Delta x+\Delta y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=xy">z=xy</span></td>
+<td><span data-tex="\delta_z\approx\delta_x+\delta_y">\delta_z\approx\delta_x+\delta_y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x/y">z=x/y</span></td>
+<td><span data-tex="\delta_z\approx\delta_x+\delta_y">\delta_z\approx\delta_x+\delta_y</span></td>
+</tr>
+<tr>
+<td><span data-tex="z=x^n">z=x^n</span></td>
+<td><span data-tex="\delta_z\approx |n|\delta_x">\delta_z\approx |n|\delta_x</span></td>
+</tr>
+</tbody>
+</table>
+<p>Dla funkcji jednej zmiennej:</p>
+<p><span data-tex="\Delta y\approx|f'(x)|\Delta x">\Delta y\approx|f'(x)|\Delta x</span></p>
+<p>Niezależne niepewności standardowe łączymy natomiast zazwyczaj metodą sumy kwadratów odpowiednich składników.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Doświadczalne wyznaczanie przyspieszenia ziemskiego"]],["el","row",{},[["el","label",{},["Długość wahadła"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","ell32"],"toFixed"],2]," m"]]]],["el","slider",{"min":0.5,"max":2,"step":0.05,"value":["var","ell32"],"onChange":["var","setEll32"]},[]],["el","row",{},[["el","label",{},["Okres drgań"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","period32"],"toFixed"],2]," s"]]]],["el","slider",{"min":1.4,"max":3,"step":0.05,"value":["var","period32"],"onChange":["var","setPeriod32"]},[]],["el","row",{},[["el","label",{},["Niepewność długości"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["*",["var","uncL32"],1000],"toFixed"],0]," mm"]]]],["el","slider",{"min":0.001,"max":0.02,"step":0.001,"value":["var","uncL32"],"onChange":["var","setUncL32"]},[]],["el","row",{},[["el","label",{},["Niepewność okresu"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","uncT32"],"toFixed"],3]," s"]]]],["el","slider",{"min":0.005,"max":0.1,"step":0.005,"value":["var","uncT32"],"onChange":["var","setUncT32"]},[]],["el","caption",{},["Wyznaczone przyspieszenie wraz z przybliżoną niepewnością"]],["el","title",{"size":"2xl"},[["call",["get",["var","g32"],"toFixed"],3]," ± ",["call",["get",["var","ug32"],"toFixed"],3]," m/s²"]]]],"vars":[["ell32",1,"setEll32"],["period32",2,"setPeriod32"],["uncL32",0.005,"setUncL32"],["uncT32",0.02,"setUncT32"],["g32",["/",["*",["*",4,["**",["get",["var","Math"],"PI"],2]],["var","ell32"]],["**",["var","period32"],2]]],["ug32",["*",["var","g32"],["+",["/",["var","uncL32"],["var","ell32"]],["/",["*",2,["var","uncT32"]],["var","period32"]]]]]]}' data-widget-language="pl"></figure>
+<p>Dla:</p>
+<p><span data-tex="l=(1{,}000\pm0{,}005)\text{ m}">l=(1{,}000\pm0{,}005)\text{ m}</span></p>
+<p><span data-tex="T_p=(2{,}000\pm0{,}020)\text{ s}">T_p=(2{,}000\pm0{,}020)\text{ s}</span></p>
+<p>otrzymujemy:</p>
+<p><span data-tex="g=\frac{4\pi^2l}{T_p^2}\approx9{,}870\text{ m/s}^2">g=\frac{4\pi^2l}{T_p^2}\approx9{,}870\text{ m/s}^2</span></p>
+<p><span data-tex="\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T_p}{T_p}
+=0{,}025">\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T_p}{T_p}
+=0{,}025</span></p>
+<p><span data-tex="\boxed{g=(9{,}87\pm0{,}25)\text{ m/s}^2}">\boxed{g=(9{,}87\pm0{,}25)\text{ m/s}^2}</span></p>
+<h2>13. Linearyzacja zależności fizycznych [MF]</h2>
+<table>
+<thead>
+<tr>
+<th>Zależność</th>
+<th>Wykres</th>
+<th>Współczynnik kierunkowy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="F=kx">F=kx</span></td>
+<td><span data-tex="F(x)">F(x)</span></td>
+<td><span data-tex="k">k</span></td>
+</tr>
+<tr>
+<td><span data-tex="U=RI">U=RI</span></td>
+<td><span data-tex="U(I)">U(I)</span></td>
+<td><span data-tex="R">R</span></td>
+</tr>
+<tr>
+<td><span data-tex="T_p^2=4\pi^2l/g">T_p^2=4\pi^2l/g</span></td>
+<td><span data-tex="T_p^2(l)">T_p^2(l)</span></td>
+<td><span data-tex="4\pi^2/g">4\pi^2/g</span></td>
+</tr>
+<tr>
+<td><span data-tex="s=at^2/2">s=at^2/2</span></td>
+<td><span data-tex="s(t^2)">s(t^2)</span></td>
+<td><span data-tex="a/2">a/2</span></td>
+</tr>
+<tr>
+<td><span data-tex="F=GMm/r^2">F=GMm/r^2</span></td>
+<td><span data-tex="F(1/r^2)">F(1/r^2)</span></td>
+<td><span data-tex="GMm">GMm</span></td>
+</tr>
+<tr>
+<td><span data-tex="N=N_0e^{-\lambda t}">N=N_0e^{-\lambda t}</span></td>
+<td><span data-tex="\ln(N/N_0)(t)">\ln(N/N_0)(t)</span></td>
+<td><span data-tex="-\lambda">-\lambda</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Długość (m)","series":["arr",["obj",{"dataKey":"t","label":"Okres (s)"}]],"data":["arr",["obj",{"l":0.25,"t":1.003}],["obj",{"l":0.5,"t":1.419}],["obj",{"l":1,"t":2.006}],["obj",{"l":1.5,"t":2.457}],["obj",{"l":2,"t":2.837}]]}]},[]],["el","caption",{},["Zależność pierwotna."]]]],["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Długość (m)","series":["arr",["obj",{"dataKey":"t","label":"Kwadrat okresu (s²)"}]],"data":["arr",["obj",{"l":0.25,"t":1.006}],["obj",{"l":0.5,"t":2.012}],["obj",{"l":1,"t":4.024}],["obj",{"l":1.5,"t":6.036}],["obj",{"l":2,"t":8.048}]]}]},[]],["el","caption",{},["Zależność po linearyzacji."]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Linearyzacja umożliwia wyznaczanie stałych fizycznych na podstawie współczynnika kierunkowego oraz wyrazu wolnego prostej.</p>
+<h2>14. Regresja i weryfikacja modeli [MF/ADV]</h2>
+<p>Model liniowy:</p>
+<p><span data-tex="y=ax+b">y=ax+b</span></p>
+<p>Metoda najmniejszych kwadratów minimalizuje sumę kwadratów odchyleń wyników pomiarów od przewidywań modelu:</p>
+<p><span data-tex="S=\sum_{i=1}^{n}(y_i-ax_i-b)^2">S=\sum_{i=1}^{n}(y_i-ax_i-b)^2</span></p>
+<p>Różnice pomiędzy wartościami zaobserwowanymi a przewidywanymi nazywamy resztami.</p>
+<p>Dobre dopasowanie modelu do danych nie jest wystarczającym dowodem poprawności teorii fizycznej. Należy uwzględniać niepewności, alternatywne modele, założenia i zakres przeprowadzonych doświadczeń.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Is the converse of every true implication true?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>How many counterexamples are needed to disprove a universal claim?</td>
+</tr>
+<tr>
+<td>3</td>
+<td>What are the two essential stages of mathematical induction?</td>
+</tr>
+<tr>
+<td>4</td>
+<td>When does equality hold in the arithmetic–geometric mean inequality?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Determine the dimensions of momentum.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Calculate relative uncertainty for <span data-tex="20\pm0.2">20\pm0.2</span> cm.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Can repeated measurements eliminate systematic bias?</td>
+</tr>
+<tr>
+<td>8</td>
+<td>How does standard error change when sample size quadruples?</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Determine the relative uncertainty of <span data-tex="x^3">x^3</span> when <span data-tex="x">x</span> has 2% uncertainty.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>What is the gradient of a graph of <span data-tex="T_p^2">T_p^2</span> against pendulum length?</td>
+</tr>
+</tbody>
+</table>
+<h3>Answers / Odpowiedzi</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>No</td>
+</tr>
+<tr>
+<td>2</td>
+<td>One</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Base case and inductive step</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="a=b">a=b</span></td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="MLT^{-1}">MLT^{-1}</span></td>
+</tr>
+<tr>
+<td>6</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Not automatically</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Halves, assuming independent observations</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Approximately 6%</td>
+</tr>
+<tr>
+<td>10</td>
+<td><span data-tex="4\pi^2/g">4\pi^2/g</span></td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<h2>Historical task 1 — May 2025, Mathematics</h2>
+<p>Formuła 2015, zadanie 6 — 3 pkt.</p>
+<p>For positive real numbers <span data-tex="a,b">a,b</span>, with <span data-tex="b\neq a/2">b\neq a/2</span>, prove:</p>
+<p><span data-tex="(a+2b)^3&gt;8a^2b+16ab^2">(a+2b)^3&gt;8a^2b+16ab^2</span></p>
+<p>The same problem appeared as task 2 in Formuła 2023 and task 6 in Formuła 2015. <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-maj-rozszerzony-cke/zadanie/2/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a> <a href="https://matematykagryzie.pl/arkusze/matura-rozszerzona/maj-2025-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com#page=7" rel="noopener noreferrer">matematykagryzie.pl</a></p>
+<h3>Complete solution</h3>
+<p>Move the right-hand expression to the left:</p>
+<p><span data-tex="(a+2b)^3-8a^2b-16ab^2">(a+2b)^3-8a^2b-16ab^2</span></p>
+<p>Factor:</p>
+<p><span data-tex="=(a+2b)[(a+2b)^2-8ab]">=(a+2b)[(a+2b)^2-8ab]</span></p>
+<p>Expand the expression inside brackets:</p>
+<p><span data-tex="=(a+2b)(a^2-4ab+4b^2)">=(a+2b)(a^2-4ab+4b^2)</span></p>
+<p><span data-tex="=\boxed{(a+2b)(a-2b)^2}">=\boxed{(a+2b)(a-2b)^2}</span></p>
+<p>Since <span data-tex="a,b&gt;0">a,b&gt;0</span>:</p>
+<p><span data-tex="a+2b&gt;0">a+2b&gt;0</span></p>
+<p>Since <span data-tex="b\neq a/2">b\neq a/2</span>:</p>
+<p><span data-tex="(a-2b)^2&gt;0">(a-2b)^2&gt;0</span></p>
+<p>The product is strictly positive, proving the inequality.</p>
+<p>Practice scoring: correct transformation (1), factorization (1), justification of strict positivity (1).</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","text",{"color":"secondary","size":"sm"},["Source: ",["el","MerviveSlot",{"slot":"0"},[]],"."]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><a href="https://matematykamatura.edu.pl/arkusze/matura-2025-maj-rozszerzony-cke/zadanie/2/?utm_source=chatgpt.com" rel="noopener noreferrer">Published examination reproduction and solution</a></div></figure>
+<h2>Historical tasks 2–3 — June 2024, Physics</h2>
+<p>13 June 2024 — Formuła 2015, zadania 9.1–9.2 — 6 pkt.</p>
+<p>Students measured battery terminal voltage at five different currents to determine the electromotive force and internal resistance. Voltage uncertainty was 0.3 V; current measurements were treated as exact. <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">naukagryzie.pl</a></p>
+<table>
+<thead>
+<tr>
+<th>Current (A)</th>
+<th>Voltage (V)</th>
+<th>Uncertainty (V)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.5</td>
+<td>8.8</td>
+<td>±0.3</td>
+</tr>
+<tr>
+<td>4.0</td>
+<td>7.6</td>
+<td>±0.3</td>
+</tr>
+<tr>
+<td>6.0</td>
+<td>7.3</td>
+<td>±0.3</td>
+</tr>
+<tr>
+<td>8.5</td>
+<td>6.3</td>
+<td>±0.3</td>
+</tr>
+<tr>
+<td>10.5</td>
+<td>5.9</td>
+<td>±0.3</td>
+</tr>
+</tbody>
+</table>
+<h3>Zadanie 9.1 — 2 pkt</h3>
+<p>Plot the measurement points and voltage uncertainty bars. Draw a best-fitting straight line.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 265","width":"100%"},[["call",["get",["arr",5,6,7,8,9,10],"map"],["fn",["u"],["el","fragment",{},[["el","line",{"x1":"40","x2":"320","y1":["-",230,["*",["-",["var","u"],5],42]],"y2":["-",230,["*",["-",["var","u"],5],42]],"stroke":"currentColor","opacity":".12"},[]],["el","text",{"x":"32","y":["-",234,["*",["-",["var","u"],5],42]],"fontSize":"11","textAnchor":"end","fill":"currentColor"},[["var","u"]]]]]]],["call",["get",["arr",0,2,4,6,8,10,12],"map"],["fn",["i"],["el","fragment",{},[["el","line",{"x1":["+",40,["/",["*",280,["var","i"]],12]],"x2":["+",40,["/",["*",280,["var","i"]],12]],"y1":"20","y2":"230","stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":["+",40,["/",["*",280,["var","i"]],12]],"y":"247","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","i"]]]]]]],["el","path",{"d":"M40 20 V230 H320","stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","path",{"d":"M40 62 L320 213.2","stroke":"#0d9488","strokeWidth":"2.3","fill":"none"},[]],["call",["get",["arr",["arr",1.5,8.8],["arr",4,7.6],["arr",6,7.3],["arr",8.5,6.3],["arr",10.5,5.9]],"map"],["fn",["p"],["el","fragment",{},[["el","path",{"d":["str","M",["+",40,["/",["*",280,["get",["var","p"],0]],12]]," ",["-",["-",230,["*",["-",["get",["var","p"],1],5],42]],12.6]," v25.2 m-5 0 h10 M",["+",35,["/",["*",280,["get",["var","p"],0]],12]]," ",["-",["-",230,["*",["-",["get",["var","p"],1],5],42]],12.6]," h10"],"stroke":"#2563eb","strokeWidth":"1.5","fill":"none"},[]],["el","circle",{"cx":["+",40,["/",["*",280,["get",["var","p"],0]],12]],"cy":["-",230,["*",["-",["get",["var","p"],1],5],42]],"r":"4","fill":"#2563eb"},[]]]]]],["el","text",{"x":"40","y":"13","fontSize":"12","fill":"currentColor"},["U (V)"]],["el","text",{"x":"320","y":"262","fontSize":"12","textAnchor":"end","fill":"currentColor"},["I (A)"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The graph shows a suitable illustrative fitted line, <span data-tex="U=9-0.3I">U=9-0.3I</span>, passing through all five stated uncertainty intervals.</p>
+<p>Practice scoring: correct points and uncertainty bars (1), appropriate straight line (1).</p>
+<h3>Zadanie 9.2 — 4 pkt</h3>
+<p>The examination separately supplies two points from a student's fitted line:</p>
+<p><span data-tex="P_1=(5.0\text{ A},7.5\text{ V})">P_1=(5.0\text{ A},7.5\text{ V})</span></p>
+<p><span data-tex="P_2=(10.0\text{ A},6.0\text{ V})">P_2=(10.0\text{ A},6.0\text{ V})</span></p>
+<p>Calculate the battery's EMF and internal resistance.</p>
+<p>The physical model is:</p>
+<p><span data-tex="U=\mathcal E-Ir">U=\mathcal E-Ir</span></p>
+<p>Therefore:</p>
+<p><span data-tex="r=-\frac{\Delta U}{\Delta I}">r=-\frac{\Delta U}{\Delta I}</span></p>
+<p><span data-tex="r=-\frac{6.0-7.5}{10.0-5.0}">r=-\frac{6.0-7.5}{10.0-5.0}</span></p>
+<p><span data-tex="\boxed{r=0.30\ \Omega}">\boxed{r=0.30\ \Omega}</span></p>
+<p>Calculate the intercept:</p>
+<p><span data-tex="\mathcal E=U+Ir">\mathcal E=U+Ir</span></p>
+<p><span data-tex="\mathcal E=7.5+5\cdot0.3">\mathcal E=7.5+5\cdot0.3</span></p>
+<p><span data-tex="\boxed{\mathcal E=9.0\text{ V}}">\boxed{\mathcal E=9.0\text{ V}}</span></p>
+<p>Practice scoring: physical equation (1), method for determining both parameters (1), resistance (1), EMF (1).</p>
+<p>Source: <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com#page=22" rel="noopener noreferrer">June 2024 examination, pages 22–24</a>.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<h2>Zadanie 32.1 [M] — 3 pkt</h2>
+<p>Udowodnij, że dla każdej liczby rzeczywistej <span data-tex="x">x</span>:</p>
+<p><span data-tex="x^4+4x^2+5\geq4x+2">x^4+4x^2+5\geq4x+2</span></p>
+<h2>Zadanie 32.2 [M] — 3 pkt</h2>
+<p>Korzystając z indukcji matematycznej, udowodnij, że dla każdej dodatniej liczby naturalnej <span data-tex="n">n</span>:</p>
+<p><span data-tex="1+2+\cdots+n=\frac{n(n+1)}2">1+2+\cdots+n=\frac{n(n+1)}2</span></p>
+<h2>Zadanie 32.3 [M] — 3 pkt</h2>
+<p>Udowodnij, że iloczyn trzech kolejnych liczb całkowitych jest podzielny przez 6.</p>
+<h2>Zadanie 32.4 [MF] — 3 pkt</h2>
+<p>Zakładając, że szybkość orbitalna satelity zależy od stałej grawitacji <span data-tex="G">G</span>, masy planety <span data-tex="M">M</span> i promienia orbity <span data-tex="r">r</span>, wyprowadź metodą analizy wymiarowej zależność:</p>
+<p><span data-tex="v=C\sqrt{\frac{GM}{r}}">v=C\sqrt{\frac{GM}{r}}</span></p>
+<p>Stała <span data-tex="C">C</span> jest bezwymiarowa.</p>
+<h2>Zadanie 32.5 [MF] — 4 pkt</h2>
+<p>Zmierzono masę oraz objętość jednorodnego ciała:</p>
+<p><span data-tex="m=(200\pm2)\text{ g}">m=(200\pm2)\text{ g}</span></p>
+<p><span data-tex="V=(50.0\pm0.5)\text{ cm}^3">V=(50.0\pm0.5)\text{ cm}^3</span></p>
+<p>Oblicz gęstość, jej przybliżoną niepewność względną i bezwzględną metodą graniczną. Zapisz odpowiednio zaokrąglony wynik.</p>
+<h2>Zadanie 32.6 [MF] — 4 pkt</h2>
+<p>W doświadczeniu badającym prawo Hooke'a otrzymano:</p>
+<table>
+<thead>
+<tr>
+<th>Extension (cm)</th>
+<th>Force (N)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>Oblicz współczynnik sprężystości w N/m, przewidywaną siłę dla wydłużenia 7 cm, energię potencjalną sprężystości przy wydłużeniu 5 cm oraz uzasadnij, czy wyniki są zgodne z prawem Hooke'a w badanym zakresie.</p>
+<h2>Zadanie 32.7 [MF] — 4 pkt</h2>
+<p>Wykonano pięć pomiarów okresu wahadła:</p>
+<p><span data-tex="1.98,\ 2.02,\ 2.00,\ 2.04,\ 1.96\text{ s}">1.98,\ 2.02,\ 2.00,\ 2.04,\ 1.96\text{ s}</span></p>
+<p>Oblicz średnią, skorygowane odchylenie standardowe z próby, błąd standardowy średniej i przyspieszenie grawitacyjne dla wahadła o długości dokładnie 1 m.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 32.1 — 3 pkt</h2>
+<p>Subtract the right-hand side:</p>
+<p><span data-tex="x^4+4x^2+5-4x-2">x^4+4x^2+5-4x-2</span></p>
+<p>Complete the square:</p>
+<p><span data-tex="=x^4+(2x-1)^2+2">=x^4+(2x-1)^2+2</span></p>
+<p>Since both squared terms are nonnegative:</p>
+<p><span data-tex="x^4+(2x-1)^2+2\geq2&gt;0">x^4+(2x-1)^2+2\geq2&gt;0</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{x^4+4x^2+5\geq4x+2}">\boxed{x^4+4x^2+5\geq4x+2}</span></p>
+<p>In fact, the inequality is strict for every real <span data-tex="x">x</span>.</p>
+<p>Scoring: rearrangement (1), completing the square (1), positivity justification (1).</p>
+<h2>Zadanie 32.2 — 3 pkt</h2>
+<p>Base case:</p>
+<p><span data-tex="1=\frac{1(1+1)}2">1=\frac{1(1+1)}2</span></p>
+<p>Assume:</p>
+<p><span data-tex="1+2+\cdots+k=\frac{k(k+1)}2">1+2+\cdots+k=\frac{k(k+1)}2</span></p>
+<p>Then:</p>
+<p><span data-tex="1+2+\cdots+k+(k+1)">1+2+\cdots+k+(k+1)</span></p>
+<p><span data-tex="=\frac{k(k+1)}2+(k+1)">=\frac{k(k+1)}2+(k+1)</span></p>
+<p><span data-tex="=\frac{(k+1)(k+2)}2">=\frac{(k+1)(k+2)}2</span></p>
+<p>This proves the formula for <span data-tex="k+1">k+1</span>, completing the induction.</p>
+<p>Scoring: base case (1), inductive assumption (1), valid inductive step and conclusion (1).</p>
+<h2>Zadanie 32.3 — 3 pkt</h2>
+<p>Three consecutive integers can be written as:</p>
+<p><span data-tex="n,\quad n+1,\quad n+2">n,\quad n+1,\quad n+2</span></p>
+<p>At least one is divisible by 2. Exactly one is divisible by 3.</p>
+<p>Their product is therefore divisible by both 2 and 3.</p>
+<p>Since 2 and 3 are coprime:</p>
+<p><span data-tex="\boxed{6\mid n(n+1)(n+2)}">\boxed{6\mid n(n+1)(n+2)}</span></p>
+<p>Scoring: divisibility by 2 (1), divisibility by 3 (1), conclusion using coprimality (1).</p>
+<h2>Zadanie 32.4 — 3 pkt</h2>
+<p>Assume:</p>
+<p><span data-tex="v=CG^\alpha M^\beta r^\gamma">v=CG^\alpha M^\beta r^\gamma</span></p>
+<p>The dimensions of <span data-tex="G">G</span> are:</p>
+<p><span data-tex="[G]=M^{-1}L^3T^{-2}">[G]=M^{-1}L^3T^{-2}</span></p>
+<p>Compare dimensions:</p>
+<p><span data-tex="LT^{-1}
+=M^{-\alpha+\beta}L^{3\alpha+\gamma}T^{-2\alpha}">LT^{-1}
+=M^{-\alpha+\beta}L^{3\alpha+\gamma}T^{-2\alpha}</span></p>
+<p>Thus:</p>
+<p><span data-tex="\begin{cases}
+-2\alpha=-1\\
+-\alpha+\beta=0\\
+3\alpha+\gamma=1
+\end{cases}">\begin{cases}
+-2\alpha=-1\\
+-\alpha+\beta=0\\
+3\alpha+\gamma=1
+\end{cases}</span></p>
+<p>Solving:</p>
+<p><span data-tex="\alpha=\frac12,\quad
+\beta=\frac12,\quad
+\gamma=-\frac12">\alpha=\frac12,\quad
+\beta=\frac12,\quad
+\gamma=-\frac12</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{v=C\sqrt{\frac{GM}{r}}}">\boxed{v=C\sqrt{\frac{GM}{r}}}</span></p>
+<p>Newtonian dynamics gives <span data-tex="C=1">C=1</span> for a circular orbit.</p>
+<p>Scoring: dimensional representation (1), exponent equations (1), final relationship (1).</p>
+<h2>Zadanie 32.5 — 4 pkt</h2>
+<p>Density:</p>
+<p><span data-tex="\rho=\frac mV=\frac{200}{50.0}">\rho=\frac mV=\frac{200}{50.0}</span></p>
+<p><span data-tex="\boxed{\rho=4.00\text{ g/cm}^3}">\boxed{\rho=4.00\text{ g/cm}^3}</span></p>
+<p>Relative uncertainty:</p>
+<p><span data-tex="\delta_\rho\approx
+\frac2{200}+\frac{0.5}{50}">\delta_\rho\approx
+\frac2{200}+\frac{0.5}{50}</span></p>
+<p><span data-tex="\boxed{\delta_\rho\approx2\%}">\boxed{\delta_\rho\approx2\%}</span></p>
+<p>Absolute uncertainty:</p>
+<p><span data-tex="\Delta\rho\approx4.00\cdot0.02">\Delta\rho\approx4.00\cdot0.02</span></p>
+<p><span data-tex="\boxed{\Delta\rho\approx0.08\text{ g/cm}^3}">\boxed{\Delta\rho\approx0.08\text{ g/cm}^3}</span></p>
+<p>Final result:</p>
+<p><span data-tex="\boxed{\rho=(4.00\pm0.08)\text{ g/cm}^3}">\boxed{\rho=(4.00\pm0.08)\text{ g/cm}^3}</span></p>
+<p>This is the linearized uncertainty estimate, not the exact interval obtained by evaluating all extreme input values.</p>
+<p>Scoring: density (1), relative uncertainty (1), absolute uncertainty (1), final notation (1).</p>
+<h2>Zadanie 32.6 — 4 pkt</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"x","xAxisScale":"linear","xAxisLabel":"Extension (cm)","series":["arr",["obj",{"dataKey":"f","label":"Force (N)"}]],"data":["arr",["obj",{"x":0,"f":0}],["obj",{"x":1,"f":2}],["obj",{"x":2,"f":4}],["obj",{"x":3,"f":6}],["obj",{"x":4,"f":8}],["obj",{"x":5,"f":10}],["obj",{"x":7,"f":14}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["The point at 7 cm is a model prediction, not a measured value."]],"vars":[]}' data-widget-language="en"></figure>
+<p>Spring constant:</p>
+<p><span data-tex="k=\frac{\Delta F}{\Delta x}
+=\frac{10-2}{0.05-0.01}">k=\frac{\Delta F}{\Delta x}
+=\frac{10-2}{0.05-0.01}</span></p>
+<p><span data-tex="\boxed{k=200\text{ N/m}}">\boxed{k=200\text{ N/m}}</span></p>
+<p>Predicted force:</p>
+<p><span data-tex="F=kx=200\cdot0.07">F=kx=200\cdot0.07</span></p>
+<p><span data-tex="\boxed{F=14\text{ N}}">\boxed{F=14\text{ N}}</span></p>
+<p>Elastic potential energy:</p>
+<p><span data-tex="E_p=\frac12kx^2">E_p=\frac12kx^2</span></p>
+<p><span data-tex="E_p=\frac12\cdot200\cdot0.05^2">E_p=\frac12\cdot200\cdot0.05^2</span></p>
+<p><span data-tex="\boxed{E_p=0.25\text{ J}}">\boxed{E_p=0.25\text{ J}}</span></p>
+<p>The supplied data are exactly proportional and therefore consistent with Hooke's law over the measured range. Its validity at 7 cm has not been experimentally established.</p>
+<p>Scoring: spring constant (1), prediction (1), energy (1), interpretation (1).</p>
+<h2>Zadanie 32.7 — 4 pkt</h2>
+<p>Mean period:</p>
+<p><span data-tex="\bar T=\frac{1.98+2.02+2+2.04+1.96}{5}">\bar T=\frac{1.98+2.02+2+2.04+1.96}{5}</span></p>
+<p><span data-tex="\boxed{\bar T=2.00\text{ s}}">\boxed{\bar T=2.00\text{ s}}</span></p>
+<p>Sum of squared deviations:</p>
+<p><span data-tex="0.0004+0.0004+0+0.0016+0.0016">0.0004+0.0004+0+0.0016+0.0016</span></p>
+<p><span data-tex="=0.0040\text{ s}^2">=0.0040\text{ s}^2</span></p>
+<p>Corrected sample standard deviation:</p>
+<p><span data-tex="s=\sqrt{\frac{0.004}{4}}">s=\sqrt{\frac{0.004}{4}}</span></p>
+<p><span data-tex="\boxed{s\approx0.03162\text{ s}}">\boxed{s\approx0.03162\text{ s}}</span></p>
+<p>Standard error:</p>
+<p><span data-tex="u_{\bar T}=\frac{s}{\sqrt5}">u_{\bar T}=\frac{s}{\sqrt5}</span></p>
+<p><span data-tex="\boxed{u_{\bar T}\approx0.01414\text{ s}}">\boxed{u_{\bar T}\approx0.01414\text{ s}}</span></p>
+<p>Gravitational acceleration:</p>
+<p><span data-tex="g=\frac{4\pi^2\cdot1}{2^2}">g=\frac{4\pi^2\cdot1}{2^2}</span></p>
+<p><span data-tex="\boxed{g\approx9.87\text{ m/s}^2}">\boxed{g\approx9.87\text{ m/s}^2}</span></p>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Laboratory 1 — Fitting physical models</h2>
+<p>Return to the historical June 2024 battery experiment.</p>
+<p>Adjust the two physical parameters and observe how the predicted straight line changes relative to the measured values.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interactive experimental model fitting"]],["el","svg",{"viewBox":"0 0 340 265","width":"100%"},[["el","defs",{},[["el","clipPath",{"id":"fit32"},[["el","rect",{"x":"40","y":"20","width":"280","height":"210"},[]]]]]],["call",["get",["arr",5,6,7,8,9,10],"map"],["fn",["u"],["el","fragment",{},[["el","line",{"x1":"40","x2":"320","y1":["-",230,["*",["-",["var","u"],5],42]],"y2":["-",230,["*",["-",["var","u"],5],42]],"stroke":"currentColor","opacity":".12"},[]],["el","text",{"x":"32","y":["-",234,["*",["-",["var","u"],5],42]],"fontSize":"11","textAnchor":"end","fill":"currentColor"},[["var","u"]]]]]]],["el","path",{"d":"M40 20 V230 H320","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","g",{"clipPath":"url(#fit32)"},[["el","path",{"d":["str","M40 ",["-",230,["*",["-",["var","intercept32"],5],42]]," L320 ",["-",230,["*",["-",["-",["var","intercept32"],["*",12,["var","slope32"]]],5],42]]],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["call",["get",["arr",["arr",1.5,8.8],["arr",4,7.6],["arr",6,7.3],["arr",8.5,6.3],["arr",10.5,5.9]],"map"],["fn",["p"],["el","fragment",{},[["el","line",{"x1":["+",40,["/",["*",280,["get",["var","p"],0]],12]],"x2":["+",40,["/",["*",280,["get",["var","p"],0]],12]],"y1":["-",["-",230,["*",["-",["get",["var","p"],1],5],42]],12.6],"y2":["+",["-",230,["*",["-",["get",["var","p"],1],5],42]],12.6],"stroke":"#2563eb","strokeWidth":"1.5"},[]],["el","circle",{"cx":["+",40,["/",["*",280,["get",["var","p"],0]],12]],"cy":["-",230,["*",["-",["get",["var","p"],1],5],42]],"r":"4","fill":["?",["&lt;=",["call",["get",["var","Math"],"abs"],["-",["get",["var","p"],1],["-",["var","intercept32"],["*",["var","slope32"],["get",["var","p"],0]]]]],0.30000001],"#2563eb","#dc2626"]},[]]]]]]]],["call",["get",["arr",0,2,4,6,8,10,12],"map"],["fn",["i"],["el","fragment",{},[["el","text",{"x":["+",40,["/",["*",280,["var","i"]],12]],"y":"247","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","i"]]]]]]],["el","text",{"x":"40","y":"13","fontSize":"12","fill":"currentColor"},["U (V)"]],["el","text",{"x":"320","y":"262","fontSize":"12","textAnchor":"end","fill":"currentColor"},["I (A)"]]]],["el","row",{},[["el","label",{},["Electromotive force ℰ"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","intercept32"],"toFixed"],2]," V"]]]],["el","slider",{"min":8,"max":10,"step":0.05,"value":["var","intercept32"],"onChange":["var","setIntercept32"]},[]],["el","row",{},[["el","label",{},["Internal resistance r"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","slope32"],"toFixed"],2]," Ω"]]]],["el","slider",{"min":0.1,"max":0.5,"step":0.01,"value":["var","slope32"],"onChange":["var","setSlope32"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Sum of squared residuals"]],["el","title",{"size":"lg"},[["call",["get",["call",["get",["arr",["arr",1.5,8.8],["arr",4,7.6],["arr",6,7.3],["arr",8.5,6.3],["arr",10.5,5.9]],"reduce"],["fn",["a","p"],["+",["var","a"],["**",["+",["-",["get",["var","p"],1],["var","intercept32"]],["*",["var","slope32"],["get",["var","p"],0]]],2]]],0],"toFixed"],4]," V²"]]]],["el","grid-item",{},[["el","caption",{},["Points consistent with uncertainty intervals"]],["el","title",{"size":"lg"},[["get",["call",["get",["arr",["arr",1.5,8.8],["arr",4,7.6],["arr",6,7.3],["arr",8.5,6.3],["arr",10.5,5.9]],"filter"],["fn",["p"],["&lt;=",["call",["get",["var","Math"],"abs"],["+",["-",["get",["var","p"],1],["var","intercept32"]],["*",["var","slope32"],["get",["var","p"],0]]]],0.30000001]]],"length"],"/5"]]]]]],["el","button",{"variant":"outline","onClick":["fn",[],["block",["call",["var","setIntercept32"],9],["call",["var","setSlope32"],0.3]]]},["Reset parameters"]],["el","caption",{},["Red points indicate measurements whose stated voltage intervals do not intersect the current model line."]]]],"vars":[["slope32",0.3,"setSlope32"],["intercept32",9,"setIntercept32"]]}' data-widget-language="en"></figure>
+<p>Initial inputs:</p>
+<p><span data-tex="\mathcal E=9\text{ V},\quad r=0.3\ \Omega">\mathcal E=9\text{ V},\quad r=0.3\ \Omega</span></p>
+<p>Model:</p>
+<p><span data-tex="U=9-0.3I">U=9-0.3I</span></p>
+<p>At <span data-tex="I=4">I=4</span> A:</p>
+<p><span data-tex="U_{\text{predicted}}=7.8\text{ V}">U_{\text{predicted}}=7.8\text{ V}</span></p>
+<p>Measured voltage:</p>
+<p><span data-tex="U_{\text{measured}}=7.6\text{ V}">U_{\text{measured}}=7.6\text{ V}</span></p>
+<p>Residual:</p>
+<p><span data-tex="\boxed{e=-0.2\text{ V}}">\boxed{e=-0.2\text{ V}}</span></p>
+<p>This residual is within the stated measurement uncertainty of 0.3 V.</p>
+<p>Polski: dopasowując model do wyników pomiarów, szukamy takich wartości parametrów, dla których przewidywania są możliwie zgodne z obserwacjami. Zgodność z niepewnościami pomiarowymi nie oznacza jeszcze jednoznacznego potwierdzenia modelu.</p>
+<h2>Laboratory 2 — Simulations versus reality [ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","row",{"align":"start","gap":3},[["el","icon",{"name":"brain","size":"xl","color":"secondary"},[]],["el","box",{"flex":1},["**Mathematical model** Specifies equations, assumptions and parameters. "]]]],["el","divider",{},[]],["el","row",{"align":"start","gap":3},[["el","icon",{"name":"cpu","size":"xl","color":"secondary"},[]],["el","box",{"flex":1},["**Computational simulation** Produces numerical predictions from the model. "]]]],["el","divider",{},[]],["el","row",{"align":"start","gap":3},[["el","icon",{"name":"flask-conical","size":"xl","color":"secondary"},[]],["el","box",{"flex":1},["**Physical experiment** Produces independent empirical observations. "]]]],["el","divider",{},[]],["el","row",{"align":"start","gap":3},[["el","icon",{"name":"chart-no-axes-combined","size":"xl","color":"secondary"},[]],["el","box",{"flex":1},["**Model evaluation** Quantifies agreement, identifies systematic differences and guides model refinement. "]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Consider three hypothetical models of radioactive decay, normalized to the same initial population.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Elapsed time (hours)","series":["arr",["obj",{"dataKey":"a","label":"Half-life 6 h"}],["obj",{"dataKey":"b","label":"Half-life 8 h"}],["obj",{"dataKey":"c","label":"Half-life 10 h"}]],"data":["arr",["obj",{"t":0,"a":1000,"b":1000,"c":1000}],["obj",{"t":6,"a":500,"b":594.6,"c":659.8}],["obj",{"t":12,"a":250,"b":353.6,"c":435.3}],["obj",{"t":18,"a":125,"b":210.2,"c":287.2}],["obj",{"t":24,"a":62.5,"b":125,"c":189.5}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>For an initial population of 1000 nuclei and 12 hours of elapsed time, the three models predict approximately 250, 354 and 435 surviving nuclei, respectively.</p>
+<p>An actual measurement, together with its uncertainty, helps distinguish between these predictions.</p>
+<p>All three simulations are mathematically valid conditional on their assumptions. They cannot all correctly describe the same isolated isotope under identical conditions.</p>
+<p>This distinction is fundamental:</p>
+<p><strong>Mathematical validity does not guarantee empirical validity.</strong></p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contrapositive</td>
+<td><span data-tex="P\implies Q\iff\neg Q\implies\neg P">P\implies Q\iff\neg Q\implies\neg P</span></td>
+</tr>
+<tr>
+<td>Nonnegative square</td>
+<td><span data-tex="x^2\geq0">x^2\geq0</span></td>
+</tr>
+<tr>
+<td>Arithmetic–geometric mean</td>
+<td><span data-tex="(a+b)/2\geq\sqrt{ab}">(a+b)/2\geq\sqrt{ab}</span></td>
+</tr>
+<tr>
+<td>Arithmetic mean</td>
+<td><span data-tex="\bar x=\sum x_i/n">\bar x=\sum x_i/n</span></td>
+</tr>
+<tr>
+<td>Sample variance</td>
+<td><span data-tex="s^2=\sum(x_i-\bar x)^2/(n-1)">s^2=\sum(x_i-\bar x)^2/(n-1)</span></td>
+</tr>
+<tr>
+<td>Standard error</td>
+<td><span data-tex="s/\sqrt n">s/\sqrt n</span></td>
+</tr>
+<tr>
+<td>Relative uncertainty</td>
+<td><span data-tex="\Delta x/|x|">\Delta x/|x|</span></td>
+</tr>
+<tr>
+<td>Percentage uncertainty</td>
+<td><span data-tex="100\Delta x/|x|">100\Delta x/|x|</span></td>
+</tr>
+<tr>
+<td>Product uncertainty bound</td>
+<td><span data-tex="\delta_{xy}\approx\delta_x+\delta_y">\delta_{xy}\approx\delta_x+\delta_y</span></td>
+</tr>
+<tr>
+<td>Power uncertainty bound</td>
+<td><span data-tex="\delta_{x^n}\approx|n|\delta_x">\delta_{x^n}\approx|n|\delta_x</span></td>
+</tr>
+<tr>
+<td>Derivative approximation</td>
+<td><span data-tex="\Delta y\approx|f'(x)|\Delta x">\Delta y\approx|f'(x)|\Delta x</span></td>
+</tr>
+<tr>
+<td>Straight-line gradient</td>
+<td><span data-tex="a=\Delta y/\Delta x">a=\Delta y/\Delta x</span></td>
+</tr>
+<tr>
+<td>Straight-line intercept</td>
+<td><span data-tex="b=y-ax">b=y-ax</span></td>
+</tr>
+<tr>
+<td>Residual</td>
+<td><span data-tex="e_i=y_i-\hat y_i">e_i=y_i-\hat y_i</span></td>
+</tr>
+<tr>
+<td>Sum of squared residuals</td>
+<td><span data-tex="S=\sum e_i^2">S=\sum e_i^2</span></td>
+</tr>
+</tbody>
+</table>
+<h3>Examination mistakes</h3>
+<table>
+<thead>
+<tr>
+<th>Incorrect reasoning</th>
+<th>Correct reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Several examples prove a universal theorem</td>
+<td>A general logical argument is required</td>
+</tr>
+<tr>
+<td>Assuming the conclusion proves it</td>
+<td>Derive it from valid assumptions</td>
+</tr>
+<tr>
+<td>Proving a non-strict inequality is enough</td>
+<td>Exclude equality when strict inequality is required</td>
+</tr>
+<tr>
+<td>Inductive step alone completes induction</td>
+<td>A base case is necessary</td>
+</tr>
+<tr>
+<td>Repeated measurements remove every error</td>
+<td>Systematic bias can persist</td>
+</tr>
+<tr>
+<td>Every fitted line proves a physical law</td>
+<td>Examine assumptions, uncertainties and competing models</td>
+</tr>
+<tr>
+<td>Measurement uncertainty equals standard deviation</td>
+<td>Distinguish the uncertainty convention used</td>
+</tr>
+<tr>
+<td>Dimensional agreement proves a formula</td>
+<td>It establishes only dimensional consistency</td>
+</tr>
+</tbody>
+</table>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mathematical proof</td>
+<td>Dowód matematyczny</td>
+</tr>
+<tr>
+<td>Assumption</td>
+<td>Założenie</td>
+</tr>
+<tr>
+<td>Conclusion</td>
+<td>Teza</td>
+</tr>
+<tr>
+<td>Implication</td>
+<td>Implikacja</td>
+</tr>
+<tr>
+<td>Equivalence</td>
+<td>Równoważność</td>
+</tr>
+<tr>
+<td>Counterexample</td>
+<td>Kontrprzykład</td>
+</tr>
+<tr>
+<td>Direct proof</td>
+<td>Dowód bezpośredni</td>
+</tr>
+<tr>
+<td>Proof by contradiction</td>
+<td>Dowód nie wprost</td>
+</tr>
+<tr>
+<td>Contraposition</td>
+<td>Kontrapozycja</td>
+</tr>
+<tr>
+<td>Mathematical induction</td>
+<td>Indukcja matematyczna</td>
+</tr>
+<tr>
+<td>Base case</td>
+<td>Krok początkowy</td>
+</tr>
+<tr>
+<td>Inductive step</td>
+<td>Krok indukcyjny</td>
+</tr>
+<tr>
+<td>Inequality</td>
+<td>Nierówność</td>
+</tr>
+<tr>
+<td>Dimensional analysis</td>
+<td>Analiza wymiarowa</td>
+</tr>
+<tr>
+<td>Hypothesis</td>
+<td>Hipoteza</td>
+</tr>
+<tr>
+<td>Experiment</td>
+<td>Doświadczenie</td>
+</tr>
+<tr>
+<td>Measurement</td>
+<td>Pomiar</td>
+</tr>
+<tr>
+<td>Measurement uncertainty</td>
+<td>Niepewność pomiarowa</td>
+</tr>
+<tr>
+<td>Relative uncertainty</td>
+<td>Niepewność względna</td>
+</tr>
+<tr>
+<td>Accuracy</td>
+<td>Dokładność</td>
+</tr>
+<tr>
+<td>Precision</td>
+<td>Precyzja</td>
+</tr>
+<tr>
+<td>Random error</td>
+<td>Błąd przypadkowy</td>
+</tr>
+<tr>
+<td>Systematic error</td>
+<td>Błąd systematyczny</td>
+</tr>
+<tr>
+<td>Linearization</td>
+<td>Linearyzacja</td>
+</tr>
+<tr>
+<td>Regression</td>
+<td>Regresja</td>
+</tr>
+<tr>
+<td>Residual</td>
+<td>Reszta</td>
+</tr>
+<tr>
+<td>Least squares</td>
+<td>Metoda najmniejszych kwadratów</td>
+</tr>
+<tr>
+<td>Empirical evidence</td>
+<td>Dowody empiryczne</td>
+</tr>
+<tr>
+<td>Model validation</td>
+<td>Walidacja modelu</td>
+</tr>
+<tr>
+<td>Reproducibility</td>
+<td>Odtwarzalność</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<table>
+<thead>
+<tr>
+<th>Competency</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Algebraic proofs</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Divisibility proofs</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Geometrical proofs</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Inequality proofs</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Mathematical induction</td>
+<td>General proof technique</td>
+</tr>
+<tr>
+<td>Dimensional analysis</td>
+<td>Core physics skill</td>
+</tr>
+<tr>
+<td>Designing experiments</td>
+<td>Core physics skill</td>
+</tr>
+<tr>
+<td>Recording measurement results</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Interpreting uncertainties</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Constructing experimental graphs</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Determining slopes and intercepts</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Uncertainty propagation</td>
+<td>Examination preparation</td>
+</tr>
+<tr>
+<td>Statistical estimation</td>
+<td>Extension</td>
+</tr>
+<tr>
+<td>Regression and residuals</td>
+<td>Advanced</td>
+</tr>
+<tr>
+<td>Scientific model validation</td>
+<td>Interdisciplinary</td>
+</tr>
+</tbody>
+</table>
+<h3>Examination practice score</h3>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>May 2025 Mathematics — 6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>June 2024 Physics — 9.1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>June 2024 Physics — 9.2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 32.1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 32.2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 32.3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 32.4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 32.5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 32.6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 32.7</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>33</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Verification notes: the historical mathematics task was checked against a published reproduction, and the historical physics tasks were checked against examination page screenshots. Scoring breakdowns are independently constructed practice rubrics, not official marking schemes. The laboratories use simplified models, and the requirement audit is instructional rather than exhaustive.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["32/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":13,"radius":"sm","background":["?",["&lt;",["var","i"],32],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["96.97% of the planned curriculum delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<p><strong>Lesson 32 complete / Lekcja 32 zakończona</strong></p>
+<h1>Next lesson — Lesson 33/33</h1>
+<h2>Integrated examination and cumulative revision — Egzamin zintegrowany i powtórka całościowa [MF]</h2>
+<p>The final lesson will consolidate the entire Mathematics &amp; Physics curriculum.</p>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Lessons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Algebra, functions and trigonometry</td>
+<td>1–10</td>
+</tr>
+<tr>
+<td>Mechanics</td>
+<td>11–13</td>
+</tr>
+<tr>
+<td>Geometry</td>
+<td>14–16</td>
+</tr>
+<tr>
+<td>Rotation, gravitation and fluids</td>
+<td>17–19</td>
+</tr>
+<tr>
+<td>Sequences and calculus</td>
+<td>20–21</td>
+</tr>
+<tr>
+<td>Thermodynamics</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Oscillations and waves</td>
+<td>23–24</td>
+</tr>
+<tr>
+<td>Electricity and magnetism</td>
+<td>25–27</td>
+</tr>
+<tr>
+<td>Optics</td>
+<td>28</td>
+</tr>
+<tr>
+<td>Combinatorics, probability and statistics</td>
+<td>29–30</td>
+</tr>
+<tr>
+<td>Atomic, quantum and nuclear physics</td>
+<td>31</td>
+</tr>
+<tr>
+<td>Proofs and experimental reasoning</td>
+<td>32</td>
+</tr>
+</tbody>
+</table>
+<p>The final lesson will include cumulative problems, worked solutions, examination scoring and identification of remaining knowledge gaps.</p>
+<p>Completing all 33 lessons establishes curriculum coverage. Achieving 100% on both Matura examinations requires independently demonstrated mastery, timed examination practice and systematic correction of errors.</p>

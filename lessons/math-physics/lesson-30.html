@@ -1,0 +1,1370 @@
+<h1>AES — Lesson 30/33: Probability and statistics</h1>
+<p>Rachunek prawdopodobieństwa i statystyka — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 150–240 minutes.</p>
+<p>[M] — Mathematics<br/>
+[MF] — Mathematics and physics<br/>
+[BC] — Biology and chemistry connections<br/>
+[ADV] — Supplementary knowledge</p>
+<p>Combinatorics determines how many configurations are possible. Probability determines how likely they are. Statistics uses observations to infer properties of the underlying system.</p>
+<p>Together, they provide the mathematical foundation of experimental science, artificial intelligence, quantitative finance, medicine and decision-making under uncertainty.</p>
+<h1>Part I — English</h1>
+<h2>1. Random experiments and sample spaces [M]</h2>
+<p>A random experiment is a process whose individual outcome is uncertain.</p>
+<p>The sample space <span data-tex="\Omega">\Omega</span> contains all possible elementary outcomes.</p>
+<p>For a six-sided die:</p>
+<p><span data-tex="\Omega=\{1,2,3,4,5,6\}">\Omega=\{1,2,3,4,5,6\}</span></p>
+<p>An event is a subset of the sample space.</p>
+<p>For example, event <span data-tex="A">A</span>: rolling an even number.</p>
+<p><span data-tex="A=\{2,4,6\}">A=\{2,4,6\}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":6,"gap":1},[["call",["get",["arr",1,2,3,4,5,6],"map"],["fn",["n"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["%",["var","n"],2],0],"#0d9488","surface-tertiary"],"radius":"md","aspectRatio":"1:1","justify":"center","align":"center"},[["el","svg",{"viewBox":"0 0 42 42","width":"100%"},[["call",["get",["?",["===",["var","n"],1],["arr",["arr",21,21]],["?",["===",["var","n"],2],["arr",["arr",11,11],["arr",31,31]],["?",["===",["var","n"],3],["arr",["arr",11,11],["arr",21,21],["arr",31,31]],["?",["===",["var","n"],4],["arr",["arr",11,11],["arr",31,11],["arr",11,31],["arr",31,31]],["?",["===",["var","n"],5],["arr",["arr",11,11],["arr",31,11],["arr",21,21],["arr",11,31],["arr",31,31]],["arr",["arr",11,10],["arr",31,10],["arr",11,21],["arr",31,21],["arr",11,32],["arr",31,32]]]]]]],"map"],["fn",["p"],["el","fragment",{},[["el","circle",{"cx":["get",["var","p"],0],"cy":["get",["var","p"],1],"r":"3.3","fill":["?",["===",["%",["var","n"],2],0],"white","currentColor"]},[]]]]]]]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["The highlighted outcomes belong to event A."]],"vars":[]}' data-widget-language="en"></figure>
+<p>When all elementary outcomes are equally probable, classical probability is:</p>
+<p><span data-tex="\boxed{P(A)=\frac{|A|}{|\Omega|}}">\boxed{P(A)=\frac{|A|}{|\Omega|}}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="P(A)=\frac36=\frac12">P(A)=\frac36=\frac12</span></p>
+<p>Fundamental properties:</p>
+<p><span data-tex="0\leq P(A)\leq1">0\leq P(A)\leq1</span></p>
+<p><span data-tex="P(\Omega)=1,\qquad P(\varnothing)=0">P(\Omega)=1,\qquad P(\varnothing)=0</span></p>
+<p>The classical counting formula requires equally probable outcomes. It cannot automatically be applied to biased coins, unequal dice or real-world events.</p>
+<h2>2. Complement, union and intersection [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr","Union","Intersection","Complement of A"],"map"],["fn",["name","i"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","defs",{},[["el","clipPath",{"id":["str","set30",["var","i"]]},[["el","circle",{"cx":"43","cy":"55","r":"30"},[]]]]]],["el","rect",{"x":"3","y":"5","width":"104","height":"100","rx":"4","fill":["?",["===",["var","i"],2],"#0d9488","none"],"fillOpacity":".15","stroke":"currentColor","opacity":".8"},[]],["?",["===",["var","i"],2],["el","fragment",{},[["el","circle",{"cx":"43","cy":"55","r":"30","fill":"#ffffff"},[]]]],null],["el","circle",{"cx":"43","cy":"55","r":"30","fill":["?",["===",["var","i"],0],"#0d9488","none"],"fillOpacity":".25","stroke":"#64748b"},[]],["el","circle",{"cx":"69","cy":"55","r":"30","fill":["?",["===",["var","i"],0],"#0d9488","none"],"fillOpacity":".25","stroke":"#64748b"},[]],["?",["===",["var","i"],1],["el","fragment",{},[["el","circle",{"cx":"69","cy":"55","r":"30","fill":"#0d9488","fillOpacity":".65","clipPath":["str","url(#set30",["var","i"],")"]},[]]]],null],["el","text",{"x":"30","y":"48","fontSize":"12","fill":"#64748b"},["A"]],["el","text",{"x":"80","y":"48","fontSize":"12","fill":"currentColor"},["B"]]]],["el","caption",{"textAlign":"center"},[["var","name"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Complementary event:</p>
+<p><span data-tex="\boxed{P(A^c)=1-P(A)}">\boxed{P(A^c)=1-P(A)}</span></p>
+<p>Union:</p>
+<p><span data-tex="\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}">\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}</span></p>
+<p>For mutually exclusive events:</p>
+<p><span data-tex="P(A\cap B)=0">P(A\cap B)=0</span></p>
+<h3>Example</h3>
+<p>Roll a fair die. Let <span data-tex="A">A</span> mean an even result and <span data-tex="B">B</span> mean a result greater than 3.</p>
+<p><span data-tex="A=\{2,4,6\},\quad B=\{4,5,6\}">A=\{2,4,6\},\quad B=\{4,5,6\}</span></p>
+<p><span data-tex="A\cap B=\{4,6\}">A\cap B=\{4,6\}</span></p>
+<p><span data-tex="P(A\cup B)=\frac36+\frac36-\frac26">P(A\cup B)=\frac36+\frac36-\frac26</span></p>
+<p><span data-tex="\boxed{P(A\cup B)=\frac23}">\boxed{P(A\cup B)=\frac23}</span></p>
+<h2>3. Probability and combinatorics [M]</h2>
+<p>Five cards are red and three are blue. We randomly select three without replacement.</p>
+<p>The number of possible unordered selections is:</p>
+<p><span data-tex="|\Omega|=\binom83=56">|\Omega|=\binom83=56</span></p>
+<p>To select exactly two red cards and one blue card:</p>
+<p><span data-tex="|A|=\binom52\binom31=30">|A|=\binom52\binom31=30</span></p>
+<p><span data-tex="\boxed{P(A)=\frac{30}{56}=\frac{15}{28}}">\boxed{P(A)=\frac{30}{56}=\frac{15}{28}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 145","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":8}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",14,["*",40,["var","i"]]],"y":"14","width":"32","height":"47","rx":"5","fill":["?",["&lt;",["var","i"],5],"#dc2626","#2563eb"],"fillOpacity":".18","stroke":["?",["&lt;",["var","i"],5],"#dc2626","#2563eb"]},[]],["el","text",{"x":["+",30,["*",40,["var","i"]]],"y":"43","fontSize":"13","textAnchor":"middle","fill":["?",["&lt;",["var","i"],5],"#dc2626","#2563eb"]},[["?",["&lt;",["var","i"],5],"R","B"]]]]]]],["call",["get",["arr",1,3,6],"map"],["fn",["i","j"],["el","fragment",{},[["el","path",{"d":["str","M",["+",30,["*",40,["var","i"]]]," 65 L",["+",130,["*",40,["var","j"]]]," 91"],"stroke":"currentColor","strokeDasharray":"4 3","opacity":".6"},[]],["el","rect",{"x":["+",114,["*",40,["var","j"]]],"y":"91","width":"32","height":"47","rx":"5","fill":["?",["&lt;",["var","j"],2],"#dc2626","#2563eb"],"fillOpacity":".22","stroke":["?",["&lt;",["var","j"],2],"#dc2626","#2563eb"]},[]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>This is a hypergeometric probability model: sampling without replacement from a finite population.</p>
+<h2>4. Conditional probability [M]</h2>
+<p>Conditional probability describes how the probability of one event changes when another event is known to have occurred.</p>
+<p><span data-tex="\boxed{P(A\mid B)=\frac{P(A\cap B)}{P(B)}}">\boxed{P(A\mid B)=\frac{P(A\cap B)}{P(B)}}</span></p>
+<p>provided <span data-tex="P(B)&gt;0">P(B)&gt;0</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 210","width":"100%"},[["el","rect",{"x":"20","y":"10","width":"300","height":"190","rx":"6","stroke":"currentColor","opacity":".4","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"cond30"},[["el","circle",{"cx":"210","cy":"105","r":"76"},[]]]]]],["el","circle",{"cx":"130","cy":"105","r":"76","stroke":"#2563eb","fill":"#2563eb","fillOpacity":".08"},[]],["el","circle",{"cx":"210","cy":"105","r":"76","stroke":"#0d9488","fill":"#0d9488","fillOpacity":".12"},[]],["el","circle",{"cx":"130","cy":"105","r":"76","clipPath":"url(#cond30)","fill":"#0d9488","fillOpacity":".65"},[]],["el","text",{"x":"90","y":"65","fontSize":"15","fill":"#2563eb"},["A"]],["el","text",{"x":"250","y":"65","fontSize":"15","fill":"#0d9488"},["B"]],["el","text",{"x":"170","y":"110","fontSize":"15","textAnchor":"middle","fill":"currentColor"},["A ∩ B"]],["el","text",{"x":"215","y":"192","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["B becomes the restricted sample space."]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Example: two fair dice are rolled. Given that their sum is 7, find the probability that the first die shows 3.</p>
+<p>The conditional sample space consists of:</p>
+<p><span data-tex="(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)">(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)</span></p>
+<p>Only one outcome satisfies the additional condition.</p>
+<p><span data-tex="\boxed{P(A\mid B)=\frac16}">\boxed{P(A\mid B)=\frac16}</span></p>
+<p>The multiplication rule follows from the definition:</p>
+<p><span data-tex="\boxed{P(A\cap B)=P(B)P(A\mid B)}">\boxed{P(A\cap B)=P(B)P(A\mid B)}</span></p>
+<h2>5. Independent and dependent events [M]</h2>
+<p>Two events are independent when:</p>
+<p><span data-tex="\boxed{P(A\cap B)=P(A)P(B)}">\boxed{P(A\cap B)=P(A)P(B)}</span></p>
+<p>For positive <span data-tex="P(B)">P(B)</span>, equivalently:</p>
+<p><span data-tex="P(A\mid B)=P(A)">P(A\mid B)=P(A)</span></p>
+<p>Two successive rolls of a fair die are independent under the usual model.</p>
+<p>Drawing two cards without replacement generally produces dependent events because the first selection changes the available population.</p>
+<p>Example: a bag contains three red and two blue balls.</p>
+<table>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>Probability of two red balls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>With replacement</td>
+<td><span data-tex="\frac35\cdot\frac35=\frac9{25}">\frac35\cdot\frac35=\frac9{25}</span></td>
+</tr>
+<tr>
+<td>Without replacement</td>
+<td><span data-tex="\frac35\cdot\frac24=\frac3{10}">\frac35\cdot\frac24=\frac3{10}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Mutually exclusive events with positive probabilities are not independent. If one occurs, the other becomes impossible.</p>
+<h2>6. The law of total probability [M]</h2>
+<p>Suppose <span data-tex="B_1,\ldots,B_n">B_1,\ldots,B_n</span> are disjoint events covering the sample space.</p>
+<p>Then:</p>
+<p><span data-tex="\boxed{P(A)=\sum_{i=1}^nP(B_i)P(A\mid B_i)}">\boxed{P(A)=\sum_{i=1}^nP(B_i)P(A\mid B_i)}</span></p>
+<h3>Example: two factories</h3>
+<p>Factory A supplies 60% of products, with a defect rate of 2%. Factory B supplies 40%, with a defect rate of 5%.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","path",{"d":"M25 110 L120 50 M25 110 L120 170 M120 50 L250 22 M120 50 L250 80 M120 170 L250 140 M120 170 L250 200","stroke":"currentColor","opacity":".55","fill":"none"},[]],["call",["get",["arr",["obj",{"x":25,"y":110,"t":"Start"}],["obj",{"x":120,"y":50,"t":"A"}],["obj",{"x":120,"y":170,"t":"B"}]],"map"],["fn",["p"],["el","fragment",{},[["el","circle",{"cx":["get",["var","p"],"x"],"cy":["get",["var","p"],"y"],"r":"12","fill":"#64748b","fillOpacity":".22","stroke":"currentColor"},[]],["el","text",{"x":["get",["var","p"],"x"],"y":["+",["get",["var","p"],"y"],4],"fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["get",["var","p"],"t"]]]]]]],["call",["get",["arr",["obj",{"x":58,"y":65,"t":"0.6"}],["obj",{"x":58,"y":160,"t":"0.4"}],["obj",{"x":180,"y":22,"t":"0.02"}],["obj",{"x":180,"y":79,"t":"0.98"}],["obj",{"x":180,"y":140,"t":"0.05"}],["obj",{"x":180,"y":203,"t":"0.95"}]],"map"],["fn",["p"],["el","fragment",{},[["el","text",{"x":["get",["var","p"],"x"],"y":["get",["var","p"],"y"],"fontSize":"11","fill":"currentColor"},[["get",["var","p"],"t"]]]]]]],["call",["get",["arr",["obj",{"y":22,"t":"Defect","c":"#d97706"}],["obj",{"y":80,"t":"Good","c":"#0d9488"}],["obj",{"y":140,"t":"Defect","c":"#d97706"}],["obj",{"y":200,"t":"Good","c":"#0d9488"}]],"map"],["fn",["p"],["el","fragment",{},[["el","rect",{"x":"250","y":["-",["get",["var","p"],"y"],12],"width":"76","height":"24","rx":"4","fill":["get",["var","p"],"c"],"fillOpacity":".16","stroke":["get",["var","p"],"c"]},[]],["el","text",{"x":"288","y":["+",["get",["var","p"],"y"],4],"fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["get",["var","p"],"t"]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The overall probability of a defective product:</p>
+<p><span data-tex="P(D)=0.6\cdot0.02+0.4\cdot0.05">P(D)=0.6\cdot0.02+0.4\cdot0.05</span></p>
+<p><span data-tex="P(D)=0.012+0.020">P(D)=0.012+0.020</span></p>
+<p><span data-tex="\boxed{P(D)=3.2\%}">\boxed{P(D)=3.2\%}</span></p>
+<p>Multiply along each branch of the tree and add the relevant disjoint branches.</p>
+<h2>7. Bayes' theorem [M]</h2>
+<p>Bayes' theorem reverses a conditional probability.</p>
+<p><span data-tex="\boxed{P(B\mid A)=\frac{P(A\mid B)P(B)}{P(A)}}">\boxed{P(B\mid A)=\frac{P(A\mid B)P(B)}{P(A)}}</span></p>
+<p>For the previous factory example, suppose a randomly selected product is defective. What is the probability that it came from factory B?</p>
+<p><span data-tex="P(B\mid D)=\frac{0.4\cdot0.05}{0.032}">P(B\mid D)=\frac{0.4\cdot0.05}{0.032}</span></p>
+<p><span data-tex="\boxed{P(B\mid D)=62.5\%}">\boxed{P(B\mid D)=62.5\%}</span></p>
+<p>Factory B produces only 40% of all products but accounts for 62.5% of defective products.</p>
+<p>This distinction is fundamental to scientific inference.</p>
+<h3>Bayesian diagnostic laboratory [MF/BC]</h3>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Probability of a condition after a positive test"]],["el","row",{},[["el","label",{},["Prevalence"]],["el","spacer",{},[]],["el","text",{},[["var","prev30"],"%"]]]],["el","slider",{"min":0.1,"max":20,"step":0.1,"value":["var","prev30"],"onChange":["var","setPrev30"]},[]],["el","row",{},[["el","label",{},["Sensitivity"]],["el","spacer",{},[]],["el","text",{},[["var","sens30"],"%"]]]],["el","slider",{"min":50,"max":100,"step":1,"value":["var","sens30"],"onChange":["var","setSens30"]},[]],["el","row",{},[["el","label",{},["Specificity"]],["el","spacer",{},[]],["el","text",{},[["var","spec30"],"%"]]]],["el","slider",{"min":50,"max":100,"step":1,"value":["var","spec30"],"onChange":["var","setSpec30"]},[]],["el","caption",{},["Expected positive results per 10,000 tested individuals"]],["el","row",{"gap":0,"height":30,"radius":"sm","clip":true},[["el","box",{"width":["str",["/",["*",100,["var","tp30"]],["+",["var","tp30"],["var","fp30"]]],"%"],"background":"#0d9488"},[]],["el","box",{"flex":1,"background":"#d97706"},[]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{"color":"#0d9488"},["True positives"]],["el","title",{"size":"xl"},[["call",["get",["*",10000,["var","tp30"]],"toFixed"],1]]]]],["el","grid-item",{},[["el","caption",{"color":"#d97706"},["False positives"]],["el","title",{"size":"xl"},[["call",["get",["*",10000,["var","fp30"]],"toFixed"],1]]]]]]],["el","divider",{},[]],["el","caption",{},["Probability of the condition given a positive result"]],["el","title",{"size":"2xl"},[["call",["get",["/",["*",100,["var","tp30"]],["+",["var","tp30"],["var","fp30"]]],"toFixed"],2],"%"]],["el","caption",{},["Hypothetical population model, not an interpretation of a personal medical test."]]]],"vars":[["prev30",1,"setPrev30"],["sens30",99,"setSens30"],["spec30",95,"setSpec30"],["tp30",["/",["*",["/",["var","prev30"],100],["var","sens30"]],100]],["fp30",["*",["-",1,["/",["var","prev30"],100]],["-",1,["/",["var","spec30"],100]]]]]}' data-widget-language="en"></figure>
+<p>Initial inputs:</p>
+<p>Prevalence 1%, sensitivity 99%, specificity 95%.</p>
+<p>Among 10,000 people, we expect 99 true positives and 495 false positives.</p>
+<p><span data-tex="P(D\mid +)=\frac{99}{99+495}">P(D\mid +)=\frac{99}{99+495}</span></p>
+<p><span data-tex="\boxed{P(D\mid +)=16.67\%}">\boxed{P(D\mid +)=16.67\%}</span></p>
+<p>Even a highly sensitive test may produce predominantly false positives when the condition is sufficiently rare and specificity is imperfect.</p>
+<p>This is the base-rate effect.</p>
+<h2>8. Bernoulli trials and the binomial distribution [M]</h2>
+<p>A Bernoulli trial has two possible outcomes: success and failure.</p>
+<p>Let:</p>
+<p><span data-tex="P(\text{success})=p">P(\text{success})=p</span></p>
+<p><span data-tex="P(\text{failure})=1-p">P(\text{failure})=1-p</span></p>
+<p>For <span data-tex="n">n</span> independent trials with constant success probability, the probability of exactly <span data-tex="k">k</span> successes is:</p>
+<p><span data-tex="\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}">\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}</span></p>
+<p>The binomial coefficient counts the possible positions of the successes.</p>
+<p>Example: a fair coin is tossed five times. Find the probability of exactly three heads.</p>
+<p><span data-tex="P(X=3)=\binom53\left(\frac12\right)^3
+\left(\frac12\right)^2">P(X=3)=\binom53\left(\frac12\right)^3
+\left(\frac12\right)^2</span></p>
+<p><span data-tex="\boxed{P(X=3)=\frac5{16}}">\boxed{P(X=3)=\frac5{16}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interactive binomial distribution"]],["el","row",{},[["el","label",{},["Number of trials n"]],["el","spacer",{},[]],["el","text",{},[["var","trials30"]]]]],["el","slider",{"min":1,"max":20,"step":1,"value":["var","trials30"],"onChange":["fn",["v"],["block",["call",["var","setTrials30"],["var","v"]],["call",["var","setSuccess30"],["fn",["old"],["call",["get",["var","Math"],"min"],["var","old"],["var","v"]]]]]]},[]],["el","row",{},[["el","label",{},["Success probability p"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","prob30"],"toFixed"],2]]]]],["el","slider",{"min":0,"max":1,"step":0.05,"value":["var","prob30"],"onChange":["var","setProb30"]},[]],["el","row",{},[["el","label",{},["Number of successes k"]],["el","spacer",{},[]],["el","text",{},[["var","success30"]]]]],["el","slider",{"min":0,"max":["var","trials30"],"step":1,"value":["var","success30"],"onChange":["var","setSuccess30"]},[]],["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["el","path",{"d":"M25 170 H325 M25 10 V170","stroke":"currentColor","opacity":".4","fill":"none"},[]],["call",["get",["var","distribution30"],"map"],["fn",["p","k"],["el","fragment",{},[["el","rect",{"x":["+",27,["/",["*",296,["var","k"]],["+",["var","trials30"],1]]],"y":["-",170,["/",["*",145,["var","p"]],["call",["get",["var","Math"],"max"],["spread",["var","distribution30"]]]]],"width":["call",["get",["var","Math"],"max"],3,["-",["/",296,["+",["var","trials30"],1]],3]],"height":["/",["*",145,["var","p"]],["call",["get",["var","Math"],"max"],["spread",["var","distribution30"]]]],"rx":"2","fill":["?",["===",["var","k"],["var","success30"]],"#d97706","#0d9488"]},[]],["el","text",{"x":["-",["+",27,["/",["*",296,["+",["var","k"],0.5]],["+",["var","trials30"],1]]],1],"y":"186","fontSize":["?",["&gt;",["var","trials30"],15],"8","10"],"textAnchor":"middle","fill":"currentColor"},[["var","k"]]]]]]],["el","text",{"x":"320","y":"202","fontSize":"11","textAnchor":"end","fill":"currentColor"},["Number of successes"]]]],["el","caption",{},["Vertical scale normalized to the largest probability."]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Exactly k successes"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["get",["var","distribution30"],["var","success30"]]],"toFixed"],3],"%"]]]],["el","grid-item",{},[["el","caption",{},["At least k successes"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["call",["get",["call",["get",["var","distribution30"],"slice"],["var","success30"]],"reduce"],["fn",["a","b"],["+",["var","a"],["var","b"]]],0]],"toFixed"],3],"%"]]]],["el","grid-item",{},[["el","caption",{},["Expected successes"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","trials30"],["var","prob30"]],"toFixed"],2]]]]],["el","grid-item",{},[["el","caption",{},["Standard deviation"]],["el","title",{"size":"lg"},[["call",["get",["call",["get",["var","Math"],"sqrt"],["*",["*",["var","trials30"],["var","prob30"]],["-",1,["var","prob30"]]]],"toFixed"],3]]]]]]]]],"vars":[["trials30",10,"setTrials30"],["prob30",0.3,"setProb30"],["success30",3,"setSuccess30"],["choose30",["fn",["n","k"],["call",["get",["var","Math"],"round"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","k"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["r","i"],["/",["*",["var","r"],["+",["-",["var","n"],["var","i"]],1]],["var","i"]]],1]]]],["distribution30",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","trials30"],1]}],["fn",["_","k"],["*",["*",["call",["var","choose30"],["var","trials30"],["var","k"]],["**",["var","prob30"],["var","k"]]],["**",["-",1,["var","prob30"]],["-",["var","trials30"],["var","k"]]]]]]]]}' data-widget-language="en"></figure>
+<p>Initial inputs: <span data-tex="n=10,\ p=0.3,\ k=3">n=10,\ p=0.3,\ k=3</span>.</p>
+<p><span data-tex="P(X=3)=\binom{10}3(0.3)^3(0.7)^7">P(X=3)=\binom{10}3(0.3)^3(0.7)^7</span></p>
+<p><span data-tex="\boxed{P(X=3)\approx26.68\%}">\boxed{P(X=3)\approx26.68\%}</span></p>
+<h2>9. At least, at most and cumulative probabilities [M]</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Probability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exactly <span data-tex="k">k</span></td>
+<td><span data-tex="P(X=k)">P(X=k)</span></td>
+</tr>
+<tr>
+<td>At most <span data-tex="k">k</span></td>
+<td><span data-tex="\sum_{j=0}^kP(X=j)">\sum_{j=0}^kP(X=j)</span></td>
+</tr>
+<tr>
+<td>At least <span data-tex="k">k</span></td>
+<td><span data-tex="\sum_{j=k}^nP(X=j)">\sum_{j=k}^nP(X=j)</span></td>
+</tr>
+<tr>
+<td>At least one</td>
+<td><span data-tex="1-P(X=0)">1-P(X=0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>For independent trials:</p>
+<p><span data-tex="\boxed{P(X\geq1)=1-(1-p)^n}">\boxed{P(X\geq1)=1-(1-p)^n}</span></p>
+<p>Example: roll a fair die six times. The probability of at least one six is:</p>
+<p><span data-tex="1-\left(\frac56\right)^6">1-\left(\frac56\right)^6</span></p>
+<p><span data-tex="\boxed{P\approx66.51\%}">\boxed{P\approx66.51\%}</span></p>
+<p>An expected number of one success does not imply that at least one success is guaranteed.</p>
+<h2>10. Random variables and expected value [M/ADV]</h2>
+<p>A random variable assigns a numerical value to each outcome.</p>
+<p>For a discrete random variable:</p>
+<p><span data-tex="\boxed{\mathbb E[X]=\sum_i x_ip_i}">\boxed{\mathbb E[X]=\sum_i x_ip_i}</span></p>
+<p>Consider the result of a fair die:</p>
+<p><span data-tex="\mathbb E[X]=\frac{1+2+3+4+5+6}{6}">\mathbb E[X]=\frac{1+2+3+4+5+6}{6}</span></p>
+<p><span data-tex="\boxed{\mathbb E[X]=3.5}">\boxed{\mathbb E[X]=3.5}</span></p>
+<p>Although rolling 3.5 is impossible, it is the theoretical long-run mean.</p>
+<p>For a binomial random variable:</p>
+<p><span data-tex="\boxed{\mathbb E[X]=np}">\boxed{\mathbb E[X]=np}</span></p>
+<p>For 100 independent trials with success probability 0.3, the expected number of successes is 30.</p>
+<h2>11. Variance and standard deviation [MF]</h2>
+<p>Variance measures the expected squared deviation from the mean.</p>
+<p><span data-tex="\boxed{\operatorname{Var}(X)=\mathbb E[(X-\mu)^2]}">\boxed{\operatorname{Var}(X)=\mathbb E[(X-\mu)^2]}</span></p>
+<p>An equivalent computational formula:</p>
+<p><span data-tex="\operatorname{Var}(X)=\mathbb E[X^2]-\mu^2">\operatorname{Var}(X)=\mathbb E[X^2]-\mu^2</span></p>
+<p>Standard deviation:</p>
+<p><span data-tex="\boxed{\sigma=\sqrt{\operatorname{Var}(X)}}">\boxed{\sigma=\sqrt{\operatorname{Var}(X)}}</span></p>
+<p>For a binomial random variable:</p>
+<p><span data-tex="\boxed{\operatorname{Var}(X)=np(1-p)}">\boxed{\operatorname{Var}(X)=np(1-p)}</span></p>
+<p><span data-tex="\boxed{\sigma=\sqrt{np(1-p)}}">\boxed{\sigma=\sqrt{np(1-p)}}</span></p>
+<p>For <span data-tex="n=100,\ p=0.3">n=100,\ p=0.3</span>:</p>
+<p><span data-tex="\mu=30,\qquad \operatorname{Var}(X)=21">\mu=30,\qquad \operatorname{Var}(X)=21</span></p>
+<p><span data-tex="\boxed{\sigma\approx4.58}">\boxed{\sigma\approx4.58}</span></p>
+<h2>12. Descriptive statistics [MF]</h2>
+<p>Consider the measurements:</p>
+<p><span data-tex="2,\ 4,\ 4,\ 6,\ 9">2,\ 4,\ 4,\ 6,\ 9</span></p>
+<table>
+<thead>
+<tr>
+<th>Statistic</th>
+<th>Meaning</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arithmetic mean</td>
+<td>Sum divided by count</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Median</td>
+<td>Middle ordered value</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Mode</td>
+<td>Most frequent value</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Range</td>
+<td>Maximum minus minimum</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Population variance</td>
+<td>Mean squared deviation</td>
+<td>5.6</td>
+</tr>
+<tr>
+<td>Population standard deviation</td>
+<td>Square root of variance</td>
+<td>2.37</td>
+</tr>
+</tbody>
+</table>
+<p>For a dataset of <span data-tex="n">n</span> observations:</p>
+<p><span data-tex="\boxed{\bar x=\frac1n\sum_{i=1}^nx_i}">\boxed{\bar x=\frac1n\sum_{i=1}^nx_i}</span></p>
+<p>Population standard deviation:</p>
+<p><span data-tex="\sigma=\sqrt{\frac1n\sum_{i=1}^n(x_i-\bar x)^2}">\sigma=\sqrt{\frac1n\sum_{i=1}^n(x_i-\bar x)^2}</span></p>
+<p>When estimating population variance from an independent representative sample, the usual corrected sample variance is:</p>
+<p><span data-tex="\boxed{s^2=\frac1{n-1}\sum_{i=1}^n(x_i-\bar x)^2}">\boxed{s^2=\frac1{n-1}\sum_{i=1}^n(x_i-\bar x)^2}</span></p>
+<p>The denominator depends on whether we describe the available population or estimate the variance of a larger population.</p>
+<p>Weighted mean:</p>
+<p><span data-tex="\boxed{\bar x_w=\frac{\sum_iw_ix_i}{\sum_iw_i}}">\boxed{\bar x_w=\frac{\sum_iw_ix_i}{\sum_iw_i}}</span></p>
+<h2>13. Statistical distributions [ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"k","series":["arr",["obj",{"dataKey":"p","label":"Probability"}]],"data":["arr",["obj",{"k":"0","p":0.0039}],["obj",{"k":"1","p":0.03125}],["obj",{"k":"2","p":0.109375}],["obj",{"k":"3","p":0.21875}],["obj",{"k":"4","p":0.2734375}],["obj",{"k":"5","p":0.21875}],["obj",{"k":"6","p":0.109375}],["obj",{"k":"7","p":0.03125}],["obj",{"k":"8","p":0.0039}]]}]},[]],["el","title",{},["Binomial distribution"]],["el","caption",{},["Discrete counts of successes."]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M8 120 H152","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":151}],["fn",["_","i"],["block",["let","x",["+",["-",3.5],["/",["*",7,["var","i"]],150]]],["str",["?",["===",["var","i"],0],"M","L"],["+",10,["/",["*",140,["var","i"]],150]],",",["-",120,["*",95,["call",["get",["var","Math"],"exp"],["/",["*",["-",["var","x"]],["var","x"]],2]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["el","path",{"d":"M80 25 V120","stroke":"#64748b","strokeDasharray":"3 3"},[]],["el","text",{"x":"80","y":"137","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["μ"]]]],["el","title",{},["Normal distribution"]],["el","caption",{},["Continuous, symmetric distribution."]]]],["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"k","series":["arr",["obj",{"dataKey":"p","label":"Probability"}]],"data":["arr",["obj",{"k":"0","p":0.1353}],["obj",{"k":"1","p":0.2707}],["obj",{"k":"2","p":0.2707}],["obj",{"k":"3","p":0.1804}],["obj",{"k":"4","p":0.0902}],["obj",{"k":"5","p":0.0361}],["obj",{"k":"6","p":0.012}],["obj",{"k":"7","p":0.0034}]]}]},[]],["el","title",{},["Poisson distribution"]],["el","caption",{},["Counts of events under a constant-rate model."]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M10 120 H150 M10 10 V120","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["str"," ",["?",["===",["var","i"],0],"M","L"],["+",10,["/",["*",140,["var","i"]],100]],",",["-",120,["*",100,["call",["get",["var","Math"],"exp"],["/",["*",["-",5],["var","i"]],100]]]]]]],"join"],""],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]]]],["el","title",{},["Exponential distribution"]],["el","caption",{},["Waiting times in an ideal Poisson process."]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>For a normal distribution, approximately 68.27% of probability lies within one standard deviation of the mean, 95.45% within two and 99.73% within three.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["call",["get",["arr",["obj",{"a":["-",3],"b":3,"c":"#2563eb","o":0.12}],["obj",{"a":["-",2],"b":2,"c":"#2563eb","o":0.17}],["obj",{"a":["-",1],"b":1,"c":"#0d9488","o":0.4}]],"map"],["fn",["p"],["el","fragment",{},[["el","path",{"d":["+",["+",["str","M",["+",170,["*",42,["get",["var","p"],"a"]]]," 155 "],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":151}],["fn",["_","i"],["block",["let","x",["+",["get",["var","p"],"a"],["/",["*",["-",["get",["var","p"],"b"],["get",["var","p"],"a"]],["var","i"]],150]]],["str","L",["+",170,["*",42,["var","x"]]],",",["-",155,["*",130,["call",["get",["var","Math"],"exp"],["/",["*",["-",["var","x"]],["var","x"]],2]]]]]]]],"join"]," "]],["str"," L",["+",170,["*",42,["get",["var","p"],"b"]]]," 155 Z"]],"fill":["get",["var","p"],"c"],"fillOpacity":["get",["var","p"],"o"]},[]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["+",["-",3.6],["/",["*",7.2,["var","i"]],200]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",42,["var","x"]]],",",["-",155,["*",130,["call",["get",["var","Math"],"exp"],["/",["*",["-",["var","x"]],["var","x"]],2]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M15 155 H325","stroke":"currentColor","opacity":".4"},[]],["call",["get",["arr",["-",3],["-",2],["-",1],0,1,2,3],"map"],["fn",["x"],["el","fragment",{},[["el","text",{"x":["+",170,["*",42,["var","x"]]],"y":"174","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["?",["===",["var","x"],0],"μ",["+",["var","x"],"σ"]]]]]]]],["el","text",{"x":"170","y":"113","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["68.27%"]],["el","text",{"x":"170","y":"191","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Within ±2σ: 95.45%"]],["el","text",{"x":"170","y":"204","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Within ±3σ: 99.73%"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>These proportions apply to the normal distribution, not every dataset.</p>
+<h2>14. Law of large numbers and central limit theorem [MF/ADV]</h2>
+<p>The law of large numbers explains why the average of many independent observations tends towards the theoretical mean under appropriate conditions.</p>
+<p>The central limit theorem explains why standardized sample means often approach a normal distribution when observations are independent and identically distributed with finite, nonzero variance.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"n","xAxisScale":"linear","xAxisLabel":"Sample size","series":["arr",["obj",{"dataKey":"e","label":"Standard error (σ = 10)"}]],"data":["arr",["obj",{"n":1,"e":10}],["obj",{"n":4,"e":5}],["obj",{"n":16,"e":2.5}],["obj",{"n":25,"e":2}],["obj",{"n":100,"e":1}],["obj",{"n":400,"e":0.5}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>The standard error of the sample mean is:</p>
+<p><span data-tex="\boxed{\mathrm{SE}=\frac{\sigma}{\sqrt n}}">\boxed{\mathrm{SE}=\frac{\sigma}{\sqrt n}}</span></p>
+<p>Increasing sample size fourfold halves the standard error.</p>
+<p>Larger samples reduce random sampling error, but they do not automatically eliminate systematic bias.</p>
+<h2>15. Scientific inference and experimental design [MF/BC/ADV]</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Population</td>
+<td>Entire group of interest</td>
+</tr>
+<tr>
+<td>Sample</td>
+<td>Observed subset</td>
+</tr>
+<tr>
+<td>Null hypothesis</td>
+<td>Statistical model tested against observations</td>
+</tr>
+<tr>
+<td>Effect size</td>
+<td>Magnitude of a difference or association</td>
+</tr>
+<tr>
+<td>Confidence interval</td>
+<td>Interval produced by a procedure with specified long-run coverage</td>
+</tr>
+<tr>
+<td>p-value</td>
+<td>Probability, under the null model, of a test statistic at least as extreme as observed</td>
+</tr>
+<tr>
+<td>Statistical power</td>
+<td>Probability of rejecting the null under a specified alternative</td>
+</tr>
+</tbody>
+</table>
+<p>An approximate 95% confidence interval for a mean, when the normal approximation and known population standard deviation are appropriate:</p>
+<p><span data-tex="\boxed{\bar x\pm1.96\frac{\sigma}{\sqrt n}}">\boxed{\bar x\pm1.96\frac{\sigma}{\sqrt n}}</span></p>
+<p>When population variance is unknown, a Student's <span data-tex="t">t</span>-interval is often appropriate instead.</p>
+<p>A p-value is not the probability that the null hypothesis is true. Statistical significance does not establish practical importance or causation.</p>
+<p>Randomization, appropriate control groups, blinding, preregistration and independent replication improve the reliability of experimental conclusions.</p>
+<h2>16. Correlation and causation [ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr",["obj",{"s":1,"t":"Positive"}],["obj",{"s":0,"t":"Weak linear"}],["obj",{"s":["-",1],"t":"Negative"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M8 8 V100 H105","stroke":"currentColor","opacity":".4","fill":"none"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":16}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","circle",{"cx":["+",14,["*",5.5,["var","i"]]],"cy":["+",["-",55,["*",["*",["get",["var","p"],"s"],["-",["var","i"],7.5]],4]],["*",["-",["%",["*",["var","i"],37],19],9],["?",["===",["get",["var","p"],"s"],0],4,1.2]]],"r":"2.6","fill":"#0d9488"},[]]]]]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Pearson's correlation coefficient measures linear association:</p>
+<p><span data-tex="-1\leq r\leq1">-1\leq r\leq1</span></p>
+<p>A correlation near zero does not rule out nonlinear relationships.</p>
+<p>A strong correlation does not establish causation: confounding variables, selection bias and reverse causation may explain observed associations.</p>
+<p>This distinction is essential when evaluating biological and medical studies, economic models or AI-generated scientific predictions.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 30/33: Rachunek prawdopodobieństwa i statystyka</h1>
+<p>Kombinatoryka określa liczbę możliwych konfiguracji. Rachunek prawdopodobieństwa określa szanse ich wystąpienia. Statystyka pozwala wnioskować o rzeczywistości na podstawie obserwacji.</p>
+<h2>1. Doświadczenie losowe i przestrzeń zdarzeń [M]</h2>
+<p>Przestrzeń zdarzeń elementarnych <span data-tex="\Omega">\Omega</span> zawiera wszystkie możliwe wyniki doświadczenia losowego.</p>
+<p>Dla rzutu kostką:</p>
+<p><span data-tex="\Omega=\{1,2,3,4,5,6\}">\Omega=\{1,2,3,4,5,6\}</span></p>
+<p>Zdarzenie A polega na wyrzuceniu parzystej liczby oczek.</p>
+<p><span data-tex="A=\{2,4,6\}">A=\{2,4,6\}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":6,"gap":1},[["call",["get",["arr",1,2,3,4,5,6],"map"],["fn",["n"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"aspectRatio":"1:1","background":["?",["===",["%",["var","n"],2],0],"#0d9488","surface-tertiary"],"radius":"sm","align":"center","justify":"center"},[["el","title",{"size":"xl","color":["?",["===",["%",["var","n"],2],0],"#ffffff","default"]},[["var","n"]]]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>W klasycznym modelu prawdopodobieństwa wszystkie zdarzenia elementarne są jednakowo prawdopodobne.</p>
+<p><span data-tex="\boxed{P(A)=\frac{|A|}{|\Omega|}}">\boxed{P(A)=\frac{|A|}{|\Omega|}}</span></p>
+<p><span data-tex="P(A)=\frac36=\frac12">P(A)=\frac36=\frac12</span></p>
+<p>Podstawowe własności:</p>
+<p><span data-tex="0\leq P(A)\leq1">0\leq P(A)\leq1</span></p>
+<p><span data-tex="P(\Omega)=1,\qquad P(\varnothing)=0">P(\Omega)=1,\qquad P(\varnothing)=0</span></p>
+<h2>2. Działania na zdarzeniach [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr","Suma","Iloczyn","Dopełnienie A"],"map"],["fn",["name","i"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","defs",{},[["el","clipPath",{"id":["str","plset30",["var","i"]]},[["el","circle",{"cx":"43","cy":"55","r":"30"},[]]]]]],["el","rect",{"x":"3","y":"5","width":"104","height":"100","rx":"4","fill":["?",["===",["var","i"],2],"#0d9488","none"],"fillOpacity":".15","stroke":"currentColor","opacity":".8"},[]],["?",["===",["var","i"],2],["el","fragment",{},[["el","circle",{"cx":"43","cy":"55","r":"30","fill":"white"},[]]]],null],["el","circle",{"cx":"43","cy":"55","r":"30","fill":["?",["===",["var","i"],0],"#0d9488","none"],"fillOpacity":".25","stroke":"#64748b"},[]],["el","circle",{"cx":"69","cy":"55","r":"30","fill":["?",["===",["var","i"],0],"#0d9488","none"],"fillOpacity":".25","stroke":"#64748b"},[]],["?",["===",["var","i"],1],["el","fragment",{},[["el","circle",{"cx":"69","cy":"55","r":"30","fill":"#0d9488","fillOpacity":".65","clipPath":["str","url(#plset30",["var","i"],")"]},[]]]],null],["el","text",{"x":"30","y":"48","fontSize":"12","fill":"#64748b"},["A"]],["el","text",{"x":"80","y":"48","fontSize":"12","fill":"currentColor"},["B"]]]],["el","caption",{"textAlign":"center"},[["var","name"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Zdarzenie przeciwne:</p>
+<p><span data-tex="\boxed{P(A^c)=1-P(A)}">\boxed{P(A^c)=1-P(A)}</span></p>
+<p>Prawdopodobieństwo sumy zdarzeń:</p>
+<p><span data-tex="\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}">\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}</span></p>
+<p>Dla zdarzeń rozłącznych:</p>
+<p><span data-tex="P(A\cap B)=0">P(A\cap B)=0</span></p>
+<p>Przykład:</p>
+<p><span data-tex="A=\{2,4,6\},\quad B=\{4,5,6\}">A=\{2,4,6\},\quad B=\{4,5,6\}</span></p>
+<p><span data-tex="P(A\cup B)=\frac36+\frac36-\frac26">P(A\cup B)=\frac36+\frac36-\frac26</span></p>
+<p><span data-tex="\boxed{P(A\cup B)=\frac23}">\boxed{P(A\cup B)=\frac23}</span></p>
+<h2>3. Prawdopodobieństwo kombinatoryczne [M]</h2>
+<p>Losujemy trzy karty spośród pięciu czerwonych i trzech niebieskich, bez zwracania.</p>
+<p>Liczba wszystkich możliwych trójek:</p>
+<p><span data-tex="|\Omega|=\binom83=56">|\Omega|=\binom83=56</span></p>
+<p>Liczba trójek zawierających dokładnie dwie czerwone karty:</p>
+<p><span data-tex="|A|=\binom52\binom31=30">|A|=\binom52\binom31=30</span></p>
+<p><span data-tex="\boxed{P(A)=\frac{15}{28}}">\boxed{P(A)=\frac{15}{28}}</span></p>
+<p>Jest to przykład modelu hipergeometrycznego, dotyczącego losowania bez zwracania ze skończonej populacji.</p>
+<h2>4. Prawdopodobieństwo warunkowe [M]</h2>
+<p>Prawdopodobieństwo warunkowe określa szansę wystąpienia zdarzenia A pod warunkiem, że zaszło zdarzenie B.</p>
+<p><span data-tex="\boxed{P(A\mid B)=\frac{P(A\cap B)}{P(B)}}">\boxed{P(A\mid B)=\frac{P(A\cap B)}{P(B)}}</span></p>
+<p>Warunek:</p>
+<p><span data-tex="P(B)&gt;0">P(B)&gt;0</span></p>
+<p>Rzucamy dwiema symetrycznymi kostkami. Wiadomo, że suma oczek wynosi 7.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":6,"gap":1},[["call",["get",["arr",1,2,3,4,5,6],"map"],["fn",["n"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["var","n"],3],"#0d9488","surface-tertiary"],"radius":"sm","padding":2,"align":"center"},[["el","text",{"color":["?",["===",["var","n"],3],"#ffffff","default"]},[["var","n"]]],["el","text",{"color":["?",["===",["var","n"],3],"#ffffff","default"]},[["-",7,["var","n"]]]]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["Sześć jednakowo prawdopodobnych wyników spełniających warunek."]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Prawdopodobieństwo wyrzucenia trzech oczek na pierwszej kostce wynosi:</p>
+<p><span data-tex="\boxed{P(A\mid B)=\frac16}">\boxed{P(A\mid B)=\frac16}</span></p>
+<p>Z definicji otrzymujemy również:</p>
+<p><span data-tex="P(A\cap B)=P(B)P(A\mid B)">P(A\cap B)=P(B)P(A\mid B)</span></p>
+<h2>5. Zdarzenia niezależne [M]</h2>
+<p>Zdarzenia A i B są niezależne, jeżeli:</p>
+<p><span data-tex="\boxed{P(A\cap B)=P(A)P(B)}">\boxed{P(A\cap B)=P(A)P(B)}</span></p>
+<p>Przy dodatnim prawdopodobieństwie zdarzenia B:</p>
+<p><span data-tex="P(A\mid B)=P(A)">P(A\mid B)=P(A)</span></p>
+<p>W przypadku kolejnych niezależnych rzutów monetą wynik pierwszego rzutu nie zmienia prawdopodobieństwa drugiego.</p>
+<p>W przypadku losowania bez zwracania pierwszy wynik wpływa na dalsze prawdopodobieństwa.</p>
+<p>Dla urny zawierającej trzy kule czerwone i dwie niebieskie:</p>
+<p><span data-tex="P(\text{dwie czerwone ze zwracaniem})=\frac9{25}">P(\text{dwie czerwone ze zwracaniem})=\frac9{25}</span></p>
+<p><span data-tex="P(\text{dwie czerwone bez zwracania})=\frac3{10}">P(\text{dwie czerwone bez zwracania})=\frac3{10}</span></p>
+<p>Zdarzenia rozłączne o dodatnich prawdopodobieństwach nie są niezależne.</p>
+<h2>6. Prawdopodobieństwo całkowite [M]</h2>
+<p>Jeżeli zdarzenia <span data-tex="B_1,\ldots,B_n">B_1,\ldots,B_n</span> tworzą rozłączny podział przestrzeni zdarzeń:</p>
+<p><span data-tex="\boxed{P(A)=\sum_{i=1}^nP(B_i)P(A\mid B_i)}">\boxed{P(A)=\sum_{i=1}^nP(B_i)P(A\mid B_i)}</span></p>
+<p>Fabryka A dostarcza 60% produktów, z których 2% jest wadliwych. Fabryka B dostarcza 40% produktów, z których 5% jest wadliwych.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["el","path",{"d":"M25 100 L125 45 M25 100 L125 155 M125 45 L260 20 M125 45 L260 75 M125 155 L260 130 M125 155 L260 185","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","circle",{"cx":"25","cy":"100","r":"6","fill":"currentColor"},[]],["el","text",{"x":"120","y":"40","fontSize":"13","fill":"currentColor"},["A"]],["el","text",{"x":"120","y":"150","fontSize":"13","fill":"currentColor"},["B"]],["call",["get",["arr",["obj",{"x":60,"y":58,"t":"60%"}],["obj",{"x":60,"y":149,"t":"40%"}],["obj",{"x":180,"y":23,"t":"2%"}],["obj",{"x":180,"y":75,"t":"98%"}],["obj",{"x":180,"y":132,"t":"5%"}],["obj",{"x":180,"y":190,"t":"95%"}]],"map"],["fn",["p"],["el","fragment",{},[["el","text",{"x":["get",["var","p"],"x"],"y":["get",["var","p"],"y"],"fontSize":"12","fill":"currentColor"},[["get",["var","p"],"t"]]]]]]],["call",["get",["arr",["obj",{"y":20,"t":"Wadliwy"}],["obj",{"y":75,"t":"Dobry"}],["obj",{"y":130,"t":"Wadliwy"}],["obj",{"y":185,"t":"Dobry"}]],"map"],["fn",["p"],["el","fragment",{},[["el","text",{"x":"267","y":["+",["get",["var","p"],"y"],4],"fontSize":"12","fill":["?",["===",["get",["var","p"],"t"],"Dobry"],"#0d9488","#d97706"]},[["get",["var","p"],"t"]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Prawdopodobieństwo wylosowania wadliwego produktu:</p>
+<p><span data-tex="P(D)=0{,}6\cdot0{,}02+0{,}4\cdot0{,}05">P(D)=0{,}6\cdot0{,}02+0{,}4\cdot0{,}05</span></p>
+<p><span data-tex="\boxed{P(D)=0{,}032=3{,}2\%}">\boxed{P(D)=0{,}032=3{,}2\%}</span></p>
+<p>Wzdłuż gałęzi drzewa mnożymy prawdopodobieństwa, natomiast prawdopodobieństwa odpowiednich rozłącznych gałęzi sumujemy.</p>
+<h2>7. Twierdzenie Bayesa [M]</h2>
+<p><span data-tex="\boxed{P(B\mid A)=\frac{P(A\mid B)P(B)}{P(A)}}">\boxed{P(B\mid A)=\frac{P(A\mid B)P(B)}{P(A)}}</span></p>
+<p>W poprzednim przykładzie obliczamy prawdopodobieństwo, że wadliwy produkt pochodzi z fabryki B:</p>
+<p><span data-tex="P(B\mid D)=\frac{0{,}4\cdot0{,}05}{0{,}032}">P(B\mid D)=\frac{0{,}4\cdot0{,}05}{0{,}032}</span></p>
+<p><span data-tex="\boxed{P(B\mid D)=62{,}5\%}">\boxed{P(B\mid D)=62{,}5\%}</span></p>
+<p>Twierdzenie Bayesa umożliwia aktualizowanie prawdopodobieństw po uzyskaniu nowych informacji.</p>
+<h3>Zastosowanie diagnostyczne</h3>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interaktywny model diagnostyczny"]],["el","row",{},[["el","label",{},["Częstość występowania choroby"]],["el","spacer",{},[]],["el","text",{},[["var","prev30"],"%"]]]],["el","slider",{"min":0.1,"max":20,"step":0.1,"value":["var","prev30"],"onChange":["var","setPrev30"]},[]],["el","row",{},[["el","label",{},["Czułość testu"]],["el","spacer",{},[]],["el","text",{},[["var","sens30"],"%"]]]],["el","slider",{"min":50,"max":100,"step":1,"value":["var","sens30"],"onChange":["var","setSens30"]},[]],["el","row",{},[["el","label",{},["Swoistość testu"]],["el","spacer",{},[]],["el","text",{},[["var","spec30"],"%"]]]],["el","slider",{"min":50,"max":100,"step":1,"value":["var","spec30"],"onChange":["var","setSpec30"]},[]],["el","row",{"height":25,"gap":0,"radius":"sm","clip":true},[["el","box",{"width":["str",["/",["*",100,["var","tp30"]],["+",["var","tp30"],["var","fp30"]]],"%"],"background":"#0d9488"},[]],["el","box",{"flex":1,"background":"#d97706"},[]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Prawdziwie dodatnie na 10 000 osób"]],["el","title",{"size":"lg"},[["call",["get",["*",10000,["var","tp30"]],"toFixed"],1]]]]],["el","grid-item",{},[["el","caption",{},["Fałszywie dodatnie na 10 000 osób"]],["el","title",{"size":"lg"},[["call",["get",["*",10000,["var","fp30"]],"toFixed"],1]]]]]]],["el","caption",{},["Prawdopodobieństwo choroby pod warunkiem dodatniego wyniku"]],["el","title",{"size":"2xl"},[["call",["get",["/",["*",100,["var","tp30"]],["+",["var","tp30"],["var","fp30"]]],"toFixed"],2],"%"]]]],"vars":[["prev30",1,"setPrev30"],["sens30",99,"setSens30"],["spec30",95,"setSpec30"],["tp30",["/",["*",["/",["var","prev30"],100],["var","sens30"]],100]],["fp30",["*",["-",1,["/",["var","prev30"],100]],["-",1,["/",["var","spec30"],100]]]]]}' data-widget-language="pl"></figure>
+<p>Dla częstości występowania choroby 1%, czułości 99% i swoistości 95%:</p>
+<p><span data-tex="P(D\mid+)=\frac{0{,}99\cdot0{,}01}
+{0{,}99\cdot0{,}01+0{,}05\cdot0{,}99}">P(D\mid+)=\frac{0{,}99\cdot0{,}01}
+{0{,}99\cdot0{,}01+0{,}05\cdot0{,}99}</span></p>
+<p><span data-tex="\boxed{P(D\mid+)=16{,}67\%}">\boxed{P(D\mid+)=16{,}67\%}</span></p>
+<p>Częstość występowania badanego zjawiska ma istotny wpływ na interpretację wyniku testu.</p>
+<h2>8. Schemat Bernoulliego [M]</h2>
+<p>Próba Bernoulliego posiada dwa możliwe wyniki: sukces oraz porażkę.</p>
+<p><span data-tex="P(\text{sukces})=p">P(\text{sukces})=p</span></p>
+<p><span data-tex="P(\text{porażka})=1-p">P(\text{porażka})=1-p</span></p>
+<p>Dla <span data-tex="n">n</span> niezależnych prób o stałym prawdopodobieństwie sukcesu:</p>
+<p><span data-tex="\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}">\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Rozkład dwumianowy"]],["el","row",{},[["el","label",{},["Liczba prób"]],["el","spacer",{},[]],["el","text",{},[["var","trials30"]]]]],["el","slider",{"min":1,"max":20,"step":1,"value":["var","trials30"],"onChange":["fn",["v"],["block",["call",["var","setTrials30"],["var","v"]],["call",["var","setSuccess30"],["fn",["old"],["call",["get",["var","Math"],"min"],["var","old"],["var","v"]]]]]]},[]],["el","row",{},[["el","label",{},["Prawdopodobieństwo sukcesu"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","prob30"],"toFixed"],2]]]]],["el","slider",{"min":0,"max":1,"step":0.05,"value":["var","prob30"],"onChange":["var","setProb30"]},[]],["el","row",{},[["el","label",{},["Liczba sukcesów"]],["el","spacer",{},[]],["el","text",{},[["var","success30"]]]]],["el","slider",{"min":0,"max":["var","trials30"],"step":1,"value":["var","success30"],"onChange":["var","setSuccess30"]},[]],["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M25 160 H325 M25 10 V160","stroke":"currentColor","opacity":".4","fill":"none"},[]],["call",["get",["var","distribution30"],"map"],["fn",["p","k"],["el","fragment",{},[["el","rect",{"x":["+",27,["/",["*",296,["var","k"]],["+",["var","trials30"],1]]],"y":["-",160,["/",["*",135,["var","p"]],["call",["get",["var","Math"],"max"],["spread",["var","distribution30"]]]]],"width":["call",["get",["var","Math"],"max"],3,["-",["/",296,["+",["var","trials30"],1]],3]],"height":["/",["*",135,["var","p"]],["call",["get",["var","Math"],"max"],["spread",["var","distribution30"]]]],"rx":"2","fill":["?",["===",["var","k"],["var","success30"]],"#d97706","#0d9488"]},[]],["el","text",{"x":["-",["+",27,["/",["*",296,["+",["var","k"],0.5]],["+",["var","trials30"],1]]],1],"y":"176","fontSize":["?",["&gt;",["var","trials30"],15],"8","10"],"textAnchor":"middle","fill":"currentColor"},[["var","k"]]]]]]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Dokładnie k sukcesów"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["get",["var","distribution30"],["var","success30"]]],"toFixed"],3],"%"]]]],["el","grid-item",{},[["el","caption",{},["Co najmniej k sukcesów"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["call",["get",["call",["get",["var","distribution30"],"slice"],["var","success30"]],"reduce"],["fn",["a","b"],["+",["var","a"],["var","b"]]],0]],"toFixed"],3],"%"]]]]]]]],"vars":[["trials30",10,"setTrials30"],["prob30",0.3,"setProb30"],["success30",3,"setSuccess30"],["choose30",["fn",["n","k"],["call",["get",["var","Math"],"round"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","k"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["r","i"],["/",["*",["var","r"],["+",["-",["var","n"],["var","i"]],1]],["var","i"]]],1]]]],["distribution30",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","trials30"],1]}],["fn",["_","k"],["*",["*",["call",["var","choose30"],["var","trials30"],["var","k"]],["**",["var","prob30"],["var","k"]]],["**",["-",1,["var","prob30"]],["-",["var","trials30"],["var","k"]]]]]]]]}' data-widget-language="pl"></figure>
+<p>Przykład: pięciokrotnie rzucamy symetryczną monetą.</p>
+<p>Prawdopodobieństwo otrzymania dokładnie trzech orłów:</p>
+<p><span data-tex="P(X=3)=\binom53\left(\frac12\right)^5">P(X=3)=\binom53\left(\frac12\right)^5</span></p>
+<p><span data-tex="\boxed{P(X=3)=\frac5{16}}">\boxed{P(X=3)=\frac5{16}}</span></p>
+<h2>9. Prawdopodobieństwa skumulowane [M]</h2>
+<table>
+<thead>
+<tr>
+<th>Warunek</th>
+<th>Zapis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dokładnie <span data-tex="k">k</span> sukcesów</td>
+<td><span data-tex="P(X=k)">P(X=k)</span></td>
+</tr>
+<tr>
+<td>Co najwyżej <span data-tex="k">k</span></td>
+<td><span data-tex="P(X\leq k)">P(X\leq k)</span></td>
+</tr>
+<tr>
+<td>Co najmniej <span data-tex="k">k</span></td>
+<td><span data-tex="P(X\geq k)">P(X\geq k)</span></td>
+</tr>
+<tr>
+<td>Co najmniej jeden</td>
+<td><span data-tex="1-P(X=0)">1-P(X=0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Dla niezależnych prób:</p>
+<p><span data-tex="\boxed{P(X\geq1)=1-(1-p)^n}">\boxed{P(X\geq1)=1-(1-p)^n}</span></p>
+<p>Prawdopodobieństwo wyrzucenia przynajmniej jednej szóstki w sześciu rzutach:</p>
+<p><span data-tex="P=1-\left(\frac56\right)^6">P=1-\left(\frac56\right)^6</span></p>
+<p><span data-tex="\boxed{P\approx66{,}51\%}">\boxed{P\approx66{,}51\%}</span></p>
+<h2>10. Zmienna losowa i wartość oczekiwana [M/ADV]</h2>
+<p>Zmienna losowa przyporządkowuje wynikom doświadczenia wartości liczbowe.</p>
+<p><span data-tex="\boxed{\mathbb E[X]=\sum_i x_ip_i}">\boxed{\mathbb E[X]=\sum_i x_ip_i}</span></p>
+<p>Dla symetrycznej kostki:</p>
+<p><span data-tex="\mathbb E[X]=\frac{1+2+3+4+5+6}{6}">\mathbb E[X]=\frac{1+2+3+4+5+6}{6}</span></p>
+<p><span data-tex="\boxed{\mathbb E[X]=3{,}5}">\boxed{\mathbb E[X]=3{,}5}</span></p>
+<p>Wartość oczekiwana nie musi być możliwym pojedynczym wynikiem.</p>
+<p>Dla rozkładu dwumianowego:</p>
+<p><span data-tex="\boxed{\mathbb E[X]=np}">\boxed{\mathbb E[X]=np}</span></p>
+<h2>11. Wariancja i odchylenie standardowe [MF]</h2>
+<p>Wariancja opisuje przeciętne kwadratowe odchylenie zmiennej losowej od jej wartości oczekiwanej.</p>
+<p><span data-tex="\boxed{\operatorname{Var}(X)=\mathbb E[(X-\mu)^2]}">\boxed{\operatorname{Var}(X)=\mathbb E[(X-\mu)^2]}</span></p>
+<p>Równoważnie:</p>
+<p><span data-tex="\operatorname{Var}(X)=\mathbb E[X^2]-\mu^2">\operatorname{Var}(X)=\mathbb E[X^2]-\mu^2</span></p>
+<p>Odchylenie standardowe:</p>
+<p><span data-tex="\boxed{\sigma=\sqrt{\operatorname{Var}(X)}}">\boxed{\sigma=\sqrt{\operatorname{Var}(X)}}</span></p>
+<p>Dla rozkładu dwumianowego:</p>
+<p><span data-tex="\mu=np">\mu=np</span></p>
+<p><span data-tex="\sigma^2=np(1-p)">\sigma^2=np(1-p)</span></p>
+<p>Dla <span data-tex="n=100">n=100</span> i <span data-tex="p=0{,}3">p=0{,}3</span>:</p>
+<p><span data-tex="\mu=30,\quad \sigma^2=21">\mu=30,\quad \sigma^2=21</span></p>
+<p><span data-tex="\boxed{\sigma\approx4{,}58}">\boxed{\sigma\approx4{,}58}</span></p>
+<h2>12. Statystyka opisowa [MF]</h2>
+<p>Rozważmy dane:</p>
+<p><span data-tex="2,\ 4,\ 4,\ 6,\ 9">2,\ 4,\ 4,\ 6,\ 9</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"x","series":["arr",["obj",{"dataKey":"n","label":"Liczebność"}]],"data":["arr",["obj",{"x":"2","n":1}],["obj",{"x":"4","n":2}],["obj",{"x":"6","n":1}],["obj",{"x":"9","n":1}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th>Miara</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Średnia arytmetyczna</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Mediana</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Dominanta</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Rozstęp</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Wariancja populacji</td>
+<td>5,6</td>
+</tr>
+<tr>
+<td>Odchylenie standardowe populacji</td>
+<td>2,37</td>
+</tr>
+</tbody>
+</table>
+<p>Średnia:</p>
+<p><span data-tex="\boxed{\bar x=\frac1n\sum_{i=1}^nx_i}">\boxed{\bar x=\frac1n\sum_{i=1}^nx_i}</span></p>
+<p>Odchylenie standardowe populacji:</p>
+<p><span data-tex="\sigma=\sqrt{\frac1n\sum_{i=1}^n(x_i-\bar x)^2}">\sigma=\sqrt{\frac1n\sum_{i=1}^n(x_i-\bar x)^2}</span></p>
+<p>Skorygowana wariancja z próby:</p>
+<p><span data-tex="s^2=\frac1{n-1}\sum_{i=1}^n(x_i-\bar x)^2">s^2=\frac1{n-1}\sum_{i=1}^n(x_i-\bar x)^2</span></p>
+<p>Średnia ważona:</p>
+<p><span data-tex="\boxed{\bar x_w=\frac{\sum_iw_ix_i}{\sum_iw_i}}">\boxed{\bar x_w=\frac{\sum_iw_ix_i}{\sum_iw_i}}</span></p>
+<h2>13. Rozkłady statystyczne [ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"k","series":["arr",["obj",{"dataKey":"p","label":"Prawdopodobieństwo"}]],"data":["arr",["obj",{"k":"0","p":0.0039}],["obj",{"k":"1","p":0.03125}],["obj",{"k":"2","p":0.109375}],["obj",{"k":"3","p":0.21875}],["obj",{"k":"4","p":0.2734375}],["obj",{"k":"5","p":0.21875}],["obj",{"k":"6","p":0.109375}],["obj",{"k":"7","p":0.03125}],["obj",{"k":"8","p":0.0039}]]}]},[]],["el","caption",{},["Rozkład dwumianowy"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M8 120 H152","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":151}],["fn",["_","i"],["block",["let","x",["+",["-",3.5],["/",["*",7,["var","i"]],150]]],["str",["?",["===",["var","i"],0],"M","L"],["+",10,["/",["*",140,["var","i"]],150]],",",["-",120,["*",95,["call",["get",["var","Math"],"exp"],["/",["*",["-",["var","x"]],["var","x"]],2]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M80 25 V120","stroke":"#64748b","strokeDasharray":"3 3"},[]],["el","text",{"x":"80","y":"137","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["μ"]]]],["el","caption",{},["Rozkład normalny"]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Rozkład dwumianowy opisuje liczbę sukcesów w niezależnych próbach Bernoulliego.</p>
+<p>Rozkład normalny jest ciągłym rozkładem symetrycznym względem średniej.</p>
+<p>Rozkład Poissona opisuje liczbę zdarzeń w odpowiednim modelu o stałej intensywności.</p>
+<p>Rozkład wykładniczy może opisywać czas oczekiwania na kolejne zdarzenie w procesie Poissona.</p>
+<p>Dla rozkładu normalnego:</p>
+<table>
+<thead>
+<tr>
+<th>Przedział</th>
+<th>Prawdopodobieństwo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="\mu\pm\sigma">\mu\pm\sigma</span></td>
+<td>68,27%</td>
+</tr>
+<tr>
+<td><span data-tex="\mu\pm2\sigma">\mu\pm2\sigma</span></td>
+<td>95,45%</td>
+</tr>
+<tr>
+<td><span data-tex="\mu\pm3\sigma">\mu\pm3\sigma</span></td>
+<td>99,73%</td>
+</tr>
+</tbody>
+</table>
+<h2>14. Prawo wielkich liczb i centralne twierdzenie graniczne [ADV]</h2>
+<p>Prawo wielkich liczb wyjaśnia zbieżność średniej z wielu niezależnych obserwacji do wartości oczekiwanej przy odpowiednich założeniach.</p>
+<p>Centralne twierdzenie graniczne wyjaśnia, dlaczego rozkład odpowiednio standaryzowanej średniej z dużej liczby niezależnych obserwacji o jednakowym rozkładzie i skończonej wariancji zbliża się do rozkładu normalnego.</p>
+<p>Błąd standardowy średniej:</p>
+<p><span data-tex="\boxed{\mathrm{SE}=\frac{\sigma}{\sqrt n}}">\boxed{\mathrm{SE}=\frac{\sigma}{\sqrt n}}</span></p>
+<p>Czterokrotne zwiększenie liczebności próby zmniejsza błąd standardowy dwukrotnie.</p>
+<p>Większa próba nie usuwa automatycznie błędów systematycznych.</p>
+<h2>15. Wnioskowanie statystyczne [ADV]</h2>
+<table>
+<thead>
+<tr>
+<th>Pojęcie</th>
+<th>Znaczenie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Populacja</td>
+<td>Cała badana zbiorowość</td>
+</tr>
+<tr>
+<td>Próba</td>
+<td>Obserwowana część populacji</td>
+</tr>
+<tr>
+<td>Hipoteza zerowa</td>
+<td>Testowany model statystyczny</td>
+</tr>
+<tr>
+<td>Wielkość efektu</td>
+<td>Rozmiar badanej różnicy</td>
+</tr>
+<tr>
+<td>Przedział ufności</td>
+<td>Przedział wyznaczony metodą o określonym pokryciu</td>
+</tr>
+<tr>
+<td>Wartość p</td>
+<td>Prawdopodobieństwo uzyskania równie lub bardziej skrajnej statystyki przy założeniu modelu zerowego</td>
+</tr>
+<tr>
+<td>Moc testu</td>
+<td>Prawdopodobieństwo odrzucenia hipotezy zerowej przy określonej alternatywie</td>
+</tr>
+</tbody>
+</table>
+<p>Przy odpowiednich założeniach przybliżony 95-procentowy przedział ufności dla średniej ma postać:</p>
+<p><span data-tex="\bar x\pm1{,}96\frac{\sigma}{\sqrt n}">\bar x\pm1{,}96\frac{\sigma}{\sqrt n}</span></p>
+<p>Istotność statystyczna nie oznacza automatycznie istotności praktycznej.</p>
+<p>Randomizacja, grupy kontrolne, zaślepienie, prerejestracja i niezależna replikacja zwiększają wiarygodność badań.</p>
+<h2>16. Korelacja i przyczynowość [ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr",["obj",{"s":1,"t":"Dodatnia"}],["obj",{"s":0,"t":"Słaba liniowa"}],["obj",{"s":["-",1],"t":"Ujemna"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M8 8 V100 H105","stroke":"currentColor","opacity":".4","fill":"none"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":16}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","circle",{"cx":["+",14,["*",5.5,["var","i"]]],"cy":["+",["-",55,["*",["*",["get",["var","p"],"s"],["-",["var","i"],7.5]],4]],["*",["-",["%",["*",["var","i"],37],19],9],["?",["===",["get",["var","p"],"s"],0],4,1.2]]],"r":"2.6","fill":"#0d9488"},[]]]]]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Współczynnik korelacji Pearsona przyjmuje wartości od −1 do 1 i opisuje siłę oraz kierunek zależności liniowej.</p>
+<p>Korelacja nie jest dowodem przyczynowości. Obserwowane zależności mogą wynikać z działania zmiennych zakłócających, błędów doboru próby lub odwrotnej przyczynowości.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Find the probability of rolling a prime number on a fair die.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>If <span data-tex="P(A)=0.7">P(A)=0.7</span>, find <span data-tex="P(A^c)">P(A^c)</span>.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Given <span data-tex="P(A)=0.5,\ P(B)=0.4,\ P(A\cap B)=0.2">P(A)=0.5,\ P(B)=0.4,\ P(A\cap B)=0.2</span>, find <span data-tex="P(A\cup B)">P(A\cup B)</span>.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Using the previous data, find <span data-tex="P(A\mid B)">P(A\mid B)</span>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Are those two events independent?</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Find the probability of exactly two heads in four fair coin tosses.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Find the probability of at least one head in four tosses.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Find the expected number of successes for <span data-tex="n=50,\ p=0.4">n=50,\ p=0.4</span>.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Find the variance of that binomial distribution.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Calculate the mean and median of 2, 3, 5, 6, 9.</td>
+</tr>
+</tbody>
+</table>
+<h3>Answers / Odpowiedzi</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Calculation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span data-tex="3/6">3/6</span></td>
+<td><span data-tex="1/2">1/2</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td><span data-tex="1-0.7">1-0.7</span></td>
+<td>0.3</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span data-tex="0.5+0.4-0.2">0.5+0.4-0.2</span></td>
+<td>0.7</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="0.2/0.4">0.2/0.4</span></td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="0.5\cdot0.4=0.2">0.5\cdot0.4=0.2</span></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>6</td>
+<td><span data-tex="\binom42/2^4">\binom42/2^4</span></td>
+<td><span data-tex="3/8">3/8</span></td>
+</tr>
+<tr>
+<td>7</td>
+<td><span data-tex="1-(1/2)^4">1-(1/2)^4</span></td>
+<td><span data-tex="15/16">15/16</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td><span data-tex="50\cdot0.4">50\cdot0.4</span></td>
+<td>20</td>
+</tr>
+<tr>
+<td>9</td>
+<td><span data-tex="50\cdot0.4\cdot0.6">50\cdot0.4\cdot0.6</span></td>
+<td>12</td>
+</tr>
+<tr>
+<td>10</td>
+<td><span data-tex="25/5">25/5</span>; middle value</td>
+<td>Both 5</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<h2>Historical task 1 — June 2024</h2>
+<p>Formuła 2015, zadanie 6 — 3 pkt.</p>
+<p>A fair coin is tossed ten times. Given that exactly three heads occurred, calculate the probability that all three heads occurred consecutively. <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution</h3>
+<p>Let B denote exactly three heads, and A denote three consecutive heads.</p>
+<p>All sequences satisfying B:</p>
+<p><span data-tex="|B|=\binom{10}3=120">|B|=\binom{10}3=120</span></p>
+<p>The block HHH can start at any position from 1 to 8.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":8}],["fn",["_","i"],["var","i"]]],"map"],["fn",["k"],["el","fragment",{},[["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":10}],["fn",["_","i"],["var","i"]]],"map"],["fn",["j"],["el","fragment",{},[["el","box",{"flex":1,"height":"25px","radius":"sm","background":["?",["&amp;&amp;",["&gt;=",["var","j"],["var","k"]],["&lt;",["var","j"],["+",["var","k"],3]]],"#0d9488","surface-tertiary"],"align":"center","justify":"center"},[["el","text",{"size":"xs","color":["?",["&amp;&amp;",["&gt;=",["var","j"],["var","k"]],["&lt;",["var","j"],["+",["var","k"],3]]],"#ffffff","default"]},[["?",["&amp;&amp;",["&gt;=",["var","j"],["var","k"]],["&lt;",["var","j"],["+",["var","k"],3]]],"H","T"]]]]]]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["Eight configurations contain a consecutive block of exactly three heads."]],"vars":[]}' data-widget-language="en"></figure>
+<p>Therefore:</p>
+<p><span data-tex="|A\cap B|=8">|A\cap B|=8</span></p>
+<p>Since the original outcomes are equally probable:</p>
+<p><span data-tex="P(A\mid B)=\frac8{120}">P(A\mid B)=\frac8{120}</span></p>
+<p><span data-tex="\boxed{P(A\mid B)=\frac1{15}}">\boxed{P(A\mid B)=\frac1{15}}</span></p>
+<p>Practice scoring: conditional sample space (1), eight favourable configurations (1), correct probability (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2024 — Formuła 2015, task 6</a>.</p>
+<h2>Historical task 2 — June 2025</h2>
+<p>Formuła 2015, zadanie 5 — 2 pkt.</p>
+<p>Two boxes contain the following balls:</p>
+<table>
+<thead>
+<tr>
+<th>Box</th>
+<th>White</th>
+<th>Black</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4</td>
+<td>7</td>
+</tr>
+<tr>
+<td>2</td>
+<td>8</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>A fair die determines the box. Results 5 and 6 select the first box; all remaining results select the second. One ball is then drawn.</p>
+<p>Determine the probability of drawing a white ball and provide the first three digits after the decimal point. <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution</h3>
+<p><span data-tex="P(B_1)=\frac26=\frac13">P(B_1)=\frac26=\frac13</span></p>
+<p><span data-tex="P(B_2)=\frac46=\frac23">P(B_2)=\frac46=\frac23</span></p>
+<p>Conditional probabilities:</p>
+<p><span data-tex="P(W\mid B_1)=\frac4{11}">P(W\mid B_1)=\frac4{11}</span></p>
+<p><span data-tex="P(W\mid B_2)=\frac8{11}">P(W\mid B_2)=\frac8{11}</span></p>
+<p>Apply the law of total probability:</p>
+<p><span data-tex="P(W)=\frac13\cdot\frac4{11}
++\frac23\cdot\frac8{11}">P(W)=\frac13\cdot\frac4{11}
++\frac23\cdot\frac8{11}</span></p>
+<p><span data-tex="\boxed{P(W)=\frac{20}{33}}">\boxed{P(W)=\frac{20}{33}}</span></p>
+<p>Decimal expansion:</p>
+<p><span data-tex="0.606060\ldots">0.606060\ldots</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","gap":2},[["call",["get",["arr","6","0","6"],"map"],["fn",["n"],["el","fragment",{},[["el","box",{"size":"48px","border":true,"radius":"sm","align":"center","justify":"center"},[["el","title",{"size":"2xl"},[["var","n"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The required digits are 6, 0, 6. Do not round the decimal expansion to three places.</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2025 — Formuła 2015, task 5</a>.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<h2>Zadanie 30.1 [M] — 3 pkt</h2>
+<p>Z urny zawierającej sześć kul czerwonych i cztery niebieskie losujemy trzy kule bez zwracania.</p>
+<p>Oblicz prawdopodobieństwo wylosowania dokładnie dwóch kul czerwonych oraz prawdopodobieństwo wylosowania co najmniej jednej kuli niebieskiej.</p>
+<h2>Zadanie 30.2 [M] — 3 pkt</h2>
+<p>Dwiema symetrycznymi kostkami wykonano po jednym rzucie.</p>
+<p>Oblicz prawdopodobieństwo, że na pierwszej kostce wypadło sześć oczek, pod warunkiem że suma oczek wynosi co najmniej 10.</p>
+<h2>Zadanie 30.3 [M] — 4 pkt</h2>
+<p>Zakład A produkuje 70% wszystkich wyrobów, a zakład B pozostałe 30%. Wadliwość produktów wynosi odpowiednio 1% oraz 4%.</p>
+<p>Oblicz prawdopodobieństwo wylosowania wadliwego produktu oraz prawdopodobieństwo, że wadliwy produkt pochodzi z zakładu B.</p>
+<h2>Zadanie 30.4 [M] — 4 pkt</h2>
+<p>Prawdopodobieństwo sukcesu w pojedynczej próbie wynosi 0,2. Wykonujemy pięć niezależnych prób.</p>
+<p>Oblicz prawdopodobieństwo dokładnie dwóch sukcesów oraz prawdopodobieństwo co najmniej dwóch sukcesów.</p>
+<h2>Zadanie 30.5 [M] — 3 pkt</h2>
+<p>Zmienna losowa X posiada następujący rozkład:</p>
+<table>
+<thead>
+<tr>
+<th><span data-tex="x">x</span></th>
+<th>−2</th>
+<th>0</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="P(X=x)">P(X=x)</span></td>
+<td>0,3</td>
+<td>0,4</td>
+<td>0,3</td>
+</tr>
+</tbody>
+</table>
+<p>Oblicz wartość oczekiwaną, wariancję i odchylenie standardowe.</p>
+<h2>Zadanie 30.6 [MF] — 4 pkt</h2>
+<p>Wykonano pięć pomiarów długości:</p>
+<p><span data-tex="9.8,\ 10.0,\ 10.2,\ 9.9,\ 10.1\text{ cm}">9.8,\ 10.0,\ 10.2,\ 9.9,\ 10.1\text{ cm}</span></p>
+<p>Oblicz średnią arytmetyczną, medianę, odchylenie standardowe całego zbioru danych oraz skorygowane odchylenie standardowe z próby.</p>
+<h2>Zadanie 30.7 [MF/BC/ADV] — 3 pkt</h2>
+<p>W hipotetycznym badaniu biologicznym częstość występowania określonej cechy wynosi 2%.</p>
+<p>Test posiada czułość 95% oraz swoistość 98%.</p>
+<p>Oblicz prawdopodobieństwo prawdziwie dodatniego wyniku, prawdopodobieństwo dowolnego dodatniego wyniku oraz prawdopodobieństwo występowania cechy pod warunkiem uzyskania dodatniego wyniku.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 30.1 — 3 pkt</h2>
+<p>Total possible selections:</p>
+<p><span data-tex="|\Omega|=\binom{10}3=120">|\Omega|=\binom{10}3=120</span></p>
+<p>Exactly two red and one blue:</p>
+<p><span data-tex="P(A)=\frac{\binom62\binom41}{120}">P(A)=\frac{\binom62\binom41}{120}</span></p>
+<p><span data-tex="\boxed{P(A)=\frac12}">\boxed{P(A)=\frac12}</span></p>
+<p>At least one blue ball:</p>
+<p><span data-tex="P(B)=1-\frac{\binom63}{120}">P(B)=1-\frac{\binom63}{120}</span></p>
+<p><span data-tex="\boxed{P(B)=\frac56}">\boxed{P(B)=\frac56}</span></p>
+<p>Scoring: sample space (1), exactly two red (1), complementary event calculation (1).</p>
+<h2>Zadanie 30.2 — 3 pkt</h2>
+<p>The possible outcomes satisfying the condition are:</p>
+<p><span data-tex="(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)">(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)</span></p>
+<p>Three of these have six on the first die.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 215","width":"100%"},[["call",["get",["arr",1,2,3,4,5,6],"map"],["fn",["a"],["el","fragment",{},[["call",["get",["arr",1,2,3,4,5,6],"map"],["fn",["b"],["el","fragment",{},[["el","rect",{"x":["+",74,["*",["-",["var","b"],1],32]],"y":["+",15,["*",["-",6,["var","a"]],29]],"width":"29","height":"26","rx":"2","fill":["?",["&gt;=",["+",["var","a"],["var","b"]],10],["?",["===",["var","a"],6],"#0d9488","#2563eb"],"#64748b"],"fillOpacity":["?",["&gt;=",["+",["var","a"],["var","b"]],10],0.7,0.09]},[]],["el","text",{"x":["+",88.5,["*",["-",["var","b"],1],32]],"y":["+",32,["*",["-",6,["var","a"]],29]],"fontSize":"9","textAnchor":"middle","fill":["?",["&gt;=",["+",["var","a"],["var","b"]],10],"white","currentColor"]},[["var","a"],",",["var","b"]]]]]]]]]]],["el","text",{"x":"170","y":"208","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Second die / Druga kostka"]],["el","text",{"x":"65","y":"12","fontSize":"10","textAnchor":"end","fill":"currentColor"},["First die"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p><span data-tex="\boxed{P(A\mid B)=\frac36=\frac12}">\boxed{P(A\mid B)=\frac36=\frac12}</span></p>
+<p>Scoring: restricted sample space (1), favourable outcomes (1), conditional probability (1).</p>
+<h2>Zadanie 30.3 — 4 pkt</h2>
+<p>Total probability:</p>
+<p><span data-tex="P(D)=0.7\cdot0.01+0.3\cdot0.04">P(D)=0.7\cdot0.01+0.3\cdot0.04</span></p>
+<p><span data-tex="\boxed{P(D)=0.019=1.9\%}">\boxed{P(D)=0.019=1.9\%}</span></p>
+<p>Apply Bayes' theorem:</p>
+<p><span data-tex="P(B\mid D)=\frac{0.3\cdot0.04}{0.019}">P(B\mid D)=\frac{0.3\cdot0.04}{0.019}</span></p>
+<p><span data-tex="\boxed{P(B\mid D)=\frac{12}{19}\approx63.16\%}">\boxed{P(B\mid D)=\frac{12}{19}\approx63.16\%}</span></p>
+<p>Scoring: total probability setup (1), numerical result (1), Bayes' theorem setup (1), final conditional probability (1).</p>
+<h2>Zadanie 30.4 — 4 pkt</h2>
+<p>Given:</p>
+<p><span data-tex="n=5,\quad p=0.2,\quad q=0.8">n=5,\quad p=0.2,\quad q=0.8</span></p>
+<p>Exactly two successes:</p>
+<p><span data-tex="P(X=2)=\binom52(0.2)^2(0.8)^3">P(X=2)=\binom52(0.2)^2(0.8)^3</span></p>
+<p><span data-tex="\boxed{P(X=2)=0.2048}">\boxed{P(X=2)=0.2048}</span></p>
+<p>For at least two successes, use the complement:</p>
+<p><span data-tex="P(X\geq2)=1-P(X=0)-P(X=1)">P(X\geq2)=1-P(X=0)-P(X=1)</span></p>
+<p><span data-tex="=1-0.8^5-5\cdot0.2\cdot0.8^4">=1-0.8^5-5\cdot0.2\cdot0.8^4</span></p>
+<p><span data-tex="\boxed{P(X\geq2)=0.26272}">\boxed{P(X\geq2)=0.26272}</span></p>
+<p>Scoring: binomial formula (1), first result (1), complementary probability (1), final result (1).</p>
+<h2>Zadanie 30.5 — 3 pkt</h2>
+<p>Expected value:</p>
+<p><span data-tex="\mu=-2\cdot0.3+0\cdot0.4+5\cdot0.3">\mu=-2\cdot0.3+0\cdot0.4+5\cdot0.3</span></p>
+<p><span data-tex="\boxed{\mu=0.9}">\boxed{\mu=0.9}</span></p>
+<p>Second moment:</p>
+<p><span data-tex="\mathbb E[X^2]=4\cdot0.3+25\cdot0.3=8.7">\mathbb E[X^2]=4\cdot0.3+25\cdot0.3=8.7</span></p>
+<p>Variance:</p>
+<p><span data-tex="\operatorname{Var}(X)=8.7-0.9^2">\operatorname{Var}(X)=8.7-0.9^2</span></p>
+<p><span data-tex="\boxed{\operatorname{Var}(X)=7.89}">\boxed{\operatorname{Var}(X)=7.89}</span></p>
+<p>Standard deviation:</p>
+<p><span data-tex="\boxed{\sigma=\sqrt{7.89}\approx2.809}">\boxed{\sigma=\sqrt{7.89}\approx2.809}</span></p>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<h2>Zadanie 30.6 — 4 pkt</h2>
+<p>Mean:</p>
+<p><span data-tex="\bar x=\frac{9.8+10+10.2+9.9+10.1}{5}">\bar x=\frac{9.8+10+10.2+9.9+10.1}{5}</span></p>
+<p><span data-tex="\boxed{\bar x=10\text{ cm}}">\boxed{\bar x=10\text{ cm}}</span></p>
+<p>Ordered values:</p>
+<p><span data-tex="9.8,\ 9.9,\ 10,\ 10.1,\ 10.2">9.8,\ 9.9,\ 10,\ 10.1,\ 10.2</span></p>
+<p><span data-tex="\boxed{\text{Median}=10\text{ cm}}">\boxed{\text{Median}=10\text{ cm}}</span></p>
+<p>Sum of squared deviations:</p>
+<p><span data-tex="0.04+0+0.04+0.01+0.01=0.1\text{ cm}^2">0.04+0+0.04+0.01+0.01=0.1\text{ cm}^2</span></p>
+<p>Population standard deviation:</p>
+<p><span data-tex="\sigma=\sqrt{\frac{0.1}{5}}">\sigma=\sqrt{\frac{0.1}{5}}</span></p>
+<p><span data-tex="\boxed{\sigma\approx0.1414\text{ cm}}">\boxed{\sigma\approx0.1414\text{ cm}}</span></p>
+<p>Corrected sample standard deviation:</p>
+<p><span data-tex="s=\sqrt{\frac{0.1}{4}}">s=\sqrt{\frac{0.1}{4}}</span></p>
+<p><span data-tex="\boxed{s\approx0.1581\text{ cm}}">\boxed{s\approx0.1581\text{ cm}}</span></p>
+<p>Scoring: mean (1), median (1), population standard deviation (1), sample standard deviation (1).</p>
+<h2>Zadanie 30.7 — 3 pkt</h2>
+<p>True-positive probability:</p>
+<p><span data-tex="P(D\cap+)=0.02\cdot0.95">P(D\cap+)=0.02\cdot0.95</span></p>
+<p><span data-tex="\boxed{P(D\cap+)=0.019}">\boxed{P(D\cap+)=0.019}</span></p>
+<p>False-positive probability:</p>
+<p><span data-tex="P(D^c\cap+)=0.98\cdot0.02=0.0196">P(D^c\cap+)=0.98\cdot0.02=0.0196</span></p>
+<p>Total positive probability:</p>
+<p><span data-tex="P(+)=0.019+0.0196">P(+)=0.019+0.0196</span></p>
+<p><span data-tex="\boxed{P(+)=0.0386}">\boxed{P(+)=0.0386}</span></p>
+<p>Bayesian posterior probability:</p>
+<p><span data-tex="P(D\mid+)=\frac{0.019}{0.0386}">P(D\mid+)=\frac{0.019}{0.0386}</span></p>
+<p><span data-tex="\boxed{P(D\mid+)\approx49.22\%}">\boxed{P(D\mid+)\approx49.22\%}</span></p>
+<p>Scoring: one point per correct result.</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Laboratory 1 — Simulated scientific studies [MF/BC/ADV]</h2>
+<p>A central question in experimental research is whether an observed difference reflects a genuine effect or random variation.</p>
+<p>Consider a hypothetical randomized study comparing a control group with an intervention group. Each group has <span data-tex="n">n</span> participants. Assume independent normally distributed measurements with a known common standard deviation.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Experimental precision calculator"]],["el","row",{},[["el","label",{},["Participants per group"]],["el","spacer",{},[]],["el","text",{},[["var","sample30"]]]]],["el","slider",{"min":10,"max":500,"step":10,"value":["var","sample30"],"onChange":["var","setSample30"]},[]],["el","row",{},[["el","label",{},["Observed mean difference"]],["el","spacer",{},[]],["el","text",{},[["var","effect30"]," units"]]]],["el","slider",{"min":["-",10],"max":15,"step":1,"value":["var","effect30"],"onChange":["var","setEffect30"]},[]],["el","row",{},[["el","label",{},["Common standard deviation"]],["el","spacer",{},[]],["el","text",{},[["var","sd30"]," units"]]]],["el","slider",{"min":2,"max":20,"step":1,"value":["var","sd30"],"onChange":["var","setSd30"]},[]],["el","svg",{"viewBox":"0 0 340 115","width":"100%"},[["el","path",{"d":"M20 75 H320","stroke":"currentColor","opacity":".4"},[]],["call",["get",["arr",["-",20],["-",10],0,10,20],"map"],["fn",["x"],["el","fragment",{},[["el","path",{"d":["str","M",["+",170,["*",7.5,["var","x"]]]," 70 V80"],"stroke":"currentColor"},[]],["el","text",{"x":["+",170,["*",7.5,["var","x"]]],"y":"96","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","x"]]]]]]],["el","path",{"d":"M170 10 V75","stroke":"#64748b","strokeDasharray":"4 3"},[]],["el","path",{"d":["str","M",["+",170,["*",7.5,["-",["var","effect30"],["*",["*",1.96,["var","sd30"]],["call",["get",["var","Math"],"sqrt"],["/",2,["var","sample30"]]]]]]]," 45 H",["+",170,["*",7.5,["+",["var","effect30"],["*",["*",1.96,["var","sd30"]],["call",["get",["var","Math"],"sqrt"],["/",2,["var","sample30"]]]]]]]],"stroke":"#0d9488","strokeWidth":"3"},[]],["el","circle",{"cx":["+",170,["*",7.5,["var","effect30"]]],"cy":"45","r":"6","fill":"#0d9488"},[]],["el","text",{"x":"170","y":"13","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["No difference"]],["el","text",{"x":"170","y":"111","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Difference between group means"]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Standard error"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","sd30"],["call",["get",["var","Math"],"sqrt"],["/",2,["var","sample30"]]]],"toFixed"],3]]]]],["el","grid-item",{},[["el","caption",{},["Standardized effect size"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","effect30"],["var","sd30"]],"toFixed"],2]]]]]]],["el","caption",{},["Approximate 95% confidence interval"]],["el","title",{"size":"xl"},["[",["call",["get",["-",["var","effect30"],["*",["*",1.96,["var","sd30"]],["call",["get",["var","Math"],"sqrt"],["/",2,["var","sample30"]]]]],"toFixed"],2],", ",["call",["get",["+",["var","effect30"],["*",["*",1.96,["var","sd30"]],["call",["get",["var","Math"],"sqrt"],["/",2,["var","sample30"]]]]],"toFixed"],2],"]"]],["el","caption",{},["Illustrative statistical model, not real study data. The graph may clip extreme intervals."]]]],"vars":[["sample30",50,"setSample30"],["effect30",4,"setEffect30"],["sd30",10,"setSd30"]]}' data-widget-language="en"></figure>
+<p>Initial inputs:</p>
+<p><span data-tex="n_1=n_2=50,\quad \sigma=10">n_1=n_2=50,\quad \sigma=10</span></p>
+<p>Observed difference:</p>
+<p><span data-tex="\Delta=4">\Delta=4</span></p>
+<p>Standard error of the difference:</p>
+<p><span data-tex="\mathrm{SE}=\sigma\sqrt{\frac1{n_1}+\frac1{n_2}}">\mathrm{SE}=\sigma\sqrt{\frac1{n_1}+\frac1{n_2}}</span></p>
+<p><span data-tex="\mathrm{SE}=10\sqrt{\frac2{50}}=2">\mathrm{SE}=10\sqrt{\frac2{50}}=2</span></p>
+<p>95% confidence interval:</p>
+<p><span data-tex="4\pm1.96\cdot2">4\pm1.96\cdot2</span></p>
+<p><span data-tex="\boxed{[0.08,\ 7.92]}">\boxed{[0.08,\ 7.92]}</span></p>
+<p>Standardized effect size:</p>
+<p><span data-tex="d=\frac4{10}=\boxed{0.4}">d=\frac4{10}=\boxed{0.4}</span></p>
+<p>This model illustrates how sample size, measurement variability and effect magnitude jointly determine the precision of scientific conclusions.</p>
+<p>A simulated study can investigate statistical power and test competing assumptions before an actual experiment is conducted. Its predictions remain conditional on those assumptions and cannot replace empirical validation.</p>
+<h3>Polski</h3>
+<p>Symulacja badania pozwala analizować wpływ liczebności próby, zmienności pomiarów i wielkości efektu na precyzję oszacowania.</p>
+<p>Symulacja nie dostarcza jednak niezależnego dowodu empirycznego. Wyniki rzeczywistego badania służą między innymi do sprawdzenia poprawności założeń modelu.</p>
+<h2>Laboratory 2 — Statistical mechanics and entropy [MF/ADV]</h2>
+<p>Consider ten distinguishable particles, each of which can occupy one of two compartments.</p>
+<p>The number of configurations with exactly <span data-tex="k">k</span> particles on the left is:</p>
+<p><span data-tex="\Omega_k=\binom{10}k">\Omega_k=\binom{10}k</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"k","series":["arr",["obj",{"dataKey":"n","label":"Number of microstates"}]],"data":["arr",["obj",{"k":"0","n":1}],["obj",{"k":"1","n":10}],["obj",{"k":"2","n":45}],["obj",{"k":"3","n":120}],["obj",{"k":"4","n":210}],["obj",{"k":"5","n":252}],["obj",{"k":"6","n":210}],["obj",{"k":"7","n":120}],["obj",{"k":"8","n":45}],["obj",{"k":"9","n":10}],["obj",{"k":"10","n":1}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Total possible configurations:</p>
+<p><span data-tex="\Omega=2^{10}=1024">\Omega=2^{10}=1024</span></p>
+<p>If every configuration is equally probable, the probability that all particles occupy one specified compartment is:</p>
+<p><span data-tex="P(X=10)=\frac1{1024}">P(X=10)=\frac1{1024}</span></p>
+<p>The probability of five particles on each side:</p>
+<p><span data-tex="P(X=5)=\frac{\binom{10}5}{1024}">P(X=5)=\frac{\binom{10}5}{1024}</span></p>
+<p><span data-tex="\boxed{P(X=5)\approx24.61\%}">\boxed{P(X=5)\approx24.61\%}</span></p>
+<p>Boltzmann entropy for a macrostate:</p>
+<p><span data-tex="S=k_B\ln\Omega_k">S=k_B\ln\Omega_k</span></p>
+<p>The evenly distributed macrostate corresponds to more microscopic configurations and greater statistical entropy in this idealized model.</p>
+<p>This connects Lesson 22 (thermodynamics), Lesson 29 (combinatorics) and today's probability theory.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classical probability</td>
+<td><span data-tex="P(A)=|A|/|\Omega|">P(A)=|A|/|\Omega|</span></td>
+</tr>
+<tr>
+<td>Complement</td>
+<td><span data-tex="P(A^c)=1-P(A)">P(A^c)=1-P(A)</span></td>
+</tr>
+<tr>
+<td>Union</td>
+<td><span data-tex="P(A\cup B)=P(A)+P(B)-P(A\cap B)">P(A\cup B)=P(A)+P(B)-P(A\cap B)</span></td>
+</tr>
+<tr>
+<td>Conditional probability</td>
+<td><span data-tex="P(A\mid B)=P(A\cap B)/P(B)">P(A\mid B)=P(A\cap B)/P(B)</span></td>
+</tr>
+<tr>
+<td>Multiplication rule</td>
+<td><span data-tex="P(A\cap B)=P(B)P(A\mid B)">P(A\cap B)=P(B)P(A\mid B)</span></td>
+</tr>
+<tr>
+<td>Independence</td>
+<td><span data-tex="P(A\cap B)=P(A)P(B)">P(A\cap B)=P(A)P(B)</span></td>
+</tr>
+<tr>
+<td>Total probability</td>
+<td><span data-tex="P(A)=\sum_iP(B_i)P(A\mid B_i)">P(A)=\sum_iP(B_i)P(A\mid B_i)</span></td>
+</tr>
+<tr>
+<td>Bayes' theorem</td>
+<td><span data-tex="P(B\mid A)=P(A\mid B)P(B)/P(A)">P(B\mid A)=P(A\mid B)P(B)/P(A)</span></td>
+</tr>
+<tr>
+<td>Bernoulli scheme</td>
+<td><span data-tex="P(X=k)=\binom nkp^k(1-p)^{n-k}">P(X=k)=\binom nkp^k(1-p)^{n-k}</span></td>
+</tr>
+<tr>
+<td>At least one success</td>
+<td><span data-tex="1-(1-p)^n">1-(1-p)^n</span></td>
+</tr>
+<tr>
+<td>Expected value</td>
+<td><span data-tex="\mathbb E[X]=\sum_i x_ip_i">\mathbb E[X]=\sum_i x_ip_i</span></td>
+</tr>
+<tr>
+<td>Variance</td>
+<td><span data-tex="\mathbb E[X^2]-\mathbb E[X]^2">\mathbb E[X^2]-\mathbb E[X]^2</span></td>
+</tr>
+<tr>
+<td>Binomial mean</td>
+<td><span data-tex="\mu=np">\mu=np</span></td>
+</tr>
+<tr>
+<td>Binomial variance</td>
+<td><span data-tex="\sigma^2=np(1-p)">\sigma^2=np(1-p)</span></td>
+</tr>
+<tr>
+<td>Arithmetic mean</td>
+<td><span data-tex="\bar x=\sum_i x_i/n">\bar x=\sum_i x_i/n</span></td>
+</tr>
+<tr>
+<td>Weighted mean</td>
+<td><span data-tex="\bar x_w=\sum_iw_ix_i/\sum_iw_i">\bar x_w=\sum_iw_ix_i/\sum_iw_i</span></td>
+</tr>
+<tr>
+<td>Population standard deviation</td>
+<td><span data-tex="\sqrt{\sum_i(x_i-\bar x)^2/n}">\sqrt{\sum_i(x_i-\bar x)^2/n}</span></td>
+</tr>
+<tr>
+<td>Corrected sample variance [ADV]</td>
+<td><span data-tex="s^2=\sum_i(x_i-\bar x)^2/(n-1)">s^2=\sum_i(x_i-\bar x)^2/(n-1)</span></td>
+</tr>
+<tr>
+<td>Standard error [ADV]</td>
+<td><span data-tex="\mathrm{SE}=\sigma/\sqrt n">\mathrm{SE}=\sigma/\sqrt n</span></td>
+</tr>
+</tbody>
+</table>
+<h3>Common examination mistakes</h3>
+<table>
+<thead>
+<tr>
+<th>Incorrect reasoning</th>
+<th>Correct reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All outcomes are automatically equally likely</td>
+<td>Verify the probability model</td>
+</tr>
+<tr>
+<td>Conditional probability uses all outcomes</td>
+<td>Restrict the sample space to the condition</td>
+</tr>
+<tr>
+<td>Disjoint events are independent</td>
+<td>Positive-probability disjoint events are dependent</td>
+</tr>
+<tr>
+<td>Sampling without replacement is independent</td>
+<td>Earlier selections change later probabilities</td>
+</tr>
+<tr>
+<td>At least one success has probability <span data-tex="np">np</span></td>
+<td>Use <span data-tex="1-(1-p)^n">1-(1-p)^n</span></td>
+</tr>
+<tr>
+<td>Sensitivity equals probability of disease after a positive test</td>
+<td>Apply Bayes' theorem</td>
+</tr>
+<tr>
+<td>Expected value is a guaranteed outcome</td>
+<td>It represents a theoretical mean</td>
+</tr>
+<tr>
+<td>Correlation proves causation</td>
+<td>Alternative causal explanations must be addressed</td>
+</tr>
+</tbody>
+</table>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Probability</td>
+<td>Prawdopodobieństwo</td>
+</tr>
+<tr>
+<td>Random experiment</td>
+<td>Doświadczenie losowe</td>
+</tr>
+<tr>
+<td>Elementary outcome</td>
+<td>Zdarzenie elementarne</td>
+</tr>
+<tr>
+<td>Sample space</td>
+<td>Przestrzeń zdarzeń elementarnych</td>
+</tr>
+<tr>
+<td>Event</td>
+<td>Zdarzenie</td>
+</tr>
+<tr>
+<td>Complementary event</td>
+<td>Zdarzenie przeciwne</td>
+</tr>
+<tr>
+<td>Mutually exclusive events</td>
+<td>Zdarzenia rozłączne</td>
+</tr>
+<tr>
+<td>Independent events</td>
+<td>Zdarzenia niezależne</td>
+</tr>
+<tr>
+<td>Conditional probability</td>
+<td>Prawdopodobieństwo warunkowe</td>
+</tr>
+<tr>
+<td>Total probability</td>
+<td>Prawdopodobieństwo całkowite</td>
+</tr>
+<tr>
+<td>Bayes' theorem</td>
+<td>Twierdzenie Bayesa</td>
+</tr>
+<tr>
+<td>Bernoulli trial</td>
+<td>Próba Bernoulliego</td>
+</tr>
+<tr>
+<td>Binomial distribution</td>
+<td>Rozkład dwumianowy</td>
+</tr>
+<tr>
+<td>Random variable</td>
+<td>Zmienna losowa</td>
+</tr>
+<tr>
+<td>Expected value</td>
+<td>Wartość oczekiwana</td>
+</tr>
+<tr>
+<td>Variance</td>
+<td>Wariancja</td>
+</tr>
+<tr>
+<td>Standard deviation</td>
+<td>Odchylenie standardowe</td>
+</tr>
+<tr>
+<td>Arithmetic mean</td>
+<td>Średnia arytmetyczna</td>
+</tr>
+<tr>
+<td>Weighted mean</td>
+<td>Średnia ważona</td>
+</tr>
+<tr>
+<td>Median</td>
+<td>Mediana</td>
+</tr>
+<tr>
+<td>Mode</td>
+<td>Dominanta</td>
+</tr>
+<tr>
+<td>Range</td>
+<td>Rozstęp</td>
+</tr>
+<tr>
+<td>Normal distribution</td>
+<td>Rozkład normalny</td>
+</tr>
+<tr>
+<td>Population</td>
+<td>Populacja</td>
+</tr>
+<tr>
+<td>Sample</td>
+<td>Próba</td>
+</tr>
+<tr>
+<td>Standard error</td>
+<td>Błąd standardowy</td>
+</tr>
+<tr>
+<td>Confidence interval</td>
+<td>Przedział ufności</td>
+</tr>
+<tr>
+<td>Null hypothesis</td>
+<td>Hipoteza zerowa</td>
+</tr>
+<tr>
+<td>Effect size</td>
+<td>Wielkość efektu</td>
+</tr>
+<tr>
+<td>Statistical power</td>
+<td>Moc testu statystycznego</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>Czułość</td>
+</tr>
+<tr>
+<td>Specificity</td>
+<td>Swoistość</td>
+</tr>
+<tr>
+<td>Prevalence</td>
+<td>Częstość występowania</td>
+</tr>
+<tr>
+<td>Correlation</td>
+<td>Korelacja</td>
+</tr>
+<tr>
+<td>Causation</td>
+<td>Przyczynowość</td>
+</tr>
+<tr>
+<td>Confounding variable</td>
+<td>Zmienna zakłócająca</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<table>
+<thead>
+<tr>
+<th>Competency</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classical probability</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Combinatorial probability</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Complementary events</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Union and intersection</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Conditional probability</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Independence</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Total probability</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Bayes' theorem</td>
+<td>Examination preparation</td>
+</tr>
+<tr>
+<td>Bernoulli scheme</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Descriptive statistics</td>
+<td>Core foundation</td>
+</tr>
+<tr>
+<td>Standard deviation</td>
+<td>Core foundation</td>
+</tr>
+<tr>
+<td>Expected value and theoretical variance</td>
+<td>Extension</td>
+</tr>
+<tr>
+<td>Normal and Poisson distributions</td>
+<td>Supplementary</td>
+</tr>
+<tr>
+<td>Statistical inference</td>
+<td>Advanced</td>
+</tr>
+<tr>
+<td>Scientific research design</td>
+<td>Interdisciplinary</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:3},[[&quot;el&quot;,&quot;row&quot;,{&quot;align&quot;:&quot;center&quot;},[[&quot;el&quot;,&quot;title&quot;,{},[&quot;Lesson 30 mastery&quot;]],[&quot;el&quot;,&quot;spacer&quot;,{},[]],[&quot;el&quot;,&quot;title&quot;,{&quot;size&quot;:&quot;xl&quot;},[[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;round&quot;],[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;master30&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills30&quot;],&quot;length&quot;]]],&quot;%&quot;]]]],[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:8,&quot;background&quot;:&quot;surface-tertiary&quot;,&quot;radius&quot;:&quot;full&quot;,&quot;clip&quot;:true},[[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:8,&quot;background&quot;:&quot;#0d9488&quot;,&quot;width&quot;:[&quot;str&quot;,[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;master30&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills30&quot;],&quot;length&quot;]],&quot;%&quot;]},[]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills30&quot;],&quot;map&quot;],[&quot;fn&quot;,[&quot;skill&quot;,&quot;i&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;checkbox&quot;,{&quot;checked&quot;:[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;master30&quot;],&quot;includes&quot;],[&quot;var&quot;,&quot;i&quot;]],&quot;onChange&quot;:[&quot;fn&quot;,[&quot;v&quot;],[&quot;call&quot;,[&quot;var&quot;,&quot;setMaster30&quot;],[&quot;fn&quot;,[&quot;old&quot;],[&quot;?&quot;,[&quot;var&quot;,&quot;v&quot;],[&quot;arr&quot;,[&quot;spread&quot;,[&quot;var&quot;,&quot;old&quot;]],[&quot;var&quot;,&quot;i&quot;]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;old&quot;],&quot;filter&quot;],[&quot;fn&quot;,[&quot;n&quot;],[&quot;!==&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;i&quot;]]]]]]]]},[[&quot;var&quot;,&quot;skill&quot;]]]]]]],[&quot;el&quot;,&quot;caption&quot;,{},[[&quot;get&quot;,[&quot;var&quot;,&quot;master30&quot;],&quot;length&quot;],&quot; of &quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills30&quot;],&quot;length&quot;],&quot; competencies marked as mastered.&quot;]]]],&quot;vars&quot;:[[&quot;skills30&quot;,[&quot;arr&quot;,&quot;Classical probability&quot;,&quot;Complementary events&quot;,&quot;Union and intersection&quot;,&quot;Conditional probability&quot;,&quot;Independence&quot;,&quot;Total probability&quot;,&quot;Bayes' theorem&quot;,&quot;Bernoulli trials&quot;,&quot;Binomial distribution&quot;,&quot;Expected value&quot;,&quot;Variance and standard deviation&quot;,&quot;Descriptive statistics&quot;,&quot;Scientific inference&quot;]],[&quot;master30&quot;,[&quot;arr&quot;],&quot;setMaster30&quot;]]}" data-widget-language="en"></figure>
+<h3>Examination practice score</h3>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Maximum points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>June 2024 — task 6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>June 2025 — task 5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>AES 30.1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 30.2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 30.3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 30.4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 30.5</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 30.6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 30.7</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>29</strong></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["call",["get",["arr",29,28,27,26,24],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"width":"55px"},[["el","text",{},[["var","p"],"/29"]]]],["el","box",{"flex":1,"height":14,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"height":14,"width":["str",["/",["*",100,["var","p"]],29],"%"],"background":"#0d9488"},[]]]],["el","text",{"tabularNums":true},[["call",["get",["/",["*",100,["var","p"]],29],"toFixed"],2],"%"]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Verification notes: both historical questions were checked against published reproductions explicitly identified as Formuła 2015. The wording is adapted, and official CKE marking schemes were not separately verified. The statistical inference material deliberately extends beyond the core Matura requirements. Laboratory data are hypothetical, and interactive controls have not been independently execution-tested. The curriculum audit is instructional rather than exhaustive.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["30/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],30],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["90.91% of the planned curriculum delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Remaining lesson</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31</td>
+<td>Atomic, quantum and nuclear physics</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Mathematical proofs, experiments and uncertainties</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Integrated examination and cumulative revision</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lesson 30 complete / Lekcja 30 zakończona</strong></p>
+<h1>Next lesson — Lesson 31/33</h1>
+<h2>Atomic, quantum and nuclear physics — Fizyka atomowa, kwantowa i jądrowa [MF]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","caption",{},["Quantized atomic energy levels"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","caption",{},["Photoelectric effect"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"2"},[]],["el","caption",{},["Nuclear transformations"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"3"},[]],["el","caption",{},["Wave–particle duality"]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Modern Physics" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/VhaI8d_t88HRhKnH-RZm8Yps0ejLv_3I0d2fw3B5wtDgTbPcf2nZz33s3hvXh-5mJJ6iKyAO3LoXPsh0tDpEoaoPHucD1oHvIpqLEIc2SjoenJc_S0Jb4T_ZUiETqzESBuUmeU7LMrU947o5ip7MUX0dx5sq46xywI_gKkv4HQTDX1AhvHV14yQbL9TTlzs1?purpose=fullsize"/><figcaption><a href="https://www.mrsciguy.com/Physics/Modern.html" rel="noopener noreferrer">Modern Physics</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="Breaking Light: From Waves to Quanta | by Shivang Tripathi | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ex1vjL-bXrZC0Rvko4aZ8rF_bCxoV3ruaPikZujnu08WyUWQq1GY9o37mjn7Xbl4t1m774OwTxxZeLcQAbrWwhNmna5MpmQd0UcCdvAqs02ogC3enjP8rHFLwV6hKX9cZLTW0HQwHS0g4IF28avMw4fPfK8lAglErLv9wCOE_NDcrPgalm9gpV4pZpGH5hrR?purpose=fullsize"/><figcaption><a href="https://medium.com/%40shivang.tripathii/breaking-light-from-waves-to-quanta-38c96d8d6b64" rel="noopener noreferrer">Breaking Light: From Waves to Quanta | by Shivang Tripathi | Medium</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="SST-Bharat: India’s First Steady-State Superconducting Tokamak | Dhyeya Law – Daily Current Affairs" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/2aJu_ZHnxBKl8ccyjWoMzU3_7xh3yRtb_3fTMKV3Ql5rF2vL-HYypUCKvxOkespiy32xEproMb70pFnbpxYITD-ho3oGyJaOm3DytUbXL7_4e3SrtfPLrtWh4RTiomYPIXtx1D6oX7cOYvfN3Za9AXp5-diiOSY5AWuGxgNm2u5TwwQoFMJCBXh1fgVqDmih?purpose=fullsize"/><figcaption><a href="https://www.dhyeyaias.com/current-affairs/daily-pre-pare/view/steady-state-superconducting-tokamak-bharat-sst-bharat" rel="noopener noreferrer">SST-Bharat: India’s First Steady-State Superconducting Tokamak | Dhyeya Law – Daily Current Affairs</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="Astrophyzix | Evidence-First Space Science, Planetary Defence News and Science Communication : The Double-Slit Experiment Explained: A Detailed Exploration of Quantum Interference and Current Scientific Understanding" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/-sqQ5I7v5FDEvoh3i6Ys1gZ1jwyZKX6cj6zoTDvefBVaZ9hXcLBdOdSyChhmVd0d45cILx0DBPxnz-5SPtamXv3VPF76K2Ix1WvxEWqCW9wKqbYZRl8DaIB2v7H7-Z2AWhLYjVN1VivR_P6t8D7tweURQUXBf5Om52mLl9njEJidPoVACxhd_7ruBB5CR3Cp?purpose=fullsize"/><figcaption><a href="https://www.astrophyzix.com/2026/02/the-double-slit-experiment-explained.html" rel="noopener noreferrer">Astrophyzix | Evidence-First Space Science, Planetary Defence News and Science Communication : The Double-Slit Experiment Explained: A Detailed Exploration of Quantum Interference and Current Scientific Understanding</a></figcaption></figure></section></div></figure>
+<p>We will study photons, the photoelectric effect, atomic spectra, the Bohr model, de Broglie wavelengths, wave–particle duality, nuclear binding energy, radioactive decay, nuclear reactions, fission and fusion.</p>
+<p><span data-tex="E=hf">E=hf</span></p>
+<p><span data-tex="E_{k,\max}=hf-W">E_{k,\max}=hf-W</span></p>
+<p><span data-tex="\lambda=\frac hp">\lambda=\frac hp</span></p>
+<p><span data-tex="E=\Delta mc^2">E=\Delta mc^2</span></p>
+<p><span data-tex="N(t)=N_0e^{-\lambda t}">N(t)=N_0e^{-\lambda t}</span></p>
+<p>Quantum physics will connect our understanding of probability, waves, electromagnetism and energy with the microscopic structure of matter.</p>

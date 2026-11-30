@@ -133,5 +133,40 @@
     "slug": "lesson-26",
     "en": "Lesson 26 · Electric current and electrical circuits",
     "pl": "Lekcja 26 · Prąd elektryczny i obwody elektryczne"
+  },
+  {
+    "slug": "lesson-27",
+    "en": "Lesson 27 · Magnetism and electromagnetic induction",
+    "pl": "Lekcja 27 · Magnetyzm i indukcja elektromagnetyczna"
+  },
+  {
+    "slug": "lesson-28",
+    "en": "Lesson 28 · Optics and electromagnetic waves",
+    "pl": "Lekcja 28 · Optyka i fale elektromagnetyczne"
+  },
+  {
+    "slug": "lesson-29",
+    "en": "Lesson 29 · Combinatorics",
+    "pl": "Lekcja 29 · Kombinatoryka"
+  },
+  {
+    "slug": "lesson-30",
+    "en": "Lesson 30 · Probability and statistics",
+    "pl": "Lekcja 30 · Rachunek prawdopodobieństwa i statystyka"
+  },
+  {
+    "slug": "lesson-31",
+    "en": "Lesson 31 · Atomic, quantum and nuclear physics",
+    "pl": "Lekcja 31 · Fizyka atomowa, kwantowa i jądrowa"
+  },
+  {
+    "slug": "lesson-32",
+    "en": "Lesson 32 · Mathematical proofs, experiments and uncertainties",
+    "pl": "Lekcja 32 · Dowody matematyczne, doświadczenia i niepewności pomiarowe"
+  },
+  {
+    "slug": "lesson-33",
+    "en": "Lesson 33 · Integrated examination and cumulative revision",
+    "pl": "Lekcja 33 · Egzamin zintegrowany i powtórka całościowa"
   }
 ]

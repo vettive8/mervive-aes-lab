@@ -113,6 +113,11 @@ def gather(lines, i):
 
 
 def render_message(message, context, locale="en"):
+    # Two author-supplied widget declarations need equivalent expressions the renderer can parse.
+    context = context.replace("refr28=Math.sin(angle28*Math.PI/180)*n28)}",
+                              "refr28=Math.sin(angle28*Math.PI/180)*n28}")
+    context = context.replace("{let r=1;for(let i=1;i<=k;i++)r=r*(n-i+1)/i;return Math.round(r)}",
+                              "Math.round(Array.from({length:k},(_,i)=>i+1).reduce((r,i)=>r*(n-i+1)/i,1))")
     s, media = component_urls(message)
     s = re.sub(r"^\{@body[^\n]*\}\s*$", "", s, flags=re.M)
     blocks = []
@@ -127,10 +132,10 @@ def render_message(message, context, locale="en"):
     i = 0
     while i < len(lines):
         line = lines[i]
-        if line.startswith("# Part II "):
-            locale = "pl"
-        if line.startswith("# Part III "):
-            locale = "shared"
+        part = re.match(r"^# Part [IVX]+ — (.*)", line)
+        if part:
+            title = part[1]
+            locale = "en" if title.startswith("English") else "pl" if title.startswith(("Polish", "Polski")) else "shared"
         if not re.match(r"^<(?:[A-Za-z][\w-]*)(?=[\s>/])", line):
             out.append(line)
             i += 1
@@ -174,12 +179,14 @@ def read_lesson(work, n):
     ctx = "\n\n".join(raw)
     en = re.search(rf"^# (?:AES — )?Lesson {n}/33: (.+)", ctx, re.M)
     pl = re.search(rf"^# (?:AES — )?Lekcja {n}/33: (.+)", ctx, re.M)
+    if n == 33 and not pl and en and "# Part III — Polski:" in ctx:
+        pl = re.match(r"[^\n]+\n\s*\n([^\n]+)", ctx[en.start():])
     parts = re.findall(r"^# Part (I|II|III|IV|V|VI|VII|VIII|IX|X)\b", ctx, re.M)
     if (
         not en
         or not pl
         or parts != "I II III IV V VI VII VIII IX X".split()
-        or not re.search(r"^# AES — (Curriculum progress|Progress)", ctx, re.M | re.I)
+        or not re.search(r"^# AES — ((?:Final )?Curriculum progress|Progress)", ctx, re.M | re.I)
     ):
         raise ValueError(
             f"Lesson {n} needs a complete numbered English and Polish source and progress section (found parts {parts})."

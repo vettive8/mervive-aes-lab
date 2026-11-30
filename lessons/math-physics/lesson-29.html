@@ -1,0 +1,1319 @@
+<h1>AES — Lesson 29/33: Combinatorics</h1>
+<p>Kombinatoryka — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 120–180 minutes.</p>
+<p>[M] — Mathematics<br/>
+[MF] — Mathematics and physics connections<br/>
+[BC] — Biology and chemistry connections<br/>
+[ADV] — Supplementary knowledge</p>
+<p>Combinatorics is the mathematics of counting possible configurations without enumerating every possibility.</p>
+<p>It provides the foundation for probability, statistics, genetics, cryptography, statistical mechanics, information theory and computational complexity.</p>
+<h1>Part I — English</h1>
+<h2>1. The addition and multiplication principles [M]</h2>
+<p>The addition principle applies when alternatives are mutually exclusive.</p>
+<p>If one alternative has <span data-tex="m">m</span> possibilities and another disjoint alternative has <span data-tex="n">n</span>, the total is:</p>
+<p><span data-tex="\boxed{m+n}">\boxed{m+n}</span></p>
+<p>The multiplication principle applies when a configuration is constructed through successive choices.</p>
+<p>If the first choice has <span data-tex="m">m</span> possibilities and each has <span data-tex="n">n</span> possible continuations:</p>
+<p><span data-tex="\boxed{m\cdot n}">\boxed{m\cdot n}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["call",["get",["arr","A","B","C"],"map"],["fn",["t","i"],["el","fragment",{},[["el","path",{"d":["str","M40 117 L145 ",["+",35,["*",82,["var","i"]]]],"stroke":"currentColor","opacity":".4"},[]],["el","circle",{"cx":"145","cy":["+",35,["*",82,["var","i"]]],"r":"15","fill":"#2563eb","fillOpacity":".15","stroke":"#2563eb"},[]],["el","text",{"x":"145","y":["+",40,["*",82,["var","i"]]],"textAnchor":"middle","fontSize":"13","fill":"currentColor"},[["var","t"]]],["call",["get",["arr",1,2],"map"],["fn",["j"],["el","fragment",{},[["el","path",{"d":["str","M160 ",["+",35,["*",82,["var","i"]]]," L265 ",["+",["+",35,["*",82,["var","i"]]],["?",["===",["var","j"],1],["-",17],17]]],"stroke":"currentColor","opacity":".4"},[]],["el","rect",{"x":"265","y":["+",["+",6,["*",82,["var","i"]]],["*",["-",["var","j"],1],34]],"width":"45","height":"24","rx":"4","fill":"#0d9488","fillOpacity":".15","stroke":"#0d9488"},[]],["el","text",{"x":"287.5","y":["+",["+",22,["*",82,["var","i"]]],["*",["-",["var","j"],1],34]],"fontSize":"12","textAnchor":"middle","fill":"currentColor"},[["var","t"],["var","j"]]]]]]]]]]],["el","circle",{"cx":"40","cy":"117","r":"13","fill":"#64748b"},[]],["el","text",{"x":"40","y":"146","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Start"]],["el","text",{"x":"145","y":"234","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["3 choices"]],["el","text",{"x":"287","y":"234","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["6 outcomes"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Three shirts and two pairs of trousers produce:</p>
+<p><span data-tex="3\cdot2=\boxed{6}">3\cdot2=\boxed{6}</span></p>
+<p>different outfits.</p>
+<p>The general multiplication principle:</p>
+<p><span data-tex="\boxed{N=n_1n_2\cdots n_k}">\boxed{N=n_1n_2\cdots n_k}</span></p>
+<h2>2. Factorials [M]</h2>
+<p>For a positive integer <span data-tex="n">n</span>:</p>
+<p><span data-tex="\boxed{n!=1\cdot2\cdot3\cdots n}">\boxed{n!=1\cdot2\cdot3\cdots n}</span></p>
+<p>By definition:</p>
+<p><span data-tex="\boxed{0!=1}">\boxed{0!=1}</span></p>
+<table>
+<thead>
+<tr>
+<th><span data-tex="n">n</span></th>
+<th><span data-tex="n!">n!</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>24</td>
+</tr>
+<tr>
+<td>5</td>
+<td>120</td>
+</tr>
+<tr>
+<td>6</td>
+<td>720</td>
+</tr>
+<tr>
+<td>7</td>
+<td>5,040</td>
+</tr>
+<tr>
+<td>8</td>
+<td>40,320</td>
+</tr>
+<tr>
+<td>10</td>
+<td>3,628,800</td>
+</tr>
+<tr>
+<td>20</td>
+<td><span data-tex="2.433\cdot10^{18}">2.433\cdot10^{18}</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"n","series":["arr",["obj",{"dataKey":"v","label":"Number of arrangements","valueFormat":"compact"}]],"data":["arr",["obj",{"n":"3","v":6}],["obj",{"n":"4","v":24}],["obj",{"n":"5","v":120}],["obj",{"n":"6","v":720}],["obj",{"n":"7","v":5040}],["obj",{"n":"8","v":40320}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Factorial growth is faster asymptotically than exponential growth with any fixed positive base.</p>
+<p>Useful simplification:</p>
+<p><span data-tex="\frac{10!}{7!}=10\cdot9\cdot8=\boxed{720}">\frac{10!}{7!}=10\cdot9\cdot8=\boxed{720}</span></p>
+<p>Do not expand large factorials unnecessarily.</p>
+<h2>3. Permutations without repetition [M]</h2>
+<p>A permutation is an ordering of all <span data-tex="n">n</span> distinct elements.</p>
+<p><span data-tex="\boxed{P_n=n!}">\boxed{P_n=n!}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["call",["get",["arr","ABC","ACB","BAC","BCA","CAB","CBA"],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","row",{"justify":"center","gap":1},[["call",["get",["call",["get",["var","p"],"split"],""],"map"],["fn",["l"],["el","fragment",{},[["el","box",{"size":"38px","radius":"sm","background":["?",["===",["var","l"],"A"],"#2563eb",["?",["===",["var","l"],"B"],"#0d9488","#b45309"]],"align":"center","justify":"center"},[["el","text",{"color":"#ffffff","weight":"medium"},[["var","l"]]]]]]]]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Three distinct elements have:</p>
+<p><span data-tex="3!=6">3!=6</span></p>
+<p>possible arrangements.</p>
+<p>Seven distinct books can be arranged on a shelf in:</p>
+<p><span data-tex="\boxed{7!=5040}">\boxed{7!=5040}</span></p>
+<p>ways.</p>
+<h2>4. Variations without repetition [M]</h2>
+<p>Choose <span data-tex="k">k</span> distinct elements from <span data-tex="n">n</span> available elements, where order matters.</p>
+<p><span data-tex="\boxed{V_n^k=\frac{n!}{(n-k)!}}">\boxed{V_n^k=\frac{n!}{(n-k)!}}</span></p>
+<p>For a competition with eight participants, the number of possible gold, silver and bronze medal assignments is:</p>
+<p><span data-tex="8\cdot7\cdot6">8\cdot7\cdot6</span></p>
+<p><span data-tex="\boxed{V_8^3=336}">\boxed{V_8^3=336}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","align":"end","gap":2},[["call",["get",["arr",["obj",{"p":2,"h":65,"t":"7 choices"}],["obj",{"p":1,"h":100,"t":"8 choices"}],["obj",{"p":3,"h":45,"t":"6 choices"}]],"map"],["fn",["a"],["el","fragment",{},[["el","box",{"flex":1,"align":"center","gap":1},[["el","caption",{},[["get",["var","a"],"t"]]],["el","box",{"width":"100%","height":["str",["get",["var","a"],"h"],"px"],"background":"surface-tertiary","radius":"sm","align":"center","justify":"center"},[["el","title",{"size":"2xl"},[["get",["var","a"],"p"]]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The same three athletes can receive different medals. Therefore, their order matters.</p>
+<h2>5. Variations with repetition [M]</h2>
+<p>When choosing <span data-tex="k">k</span> ordered elements from <span data-tex="n">n</span> possibilities, allowing repetition:</p>
+<p><span data-tex="\boxed{W_n^k=n^k}">\boxed{W_n^k=n^k}</span></p>
+<p>A four-digit PIN, allowing an initial zero, has:</p>
+<p><span data-tex="10^4=\boxed{10\,000}">10^4=\boxed{10\,000}</span></p>
+<p>possible values.</p>
+<p>A four-digit natural number, however, cannot begin with zero:</p>
+<p><span data-tex="9\cdot10^3=\boxed{9000}">9\cdot10^3=\boxed{9000}</span></p>
+<p>The distinction between digit strings and natural numbers is essential in Matura questions.</p>
+<h2>6. Combinations without repetition [M]</h2>
+<p>A combination selects <span data-tex="k">k</span> distinct elements from <span data-tex="n">n</span>, without considering their order.</p>
+<p><span data-tex="\boxed{\binom nk=\frac{n!}{k!(n-k)!}}">\boxed{\binom nk=\frac{n!}{k!(n-k)!}}</span></p>
+<p>Why divide by <span data-tex="k!">k!</span>?</p>
+<p>Every unordered subset appears in <span data-tex="k!">k!</span> different ordered arrangements.</p>
+<p>For eight people, the number of three-person committees is:</p>
+<p><span data-tex="\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}">\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}</span></p>
+<p><span data-tex="\boxed{\binom83=56}">\boxed{\binom83=56}</span></p>
+<p>Compare:</p>
+<p><span data-tex="V_8^3=336">V_8^3=336</span></p>
+<p><span data-tex="\binom83=56">\binom83=56</span></p>
+<p>The factor of six is <span data-tex="3!">3!</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Combination laboratory / Laboratorium kombinacji"]],["el","caption",{},["Choose exactly three elements. Selecting them in a different order does not create a new combination."]],["el","grid",{"columns":4,"gap":2},[["call",["get",["arr","A","B","C","D","E","F","G","H"],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","button",{"block":true,"variant":["?",["call",["get",["var","selected29"],"includes"],["var","p"]],"solid","outline"],"disabled":["&amp;&amp;",["!",["call",["get",["var","selected29"],"includes"],["var","p"]]],["===",["get",["var","selected29"],"length"],3]],"onClick":["fn",[],["call",["var","setSelected29"],["fn",["old"],["?",["call",["get",["var","old"],"includes"],["var","p"]],["call",["get",["var","old"],"filter"],["fn",["x"],["!==",["var","x"],["var","p"]]]],["arr",["spread",["var","old"]],["var","p"]]]]]]},[["var","p"]]]]]]]]]]],["el","row",{},[["el","caption",{},["Selected subset"]],["el","spacer",{},[]],["el","text",{"weight":"medium"},[["?",["get",["var","selected29"],"length"],["call",["get",["call",["get",["call",["get",["var","selected29"],"slice"]],"sort"]],"join"],", "],"None"]]]]],["el","caption",{},[["get",["var","selected29"],"length"],"/3 selected. Total possible three-element subsets: 56."]],["el","button",{"variant":"outline","onClick":["fn",[],["call",["var","setSelected29"],["arr"]]]},["Reset selection"]]]],"vars":[["selected29",["arr"],"setSelected29"]]}' data-widget-language="en"></figure>
+<h2>7. Choosing the correct counting model [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interactive combinatorics calculator"]],["el","row",{},[["el","label",{},["Available distinct elements n"]],["el","spacer",{},[]],["el","text",{},[["var","n29"]]]]],["el","slider",{"min":1,"max":12,"step":1,"value":["var","n29"],"onChange":["fn",["v"],["block",["call",["var","setN29"],["var","v"]],["call",["var","setK29"],["fn",["old"],["call",["get",["var","Math"],"min"],["var","old"],["var","v"]]]]]]},[]],["el","row",{},[["el","label",{},["Selected elements k"]],["el","spacer",{},[]],["el","text",{},[["var","k29"]]]]],["el","slider",{"min":0,"max":["var","n29"],"step":1,"value":["var","k29"],"onChange":["var","setK29"]},[]],["el","divider",{},[]],["el","caption",{},["All elements, ordered — permutations"]],["el","math",{"value":["str","P_{",["var","n29"],"}=",["var","n29"],"!"]},[]],["el","title",{"size":"xl","tabularNums":true},[["call",["get",["call",["var","factorial29"],["var","n29"]],"toLocaleString"],"en-US"]]],["el","divider",{},[]],["el","caption",{},["Order matters, no repetition — variations"]],["el","math",{"value":["str","V_{",["var","n29"],"}^{",["var","k29"],"}=","\\","frac{",["var","n29"],"!}{",["-",["var","n29"],["var","k29"]],"!}"]},[]],["el","title",{"size":"xl","tabularNums":true},[["call",["get",["/",["call",["var","factorial29"],["var","n29"]],["call",["var","factorial29"],["-",["var","n29"],["var","k29"]]]],"toLocaleString"],"en-US"]]],["el","divider",{},[]],["el","caption",{},["Order matters, repetition allowed"]],["el","math",{"value":["str",["var","n29"],"^{",["var","k29"],"}"]},[]],["el","title",{"size":"xl","tabularNums":true},[["call",["get",["**",["var","n29"],["var","k29"]],"toLocaleString"],"en-US"]]],["el","divider",{},[]],["el","caption",{},["Order irrelevant, no repetition — combinations"]],["el","math",{"value":["str","\\","binom{",["var","n29"],"}{",["var","k29"],"}"]},[]],["el","title",{"size":"xl","tabularNums":true},[["call",["get",["call",["var","choose29"],["var","n29"],["var","k29"]],"toLocaleString"],"en-US"]]]]],"vars":[["n29",8,"setN29"],["k29",3,"setK29"],["factorial29",["fn",["n"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","n"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["a","b"],["*",["var","a"],["var","b"]]],1]]],["choose29",["fn",["n","k"],["?",["||",["&lt;",["var","k"],0],["&gt;",["var","k"],["var","n"]]],0,["call",["get",["var","Math"],"round"],["/",["call",["var","factorial29"],["var","n"]],["*",["call",["var","factorial29"],["var","k"]],["call",["var","factorial29"],["-",["var","n"],["var","k"]]]]]]]]]]}' data-widget-language="en"></figure>
+<p>Initial inputs: <span data-tex="n=8,\ k=3">n=8,\ k=3</span>, both dimensionless counts.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Permutations of all eight elements</td>
+<td>40,320</td>
+</tr>
+<tr>
+<td>Ordered selections without repetition</td>
+<td>336</td>
+</tr>
+<tr>
+<td>Ordered selections with repetition</td>
+<td>512</td>
+</tr>
+<tr>
+<td>Unordered selections without repetition</td>
+<td>56</td>
+</tr>
+</tbody>
+</table>
+<p>Before calculating, determine whether order matters, whether repetition is allowed and whether all elements are used.</p>
+<h2>8. Permutations with repeated elements [M]</h2>
+<p>When some elements are indistinguishable, dividing by their internal permutations eliminates duplicate arrangements.</p>
+<p>If <span data-tex="n=n_1+\cdots+n_k">n=n_1+\cdots+n_k</span>:</p>
+<p><span data-tex="\boxed{P=\frac{n!}{n_1!n_2!\cdots n_k!}}">\boxed{P=\frac{n!}{n_1!n_2!\cdots n_k!}}</span></p>
+<p>Example: arrange the letters of BANANA.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","gap":1},[["call",["get",["call",["get","BANANA","split"],""],"map"],["fn",["c"],["el","fragment",{},[["el","box",{"size":"38px","radius":"sm","background":["?",["===",["var","c"],"A"],"#2563eb",["?",["===",["var","c"],"N"],"#0d9488","#b45309"]],"align":"center","justify":"center"},[["el","title",{"color":"#ffffff","size":"lg"},[["var","c"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>There are six letters, including three identical A letters and two identical N letters.</p>
+<p><span data-tex="P=\frac{6!}{3!2!1!}">P=\frac{6!}{3!2!1!}</span></p>
+<p><span data-tex="\boxed{P=60}">\boxed{P=60}</span></p>
+<h2>9. Arrangements with restrictions [M]</h2>
+<h3>Elements that must remain together</h3>
+<p>Arrange six distinct people in a row, with A and B adjacent.</p>
+<p>Treat A and B as one block. There are five objects to arrange.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","gap":1},[["el","box",{"border":["obj",{"size":2,"color":"#0d9488"}],"radius":"sm","padding":1},[["el","row",{"gap":1},[["call",["get",["arr","A","B"],"map"],["fn",["t"],["el","fragment",{},[["el","box",{"size":"30px","background":"#0d9488","radius":"sm","align":"center","justify":"center"},[["el","text",{"color":"#ffffff"},[["var","t"]]]]]]]]]]]]],["call",["get",["arr","C","D","E","F"],"map"],["fn",["t"],["el","fragment",{},[["el","box",{"size":"36px","background":"surface-tertiary","radius":"sm","align":"center","justify":"center"},[["el","text",{},[["var","t"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The block has two possible internal arrangements.</p>
+<p><span data-tex="N=5!\cdot2!">N=5!\cdot2!</span></p>
+<p><span data-tex="\boxed{N=240}">\boxed{N=240}</span></p>
+<h3>Elements that cannot be adjacent</h3>
+<p>Subtract adjacent arrangements from all arrangements:</p>
+<p><span data-tex="N=6!-2\cdot5!">N=6!-2\cdot5!</span></p>
+<p><span data-tex="\boxed{N=480}">\boxed{N=480}</span></p>
+<h3>Circular permutations [ADV]</h3>
+<p>If rotations are equivalent but reflections remain distinct:</p>
+<p><span data-tex="\boxed{P_{\text{circle}}=(n-1)!}">\boxed{P_{\text{circle}}=(n-1)!}</span></p>
+<p>Six people can sit around a circular table in 120 rotationally distinct arrangements.</p>
+<h2>10. Digit-counting problems [M]</h2>
+<p>How many five-digit even natural numbers have no repeated digits?</p>
+<p>The last digit must belong to:</p>
+<p><span data-tex="\{0,2,4,6,8\}">\{0,2,4,6,8\}</span></p>
+<p>Zero requires a separate case because the first digit cannot be zero.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","caption",{},["Case A: last digit is zero"]],["el","grid",{"columns":5,"gap":1},[["call",["get",["arr",9,8,7,6,1],"map"],["fn",["p","i"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["var","i"],4],"#0d9488","surface-tertiary"],"radius":"sm","padding":2,"align":"center"},[["el","title",{"color":["?",["===",["var","i"],4],"#ffffff","default"],"size":"lg"},[["var","p"]]]]]]]]]]]]],["el","math",{"block":true,"value":"9\\cdot8\\cdot7\\cdot6=3024"},[]],["el","caption",{},["Case B: last digit is a nonzero even digit"]],["el","grid",{"columns":5,"gap":1},[["call",["get",["arr",8,8,7,6,4],"map"],["fn",["p","i"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["var","i"],4],"#2563eb","surface-tertiary"],"radius":"sm","padding":2,"align":"center"},[["el","title",{"color":["?",["===",["var","i"],4],"#ffffff","default"],"size":"lg"},[["var","p"]]]]]]]]]]]]],["el","math",{"block":true,"value":"4\\cdot8\\cdot8\\cdot7\\cdot6=10752"},[]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The total is:</p>
+<p><span data-tex="3024+10752">3024+10752</span></p>
+<p><span data-tex="\boxed{13776}">\boxed{13776}</span></p>
+<p>For restricted digit problems, start with the most constrained positions, usually the first and last digits.</p>
+<h2>11. Complementary counting [M]</h2>
+<p>Sometimes counting everything except the unwanted configurations is easier.</p>
+<p><span data-tex="\boxed{|A|=|\Omega|-|A^c|}">\boxed{|A|=|\Omega|-|A^c|}</span></p>
+<p>Example: how many six-character binary strings contain at least one 1?</p>
+<p>There are:</p>
+<p><span data-tex="2^6=64">2^6=64</span></p>
+<p>binary strings.</p>
+<p>Only one contains no 1:</p>
+<p><span data-tex="000000">000000</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{64-1=63}">\boxed{64-1=63}</span></p>
+<p>This method is particularly effective for conditions such as "at least one", "not all" and "cannot occur together".</p>
+<h2>12. Inclusion–exclusion principle [M]</h2>
+<p>When categories overlap, adding their sizes counts their intersection twice.</p>
+<p><span data-tex="\boxed{|A\cup B|=|A|+|B|-|A\cap B|}">\boxed{|A\cup B|=|A|+|B|-|A\cap B|}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["el","rect",{"x":"15","y":"10","width":"310","height":"185","rx":"8","fill":"none","stroke":"currentColor","opacity":".4"},[]],["el","circle",{"cx":"130","cy":"100","r":"73","fill":"#2563eb","fillOpacity":".18","stroke":"#2563eb","strokeWidth":"1.5"},[]],["el","circle",{"cx":"210","cy":"100","r":"73","fill":"#0d9488","fillOpacity":".18","stroke":"#0d9488","strokeWidth":"1.5"},[]],["el","text",{"x":"89","y":"54","fontSize":"14","fill":"#2563eb"},["A"]],["el","text",{"x":"249","y":"54","fontSize":"14","fill":"#0d9488"},["B"]],["el","text",{"x":"100","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["34"]],["el","text",{"x":"170","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["16"]],["el","text",{"x":"240","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["9"]],["el","text",{"x":"294","y":"181","fontSize":"15","fill":"currentColor"},["41"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Example: among integers 1–100, determine how many are divisible by 2 or 4? Since multiples of 4 are already multiples of 2, the result is 50.</p>
+<p>For divisibility by 2 or 4 replaced with 2 or  3:</p>
+<p><span data-tex="|A|=50,\quad |B|=33,\quad |A\cap B|=16">|A|=50,\quad |B|=33,\quad |A\cap B|=16</span></p>
+<p><span data-tex="\boxed{|A\cup B|=67}">\boxed{|A\cup B|=67}</span></p>
+<p>The diagram above illustrates a different numerical example with <span data-tex="|A|=50">|A|=50</span>, <span data-tex="|B|=25">|B|=25</span> and intersection 16.</p>
+<p>For three sets:</p>
+<p><span data-tex="\begin{aligned}
+|A\cup B\cup C|={}&amp;|A|+|B|+|C|\\
+&amp;-|A\cap B|-|A\cap C|-|B\cap C|\\
+&amp;+|A\cap B\cap C|
+\end{aligned}">\begin{aligned}
+|A\cup B\cup C|={}&amp;|A|+|B|+|C|\\
+&amp;-|A\cap B|-|A\cap C|-|B\cap C|\\
+&amp;+|A\cap B\cap C|
+\end{aligned}</span></p>
+<h2>13. Binomial coefficients and Pascal's triangle [M]</h2>
+<p>Binomial coefficients satisfy:</p>
+<p><span data-tex="\boxed{\binom nk=\binom n{n-k}}">\boxed{\binom nk=\binom n{n-k}}</span></p>
+<p>Selecting <span data-tex="k">k</span> elements is equivalent to specifying the <span data-tex="n-k">n-k</span> elements excluded.</p>
+<p>Pascal's identity:</p>
+<p><span data-tex="\boxed{\binom nk=\binom{n-1}{k-1}+\binom{n-1}k}">\boxed{\binom nk=\binom{n-1}{k-1}+\binom{n-1}k}</span></p>
+<p>This follows by dividing subsets into those that contain a particular element and those that do not.</p>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:2},[[&quot;el&quot;,&quot;title&quot;,{},[&quot;Interactive Pascal's triangle&quot;]],[&quot;el&quot;,&quot;row&quot;,{},[[&quot;el&quot;,&quot;label&quot;,{},[&quot;Highlighted row n&quot;]],[&quot;el&quot;,&quot;spacer&quot;,{},[]],[&quot;el&quot;,&quot;text&quot;,{},[[&quot;var&quot;,&quot;pascal29&quot;]]]]],[&quot;el&quot;,&quot;slider&quot;,{&quot;min&quot;:0,&quot;max&quot;:8,&quot;step&quot;:1,&quot;value&quot;:[&quot;var&quot;,&quot;pascal29&quot;],&quot;onChange&quot;:[&quot;var&quot;,&quot;setPascal29&quot;]},[]],[&quot;el&quot;,&quot;svg&quot;,{&quot;viewBox&quot;:&quot;0 0 340 300&quot;,&quot;width&quot;:&quot;100%&quot;},[[&quot;call&quot;,[&quot;get&quot;,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Array&quot;],&quot;from&quot;],[&quot;obj&quot;,{&quot;length&quot;:9}],[&quot;fn&quot;,[&quot;_&quot;,&quot;i&quot;],[&quot;var&quot;,&quot;i&quot;]]],&quot;map&quot;],[&quot;fn&quot;,[&quot;n&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;call&quot;,[&quot;get&quot;,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Array&quot;],&quot;from&quot;],[&quot;obj&quot;,{&quot;length&quot;:[&quot;+&quot;,[&quot;var&quot;,&quot;n&quot;],1]}],[&quot;fn&quot;,[&quot;_&quot;,&quot;i&quot;],[&quot;var&quot;,&quot;i&quot;]]],&quot;map&quot;],[&quot;fn&quot;,[&quot;k&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;rect&quot;,{&quot;x&quot;:[&quot;-&quot;,[&quot;+&quot;,170,[&quot;*&quot;,[&quot;-&quot;,[&quot;var&quot;,&quot;k&quot;],[&quot;/&quot;,[&quot;var&quot;,&quot;n&quot;],2]],35]],16],&quot;y&quot;:[&quot;+&quot;,5,[&quot;*&quot;,[&quot;var&quot;,&quot;n&quot;],32]],&quot;width&quot;:&quot;32&quot;,&quot;height&quot;:&quot;27&quot;,&quot;rx&quot;:&quot;4&quot;,&quot;fill&quot;:[&quot;?&quot;,[&quot;===&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;pascal29&quot;]],&quot;#0d9488&quot;,&quot;#64748b&quot;],&quot;fillOpacity&quot;:[&quot;?&quot;,[&quot;===&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;pascal29&quot;]],0.85,0.12]},[]],[&quot;el&quot;,&quot;text&quot;,{&quot;x&quot;:[&quot;+&quot;,170,[&quot;*&quot;,[&quot;-&quot;,[&quot;var&quot;,&quot;k&quot;],[&quot;/&quot;,[&quot;var&quot;,&quot;n&quot;],2]],35]],&quot;y&quot;:[&quot;+&quot;,23,[&quot;*&quot;,[&quot;var&quot;,&quot;n&quot;],32]],&quot;textAnchor&quot;:&quot;middle&quot;,&quot;fontSize&quot;:&quot;12&quot;,&quot;fill&quot;:[&quot;?&quot;,[&quot;===&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;pascal29&quot;]],&quot;#ffffff&quot;,&quot;currentColor&quot;]},[[&quot;call&quot;,[&quot;var&quot;,&quot;choose29&quot;],[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;k&quot;]]]]]]]]]]]]]],[&quot;el&quot;,&quot;math&quot;,{&quot;block&quot;:true,&quot;value&quot;:[&quot;str&quot;,&quot;\\&quot;,&quot;sum_{k=0}^{&quot;,[&quot;var&quot;,&quot;pascal29&quot;],&quot;}&quot;,&quot;\\&quot;,&quot;binom{&quot;,[&quot;var&quot;,&quot;pascal29&quot;],&quot;}{k}=2^{&quot;,[&quot;var&quot;,&quot;pascal29&quot;],&quot;}=&quot;,[&quot;**&quot;,2,[&quot;var&quot;,&quot;pascal29&quot;]]]},[]]]],&quot;vars&quot;:[[&quot;factorial29&quot;,[&quot;fn&quot;,[&quot;n&quot;],[&quot;call&quot;,[&quot;get&quot;,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Array&quot;],&quot;from&quot;],[&quot;obj&quot;,{&quot;length&quot;:[&quot;var&quot;,&quot;n&quot;]}],[&quot;fn&quot;,[&quot;_&quot;,&quot;i&quot;],[&quot;+&quot;,[&quot;var&quot;,&quot;i&quot;],1]]],&quot;reduce&quot;],[&quot;fn&quot;,[&quot;a&quot;,&quot;b&quot;],[&quot;*&quot;,[&quot;var&quot;,&quot;a&quot;],[&quot;var&quot;,&quot;b&quot;]]],1]]],[&quot;choose29&quot;,[&quot;fn&quot;,[&quot;n&quot;,&quot;k&quot;],[&quot;?&quot;,[&quot;||&quot;,[&quot;&lt;&quot;,[&quot;var&quot;,&quot;k&quot;],0],[&quot;&gt;&quot;,[&quot;var&quot;,&quot;k&quot;],[&quot;var&quot;,&quot;n&quot;]]],0,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;round&quot;],[&quot;/&quot;,[&quot;call&quot;,[&quot;var&quot;,&quot;factorial29&quot;],[&quot;var&quot;,&quot;n&quot;]],[&quot;*&quot;,[&quot;call&quot;,[&quot;var&quot;,&quot;factorial29&quot;],[&quot;var&quot;,&quot;k&quot;]],[&quot;call&quot;,[&quot;var&quot;,&quot;factorial29&quot;],[&quot;-&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;k&quot;]]]]]]]]],[&quot;pascal29&quot;,5,&quot;setPascal29&quot;]]}" data-widget-language="en"></figure>
+<p>Each row begins and ends with 1. Each internal number is the sum of the two numbers immediately above it.</p>
+<p>For row 5:</p>
+<p><span data-tex="1,\ 5,\ 10,\ 10,\ 5,\ 1">1,\ 5,\ 10,\ 10,\ 5,\ 1</span></p>
+<p><span data-tex="1+5+10+10+5+1=32=2^5">1+5+10+10+5+1=32=2^5</span></p>
+<p>The sum counts every subset of a five-element set, including the empty set.</p>
+<h2>14. Newton's binomial theorem [M/ADV]</h2>
+<p>The binomial theorem generalizes familiar algebraic identities:</p>
+<p><span data-tex="\boxed{(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k}">\boxed{(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k}</span></p>
+<p>For example:</p>
+<p><span data-tex="(a+b)^2=a^2+2ab+b^2">(a+b)^2=a^2+2ab+b^2</span></p>
+<p><span data-tex="(a+b)^3=a^3+3a^2b+3ab^2+b^3">(a+b)^3=a^3+3a^2b+3ab^2+b^3</span></p>
+<p><span data-tex="(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4">(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4</span></p>
+<p>The coefficients are exactly the corresponding row of Pascal's triangle.</p>
+<h3>Finding a specific coefficient</h3>
+<p>Determine the coefficient of <span data-tex="x^3">x^3</span> in:</p>
+<p><span data-tex="(2+x)^7">(2+x)^7</span></p>
+<p>The general term is:</p>
+<p><span data-tex="\binom7k2^{7-k}x^k">\binom7k2^{7-k}x^k</span></p>
+<p>For <span data-tex="k=3">k=3</span>:</p>
+<p><span data-tex="\binom732^4=35\cdot16">\binom732^4=35\cdot16</span></p>
+<p><span data-tex="\boxed{560}">\boxed{560}</span></p>
+<p>This connects combinatorics with polynomial algebra and will later help derive the binomial probability distribution.</p>
+<h2>15. Combinations with repetition [ADV]</h2>
+<p>Suppose we distribute <span data-tex="k">k</span> indistinguishable objects among <span data-tex="n">n</span> distinguishable categories, allowing empty categories.</p>
+<p>The stars-and-bars method gives:</p>
+<p><span data-tex="\boxed{\binom{n+k-1}{k}}">\boxed{\binom{n+k-1}{k}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 110","width":"100%"},[["call",["get",["arr",0,1,2,4,5,7],"map"],["fn",["x"],["el","fragment",{},[["el","circle",{"cx":["+",30,["*",40,["var","x"]]],"cy":"43","r":"10","fill":"#0d9488"},[]]]]]],["call",["get",["arr",3,6],"map"],["fn",["x"],["el","fragment",{},[["el","path",{"d":["str","M",["+",30,["*",40,["var","x"]]]," 20 V67"],"stroke":"#d97706","strokeWidth":"3"},[]]]]]],["el","text",{"x":"70","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["3 objects"]],["el","text",{"x":"210","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["2 objects"]],["el","text",{"x":"310","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["1 object"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Six identical objects distributed among three labelled containers:</p>
+<p><span data-tex="\binom{3+6-1}{6}=\binom86">\binom{3+6-1}{6}=\binom86</span></p>
+<p><span data-tex="\boxed{28}">\boxed{28}</span></p>
+<p>Equivalently, this is the number of nonnegative integer solutions of:</p>
+<p><span data-tex="x_1+x_2+x_3=6">x_1+x_2+x_3=6</span></p>
+<p>This method is useful in statistical physics, resource allocation and discrete optimization.</p>
+<h2>16. Combinatorics of DNA and information [BC/ADV]</h2>
+<section class="gallery"><figure><img alt="DNA Basics: Nucleotides, Genes, and the Genome | Federal Judicial Center" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/OusKcEm5BMsUQEGrHmD_epISAC6ktbfKvQS428Ca3j_f0n7kHr6kSG92epHuHzJR0p_MNyMZfDqNRA3v9H7Z27-kcbzbsCg93OXjSO-K67PpGqXjwAzw9MqSXvJ8Mwq0NSnRJga-8DzOYtWN9Pf8uWVO2ILdQ_7LZtKEOhJQrJ9r1GqSgul0E78vSMXkGGlp?purpose=fullsize"/><figcaption><a href="https://www.fjc.gov/content/361230/DNA-basics-nucleotides-genes-genome" rel="noopener noreferrer">DNA Basics: Nucleotides, Genes, and the Genome | Federal Judicial Center</a></figcaption></figure><figure><img alt="What is Genomic Sequencing? | AMD | CDC" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/xdwBo_mktJJ3KA6IJzT9ksyEGAOKBd8q2Tq6gVj00nCRghJ3yNqKnrN6vCoSVfCGkEivyhwLvl6FzkUZAIjRs7OXFXGeHtILk31Sj2P3RMN8QZBGMkmewDC5969yAnovVZ8Z5AXVRDRJLoUWhjB-XiLkp41SNOi3Y0W9XRQlKzZR89JnF6VSOswqoSt0l0Hp?purpose=fullsize"/><figcaption><a href="https://www.cdc.gov/advanced-molecular-detection/about/what-is-genomic-sequencing.html" rel="noopener noreferrer">What is Genomic Sequencing? | AMD | CDC</a></figcaption></figure><figure><img alt="DNA: the ultimate data storage solution | by Science and Technology Facilities Council (STFC) | Big Science at STFC | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/IqP2jEeuyI-7M8R30kdBFGWAIGwY9Cq_rhDywa7CATahoBhd942ywO10JEei3gKldgMHfYn1afsBII7xGXft9GGEC689oVkI3PxWYnNme-vngE-oCO14gfRZw1gXXcR-zrFjuBIH_RyBmv7MlGhuYDavjShh-YK2l8J31VCjnwHcPyCKpI2W5kAQXw-B9eaY?purpose=fullsize"/><figcaption><a href="https://medium.com/big-science-at-stfc/is-dna-the-ultimate-digital-data-storage-solution-1172f77aa7d5" rel="noopener noreferrer">DNA: the ultimate data storage solution | by Science and Technology Facilities Council (STFC) | Big Science at STFC | Medium</a></figcaption></figure><figure><img alt="BioDictionary | Graphics &amp; descriptions of biological terms" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Zjri07Jvzx1WWpRwn58eF6IlnstVhBLvMiGzJMUJfsuduqGkq5ITqHEdu4ltibDYUU1DiDdzA9XsdZikJeuPrMU4-mLErxDctZaH5zTUIRdmRHm388Lx65jzw3I8FIo7k0C9K3O1ScQeNC4E7DSqlz5tG0deTF1rWG0LcS3NyTn6b2BcnfaKYoPnyxEo9TK3?purpose=fullsize"/><figcaption><a href="https://explorebiology.org/bio-dictionary/dna-deoxyribonucleic-acid" rel="noopener noreferrer">BioDictionary | Graphics &amp; descriptions of biological terms</a></figcaption></figure><figure><img alt="5 Ways To Get Students Excited About Medical Genetics" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/O7VVUerL4jfBVdW_WZqyM-ChMFRTTwJVZ0OcQdmizYe6FN9DLs6nGNtIDPmjTFQYIOPd18oe9dbzVTfkzEvHnFVA4umB_ymPy7I2emrmj9UZXWgrHVb7fVNU6vzl4aU-CopfhFTb0YegmZPTMUiL3CSo_4gg7R48a5HOjsqDmBGC9cxMdBMse-4sYjaoigpn?purpose=fullsize"/><figcaption><a href="https://www.labster.com/blog/get-students-excited-medical-genetics" rel="noopener noreferrer">5 Ways To Get Students Excited About Medical Genetics</a></figcaption></figure><figure><img alt="Overview of Genomic Sequencing: DNA &amp; RNA Sequencing | Danaher Life Sciences" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7IBlu0pMUFdcKeU-y9RA2wG2oFhQkl6fZIiMvbOlvAupJBT9jLm9NUG93g8DTwfNY1k6i1MqnrHxvJZu44d0KRA2U4Z4HbHuZK6UYB8b2u4zoKH2pAh_N_SW3Y1JTL6at-xNPJQyRFyaoXLDDlJHMd6mTuF8dY0L7WkLbLoOqMkx1nBhsUIxy1WnXYaMtBZt?purpose=fullsize"/><figcaption><a href="https://lifesciences.danaher.com/us/en/library/sequencing.html" rel="noopener noreferrer">Overview of Genomic Sequencing: DNA &amp; RNA Sequencing | Danaher Life Sciences</a></figcaption></figure><figure><img alt="Dna Definition Kid Friendly at Evan Bennett blog" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/JmaPaq6PyM7lQWScA2xpRAj3hxpn2g4VXue0DJrQSf1ULc5P0E6PfR5GFBI7KEERzYtRw5I-D1t1Qcded6x8yYV7_gaCqCw0RdzbojQqUfkifTRZR9LnDvwdBYyHGTgyTBd29JnaY1N4buRpd3Te_IFwinQ1SD8AH_8phv3DlrLJvP3SBrjTsMEq2qBwHcey?purpose=fullsize"/><figcaption><a href="https://gioymcpkw.blob.core.windows.net/dna-definition-kid-friendly.html" rel="noopener noreferrer">Dna Definition Kid Friendly at Evan Bennett blog</a></figcaption></figure><figure><img alt="LabXchange" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/TsFzsRHIa1eL93yeipuyRZ8nCJ349eu9q6fPUzqCy1olXokjEjb5wOUglSxDhftMEmr0nlVyFhsgbpuzQTq0oQf8YR1H-3t20QzZtduK5qRRJCa-SOCfpwTLUFD7hryzmL01F2HRU2jWR3C43RX-gdOlN8IiKN7GH5u13oxiLEHYStImhGh-z2FrgB1nkHRt?purpose=fullsize"/><figcaption><a href="https://www.labxchange.org/library/items/lb%3ALabXchange%3A67131476%3Alx_image%3A1" rel="noopener noreferrer">LabXchange</a></figcaption></figure><figure><img alt="什么是DNA测序？-赛默飞 | Thermo Fisher Scientific - CN" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/xfUqWenQ88KewVRXWpLvOEJlO4pY-MVKr39a_IuhrB4vfhpd4M5eWmUjLsSsRchVEiYB_Qnjvn5rj5a7rjtFRgx12fjy59LSB6rXLldAMLvGRtLGq8nbhEu_ixt3Ktf98Rvy2w1OFs7y3lsK145l9EkNGuFE9HgWQb8f9iPVKGBIw7siOA67ianDAFiSoknp?purpose=fullsize"/><figcaption><a href="https://www.thermofisher.com/kr/ko/home/life-science/sequencing/sequencing-learning-center/sequencing-basics/dna-sequencing-information.html" rel="noopener noreferrer">什么是DNA测序？-赛默飞 | Thermo Fisher Scientific - CN</a></figcaption></figure><figure><img alt="Zellen im Wachstumswahn | THD" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/KKsVDrZRTCLKg_ibVR526q63qzDyyFWJF2QX160GLaxA99vKxQ2sftERueqO81yjbt6ylahRLl2MjvRhxWqtA3kz6veDkJMSZ9IxROncdCJaztXetZO9Yxb9FPPRv6M9u5o58YYGC3b5MXRYVTrBctDsivw9gP0Vhpnkq7NjN0RaLuziLONIEWcNqf_9DLLD?purpose=fullsize"/><figcaption><a href="https://www.th-deg.de/de/forschung/wiko-storytelling/zellen-im-wachstumswahn" rel="noopener noreferrer">Zellen im Wachstumswahn | THD</a></figcaption></figure></section>
+<p>DNA sequences use four canonical nucleotide bases:</p>
+<p><span data-tex="\{A,C,G,T\}">\{A,C,G,T\}</span></p>
+<p>For a sequence of length <span data-tex="n">n</span>, the number of possible strings is:</p>
+<p><span data-tex="\boxed{4^n}">\boxed{4^n}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Sequence-space laboratory"]],["el","row",{},[["el","label",{},["Alphabet size"]],["el","spacer",{},[]],["el","text",{},[["var","alphabet29"]]]]],["el","slider",{"min":2,"max":20,"step":1,"value":["var","alphabet29"],"onChange":["var","setAlphabet29"]},[]],["el","row",{},[["el","label",{},["Sequence length"]],["el","spacer",{},[]],["el","text",{},[["var","length29"]]]]],["el","slider",{"min":1,"max":30,"step":1,"value":["var","length29"],"onChange":["var","setLength29"]},[]],["el","math",{"block":true,"value":["str",["var","alphabet29"],"^{",["var","length29"],"}"]},[]],["el","caption",{},["Possible sequences"]],["el","title",{"size":"2xl"},[["?",["&lt;",["**",["var","alphabet29"],["var","length29"]],1000000000000.0],["call",["get",["**",["var","alphabet29"],["var","length29"]],"toLocaleString"],"en-US"],["call",["get",["**",["var","alphabet29"],["var","length29"]],"toExponential"],4]]]],["el","caption",{},["Maximum information capacity, assuming equally likely sequences"]],["el","title",{"size":"xl"},[["call",["get",["*",["var","length29"],["call",["get",["var","Math"],"log2"],["var","alphabet29"]]],"toFixed"],2]," bits"]]]],"vars":[["alphabet29",4,"setAlphabet29"],["length29",6,"setLength29"]]}' data-widget-language="en"></figure>
+<p>For four nucleotide types and a sequence length of six:</p>
+<p><span data-tex="4^6=4096">4^6=4096</span></p>
+<p>The information capacity is:</p>
+<p><span data-tex="\log_2(4096)=12\text{ bits}">\log_2(4096)=12\text{ bits}</span></p>
+<p>For a protein containing 100 residues drawn from the 20 standard amino acids, the unconstrained sequence space has:</p>
+<p><span data-tex="20^{100}\approx1.27\cdot10^{130}">20^{100}\approx1.27\cdot10^{130}</span></p>
+<p>possible strings.</p>
+<p>This is why exhaustive enumeration is infeasible for many biological design problems. Computational methods must exploit physical constraints, statistical structure and efficient search rather than testing every conceivable sequence.</p>
+<p>Not all mathematically possible sequences are biologically functional.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 29/33: Kombinatoryka</h1>
+<p>Kombinatoryka zajmuje się wyznaczaniem liczby możliwych konfiguracji spełniających określone warunki, bez konieczności wypisywania wszystkich przypadków.</p>
+<p>Stanowi podstawę rachunku prawdopodobieństwa, statystyki, genetyki, kryptografii i teorii informacji.</p>
+<h2>1. Reguła dodawania i mnożenia [M]</h2>
+<p>Jeżeli dwa przypadki są rozłączne i można je zrealizować odpowiednio na <span data-tex="m">m</span> oraz <span data-tex="n">n</span> sposobów, całkowita liczba możliwości wynosi:</p>
+<p><span data-tex="\boxed{m+n}">\boxed{m+n}</span></p>
+<p>Jeżeli dokonujemy kolejnych wyborów, a każdy pierwszy wybór posiada <span data-tex="n">n</span> możliwych kontynuacji:</p>
+<p><span data-tex="\boxed{m\cdot n}">\boxed{m\cdot n}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 215","width":"100%"},[["call",["get",["arr","A","B","C"],"map"],["fn",["t","i"],["el","fragment",{},[["el","path",{"d":["str","M40 100 L145 ",["+",30,["*",70,["var","i"]]]],"stroke":"currentColor","opacity":".4"},[]],["el","circle",{"cx":"145","cy":["+",30,["*",70,["var","i"]]],"r":"14","fill":"#2563eb","fillOpacity":".15","stroke":"#2563eb"},[]],["el","text",{"x":"145","y":["+",35,["*",70,["var","i"]]],"fontSize":"12","textAnchor":"middle","fill":"currentColor"},[["var","t"]]],["call",["get",["arr",1,2],"map"],["fn",["j"],["el","fragment",{},[["el","path",{"d":["str","M159 ",["+",30,["*",70,["var","i"]]]," L265 ",["+",["+",30,["*",70,["var","i"]]],["?",["===",["var","j"],1],["-",14],14]]],"stroke":"currentColor","opacity":".4"},[]],["el","rect",{"x":"265","y":["+",["+",4,["*",70,["var","i"]]],["*",["-",["var","j"],1],28]],"width":"45","height":"24","rx":"4","fill":"#0d9488","fillOpacity":".15","stroke":"#0d9488"},[]],["el","text",{"x":"287.5","y":["+",["+",20,["*",70,["var","i"]]],["*",["-",["var","j"],1],28]],"fontSize":"12","textAnchor":"middle","fill":"currentColor"},[["var","t"],["var","j"]]]]]]]]]]],["el","circle",{"cx":"40","cy":"100","r":"12","fill":"#64748b"},[]],["el","text",{"x":"145","y":"207","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["3 możliwości"]],["el","text",{"x":"287","y":"207","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["6 wyników"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Trzy koszulki i dwie pary spodni pozwalają utworzyć:</p>
+<p><span data-tex="3\cdot2=\boxed{6}">3\cdot2=\boxed{6}</span></p>
+<p>różnych zestawów.</p>
+<p>Ogólna reguła mnożenia:</p>
+<p><span data-tex="N=n_1n_2\cdots n_k">N=n_1n_2\cdots n_k</span></p>
+<h2>2. Silnia [M]</h2>
+<p>Silnią liczby naturalnej dodatniej <span data-tex="n">n</span> nazywamy iloczyn:</p>
+<p><span data-tex="\boxed{n!=1\cdot2\cdot3\cdots n}">\boxed{n!=1\cdot2\cdot3\cdots n}</span></p>
+<p>Przyjmujemy:</p>
+<p><span data-tex="\boxed{0!=1}">\boxed{0!=1}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"n","series":["arr",["obj",{"dataKey":"v","label":"Wartość silni","valueFormat":"compact"}]],"data":["arr",["obj",{"n":"3","v":6}],["obj",{"n":"4","v":24}],["obj",{"n":"5","v":120}],["obj",{"n":"6","v":720}],["obj",{"n":"7","v":5040}],["obj",{"n":"8","v":40320}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Przykład upraszczania wyrażeń:</p>
+<p><span data-tex="\frac{10!}{7!}=10\cdot9\cdot8">\frac{10!}{7!}=10\cdot9\cdot8</span></p>
+<p><span data-tex="\boxed{720}">\boxed{720}</span></p>
+<p>Wzrost silni jest asymptotycznie szybszy niż wzrost dowolnej funkcji wykładniczej o ustalonej podstawie dodatniej.</p>
+<h2>3. Permutacje bez powtórzeń [M]</h2>
+<p>Permutacja jest uporządkowaniem wszystkich elementów danego zbioru.</p>
+<p><span data-tex="\boxed{P_n=n!}">\boxed{P_n=n!}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["call",["get",["arr","ABC","ACB","BAC","BCA","CAB","CBA"],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","row",{"justify":"center","gap":1},[["call",["get",["call",["get",["var","p"],"split"],""],"map"],["fn",["l"],["el","fragment",{},[["el","box",{"size":"34px","radius":"sm","background":["?",["===",["var","l"],"A"],"#2563eb",["?",["===",["var","l"],"B"],"#0d9488","#b45309"]],"align":"center","justify":"center"},[["el","text",{"color":"#ffffff"},[["var","l"]]]]]]]]]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Trzy różne elementy można uporządkować na sześć sposobów.</p>
+<p>Siedem różnych książek można ustawić na półce na:</p>
+<p><span data-tex="\boxed{7!=5040}">\boxed{7!=5040}</span></p>
+<p>sposobów.</p>
+<h2>4. Wariacje bez powtórzeń [M]</h2>
+<p>Wybieramy <span data-tex="k">k</span> różnych elementów ze zbioru <span data-tex="n">n</span>-elementowego, uwzględniając ich kolejność.</p>
+<p><span data-tex="\boxed{V_n^k=\frac{n!}{(n-k)!}}">\boxed{V_n^k=\frac{n!}{(n-k)!}}</span></p>
+<p>Przykład: w zawodach uczestniczy osiem osób. Przyznajemy trzy różne medale.</p>
+<p><span data-tex="V_8^3=8\cdot7\cdot6">V_8^3=8\cdot7\cdot6</span></p>
+<p><span data-tex="\boxed{336}">\boxed{336}</span></p>
+<p>Kolejność ma znaczenie, ponieważ przyznanie tych samych trzech medali innym osobom w ramach tej trójki stanowi odrębny wynik.</p>
+<h2>5. Wariacje z powtórzeniami [M]</h2>
+<p>Wybieramy <span data-tex="k">k</span> elementów, uwzględniając kolejność i dopuszczając powtórzenia.</p>
+<p><span data-tex="\boxed{W_n^k=n^k}">\boxed{W_n^k=n^k}</span></p>
+<p>Liczba czterocyfrowych kodów PIN:</p>
+<p><span data-tex="10^4=\boxed{10000}">10^4=\boxed{10000}</span></p>
+<p>Liczba czterocyfrowych liczb naturalnych:</p>
+<p><span data-tex="9\cdot10^3=\boxed{9000}">9\cdot10^3=\boxed{9000}</span></p>
+<p>Kod PIN może rozpoczynać się zerem. Liczba czterocyfrowa nie może.</p>
+<h2>6. Kombinacje bez powtórzeń [M]</h2>
+<p>Kombinacja jest wyborem podzbioru <span data-tex="k">k</span>-elementowego ze zbioru <span data-tex="n">n</span>-elementowego.</p>
+<p>Kolejność elementów nie ma znaczenia.</p>
+<p><span data-tex="\boxed{\binom nk=\frac{n!}{k!(n-k)!}}">\boxed{\binom nk=\frac{n!}{k!(n-k)!}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 170","width":"100%"},[["call",["get",["arr","A","B","C","D","E","F","G","H"],"map"],["fn",["p","i"],["el","fragment",{},[["el","rect",{"x":["+",12,["*",40,["var","i"]]],"y":"25","width":"34","height":"34","rx":"4","fill":["?",["||",["||",["===",["var","i"],1],["===",["var","i"],4]],["===",["var","i"],6]],"#0d9488","#64748b"],"fillOpacity":["?",["||",["||",["===",["var","i"],1],["===",["var","i"],4]],["===",["var","i"],6]],0.9,0.15]},[]],["el","text",{"x":["+",29,["*",40,["var","i"]]],"y":"47","fontSize":"15","textAnchor":"middle","fill":["?",["||",["||",["===",["var","i"],1],["===",["var","i"],4]],["===",["var","i"],6]],"white","currentColor"]},[["var","p"]]]]]]],["call",["get",["arr",1,4,6],"map"],["fn",["i"],["el","fragment",{},[["el","path",{"d":["str","M",["+",29,["*",40,["var","i"]]]," 65 L",["+",105,["*",["call",["get",["arr",1,4,6],"indexOf"],["var","i"]],65]]," 109"],"stroke":"#0d9488","strokeWidth":"1.5","strokeDasharray":"4 3"},[]]]]]],["el","rect",{"x":"75","y":"109","width":"190","height":"40","rx":"5","fill":"#0d9488","fillOpacity":".1","stroke":"#0d9488"},[]],["el","text",{"x":"170","y":"134","fontSize":"15","textAnchor":"middle","fill":"currentColor"},["B, E, G"]],["el","text",{"x":"170","y":"165","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Jeden podzbiór trzyelementowy"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Liczba sposobów wyboru trzyosobowej komisji spośród ośmiu osób:</p>
+<p><span data-tex="\binom83=\frac{8\cdot7\cdot6}{3!}">\binom83=\frac{8\cdot7\cdot6}{3!}</span></p>
+<p><span data-tex="\boxed{56}">\boxed{56}</span></p>
+<p>Dzielimy przez <span data-tex="3!">3!</span>, ponieważ każda trójka osób może zostać uporządkowana na sześć sposobów, które odpowiadają tej samej komisji.</p>
+<h2>7. Wybór odpowiedniego modelu [M]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interaktywny kalkulator kombinatoryczny"]],["el","row",{},[["el","label",{},["Liczba dostępnych elementów n"]],["el","spacer",{},[]],["el","text",{},[["var","n29"]]]]],["el","slider",{"min":1,"max":12,"step":1,"value":["var","n29"],"onChange":["fn",["v"],["block",["call",["var","setN29"],["var","v"]],["call",["var","setK29"],["fn",["old"],["call",["get",["var","Math"],"min"],["var","old"],["var","v"]]]]]]},[]],["el","row",{},[["el","label",{},["Liczba wybieranych elementów k"]],["el","spacer",{},[]],["el","text",{},[["var","k29"]]]]],["el","slider",{"min":0,"max":["var","n29"],"step":1,"value":["var","k29"],"onChange":["var","setK29"]},[]],["el","table",{},[["el","table-row",{},[["el","table-cell",{},["Permutacje"]],["el","table-cell",{"align":"end"},[["el","math",{"value":["str",["var","n29"],"!"]},[]]]],["el","table-cell",{"align":"end"},[["call",["get",["call",["var","factorial29"],["var","n29"]],"toLocaleString"],"pl-PL"]]]]],["el","table-row",{},[["el","table-cell",{},["Wariacje bez powtórzeń"]],["el","table-cell",{"align":"end"},[["el","math",{"value":["str","V_{",["var","n29"],"}^{",["var","k29"],"}"]},[]]]],["el","table-cell",{"align":"end"},[["call",["get",["/",["call",["var","factorial29"],["var","n29"]],["call",["var","factorial29"],["-",["var","n29"],["var","k29"]]]],"toLocaleString"],"pl-PL"]]]]],["el","table-row",{},[["el","table-cell",{},["Wariacje z powtórzeniami"]],["el","table-cell",{"align":"end"},[["el","math",{"value":["str",["var","n29"],"^{",["var","k29"],"}"]},[]]]],["el","table-cell",{"align":"end"},[["call",["get",["**",["var","n29"],["var","k29"]],"toLocaleString"],"pl-PL"]]]]],["el","table-row",{},[["el","table-cell",{},["Kombinacje"]],["el","table-cell",{"align":"end"},[["el","math",{"value":["str","\\","binom{",["var","n29"],"}{",["var","k29"],"}"]},[]]]],["el","table-cell",{"align":"end"},[["call",["get",["call",["var","choose29"],["var","n29"],["var","k29"]],"toLocaleString"],"pl-PL"]]]]]]]]],"vars":[["n29",8,"setN29"],["k29",3,"setK29"],["factorial29",["fn",["n"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","n"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["a","b"],["*",["var","a"],["var","b"]]],1]]],["choose29",["fn",["n","k"],["?",["||",["&lt;",["var","k"],0],["&gt;",["var","k"],["var","n"]]],0,["call",["get",["var","Math"],"round"],["/",["call",["var","factorial29"],["var","n"]],["*",["call",["var","factorial29"],["var","k"]],["call",["var","factorial29"],["-",["var","n"],["var","k"]]]]]]]]]]}' data-widget-language="pl"></figure>
+<p>Dla <span data-tex="n=8">n=8</span> oraz <span data-tex="k=3">k=3</span> otrzymujemy odpowiednio 40 320, 336, 512 oraz 56 możliwości.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Kolejność</th>
+<th>Powtórzenia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Permutacje</td>
+<td>Istotna</td>
+<td>Nie</td>
+</tr>
+<tr>
+<td>Wariacje bez powtórzeń</td>
+<td>Istotna</td>
+<td>Nie</td>
+</tr>
+<tr>
+<td>Wariacje z powtórzeniami</td>
+<td>Istotna</td>
+<td>Tak</td>
+</tr>
+<tr>
+<td>Kombinacje</td>
+<td>Nieistotna</td>
+<td>Nie</td>
+</tr>
+</tbody>
+</table>
+<h2>8. Permutacje z powtórzeniami [M]</h2>
+<p>Jeżeli część elementów jest nierozróżnialna:</p>
+<p><span data-tex="\boxed{P=\frac{n!}{n_1!n_2!\cdots n_k!}}">\boxed{P=\frac{n!}{n_1!n_2!\cdots n_k!}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","gap":1},[["call",["get",["call",["get","BANANA","split"],""],"map"],["fn",["c"],["el","fragment",{},[["el","box",{"size":"36px","radius":"sm","background":["?",["===",["var","c"],"A"],"#2563eb",["?",["===",["var","c"],"N"],"#0d9488","#b45309"]],"align":"center","justify":"center"},[["el","text",{"color":"#ffffff"},[["var","c"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Wyraz BANANA zawiera trzy litery A, dwie litery N oraz jedną literę B.</p>
+<p><span data-tex="P=\frac{6!}{3!2!1!}">P=\frac{6!}{3!2!1!}</span></p>
+<p><span data-tex="\boxed{P=60}">\boxed{P=60}</span></p>
+<h2>9. Ustawienia z dodatkowymi warunkami [M]</h2>
+<p>Sześć różnych osób ustawiamy w szeregu. Osoby A i B muszą stać obok siebie.</p>
+<p>Traktujemy je jako jeden blok.</p>
+<p><span data-tex="N=5!\cdot2!">N=5!\cdot2!</span></p>
+<p><span data-tex="\boxed{N=240}">\boxed{N=240}</span></p>
+<p>Jeżeli A i B nie mogą stać obok siebie, odejmujemy liczbę niepożądanych ustawień od liczby wszystkich ustawień:</p>
+<p><span data-tex="N=6!-2\cdot5!">N=6!-2\cdot5!</span></p>
+<p><span data-tex="\boxed{N=480}">\boxed{N=480}</span></p>
+<p>Dla permutacji kołowych, gdy obroty uznajemy za równoważne:</p>
+<p><span data-tex="P_{\text{kołowe}}=(n-1)!">P_{\text{kołowe}}=(n-1)!</span></p>
+<p>Ostatni wzór stanowi materiał uzupełniający.</p>
+<h2>10. Zliczanie liczb naturalnych [M]</h2>
+<p>Ile istnieje pięciocyfrowych liczb parzystych, których cyfry się nie powtarzają?</p>
+<p>Rozpatrujemy dwa rozłączne przypadki.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","caption",{},["Ostatnia cyfra jest zerem"]],["el","grid",{"columns":5,"gap":1},[["call",["get",["arr",9,8,7,6,1],"map"],["fn",["p","i"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["var","i"],4],"#0d9488","surface-tertiary"],"radius":"sm","padding":2,"align":"center"},[["el","title",{"color":["?",["===",["var","i"],4],"#ffffff","default"]},[["var","p"]]]]]]]]]]]]],["el","math",{"block":true,"value":"9\\cdot8\\cdot7\\cdot6=3024"},[]],["el","caption",{},["Ostatnia cyfra należy do zbioru 2, 4, 6, 8"]],["el","grid",{"columns":5,"gap":1},[["call",["get",["arr",8,8,7,6,4],"map"],["fn",["p","i"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":["?",["===",["var","i"],4],"#2563eb","surface-tertiary"],"radius":"sm","padding":2,"align":"center"},[["el","title",{"color":["?",["===",["var","i"],4],"#ffffff","default"]},[["var","p"]]]]]]]]]]]]],["el","math",{"block":true,"value":"4\\cdot8\\cdot8\\cdot7\\cdot6=10752"},[]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Dodajemy wyniki:</p>
+<p><span data-tex="\boxed{3024+10752=13776}">\boxed{3024+10752=13776}</span></p>
+<p>W zadaniach dotyczących zapisu dziesiętnego należy uwzględniać zakaz występowania zera na pierwszej pozycji.</p>
+<h2>11. Metoda dopełnienia [M]</h2>
+<p><span data-tex="\boxed{|A|=|\Omega|-|A^c|}">\boxed{|A|=|\Omega|-|A^c|}</span></p>
+<p>Ile istnieje sześciowyrazowych ciągów binarnych zawierających przynajmniej jedną jedynkę?</p>
+<p>Wszystkich ciągów jest <span data-tex="2^6=64">2^6=64</span>.</p>
+<p>Tylko ciąg 000000 nie zawiera jedynki.</p>
+<p><span data-tex="\boxed{64-1=63}">\boxed{64-1=63}</span></p>
+<p>Metoda dopełnienia jest szczególnie przydatna w zadaniach zawierających warunek „co najmniej jeden”.</p>
+<h2>12. Zasada włączeń i wyłączeń [M]</h2>
+<p><span data-tex="\boxed{|A\cup B|=|A|+|B|-|A\cap B|}">\boxed{|A\cup B|=|A|+|B|-|A\cap B|}</span></p>
+<p>Przykład: oblicz liczbę liczb naturalnych od 1 do 100 podzielnych przez 2 lub przez 3.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["el","rect",{"x":"15","y":"10","width":"310","height":"185","rx":"8","fill":"none","stroke":"currentColor","opacity":".4"},[]],["el","circle",{"cx":"130","cy":"100","r":"73","fill":"#2563eb","fillOpacity":".18","stroke":"#2563eb"},[]],["el","circle",{"cx":"210","cy":"100","r":"73","fill":"#0d9488","fillOpacity":".18","stroke":"#0d9488"},[]],["el","text",{"x":"89","y":"53","fontSize":"13","fill":"#2563eb"},["Przez 2"]],["el","text",{"x":"235","y":"53","fontSize":"13","fill":"#0d9488"},["Przez 3"]],["el","text",{"x":"100","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["34"]],["el","text",{"x":"170","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["16"]],["el","text",{"x":"240","y":"106","fontSize":"22","textAnchor":"middle","fill":"currentColor"},["17"]],["el","text",{"x":"290","y":"181","fontSize":"15","fill":"currentColor"},["33"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Liczb podzielnych przez 2 jest 50, przez 3 jest 33, a przez obie liczby jednocześnie, czyli przez 6, jest 16.</p>
+<p><span data-tex="\boxed{50+33-16=67}">\boxed{50+33-16=67}</span></p>
+<p>Dla trzech zbiorów:</p>
+<p><span data-tex="\begin{aligned}
+|A\cup B\cup C|={}&amp;|A|+|B|+|C|\\
+&amp;-|A\cap B|-|A\cap C|-|B\cap C|\\
+&amp;+|A\cap B\cap C|
+\end{aligned}">\begin{aligned}
+|A\cup B\cup C|={}&amp;|A|+|B|+|C|\\
+&amp;-|A\cap B|-|A\cap C|-|B\cap C|\\
+&amp;+|A\cap B\cap C|
+\end{aligned}</span></p>
+<h2>13. Symbol Newtona i trójkąt Pascala [M]</h2>
+<p>Symbol Newtona posiada własność symetrii:</p>
+<p><span data-tex="\boxed{\binom nk=\binom n{n-k}}">\boxed{\binom nk=\binom n{n-k}}</span></p>
+<p>Tożsamość Pascala:</p>
+<p><span data-tex="\boxed{\binom nk=\binom{n-1}{k-1}+\binom{n-1}k}">\boxed{\binom nk=\binom{n-1}{k-1}+\binom{n-1}k}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 240","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":7}],["fn",["_","i"],["var","i"]]],"map"],["fn",["n"],["el","fragment",{},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","n"],1]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["k"],["el","fragment",{},[["el","rect",{"x":["-",["+",170,["*",["-",["var","k"],["/",["var","n"],2]],42]],19],"y":["+",5,["*",["var","n"],33]],"width":"38","height":"28","rx":"4","fill":["?",["===",["var","n"],5],"#0d9488","#64748b"],"fillOpacity":["?",["===",["var","n"],5],0.85,0.12]},[]],["el","text",{"x":["+",170,["*",["-",["var","k"],["/",["var","n"],2]],42]],"y":["+",24,["*",["var","n"],33]],"textAnchor":"middle","fontSize":"13","fill":["?",["===",["var","n"],5],"#ffffff","currentColor"]},[["call",["var","choose29"],["var","n"],["var","k"]]]]]]]]]]]]]],"vars":[["factorial29",["fn",["n"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","n"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["a","b"],["*",["var","a"],["var","b"]]],1]]],["choose29",["fn",["n","k"],["?",["||",["&lt;",["var","k"],0],["&gt;",["var","k"],["var","n"]]],0,["call",["get",["var","Math"],"round"],["/",["call",["var","factorial29"],["var","n"]],["*",["call",["var","factorial29"],["var","k"]],["call",["var","factorial29"],["-",["var","n"],["var","k"]]]]]]]]]]}' data-widget-language="pl"></figure>
+<p>Suma elementów <span data-tex="n">n</span>-tego wiersza:</p>
+<p><span data-tex="\boxed{\sum_{k=0}^n\binom nk=2^n}">\boxed{\sum_{k=0}^n\binom nk=2^n}</span></p>
+<p>Każdy element zbioru może należeć lub nie należeć do podzbioru. Zatem zbiór <span data-tex="n">n</span>-elementowy posiada dokładnie <span data-tex="2^n">2^n</span> podzbiorów.</p>
+<h2>14. Dwumian Newtona [M/ADV]</h2>
+<p><span data-tex="\boxed{(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k}">\boxed{(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k}</span></p>
+<p>Przykład:</p>
+<p><span data-tex="(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4">(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4</span></p>
+<p>Oblicz współczynnik przy <span data-tex="x^3">x^3</span> w rozwinięciu:</p>
+<p><span data-tex="(2+x)^7">(2+x)^7</span></p>
+<p>Wyraz ogólny rozwinięcia:</p>
+<p><span data-tex="\binom7k2^{7-k}x^k">\binom7k2^{7-k}x^k</span></p>
+<p>Dla <span data-tex="k=3">k=3</span>:</p>
+<p><span data-tex="\binom732^4=35\cdot16">\binom732^4=35\cdot16</span></p>
+<p><span data-tex="\boxed{560}">\boxed{560}</span></p>
+<p>Dwumian Newtona łączy kombinatorykę z algebrą wielomianów i rachunkiem prawdopodobieństwa.</p>
+<h2>15. Kombinacje z powtórzeniami [ADV]</h2>
+<p>Metoda gwiazdek i kresek pozwala wyznaczyć liczbę sposobów rozmieszczenia <span data-tex="k">k</span> nierozróżnialnych obiektów w <span data-tex="n">n</span> rozróżnialnych kategoriach.</p>
+<p><span data-tex="\boxed{\binom{n+k-1}{k}}">\boxed{\binom{n+k-1}{k}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 110","width":"100%"},[["call",["get",["arr",0,1,2,4,5,7],"map"],["fn",["x"],["el","fragment",{},[["el","circle",{"cx":["+",30,["*",40,["var","x"]]],"cy":"43","r":"10","fill":"#0d9488"},[]]]]]],["call",["get",["arr",3,6],"map"],["fn",["x"],["el","fragment",{},[["el","path",{"d":["str","M",["+",30,["*",40,["var","x"]]]," 20 V67"],"stroke":"#d97706","strokeWidth":"3"},[]]]]]],["el","text",{"x":"70","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["3 obiekty"]],["el","text",{"x":"210","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["2 obiekty"]],["el","text",{"x":"310","y":"92","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["1 obiekt"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Dla sześciu jednakowych obiektów i trzech kategorii:</p>
+<p><span data-tex="\binom86=\boxed{28}">\binom86=\boxed{28}</span></p>
+<p>Jest to jednocześnie liczba nieujemnych całkowitych rozwiązań równania:</p>
+<p><span data-tex="x_1+x_2+x_3=6">x_1+x_2+x_3=6</span></p>
+<h2>16. Kombinatoryka DNA i informacji [BC/ADV]</h2>
+<section class="gallery"><figure><img alt="Overview of Genomic Sequencing: DNA &amp; RNA Sequencing | Danaher Life Sciences" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7IBlu0pMUFdcKeU-y9RA2wG2oFhQkl6fZIiMvbOlvAupJBT9jLm9NUG93g8DTwfNY1k6i1MqnrHxvJZu44d0KRA2U4Z4HbHuZK6UYB8b2u4zoKH2pAh_N_SW3Y1JTL6at-xNPJQyRFyaoXLDDlJHMd6mTuF8dY0L7WkLbLoOqMkx1nBhsUIxy1WnXYaMtBZt?purpose=fullsize"/><figcaption><a href="https://lifesciences.danaher.com/us/en/library/sequencing.html" rel="noopener noreferrer">Overview of Genomic Sequencing: DNA &amp; RNA Sequencing | Danaher Life Sciences</a></figcaption></figure><figure><img alt="What is Genomic Sequencing? | AMD | CDC" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/xdwBo_mktJJ3KA6IJzT9ksyEGAOKBd8q2Tq6gVj00nCRghJ3yNqKnrN6vCoSVfCGkEivyhwLvl6FzkUZAIjRs7OXFXGeHtILk31Sj2P3RMN8QZBGMkmewDC5969yAnovVZ8Z5AXVRDRJLoUWhjB-XiLkp41SNOi3Y0W9XRQlKzZR89JnF6VSOswqoSt0l0Hp?purpose=fullsize"/><figcaption><a href="https://www.cdc.gov/advanced-molecular-detection/about/what-is-genomic-sequencing.html" rel="noopener noreferrer">What is Genomic Sequencing? | AMD | CDC</a></figcaption></figure><figure><img alt="DNA: the ultimate data storage solution | by Science and Technology Facilities Council (STFC) | Big Science at STFC | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/IqP2jEeuyI-7M8R30kdBFGWAIGwY9Cq_rhDywa7CATahoBhd942ywO10JEei3gKldgMHfYn1afsBII7xGXft9GGEC689oVkI3PxWYnNme-vngE-oCO14gfRZw1gXXcR-zrFjuBIH_RyBmv7MlGhuYDavjShh-YK2l8J31VCjnwHcPyCKpI2W5kAQXw-B9eaY?purpose=fullsize"/><figcaption><a href="https://medium.com/big-science-at-stfc/is-dna-the-ultimate-digital-data-storage-solution-1172f77aa7d5" rel="noopener noreferrer">DNA: the ultimate data storage solution | by Science and Technology Facilities Council (STFC) | Big Science at STFC | Medium</a></figcaption></figure><figure><img alt="BioDictionary | Graphics &amp; descriptions of biological terms" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Zjri07Jvzx1WWpRwn58eF6IlnstVhBLvMiGzJMUJfsuduqGkq5ITqHEdu4ltibDYUU1DiDdzA9XsdZikJeuPrMU4-mLErxDctZaH5zTUIRdmRHm388Lx65jzw3I8FIo7k0C9K3O1ScQeNC4E7DSqlz5tG0deTF1rWG0LcS3NyTn6b2BcnfaKYoPnyxEo9TK3?purpose=fullsize"/><figcaption><a href="https://explorebiology.org/bio-dictionary/dna-deoxyribonucleic-acid" rel="noopener noreferrer">BioDictionary | Graphics &amp; descriptions of biological terms</a></figcaption></figure><figure><img alt="DNA Structure, Protein Synthesis Flashcards | Quizlet" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/e5s1jmtbEI_m1KgIXIWR3CiN7PooDcI8GSo_tbolTUIIly_Jv7g-UJWzwbMn02hCPNvW_EIPT7hNfseKElLdecnFVt2Lj6KlpYmsUb_stb8AVrkxWX7lCP7kFOBSNDo3h-Uc9D3VYk7thT_YRRvhGzCLXK6xhxS4vMWmA3aUC2vky-bOJXd0_R2dDhH4fcjJ?purpose=fullsize"/><figcaption><a href="https://quizlet.com/566412920/dna-structure-protein-synthesis-flash-cards/" rel="noopener noreferrer">DNA Structure, Protein Synthesis Flashcards | Quizlet</a></figcaption></figure><figure><img alt="Starting off in Bioinformatics — Turning DNA sequences into Protein sequences | by Vijini Mallawaarachchi | TDS Archive | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Z_Gg7ZiGMympi6TvTMcZVF6jEX4CMSG8N-mENy6z_jnNDlD2g5kIqLCcrYyrAbOBc0DLn_FBmbHlmlAt-AjOWXxry3GjSmkMD7gBdQWNftdPgUBGco3xHa-O4GV1ykNMcj99DshmpmdEizJpoBC4mLn6EM1G7amdZCLC0C-F7_lQT8jZIQm5K-v2RLGvbhW8?purpose=fullsize"/><figcaption><a href="https://medium.com/data-science/starting-off-in-bioinformatics-turning-dna-sequences-into-protein-sequences-c771dc20b89f" rel="noopener noreferrer">Starting off in Bioinformatics — Turning DNA sequences into Protein sequences | by Vijini Mallawaarachchi | TDS Archive | Medium</a></figcaption></figure><figure><img alt="The Statistical Genetics Laboratory" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/RG0_8A-IbqzUX95RTyPSTZNS1iMSZdgShNZBVXWoAz34AzPGWBMzp6hEcWhIQaAy3v5l9u1737GLMv7k16SBX6XXIGH2YgYtXaAZmHYXswWvaRlwrjDwJRPCt-ZJIsc9btTurrqJFOBITV8xqyxDQDSMpno3VQdmzxX3eoTSNoPxVTYj-oGB2_pmWCkS7mRR?purpose=fullsize"/><figcaption><a href="https://www.qimrb.edu.au/researchers-and-labs/statistical-genetics" rel="noopener noreferrer">The Statistical Genetics Laboratory</a></figcaption></figure><figure><img alt="File:DNA-Nucleobases.svg - Wikimedia Commons" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/RKx8nyzKfJacSjSovVapnmXXvQvE5NnUY5ata7daTOoagl9RCvkkzZ1RPaPgOkR1V-dfFSDz1j73G3BUklrWXuhZkzoFB9sl-f6qxzmzHMnTqT6UZWvKNIvbXa20rrBaUiMdBeEfFdzHj-RM2oO0Ks10_IKARbHsR1aKQfuoaGpFd7w-JeTBc-JMbbrGazdU?purpose=fullsize"/><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ADNA-Nucleobases.svg" rel="noopener noreferrer">File:DNA-Nucleobases.svg - Wikimedia Commons</a></figcaption></figure><figure><img alt="LabXchange" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/TsFzsRHIa1eL93yeipuyRZ8nCJ349eu9q6fPUzqCy1olXokjEjb5wOUglSxDhftMEmr0nlVyFhsgbpuzQTq0oQf8YR1H-3t20QzZtduK5qRRJCa-SOCfpwTLUFD7hryzmL01F2HRU2jWR3C43RX-gdOlN8IiKN7GH5u13oxiLEHYStImhGh-z2FrgB1nkHRt?purpose=fullsize"/><figcaption><a href="https://www.labxchange.org/library/items/lb%3ALabXchange%3A67131476%3Alx_image%3A1" rel="noopener noreferrer">LabXchange</a></figcaption></figure></section>
+<p>DNA wykorzystuje cztery podstawowe zasady azotowe:</p>
+<p><span data-tex="A,\ C,\ G,\ T">A,\ C,\ G,\ T</span></p>
+<p>Liczba możliwych sekwencji o długości <span data-tex="n">n</span>:</p>
+<p><span data-tex="\boxed{N=4^n}">\boxed{N=4^n}</span></p>
+<p>Dla sześciu nukleotydów:</p>
+<p><span data-tex="4^6=4096">4^6=4096</span></p>
+<p>Maksymalna pojemność informacyjna przy jednakowo prawdopodobnych sekwencjach:</p>
+<p><span data-tex="H=\log_2N">H=\log_2N</span></p>
+<p><span data-tex="\boxed{H=12\text{ bitów}}">\boxed{H=12\text{ bitów}}</span></p>
+<p>Dla białka składającego się ze stu reszt aminokwasowych, przy dwudziestu dostępnych rodzajach aminokwasów:</p>
+<p><span data-tex="20^{100}\approx1{,}27\cdot10^{130}">20^{100}\approx1{,}27\cdot10^{130}</span></p>
+<p>Ogromna przestrzeń możliwych sekwencji powoduje, że pełne przeszukiwanie wszystkich konfiguracji jest niewykonalne w praktyce.</p>
+<p>Biologia obliczeniowa, bioinformatyka i sztuczna inteligencja wykorzystują ograniczenia fizyczne oraz strukturę statystyczną danych do efektywniejszego przeszukiwania tej przestrzeni.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Calculate <span data-tex="7!/5!">7!/5!</span>.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Arrange six distinct books.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Choose a president and vice-president from ten people.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Choose a four-person committee from ten people.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Count all six-digit PIN codes.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Count distinct arrangements of MAMA.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Count all subsets of an eight-element set.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Find <span data-tex="\binom{10}{7}">\binom{10}{7}</span>.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Count binary strings of length eight containing at least one 1.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Find the coefficient of <span data-tex="x^2">x^2</span> in <span data-tex="(1+x)^6">(1+x)^6</span>.</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked solutions / Rozwiązania</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Calculation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span data-tex="7\cdot6">7\cdot6</span></td>
+<td>42</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span data-tex="6!">6!</span></td>
+<td>720</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span data-tex="10\cdot9">10\cdot9</span></td>
+<td>90</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="\binom{10}{4}">\binom{10}{4}</span></td>
+<td>210</td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="10^6">10^6</span></td>
+<td>1,000,000</td>
+</tr>
+<tr>
+<td>6</td>
+<td><span data-tex="4!/(2!2!)">4!/(2!2!)</span></td>
+<td>6</td>
+</tr>
+<tr>
+<td>7</td>
+<td><span data-tex="2^8">2^8</span></td>
+<td>256</td>
+</tr>
+<tr>
+<td>8</td>
+<td><span data-tex="\binom{10}{3}">\binom{10}{3}</span></td>
+<td>120</td>
+</tr>
+<tr>
+<td>9</td>
+<td><span data-tex="2^8-1">2^8-1</span></td>
+<td>255</td>
+</tr>
+<tr>
+<td>10</td>
+<td><span data-tex="\binom62">\binom62</span></td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<h2>Historical task 1 — May 2019</h2>
+<p>Formuła 2015, zadanie 6 — 3 pkt.</p>
+<p>Calculate the sum of all five-digit natural numbers formed from the digits 1, 3, 5, 7 and 9 without repeating digits. <a href="https://matematykamatura.edu.pl/arkusze/matura-2019-maj-rozszerzony-cke/zadanie/6/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a> <a href="https://wielkapowtorkamaturalna.pl/arkusze/matematyka-pr/maj-2019?utm_source=chatgpt.com" rel="noopener noreferrer">wielkapowtorkamaturalna.pl</a> <a href="https://matematykamatura.edu.pl/arkusze/matura-2019-maj-rozszerzony-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution / Rozwiązanie</h3>
+<p>There are:</p>
+<p><span data-tex="5!=120">5!=120</span></p>
+<p>different numbers.</p>
+<p>Fix any digit at any position. The remaining four digits can be arranged in:</p>
+<p><span data-tex="4!=24">4!=24</span></p>
+<p>ways.</p>
+<p>Consequently, every digit appears exactly 24 times in each decimal column.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","grid",{"columns":5,"gap":1},[["call",["get",["arr","10⁴","10³","10²","10¹","10⁰"],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"border":true,"radius":"sm","padding":2,"align":"center"},[["el","caption",{},[["var","p"]]],["call",["get",["arr",1,3,5,7,9],"map"],["fn",["d"],["el","fragment",{},[["el","text",{},[["var","d"]," × 24"]]]]]],["el","divider",{},[]],["el","title",{},["600"]]]]]]]]]]]],["el","caption",{},["Each column contains the same total digit value, but has a different positional weight."]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The sum of the digits is:</p>
+<p><span data-tex="1+3+5+7+9=25">1+3+5+7+9=25</span></p>
+<p>Therefore, each column has digit sum:</p>
+<p><span data-tex="24\cdot25=600">24\cdot25=600</span></p>
+<p>Taking positional weights into account:</p>
+<p><span data-tex="S=600(10000+1000+100+10+1)">S=600(10000+1000+100+10+1)</span></p>
+<p><span data-tex="S=600\cdot11111">S=600\cdot11111</span></p>
+<p><span data-tex="\boxed{S=6\,666\,600}">\boxed{S=6\,666\,600}</span></p>
+<p>Practice scoring: determining the number of permutations (1), establishing digit frequency at each position (1), correct weighted sum (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2019-maj-rozszerzony-cke/zadanie/6/?utm_source=chatgpt.com" rel="noopener noreferrer">May 2019 — task 6, solution and marking criteria</a>.</p>
+<h2>Historical task 2 — June 2015</h2>
+<p>Formuła 2015, zadanie 13 — 5 pkt.</p>
+<p>Determine how many five-digit even natural numbers contain at most two occurrences of the digit 2. <a href="https://matematykamatura.edu.pl/arkusze/matura-2015-czerwiec-rozszerzony-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution / Rozwiązanie</h3>
+<p>We will use complementary counting rather than directly enumerating numbers containing zero, one or two occurrences of 2.</p>
+<p>Total five-digit even numbers:</p>
+<p><span data-tex="N_{\text{all}}=9\cdot10^3\cdot5">N_{\text{all}}=9\cdot10^3\cdot5</span></p>
+<p><span data-tex="N_{\text{all}}=45000">N_{\text{all}}=45000</span></p>
+<p>We exclude numbers containing exactly three, four or five occurrences of 2.</p>
+<p>For positions not occupied by 2:</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Available digits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Any middle position</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Last</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<h3>Exactly three occurrences of 2</h3>
+<p>Separate the cases according to whether the first and last digits equal 2.</p>
+<table>
+<thead>
+<tr>
+<th>First digit</th>
+<th>Last digit</th>
+<th>Calculation</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>2</td>
+<td><span data-tex="\binom31\cdot9^2">\binom31\cdot9^2</span></td>
+<td>243</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Not 2</td>
+<td><span data-tex="\binom32\cdot9\cdot4">\binom32\cdot9\cdot4</span></td>
+<td>108</td>
+</tr>
+<tr>
+<td>Not 2</td>
+<td>2</td>
+<td><span data-tex="\binom32\cdot8\cdot9">\binom32\cdot8\cdot9</span></td>
+<td>216</td>
+</tr>
+<tr>
+<td>Not 2</td>
+<td>Not 2</td>
+<td><span data-tex="8\cdot4">8\cdot4</span></td>
+<td>32</td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="N_3=243+108+216+32">N_3=243+108+216+32</span></p>
+<p><span data-tex="N_3=599">N_3=599</span></p>
+<h3>Exactly four occurrences of 2</h3>
+<table>
+<thead>
+<tr>
+<th>Position of the remaining digit</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>8</td>
+</tr>
+<tr>
+<td>One of three middle positions</td>
+<td><span data-tex="3\cdot9=27">3\cdot9=27</span></td>
+</tr>
+<tr>
+<td>Last</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="N_4=8+27+4=39">N_4=8+27+4=39</span></p>
+<h3>Exactly five occurrences of 2</h3>
+<p>Only the number 22222 satisfies this condition.</p>
+<p><span data-tex="N_5=1">N_5=1</span></p>
+<h3>Final result</h3>
+<p><span data-tex="N=45000-(599+39+1)">N=45000-(599+39+1)</span></p>
+<p><span data-tex="\boxed{N=44361}">\boxed{N=44361}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["call",["get",["arr",["obj",{"t":"All five-digit even numbers","v":45000}],["obj",{"t":"Excluded numbers","v":639}],["obj",{"t":"Valid numbers","v":44361}]],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"width":"125px"},[["el","text",{"size":"sm"},[["get",["var","p"],"t"]]]]],["el","box",{"flex":1,"height":19,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"height":19,"width":["str",["/",["*",100,["get",["var","p"],"v"]],45000],"%"],"background":["?",["===",["get",["var","p"],"v"],639],"#d97706","#0d9488"]},[]]]],["el","text",{"tabularNums":true},[["call",["get",["get",["var","p"],"v"],"toLocaleString"],"en-US"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The result agrees with the published examination solution. <a href="https://matematykamatura.edu.pl/arkusze/matura-2015-czerwiec-rozszerzony-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<p>Proposed practice scoring: all possible even numbers (1), correct three-occurrence enumeration (2), four- and five-occurrence enumeration (1), correct final subtraction (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2015-czerwiec-rozszerzony-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2015 — task 13</a>.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<h2>Zadanie 29.1 [M] — 3 pkt</h2>
+<p>Ze zbioru dziesięciu różnych elementów wybieramy cztery elementy.</p>
+<p>Oblicz liczbę wariacji bez powtórzeń, wariacji z powtórzeniami oraz kombinacji bez powtórzeń.</p>
+<h2>Zadanie 29.2 [M] — 4 pkt</h2>
+<p>Oblicz liczbę czterocyfrowych liczb naturalnych nieparzystych, zapisanych za pomocą cyfr ze zbioru:</p>
+<p><span data-tex="\{0,1,2,3,4,5,6,7\}">\{0,1,2,3,4,5,6,7\}</span></p>
+<p>Cyfry nie mogą się powtarzać.</p>
+<p>Uzasadnij liczbę możliwości wyboru każdej cyfry.</p>
+<h2>Zadanie 29.3 [M] — 3 pkt</h2>
+<p>Osiem różnych osób ustawiamy w szeregu.</p>
+<p>Oblicz liczbę wszystkich ustawień, ustawień, w których osoby A i B stoją obok siebie, oraz ustawień, w których nie stoją obok siebie.</p>
+<h2>Zadanie 29.4 [M] — 4 pkt</h2>
+<p>Z grupy pięciu kobiet i czterech mężczyzn wybieramy czteroosobową komisję.</p>
+<p>Oblicz liczbę wszystkich możliwych komisji, komisji zawierających dokładnie dwie kobiety oraz komisji zawierających co najmniej dwie kobiety.</p>
+<h2>Zadanie 29.5 [M] — 3 pkt</h2>
+<p>Wyznacz współczynnik przy <span data-tex="x^4">x^4</span> w rozwinięciu:</p>
+<p><span data-tex="(2x-3)^6">(2x-3)^6</span></p>
+<p>Zapisz odpowiedni wyraz rozwinięcia dwumianowego.</p>
+<h2>Zadanie 29.6 [M] — 3 pkt</h2>
+<p>Rozważamy liczby naturalne od 1 do 300.</p>
+<p>Oblicz, ile spośród nich jest podzielnych przez 4 lub 6, ile jest podzielnych przez dokładnie jedną z tych liczb oraz ile nie jest podzielnych przez żadną z nich.</p>
+<h2>Zadanie 29.7 [M/BC] — 3 pkt</h2>
+<p>Rozważamy wszystkie ośmioelementowe sekwencje utworzone z czterech symboli:</p>
+<p><span data-tex="\{A,C,G,T\}">\{A,C,G,T\}</span></p>
+<p>Oblicz liczbę wszystkich sekwencji, sekwencji zawierających dokładnie trzy symbole A oraz sekwencji zawierających co najmniej jeden symbol A.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 29.1 — 3 pkt</h2>
+<p>Variations without repetition:</p>
+<p><span data-tex="V_{10}^4=10\cdot9\cdot8\cdot7">V_{10}^4=10\cdot9\cdot8\cdot7</span></p>
+<p><span data-tex="\boxed{5040}">\boxed{5040}</span></p>
+<p>Variations with repetition:</p>
+<p><span data-tex="10^4=\boxed{10000}">10^4=\boxed{10000}</span></p>
+<p>Combinations:</p>
+<p><span data-tex="\binom{10}4=\frac{5040}{4!}">\binom{10}4=\frac{5040}{4!}</span></p>
+<p><span data-tex="\boxed{210}">\boxed{210}</span></p>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<h2>Zadanie 29.2 — 4 pkt</h2>
+<p>The final digit must be odd:</p>
+<p><span data-tex="\{1,3,5,7\}">\{1,3,5,7\}</span></p>
+<p>There are four possibilities.</p>
+<p>After choosing the final digit, the first digit cannot be zero or the selected final digit. Six possibilities remain.</p>
+<p>The second digit has six available choices, because two of the eight digits have already been used.</p>
+<p>The third digit has five choices.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":4,"gap":2},[["call",["get",["arr",["obj",{"v":6,"t":"Thousands"}],["obj",{"v":6,"t":"Hundreds"}],["obj",{"v":5,"t":"Tens"}],["obj",{"v":4,"t":"Units"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","box",{"background":"surface-tertiary","padding":2,"radius":"sm","align":"center"},[["el","title",{"size":"2xl"},[["get",["var","p"],"v"]]],["el","caption",{},[["get",["var","p"],"t"]]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p><span data-tex="N=4\cdot6\cdot6\cdot5">N=4\cdot6\cdot6\cdot5</span></p>
+<p><span data-tex="\boxed{N=720}">\boxed{N=720}</span></p>
+<p>Scoring: last digit (1), first digit (1), middle digits (1), final product (1).</p>
+<h2>Zadanie 29.3 — 3 pkt</h2>
+<p>All arrangements:</p>
+<p><span data-tex="N=8!=\boxed{40320}">N=8!=\boxed{40320}</span></p>
+<p>Adjacent A and B:</p>
+<p><span data-tex="N_{\text{adjacent}}=7!\cdot2">N_{\text{adjacent}}=7!\cdot2</span></p>
+<p><span data-tex="\boxed{10080}">\boxed{10080}</span></p>
+<p>Nonadjacent A and B:</p>
+<p><span data-tex="40320-10080">40320-10080</span></p>
+<p><span data-tex="\boxed{30240}">\boxed{30240}</span></p>
+<p>Scoring: one point per correct result.</p>
+<h2>Zadanie 29.4 — 4 pkt</h2>
+<p>All four-person committees:</p>
+<p><span data-tex="\binom94=\boxed{126}">\binom94=\boxed{126}</span></p>
+<p>Exactly two women and two men:</p>
+<p><span data-tex="\binom52\binom42">\binom52\binom42</span></p>
+<p><span data-tex="=10\cdot6=\boxed{60}">=10\cdot6=\boxed{60}</span></p>
+<p>At least two women means two, three or four women.</p>
+<table>
+<thead>
+<tr>
+<th>Women</th>
+<th>Men</th>
+<th>Number of committees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>2</td>
+<td><span data-tex="10\cdot6=60">10\cdot6=60</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td><span data-tex="10\cdot4=40">10\cdot4=40</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>0</td>
+<td><span data-tex="5\cdot1=5">5\cdot1=5</span></td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="N=60+40+5">N=60+40+5</span></p>
+<p><span data-tex="\boxed{N=105}">\boxed{N=105}</span></p>
+<p>Scoring: total committees (1), exactly two women (1), remaining disjoint cases (1), final sum (1).</p>
+<h2>Zadanie 29.5 — 3 pkt</h2>
+<p>Using the binomial theorem:</p>
+<p><span data-tex="(2x-3)^6
+=\sum_{k=0}^6\binom6k(2x)^k(-3)^{6-k}">(2x-3)^6
+=\sum_{k=0}^6\binom6k(2x)^k(-3)^{6-k}</span></p>
+<p>The required power corresponds to <span data-tex="k=4">k=4</span>.</p>
+<p><span data-tex="\binom64(2x)^4(-3)^2">\binom64(2x)^4(-3)^2</span></p>
+<p><span data-tex="=15\cdot16x^4\cdot9">=15\cdot16x^4\cdot9</span></p>
+<p><span data-tex="=2160x^4">=2160x^4</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{2160}">\boxed{2160}</span></p>
+<p>Scoring: identifying the appropriate binomial coefficient (1), correct powers and signs (1), coefficient (1).</p>
+<h2>Zadanie 29.6 — 3 pkt</h2>
+<p>Multiples of four:</p>
+<p><span data-tex="\left\lfloor\frac{300}{4}\right\rfloor=75">\left\lfloor\frac{300}{4}\right\rfloor=75</span></p>
+<p>Multiples of six:</p>
+<p><span data-tex="\left\lfloor\frac{300}{6}\right\rfloor=50">\left\lfloor\frac{300}{6}\right\rfloor=50</span></p>
+<p>Numbers divisible by both are multiples of:</p>
+<p><span data-tex="\operatorname{lcm}(4,6)=12">\operatorname{lcm}(4,6)=12</span></p>
+<p>There are:</p>
+<p><span data-tex="\frac{300}{12}=25">\frac{300}{12}=25</span></p>
+<p>such numbers.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 200","width":"100%"},[["el","rect",{"x":"15","y":"10","width":"310","height":"180","rx":"8","fill":"none","stroke":"currentColor","opacity":".4"},[]],["el","circle",{"cx":"130","cy":"100","r":"72","fill":"#2563eb","fillOpacity":".18","stroke":"#2563eb"},[]],["el","circle",{"cx":"210","cy":"100","r":"72","fill":"#0d9488","fillOpacity":".18","stroke":"#0d9488"},[]],["el","text",{"x":"94","y":"52","fontSize":"13","fill":"#2563eb"},["4"]],["el","text",{"x":"246","y":"52","fontSize":"13","fill":"#0d9488"},["6"]],["el","text",{"x":"100","y":"106","textAnchor":"middle","fontSize":"22","fill":"currentColor"},["50"]],["el","text",{"x":"170","y":"106","textAnchor":"middle","fontSize":"22","fill":"currentColor"},["25"]],["el","text",{"x":"240","y":"106","textAnchor":"middle","fontSize":"22","fill":"currentColor"},["25"]],["el","text",{"x":"285","y":"180","fontSize":"17","fill":"currentColor"},["200"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Divisible by at least one:</p>
+<p><span data-tex="75+50-25=\boxed{100}">75+50-25=\boxed{100}</span></p>
+<p>Divisible by exactly one:</p>
+<p><span data-tex="75+50-2\cdot25=\boxed{75}">75+50-2\cdot25=\boxed{75}</span></p>
+<p>Divisible by neither:</p>
+<p><span data-tex="300-100=\boxed{200}">300-100=\boxed{200}</span></p>
+<p>Scoring: one point per correct result.</p>
+<h2>Zadanie 29.7 — 3 pkt</h2>
+<p>All sequences:</p>
+<p><span data-tex="4^8=\boxed{65536}">4^8=\boxed{65536}</span></p>
+<p>Exactly three A symbols:</p>
+<p>Choose their three positions:</p>
+<p><span data-tex="\binom83=56">\binom83=56</span></p>
+<p>Each of the remaining five positions has three possible symbols.</p>
+<p><span data-tex="N=56\cdot3^5">N=56\cdot3^5</span></p>
+<p><span data-tex="\boxed{N=13608}">\boxed{N=13608}</span></p>
+<p>At least one A:</p>
+<p>Subtract sequences containing no A.</p>
+<p><span data-tex="N=4^8-3^8">N=4^8-3^8</span></p>
+<p><span data-tex="=65536-6561">=65536-6561</span></p>
+<p><span data-tex="\boxed{N=58975}">\boxed{N=58975}</span></p>
+<p>Scoring: one point per correct result.</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Laboratory 1 — Genetic sequence distributions [M/BC]</h2>
+<p>Consider all sequences of length <span data-tex="n">n</span> using an alphabet of four symbols.</p>
+<p>How many contain exactly <span data-tex="k">k</span> occurrences of A?</p>
+<p>First select the positions occupied by A:</p>
+<p><span data-tex="\binom nk">\binom nk</span></p>
+<p>Fill the remaining positions with C, G or T:</p>
+<p><span data-tex="3^{n-k}">3^{n-k}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{N_k=\binom nk3^{n-k}}">\boxed{N_k=\binom nk3^{n-k}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["DNA sequence distribution"]],["el","row",{},[["el","label",{},["Sequence length n"]],["el","spacer",{},[]],["el","text",{},[["var","n29"]]]]],["el","slider",{"min":1,"max":12,"step":1,"value":["var","n29"],"onChange":["fn",["v"],["block",["call",["var","setN29"],["var","v"]],["call",["var","setK29"],["fn",["old"],["call",["get",["var","Math"],"min"],["var","old"],["var","v"]]]]]]},[]],["el","row",{},[["el","label",{},["Number of A nucleotides k"]],["el","spacer",{},[]],["el","text",{},[["var","k29"]]]]],["el","slider",{"min":0,"max":["var","n29"],"step":1,"value":["var","k29"],"onChange":["var","setK29"]},[]],["el","svg",{"viewBox":"0 0 340 205","width":"100%"},[["el","path",{"d":"M25 175 H325 M25 10 V175","stroke":"currentColor","opacity":".45","fill":"none"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","n29"],1]}],["fn",["_","k"],["var","k"]]],"map"],["fn",["k"],["el","fragment",{},[["el","rect",{"x":["+",27,["/",["*",296,["var","k"]],["+",["var","n29"],1]]],"y":["-",175,["/",["*",145,["*",["call",["var","choose29"],["var","n29"],["var","k"]],["**",3,["-",["var","n29"],["var","k"]]]]],["call",["get",["var","Math"],"max"],["spread",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","n29"],1]}],["fn",["_","j"],["*",["call",["var","choose29"],["var","n29"],["var","j"]],["**",3,["-",["var","n29"],["var","j"]]]]]]]]]],"width":["call",["get",["var","Math"],"max"],3,["-",["/",296,["+",["var","n29"],1]],4]],"height":["/",["*",145,["*",["call",["var","choose29"],["var","n29"],["var","k"]],["**",3,["-",["var","n29"],["var","k"]]]]],["call",["get",["var","Math"],"max"],["spread",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","n29"],1]}],["fn",["_","j"],["*",["call",["var","choose29"],["var","n29"],["var","j"]],["**",3,["-",["var","n29"],["var","j"]]]]]]]]],"rx":"2","fill":["?",["===",["var","k"],["var","k29"]],"#d97706","#0d9488"]},[]],["el","text",{"x":["-",["+",27,["/",["*",296,["+",["var","k"],0.5]],["+",["var","n29"],1]]],2],"y":"189","fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["var","k"]]]]]]],["el","text",{"x":"325","y":"204","fontSize":"11","textAnchor":"end","fill":"currentColor"},["Number of A symbols"]]]],["el","math",{"block":true,"value":["str","N_{",["var","k29"],"}=","\\","binom{",["var","n29"],"}{",["var","k29"],"}3^{",["-",["var","n29"],["var","k29"]],"}"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Matching sequences"]],["el","title",{"size":"xl"},[["call",["get",["*",["call",["var","choose29"],["var","n29"],["var","k29"]],["**",3,["-",["var","n29"],["var","k29"]]]],"toLocaleString"],"en-US"]]]]],["el","grid-item",{},[["el","caption",{},["All sequences"]],["el","title",{"size":"xl"},[["call",["get",["**",4,["var","n29"]],"toLocaleString"],"en-US"]]]]],["el","grid-item",{},[["el","caption",{},["Matching fraction"]],["el","title",{"size":"lg"},[["call",["get",["/",["*",["*",100,["call",["var","choose29"],["var","n29"],["var","k29"]]],["**",3,["-",["var","n29"],["var","k29"]]]],["**",4,["var","n29"]]],"toFixed"],3],"%"]]]]]],["el","caption",{},["The model assumes equally likely, independent nucleotide choices when interpreting the matching fraction as probability. Real genomes are not generated this way."]]]],"vars":[["n29",8,"setN29"],["k29",3,"setK29"],["factorial29",["fn",["n"],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","n"]}],["fn",["_","i"],["+",["var","i"],1]]],"reduce"],["fn",["a","b"],["*",["var","a"],["var","b"]]],1]]],["choose29",["fn",["n","k"],["?",["||",["&lt;",["var","k"],0],["&gt;",["var","k"],["var","n"]]],0,["call",["get",["var","Math"],"round"],["/",["call",["var","factorial29"],["var","n"]],["*",["call",["var","factorial29"],["var","k"]],["call",["var","factorial29"],["-",["var","n"],["var","k"]]]]]]]]]]}' data-widget-language="en"></figure>
+<p>Worked example:</p>
+<p><span data-tex="n=8,\quad k=3">n=8,\quad k=3</span></p>
+<p><span data-tex="N_3=\binom833^5=13608">N_3=\binom833^5=13608</span></p>
+<p>If every sequence is equally likely:</p>
+<p><span data-tex="P(X=3)=\frac{13608}{65536}">P(X=3)=\frac{13608}{65536}</span></p>
+<p><span data-tex="\boxed{P(X=3)\approx20.76\%}">\boxed{P(X=3)\approx20.76\%}</span></p>
+<p>This leads directly to the binomial distribution:</p>
+<p><span data-tex="\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}">\boxed{P(X=k)=\binom nkp^k(1-p)^{n-k}}</span></p>
+<p>We will study this systematically in Lesson 30.</p>
+<h3>Polski</h3>
+<p>Aby wyznaczyć liczbę sekwencji zawierających dokładnie <span data-tex="k">k</span> nukleotydów A, najpierw wybieramy ich pozycje, a następnie uzupełniamy pozostałe pozycje jednym z trzech innych symboli.</p>
+<p>Otrzymujemy:</p>
+<p><span data-tex="N_k=\binom nk3^{n-k}">N_k=\binom nk3^{n-k}</span></p>
+<p>Po podzieleniu przez liczbę wszystkich jednakowo prawdopodobnych sekwencji otrzymujemy prawdopodobieństwo danego zdarzenia.</p>
+<h2>Laboratory 2 — Combinatorial explosion and computation [ADV]</h2>
+<p>Suppose a computer can evaluate one billion arrangements per second.</p>
+<p>How much time would exhaustive enumeration require?</p>
+<p><span data-tex="t=\frac{n!}{10^9}">t=\frac{n!}{10^9}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","caption",{},["Illustrative exhaustive-search durations at 10⁹ evaluations/s"]],["call",["get",["arr",["obj",{"n":10,"t":"3.63 ms","v":0.0036288}],["obj",{"n":15,"t":"21.8 minutes","v":1307.674}],["obj",{"n":20,"t":"77.1 years","v":2432902000.0}],["obj",{"n":25,"t":"491 million years","v":1.551121e+16}]],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"width":"35px"},[["el","text",{},[["get",["var","p"],"n"],"!"]]]],["el","box",{"flex":1,"height":17,"radius":"sm","background":"surface-tertiary","clip":true},[["el","box",{"height":17,"width":["str",["/",["*",100,["+",["call",["get",["var","Math"],"log10"],["get",["var","p"],"v"]],3]],20],"%"],"background":"#0d9488"},[]]]],["el","box",{"width":"125px"},[["el","text",{"size":"sm","textAlign":"end"},[["get",["var","p"],"t"]]]]]]]]]]],["el","caption",{},["Logarithmic bar scale. Actual computing throughput depends on evaluation cost, hardware and algorithm."]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>For 20 elements:</p>
+<p><span data-tex="20!\approx2.433\cdot10^{18}">20!\approx2.433\cdot10^{18}</span></p>
+<p><span data-tex="t\approx2.433\cdot10^9\text{ s}">t\approx2.433\cdot10^9\text{ s}</span></p>
+<p><span data-tex="\boxed{t\approx77.1\text{ years}}">\boxed{t\approx77.1\text{ years}}</span></p>
+<p>Adding five additional elements increases the number of arrangements by:</p>
+<p><span data-tex="\frac{25!}{20!}=21\cdot22\cdot23\cdot24\cdot25">\frac{25!}{20!}=21\cdot22\cdot23\cdot24\cdot25</span></p>
+<p><span data-tex="\boxed{6\,375\,600}">\boxed{6\,375\,600}</span></p>
+<p>This is the fundamental computational problem behind many scheduling, routing, molecular-design and optimization tasks.</p>
+<p>Increasing computing speed helps, but reducing algorithmic complexity can produce considerably greater improvements.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Addition principle</td>
+<td><span data-tex="N=m+n">N=m+n</span>, disjoint cases</td>
+</tr>
+<tr>
+<td>Multiplication principle</td>
+<td><span data-tex="N=n_1n_2\cdots n_k">N=n_1n_2\cdots n_k</span></td>
+</tr>
+<tr>
+<td>Factorial</td>
+<td><span data-tex="n!=n(n-1)!">n!=n(n-1)!</span></td>
+</tr>
+<tr>
+<td>Permutations</td>
+<td><span data-tex="P_n=n!">P_n=n!</span></td>
+</tr>
+<tr>
+<td>Variations without repetition</td>
+<td><span data-tex="V_n^k=n!/(n-k)!">V_n^k=n!/(n-k)!</span></td>
+</tr>
+<tr>
+<td>Variations with repetition</td>
+<td><span data-tex="W_n^k=n^k">W_n^k=n^k</span></td>
+</tr>
+<tr>
+<td>Combinations</td>
+<td><span data-tex="\binom nk=n!/[k!(n-k)!]">\binom nk=n!/[k!(n-k)!]</span></td>
+</tr>
+<tr>
+<td>Repeated-element permutations</td>
+<td><span data-tex="n!/(n_1!\cdots n_k!)">n!/(n_1!\cdots n_k!)</span></td>
+</tr>
+<tr>
+<td>Circular permutations</td>
+<td><span data-tex="(n-1)!">(n-1)!</span></td>
+</tr>
+<tr>
+<td>Complementary counting</td>
+<td><span data-tex="|A|=|\Omega|-|A^c|">|A|=|\Omega|-|A^c|</span></td>
+</tr>
+<tr>
+<td>Inclusion–exclusion</td>
+<td><span data-tex="|A\cup B|=|A|+|B|-|A\cap B|">|A\cup B|=|A|+|B|-|A\cap B|</span></td>
+</tr>
+<tr>
+<td>Binomial symmetry</td>
+<td><span data-tex="\binom nk=\binom n{n-k}">\binom nk=\binom n{n-k}</span></td>
+</tr>
+<tr>
+<td>Pascal's identity</td>
+<td><span data-tex="\binom nk=\binom{n-1}{k-1}+\binom{n-1}k">\binom nk=\binom{n-1}{k-1}+\binom{n-1}k</span></td>
+</tr>
+<tr>
+<td>Number of subsets</td>
+<td><span data-tex="2^n">2^n</span></td>
+</tr>
+<tr>
+<td>Binomial theorem</td>
+<td><span data-tex="(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k">(a+b)^n=\sum_{k=0}^n\binom nk a^{n-k}b^k</span></td>
+</tr>
+<tr>
+<td>Combinations with repetition</td>
+<td><span data-tex="\binom{n+k-1}{k}">\binom{n+k-1}{k}</span></td>
+</tr>
+<tr>
+<td>Information capacity</td>
+<td><span data-tex="H=\log_2N">H=\log_2N</span></td>
+</tr>
+</tbody>
+</table>
+<h3>Decision framework</h3>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 275","width":"100%"},[["el","rect",{"x":"95","y":"10","width":"150","height":"40","rx":"6","fill":"#64748b","fillOpacity":".1","stroke":"currentColor"},[]],["el","text",{"x":"170","y":"35","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["Does order matter?"]],["el","path",{"d":"M170 50 V67 H82 V85 M170 67 H258 V85","stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","text",{"x":"100","y":"62","fontSize":"11","fill":"currentColor"},["Yes"]],["el","text",{"x":"240","y":"62","fontSize":"11","fill":"currentColor"},["No"]],["call",["get",["arr",82,258],"map"],["fn",["x"],["el","fragment",{},[["el","rect",{"x":["-",["var","x"],76],"y":"85","width":"152","height":"40","rx":"6","fill":"#64748b","fillOpacity":".1","stroke":"currentColor"},[]],["el","text",{"x":["var","x"],"y":"110","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Repetition allowed?"]],["el","path",{"d":["str","M",["var","x"]," 125 V155 H",["-",["var","x"],39]," V179 M",["var","x"]," 155 H",["+",["var","x"],39]," V179"],"stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","text",{"x":["-",["var","x"],46],"y":"149","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Yes"]],["el","text",{"x":["+",["var","x"],46],"y":"149","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["No"]]]]]],["call",["get",["arr",["obj",{"x":43,"a":"nᵏ","b":"Ordered"}],["obj",{"x":121,"a":"n!/(n−k)!","b":"Ordered"}],["obj",{"x":219,"a":"C(n+k−1,k)","b":"Unordered"}],["obj",{"x":297,"a":"C(n,k)","b":"Unordered"}]],"map"],["fn",["p"],["el","fragment",{},[["el","rect",{"x":["-",["get",["var","p"],"x"],37],"y":"179","width":"74","height":"65","rx":"5","stroke":"#0d9488","fill":"#0d9488","fillOpacity":".08"},[]],["el","text",{"x":["get",["var","p"],"x"],"y":"205","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["get",["var","p"],"a"]]],["el","text",{"x":["get",["var","p"],"x"],"y":"226","fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["get",["var","p"],"b"]]]]]]],["el","text",{"x":"170","y":"269","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Select the counting model before calculating."]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Common examination mistakes</h3>
+<table>
+<thead>
+<tr>
+<th>Incorrect reasoning</th>
+<th>Correct reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every selection is a permutation</td>
+<td>Determine whether order matters</td>
+</tr>
+<tr>
+<td>Count repeated identical elements as distinct</td>
+<td>Divide by their internal permutations</td>
+</tr>
+<tr>
+<td>Allow leading zero in natural numbers</td>
+<td>Exclude it from the first position</td>
+</tr>
+<tr>
+<td>Add overlapping cases directly</td>
+<td>Subtract intersections</td>
+</tr>
+<tr>
+<td>Enumerate every unwanted possibility</td>
+<td>Consider complementary counting</td>
+</tr>
+<tr>
+<td>Confuse exactly two with at least two</td>
+<td>Include every admissible disjoint case</td>
+</tr>
+<tr>
+<td>Assume <span data-tex="0!=0">0!=0</span></td>
+<td><span data-tex="0!=1">0!=1</span></td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Combinatorics</td>
+<td>Kombinatoryka</td>
+</tr>
+<tr>
+<td>Counting principle</td>
+<td>Reguła zliczania</td>
+</tr>
+<tr>
+<td>Addition principle</td>
+<td>Reguła dodawania</td>
+</tr>
+<tr>
+<td>Multiplication principle</td>
+<td>Reguła mnożenia</td>
+</tr>
+<tr>
+<td>Factorial</td>
+<td>Silnia</td>
+</tr>
+<tr>
+<td>Permutation</td>
+<td>Permutacja</td>
+</tr>
+<tr>
+<td>Variation / ordered selection</td>
+<td>Wariacja</td>
+</tr>
+<tr>
+<td>Combination</td>
+<td>Kombinacja</td>
+</tr>
+<tr>
+<td>Repetition</td>
+<td>Powtórzenie</td>
+</tr>
+<tr>
+<td>Arrangement</td>
+<td>Ustawienie</td>
+</tr>
+<tr>
+<td>Subset</td>
+<td>Podzbiór</td>
+</tr>
+<tr>
+<td>Empty set</td>
+<td>Zbiór pusty</td>
+</tr>
+<tr>
+<td>Cardinality</td>
+<td>Moc zbioru</td>
+</tr>
+<tr>
+<td>Disjoint sets</td>
+<td>Zbiory rozłączne</td>
+</tr>
+<tr>
+<td>Union</td>
+<td>Suma zbiorów</td>
+</tr>
+<tr>
+<td>Intersection</td>
+<td>Iloczyn zbiorów</td>
+</tr>
+<tr>
+<td>Complement</td>
+<td>Dopełnienie zbioru</td>
+</tr>
+<tr>
+<td>Inclusion–exclusion</td>
+<td>Zasada włączeń i wyłączeń</td>
+</tr>
+<tr>
+<td>Binomial coefficient</td>
+<td>Współczynnik dwumianowy</td>
+</tr>
+<tr>
+<td>Pascal's triangle</td>
+<td>Trójkąt Pascala</td>
+</tr>
+<tr>
+<td>Binomial theorem</td>
+<td>Dwumian Newtona</td>
+</tr>
+<tr>
+<td>Tree diagram</td>
+<td>Drzewko kombinatoryczne</td>
+</tr>
+<tr>
+<td>Leading zero</td>
+<td>Zero na pierwszej pozycji</td>
+</tr>
+<tr>
+<td>At least</td>
+<td>Co najmniej</td>
+</tr>
+<tr>
+<td>At most</td>
+<td>Co najwyżej</td>
+</tr>
+<tr>
+<td>Exactly</td>
+<td>Dokładnie</td>
+</tr>
+<tr>
+<td>Exhaustive search</td>
+<td>Przeszukiwanie wyczerpujące</td>
+</tr>
+<tr>
+<td>Computational complexity</td>
+<td>Złożoność obliczeniowa</td>
+</tr>
+<tr>
+<td>Sequence space</td>
+<td>Przestrzeń sekwencji</td>
+</tr>
+</tbody>
+</table></figure>
+<hr/>
+<h1>Part X — Examination requirement audit</h1>
+<table>
+<thead>
+<tr>
+<th>Competency</th>
+<th>Section</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Addition and multiplication principles</td>
+<td>1</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Factorials</td>
+<td>2</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Permutations</td>
+<td>3</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Variations without repetition</td>
+<td>4</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Variations with repetition</td>
+<td>5</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Combinations</td>
+<td>6–7</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Repeated-element permutations</td>
+<td>8</td>
+<td>Examination preparation</td>
+</tr>
+<tr>
+<td>Restricted arrangements</td>
+<td>9</td>
+<td>Core practice</td>
+</tr>
+<tr>
+<td>Counting natural numbers</td>
+<td>10</td>
+<td>Core practice</td>
+</tr>
+<tr>
+<td>Complementary counting</td>
+<td>11</td>
+<td>Core practice</td>
+</tr>
+<tr>
+<td>Inclusion–exclusion</td>
+<td>12</td>
+<td>Useful technique</td>
+</tr>
+<tr>
+<td>Binomial coefficients</td>
+<td>13</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Binomial theorem</td>
+<td>14</td>
+<td>Extension</td>
+</tr>
+<tr>
+<td>Stars-and-bars method</td>
+<td>15</td>
+<td>Supplementary</td>
+</tr>
+<tr>
+<td>Biological and computational applications</td>
+<td>16, VII</td>
+<td>Interdisciplinary</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:3},[[&quot;el&quot;,&quot;row&quot;,{&quot;align&quot;:&quot;center&quot;},[[&quot;el&quot;,&quot;title&quot;,{},[&quot;Lesson 29 mastery&quot;]],[&quot;el&quot;,&quot;spacer&quot;,{},[]],[&quot;el&quot;,&quot;title&quot;,{&quot;size&quot;:&quot;xl&quot;},[[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;round&quot;],[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;master29&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills29&quot;],&quot;length&quot;]]],&quot;%&quot;]]]],[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:8,&quot;background&quot;:&quot;surface-tertiary&quot;,&quot;radius&quot;:&quot;full&quot;,&quot;clip&quot;:true},[[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:8,&quot;background&quot;:&quot;#0d9488&quot;,&quot;width&quot;:[&quot;str&quot;,[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;master29&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills29&quot;],&quot;length&quot;]],&quot;%&quot;]},[]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills29&quot;],&quot;map&quot;],[&quot;fn&quot;,[&quot;skill&quot;,&quot;i&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;checkbox&quot;,{&quot;checked&quot;:[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;master29&quot;],&quot;includes&quot;],[&quot;var&quot;,&quot;i&quot;]],&quot;onChange&quot;:[&quot;fn&quot;,[&quot;v&quot;],[&quot;call&quot;,[&quot;var&quot;,&quot;setMaster29&quot;],[&quot;fn&quot;,[&quot;old&quot;],[&quot;?&quot;,[&quot;var&quot;,&quot;v&quot;],[&quot;arr&quot;,[&quot;spread&quot;,[&quot;var&quot;,&quot;old&quot;]],[&quot;var&quot;,&quot;i&quot;]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;old&quot;],&quot;filter&quot;],[&quot;fn&quot;,[&quot;n&quot;],[&quot;!==&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;i&quot;]]]]]]]]},[[&quot;var&quot;,&quot;skill&quot;]]]]]]],[&quot;el&quot;,&quot;caption&quot;,{},[[&quot;get&quot;,[&quot;var&quot;,&quot;master29&quot;],&quot;length&quot;],&quot; of &quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills29&quot;],&quot;length&quot;],&quot; competencies marked as mastered.&quot;]]]],&quot;vars&quot;:[[&quot;skills29&quot;,[&quot;arr&quot;,&quot;Addition and multiplication principles&quot;,&quot;Factorials&quot;,&quot;Permutations&quot;,&quot;Variations with and without repetition&quot;,&quot;Combinations&quot;,&quot;Permutations of repeated elements&quot;,&quot;Digit-counting problems&quot;,&quot;Complementary counting&quot;,&quot;Inclusion–exclusion&quot;,&quot;Binomial coefficients and identities&quot;,&quot;Pascal's triangle&quot;,&quot;Newton's binomial theorem&quot;,&quot;Integrated combinatorial problems&quot;]],[&quot;master29&quot;,[&quot;arr&quot;],&quot;setMaster29&quot;]]}" data-widget-language="en"></figure>
+<h3>Examination practice score</h3>
+<table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>May 2019 — task 6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>June 2015 — task 13</td>
+<td>5</td>
+</tr>
+<tr>
+<td>AES 29.1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 29.2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 29.3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 29.4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>AES 29.5</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 29.6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AES 29.7</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>31</strong></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":1},[["call",["get",["arr",31,30,29,28,25],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"width":"55px"},[["el","text",{},[["var","p"],"/31"]]]],["el","box",{"flex":1,"height":14,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"height":14,"width":["str",["/",["*",100,["var","p"]],31],"%"],"background":"#0d9488"},[]]]],["el","text",{"tabularNums":true},[["call",["get",["/",["*",100,["var","p"]],31],"toFixed"],2],"%"]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Verification notes: both historical questions were checked against published reproductions of the relevant examinations. Their wording is adapted, and the scoring breakdowns are practice rubrics rather than independently verified official marking schemes. The June 2015 problem uses an alternative complementary-counting solution. The English inclusion–exclusion diagram illustrates a separate numerical example; the Polish diagram corresponds directly to the divisibility problem. Interactive controls have not been independently execution-tested. The curriculum mapping is instructional rather than an exhaustive official audit.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["29/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],29],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["87.88% of the planned curriculum delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Remaining lesson</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>Probability and statistics</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Atomic, quantum and nuclear physics</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Mathematical proofs, experiments and uncertainties</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Integrated examination and cumulative revision</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lesson 29 complete / Lekcja 29 zakończona</strong></p>
+<h1>Next lesson — Lesson 30/33</h1>
+<h2>Probability and statistics — Rachunek prawdopodobieństwa i statystyka [MF]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"k","series":["arr",["obj",{"dataKey":"p","label":"Binomial probability","valueSuffix":"%"}]],"data":["arr",["obj",{"k":"0","p":0.39}],["obj",{"k":"1","p":3.125}],["obj",{"k":"2","p":10.9375}],["obj",{"k":"3","p":21.875}],["obj",{"k":"4","p":27.34375}],["obj",{"k":"5","p":21.875}],["obj",{"k":"6","p":10.9375}],["obj",{"k":"7","p":3.125}],["obj",{"k":"8","p":0.39}]]}]},[]],["el","caption",{},["Binomial distribution"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 145","width":"100%"},[["el","path",{"d":"M10 120 H150","stroke":"currentColor","opacity":".5"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":151}],["fn",["_","i"],["block",["let","x",["+",["-",3.5],["/",["*",7,["var","i"]],150]]],["str",["?",["===",["var","i"],0],"M","L"],["+",10,["/",["*",140,["var","i"]],150]],",",["-",120,["*",100,["call",["get",["var","Math"],"exp"],["/",["*",["-",["var","x"]],["var","x"]],2]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["el","path",{"d":"M80 20 V120","stroke":"#2563eb","strokeDasharray":"4 3"},[]],["el","text",{"x":"80","y":"137","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["μ"]]]],["el","caption",{},["Normal distribution"]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>We will study classical probability, conditional probability, independence, Bayes' theorem, Bernoulli trials, random variables, expected value, variance, standard deviation, statistical distributions and the foundations of scientific inference.</p>
+<p><span data-tex="P(A)=\frac{|A|}{|\Omega|}">P(A)=\frac{|A|}{|\Omega|}</span></p>
+<p><span data-tex="P(A\mid B)=\frac{P(A\cap B)}{P(B)}">P(A\mid B)=\frac{P(A\cap B)}{P(B)}</span></p>
+<p><span data-tex="P(X=k)=\binom nkp^k(1-p)^{n-k}">P(X=k)=\binom nkp^k(1-p)^{n-k}</span></p>
+<p><span data-tex="\mathbb E[X]=\sum_i x_ip_i">\mathbb E[X]=\sum_i x_ip_i</span></p>
+<p>Combinatorics tells us what configurations are possible. Probability tells us how likely they are. Statistics allows us to infer properties of reality from observations.</p>

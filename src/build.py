@@ -50,6 +50,17 @@ page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('u
 for path,pl,en in tracks:
     rows=track_rows[path]
     material=''.join(card(path+r['slug']+'/',r['pl'],r['en']) for r in rows)
+    if path == 'math-physics/':
+        phases = [(1, 10, 'Podstawy matematyczne', 'Mathematical foundations'),
+                  (11, 19, 'Mechanika i geometria', 'Mechanics and geometry'),
+                  (20, 33, 'Matematyka zaawansowana i układy fizyczne', 'Advanced mathematics and physical systems')]
+        material = card(path+'curriculum/', 'Program nauki · 33 lekcje w 60 dni', 'Curriculum · 33 lessons in 60 days')
+        by_slug = {r['slug']: r for r in rows}
+        for start, end, polish, english in phases:
+            material += '<h2>'+bi(polish, english)+'</h2>'
+            for n in range(start, end+1):
+                lesson = by_slug[f'lesson-{n}']
+                material += card(path+lesson['slug']+'/', lesson['pl'], lesson['en'])
     page(path,pl,'<h1>'+bi(pl,en)+'</h1>'+matura_card+material)
     directory=ROOT/'lessons' if path=='science/' else ROOT/'lessons'/path
     for i,r in enumerate(rows):
