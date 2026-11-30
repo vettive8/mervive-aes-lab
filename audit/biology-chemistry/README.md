@@ -1,16 +1,22 @@
 # Formuła 2015 review of Biology & Chemistry Lessons 1–26
 
-The [requirement-by-requirement register](requirements.csv) maps 682 detailed requirements to the written reader. It includes 444 extended-level requirements and 238 earlier-stage or basic-level requirements. Each row gives the Polish requirement, a lesson and section, and a link to the source used in the review. An unverified row gives a starting point for inspection. Its link can point to the nearest related topic.
+The [requirement-by-requirement register](requirements.csv) maps 682 detailed requirements to the written reader. It includes 444 extended-level requirements and 238 earlier-stage or basic-level requirements. Each row gives the Polish requirement, a lesson and section, and a link to the source used in the review.
 
-| Subject | Covered | Partial | Unverified | Total |
-|---|---:|---:|---:|---:|
-| Biology | 78 | 0 | 343 | 421 |
-| Chemistry | 42 | 3 | 216 | 261 |
-| Both | 120 | 3 | 559 | 682 |
+| Subject | Covered | Partial | Evidence gap | Unverified | Total |
+|---|---:|---:|---:|---:|---:|
+| Biology | 180 | 241 | 0 | 0 | 421 |
+| Chemistry | 93 | 168 | 0 | 0 | 261 |
+| Both | 273 | 409 | 0 | 0 | 682 |
 
 **Covered** means the reviewer identified written teaching or a worked example addressing the requirement. **Partial** means that the reviewer located relevant teaching and identified a clause or task that still needs evidence. **Unverified** means the reviewer has yet to confirm the full outcome against the text. An unverified row may already have full coverage elsewhere in the course. Reader links open the lesson. Source links preserve the revision reviewed.
 
-## What changed in the lessons
+## Review of the 559 previously unverified requirements
+
+All 559 received an individual evidence decision. The review began at the assigned section and checked alternative passages where the original link was weak. Thirty-six bilingual additions now supply explanations or worked examples across the reader. A source link for new material points to its English section at the reviewed commit. The matching Polish section is in the same lesson.
+
+Filter the register by **partial** for the remaining work. Findings distinguish a clause that still needs a worked explanation, a passage that needs more precise verification, and practical work that requires a learner observation. An **evidence gap** means the inspected source did not establish the outcome. Zero unverified counts completed first-pass decisions. Subject review of those decisions and student performance on unseen exam tasks remain separate.
+
+## Changes from the earlier review
 
 | Lesson | Added in Polish and English |
 |---|---|
