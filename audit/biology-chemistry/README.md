@@ -4,9 +4,9 @@ The [requirement-by-requirement register](requirements.csv) maps 682 detailed re
 
 | Subject | Covered | Partial | Unverified | Total |
 |---|---:|---:|---:|---:|
-| Biology | 65 | 13 | 343 | 421 |
-| Chemistry | 26 | 19 | 216 | 261 |
-| Both | 91 | 32 | 559 | 682 |
+| Biology | 66 | 12 | 343 | 421 |
+| Chemistry | 30 | 15 | 216 | 261 |
+| Both | 96 | 27 | 559 | 682 |
 
 **Covered** means the reviewer identified written teaching or a worked example addressing the requirement. **Partial** means that the reviewer located relevant teaching and identified a clause or task that still needs evidence. **Unverified** means the reviewer has yet to confirm the full outcome against the text. An unverified row may already have full coverage elsewhere in the course. Reader links open the lesson. Source links preserve the revision reviewed.
 
@@ -14,6 +14,7 @@ The [requirement-by-requirement register](requirements.csv) maps 682 detailed re
 
 | Lesson | Added in Polish and English |
 |---|---|
+| 4 | Molar masses from the periodic table, isotope mass percentages, inorganic formula deduction, gas volumes |
 | 8 | Gypsum and plaster setting, glassmaking, ceramics, cement and concrete |
 | 10 | Octane rating, plastics, PVC and packaging |
 | 12 | Fibre properties and identification |
@@ -22,7 +23,7 @@ The [requirement-by-requirement register](requirements.csv) maps 682 detailed re
 | 21 | Annelid recognition, constructing and using a two-couplet key, lancelet anatomy |
 | 22 | Eating disorders and diet-related disease, dialysis, cortical functions, blood donation, vision correction, myoglobin and oxygen deficit |
 | 23 | Persistence of harmful alleles under different selection pressures |
-| 24 | Glacial refuges and recolonisation, commensalism |
+| 24 | Glacial refuges and recolonisation, commensalism, energy budget of a meadow |
 
 ## Limits and remaining evidence
 
