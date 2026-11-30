@@ -424,5 +424,47 @@
     "pl": "Lekcja 69 · Elektrochemia i ogniwa galwaniczne",
     "en": "Lesson 69 · Electrochemistry and galvanic cells",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-70",
+    "pl": "Lekcja 70 · Elektroliza i korozja",
+    "en": "Lesson 70 · Electrolysis and corrosion",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-71",
+    "pl": "Lekcja 71 · Analiza jakościowa i ilościowa",
+    "en": "Lesson 71 · Qualitative and quantitative chemical analysis",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-72",
+    "pl": "Lekcja 72 · Chemia węgla i nazewnictwo organiczne",
+    "en": "Lesson 72 · Carbon chemistry and organic nomenclature",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-73",
+    "pl": "Lekcja 73 · Alkany i cykloalkany",
+    "en": "Lesson 73 · Alkanes and cycloalkanes",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-74",
+    "pl": "Lekcja 74 · Alkeny i alkiny",
+    "en": "Lesson 74 · Alkenes and alkynes",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-75",
+    "pl": "Lekcja 75 · Związki aromatyczne",
+    "en": "Lesson 75 · Aromatic compounds",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-76",
+    "pl": "Lekcja 76 · Izomeria konstytucyjna i stereochemia",
+    "en": "Lesson 76 · Structural isomerism and stereochemistry",
+    "prompt": "n"
   }
 ]

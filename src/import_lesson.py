@@ -13,8 +13,7 @@ def safe_url(value):
         return u.scheme in {"https","http"} and bool(u.hostname) and not u.username and not u.password
     except ValueError:
         return False
-def inline_plot(src, doc):
-    raw = unquote(src.partition(',')[2])
+def inline_plot(raw, doc):
     if len(raw)>2_000_000 or '<!' in raw: return None
     try: svg = ET.fromstring(raw)
     except ET.ParseError: return None
@@ -45,7 +44,7 @@ def clean(raw):
         if el.name not in ALLOWED:el.unwrap();continue
         old=el.attrs.copy();el.attrs={}
         if el.name=='img' and old.get('src','').startswith('data:image/svg+xml'):
-            plot=inline_plot(old['src'],doc)
+            plot=inline_plot(unquote(old['src'].partition(',')[2]),doc)
             if plot is not None:
                 plot['class']='lesson-plot'
                 if old.get('alt'):plot['aria-label']=old['alt']
@@ -65,6 +64,13 @@ def clean(raw):
             node['data-tex']=value[2:-2].strip()
         elif node.name=='span' and value.startswith('(') and value.endswith(')') and re.search(r'[\\=<>^_+*/|]|^\([a-z]\)$',value):
             node['data-tex']=value[1:-1]
+    for code in main.select('pre > code:only-child'):
+        raw_svg = code.get_text().strip()
+        if raw_svg.startswith('<svg') and raw_svg.endswith('</svg>'):
+            plot = inline_plot(raw_svg, doc)
+            if plot is not None:
+                plot['class'] = 'lesson-plot'
+                code.parent.replace_with(plot)
     return main.decode_contents()
 def import_file(source,slug):
     if not re.fullmatch(r'[a-z0-9-]+',slug):raise ValueError("Invalid lesson slug")

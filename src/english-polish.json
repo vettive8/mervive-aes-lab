@@ -11541,5 +11541,1268 @@
   "– Ładunek odpowiadający jednemu molowi reakcji.": {
     "pl": "– Ładunek odpowiadający jednemu molowi reakcji.",
     "en": "– Charge corresponding to one mole of reaction."
+  },
+  "(2R,3R)-tartaric acid and meso-tartaric acid": "Kwas (2R, 3R) -winowy i kwas mezowinowy",
+  "(2R,3S)-tartaric acid and (2S,3R)-tartaric acid": "Kwas (2R, 3S) -winowy i kwas (2S, 3R) -winowy",
+  "(R)-alanine and (S)-alanine": "(R) -alanina i (S) -alanina",
+  ", for": ", dla",
+  ", molecular symmetry and Fischer projections.": ", molekularna symetria i projekcje Fischer.",
+  "1. What distinguishes constitutional isomers?": "1. Co odróżnia izomery konstytucyjne?",
+  "1. What is the molecular formula of benzene?": "1. Jaka jest formuła molekularna benzenu?",
+  "1. Which energy conversion occurs during electrolysis?": "1. Jaka konwersja energii występuje podczas elektrolizy?",
+  "10. What is the maximum number of configurations associated with three independent stereogenic centres?": "10. Jaka jest maksymalna liczba konfiguracji związanych z trzema niezależnymi ośrodkami stereogenicznymi?",
+  "10. Which positions are called meta?": "10. Które pozycje są nazywane meta?",
+  "10. Which process occurs at anodic regions of corroding iron?": "10. Jaki proces ma miejsce w anodycznych regionach korodujących żelazo?",
+  "1013 hPa": "1013 hPa",
+  "11. How many configurational stereoisomers does tartaric acid have?": "11. Ile konfigurowanych stereoizomerów ma kwas winowy?",
+  "11. Which positions does a methyl substituent favour?": "11. Jakie pozycje faworyzuje substytut metylu?",
+  "11. Why can dissolved salt accelerate corrosion?": "11. Dlaczego rozpuszczona sól może przyspieszyć korozję?",
+  "12. What is a meso compound?": "12. Co to jest meso związek?",
+  "12. Which positions does a nitro substituent favour?": "12. Jakie pozycje jest substytut nitro faworyzuje?",
+  "12. Why does zinc protect iron?": "12. Dlaczego cynk chroni żelazo?",
+  "13. Do halogens activate the aromatic ring?": "13. Czy halogenki aktywują pierścień aromatyczny?",
+  "13. Does a racemic mixture exhibit net optical rotation?": "13. Czy mieszanka racemiczna wykazuje rotację optyczną netto?",
+  "13. Why is titanium useful in medical implants?": "13. Dlaczego tytan jest przydatny w implantach medycznych?",
+  "14. Does R configuration necessarily mean positive optical rotation?": "14. Czy konfiguracja R oznacza dodatnią rotację optyczną?",
+  "14. What is the principal product of radical monobromination of toluene's side chain?": "14. Jaki jest główny produkt radykalnej monobrominacji bocznego łańcucha toluenu?",
+  "15. What is the product of strong side-chain oxidation of toluene?": "15. Jaki jest produkt silnego utleniania toluenu w łańcuchu bocznym?",
+  "15. Which standard amino acid is achiral?": "15. Który standardowy aminokwas jest achiral?",
+  "16. What molecular transformation initiates visual signalling in photoreceptors?": "16. Jaka transformacja molekularna inicjuje sygnalizację wzrokową w fotoreceptorach?",
+  "16. Which three standard amino acids are conventionally classified as aromatic?": "16. Które trzy standardowe aminokwasy klasyfikuje się jako aromatyczne?",
+  "2,3-dimetylobutanal": "2,3- dimetyloobutanal",
+  "2-Metylopropan": "2-Metylopropan",
+  "2. How many σ bonds does benzene contain?": "2. Jak wiele wiązań jest zawierających benzen?",
+  "2. What distinguishes stereoisomers?": "2. Co wyróżnia stereoizomery?",
+  "2. Which electrode is positive in an electrolytic cell?": "2. Która elektroda jest dodatnia w komórce elektrolitycznej?",
+  "3-metylobutanal": "3-metylobutanal",
+  "3-metylobutanon": "3-metylobutanon",
+  "3. Can rotation around a single bond produce different conformations?": "3. Czy rotacja wokół pojedynczej więzi może tworzyć różne formacje?",
+  "3. How many delocalized π electrons does benzene contain?": "3. Ile zdelokalizowanych elektronów jest zawierających benzen?",
+  "3. Where does reduction always occur?": "3. Gdzie zawsze występuje redukcja?",
+  "4. Can but-1-ene exhibit E/Z isomerism?": "4. Czy można tylko 1- ene eksponat E / Z izomeryzm?",
+  "4. What is the hybridization of its carbon atoms?": "4. Czym jest hybrydyzacja atomów węgla?",
+  "4. Why can molten salts conduct electricity?": "4. Dlaczego rozpuszczone sole mogą przewodzić prąd?",
+  "5. Are all carbon–carbon bonds in benzene approximately equal in length?": "5. Czy wszystkie wiązania węglowe w benzenie są w przybliżeniu równe długości?",
+  "5. What does Z configuration mean?": "5. Co oznacza konfiguracja Z?",
+  "5. Why do molten and aqueous salts sometimes produce different electrolysis products?": "5. Dlaczego sole rozpuszczalne i wodne czasami wytwarzają różne produkty elektrolizy?",
+  "6. What defines a chiral molecule?": "6. Co definiuje cząsteczkę chiralną?",
+  "6. What is Hückel's rule?": "6. Jaka jest zasada Hückela?",
+  "6. What is the hydrogen-to-oxygen molar ratio during water electrolysis?": "6. Jaki jest stosunek molowy uwodornienia do tlenu podczas elektrolizy wody?",
+  "7. How much charge corresponds to one mole of electrons?": "7. Ile ładunku odpowiada jednemu molowi elektronów?",
+  "7. What is an asymmetric carbon atom?": "7. Czym jest asymetryczny atom węgla?",
+  "7. What is the characteristic reaction mechanism of benzene?": "7. Jaki jest charakterystyczny mechanizm reakcji benzenu?",
+  "8. How does doubling the transferred charge affect theoretical deposited mass?": "8. W jaki sposób podwojenie przeniesionego ładunku wpływa na teoretyczną masę złożoną?",
+  "8. What are enantiomers?": "8. Czym są enancjomery?",
+  "8. Which electrophile participates in conventional benzene nitration?": "8. Który elektrofil uczestniczy w konwencjonalnej nitracji benzenu?",
+  "83,1 dm³·hPa/(mol·K)": "83,1 dm ³ · hPa / (mol · K)",
+  "9. Does benzene normally decolourize bromine water under ordinary alkene-test conditions?": "9. Czy benzen zazwyczaj odbarwia wodę bromową w normalnych warunkach badania alkenowego?",
+  "9. Is rust a single chemical compound?": "9. Czy rdza jest pojedynczym związkiem chemicznym?",
+  "9. What are diastereomers?": "9. Czym są diastereomery?",
+  "96 500 C/mol": "96 500 C / mol",
+  "AES — Lesson 70/170": "AES Superior Lesson 70 / 170",
+  "AES — Lesson 71/170": "AES Superior Lesson 71 / 170",
+  "AES — Lesson 72/170": "AES Support Lesson 72 / 170",
+  "AES — Lesson 73/170": "AES Superior Lesson 73 / 170",
+  "AES — Lesson 74/170": "AES Complimentary Lesson 74 / 170",
+  "AES — Lesson 75/170": "AES Superior Lesson 75 / 170",
+  "AES — Lesson 76/170": "AES Superior Lesson 76 / 170",
+  "AES — Stage III completed": "AES Etap III zakończony",
+  "Absolute configuration": "Konfiguracja bezwzględna",
+  "Absorbance": "Absorbancja",
+  "Absorbancja badanej próbki wynosi 0,50.": {
+    "pl": "Absorbancja badanej próbki wynosi 0,50.",
+    "en": "The absorption of the test sample is 0,50."
+  },
+  "Accuracy": "Dokładność",
+  "Addition": "Dodawanie",
+  "Addition of excess Br₂": "Dodawanie nadmiaru Br",
+  "Addition of one equivalent of Br₂": "Dodawanie jednego odpowiednika Br",
+  "Additional CKE practice — question bank, task 141 (3 points)": "Dodatkowa praktyka CKE Support question bank, zadanie 141 (3 punkty)",
+  "Addycja": "Addycja",
+  "Addycja elektrofilowa": "Addycja elektrofilowa",
+  "Addycja elektrofilowa.": "Addycja Elektrofilowa.",
+  "Alanina posiada wzór": "Alanina posiada wsór",
+  "Alcohol": "Alkohol",
+  "Aldehyde or ketone": "Aldehyd lub keton",
+  "Alkan": "Alkan",
+  "Alkane": "Alkane",
+  "Alkane C–C bonds": "Obligacje Alkane C",
+  "Alkane C–H bonds": "Obligacje Alkane C THERH",
+  "Alkane molar mass": "Masa molowa alkane",
+  "Alkane molecular formula": "Wzór cząsteczkowy alkanu",
+  "Alkanes are the simplest saturated organic compounds. Despite their apparent simplicity, their structures establish principles essential to understanding organic reactions, molecular stability, fatty acids, biological membranes and pharmaceutical chemistry.": "Alkany są najprostszymi nasyconymi związkami organicznymi. Pomimo ich widocznej prostoty, ich struktury ustanawiają zasady niezbędne do zrozumienia reakcji organicznych, stabilności molekularnej, kwasów tłuszczowych, błony biologiczne i chemii farmaceutycznej.",
+  "Alken": "Alken Przewodniczący",
+  "Alkene": "Alkene",
+  "Alkin": "Alkin",
+  "Alkyl group": "Grupa alkilowa",
+  "Alkyne": "Alkyne",
+  "Amount of deposited metal": "Ilość zdeponowanego metalu",
+  "Amount of electrons": "Ilość elektronów",
+  "Analiza ilościowa": "Analiza ilościowa",
+  "Analiza miareczkowa": "Analiza miereczkowa",
+  "Analiza wagowa": "Analiza wagowa",
+  "Anoda protektorowa": "Anoda protektorowa",
+  "Another important Formuła 2015 preparation exercise concerns alkyne hydration.": {
+    "pl": "Another important Formuła 2015 preparation exercise concerns alkyne hydration.",
+    "en": "Another important Formula 2015 preparation exercise concerns alkyne hydration."
+  },
+  "Archived June 2026 question and marking criteria": "Udokumentowane w czerwcu 2026 r. kryteria zapytania i znakowania",
+  "Archived May 2022 question and scoring criteria": "Udokumentowane w maju 2022 r. pytania i kryteria oceny",
+  "Aromatic amino acids and nitrogenous bases": "Aromatyczne aminokwasy i zasady azotowe",
+  "Aromatic compound": "Związki aromatyczne",
+  "Aromatic compounds introduce one of the most important principles in molecular science: electrons can become delocalized across several atoms, producing structures and properties that cannot be explained by treating each chemical bond independently.": "Związki aromatyczne wprowadzają jedną z najważniejszych zasad w nauce molekularnej: elektrony mogą zostać zdelokalizowane w kilku atomach, wytwarzając struktury i właściwości, których nie można wyjaśnić poprzez niezależne traktowanie każdej więzi chemicznej.",
+  "Aromatic hydrocarbon": "Węglowodory aromatyczne",
+  "Aromatic structures in neurotransmitters": "Struktury aromatyczne w neuroprzekaźnikach",
+  "Aromatic systems occur in DNA, amino acids, neurotransmitters, pharmaceuticals, pigments and advanced materials.": "Systemy aromatyczne występują w DNA, aminokwasów, neuroprzekaźników, farmaceutyków, pigmentów i zaawansowanych materiałów.",
+  "Aromaticity": "Aromatyczność",
+  "Aromaticity and Hückel's rule": "Aromatyczność i zasada Hückela",
+  "Aromaticity introduces an important principle: electrons can become delocalized across an entire molecular system, producing chemical properties that cannot be explained by treating every bond independently.": "Aromatyczność wprowadza ważną zasadę: elektrony mogą zostać zdelokalizowane w całym układzie molekularnym, wytwarzając właściwości chemiczne, których nie można wyjaśnić poprzez niezależne traktowanie każdej więzi.",
+  "Aromatyczność": "Aromatyczność",
+  "Asymetryczny atom węgla": "Asymetryczny atom węgla",
+  "Asymmetric carbon atom": "Atom węgla niesymetrycznego",
+  "Atomy węgla drugorzędowe": "Atomy węgla drugorzedowe",
+  "Atomy węgla pierwszorzędowe": "Atomy węgla pierwrzędząca",
+  "Atomy węgla trzeciorzędowe": "Atomy węgla trzeciordzewe",
+  "BaCrO₄": "BaCRO",
+  "Ba²⁺ and Mg²⁺ remain in solution.": "Ba ² i Mg ² pozostają w roztworze.",
+  "Beer–Lambert law": "Prawo piwowarskie Lambert",
+  "Benzen": "Benzen",
+  "Benzene": "Benzen",
+  "Benzene structure and resonance": "Struktura i rezonans benzenu",
+  "Benzyl group": "Grupa benzylowa",
+  "Bez nadtlenków": "Bez nadtleków",
+  "Biological differences between molecular stereoisomers": "Różnice biologiczne między stereoizomerami molekularnymi",
+  "Both answers are required for the point.": "Obie odpowiedzi są wymagane do punktu.",
+  "Brak wiązań π oznacza, że cząsteczka zawiera jeden pierścień.": "Brak wiąże mbH oznacza, że część zawiasu jest jednym z pierwszych.",
+  "Branched chain": "Łańcuch rozgałęziony",
+  "Br₂, FeBr₃": "Br Ř, FeBr",
+  "Br₂, light": "Br, światło",
+  "Butan": "Butan",
+  "Butane and 2-methylpropane": "Butan i 2-metylopropan",
+  "CH₃CHO": "CHICHO CH",
+  "CH₃COCH₃": "CHCECCOCH",
+  "CH₃CONH₂": "CH YOCONH",
+  "CH₃COOCH₃": "CHCECCOOCH",
+  "CKE przyznaje jeden punkt za wszystkie cztery poprawne wybory.": "CKE przyzna jeden punkt za wszystkie czatery rozłożone wybory.",
+  "CKE przyznaje punkt za prawidłowy wzór; dopuszcza również zapis szkieletowy.": {
+    "pl": "CKE przyznaje punkt za prawidłowy wzór; dopuszcza również zapis szkieletowy.",
+    "en": "The CKE grants a point for the correct pattern; it also allows a skeletal recording."
+  },
+  "CKE scoring: two points for the correct calculation and structural formula; one point for either of these independently.": "punktacja CKE: dwa punkty dla prawidłowego obliczenia i wzoru strukturalnego; jeden punkt dla każdego z nich niezależnie.",
+  "Calibration curve": "Krzywa kalibracji",
+  "Can produce vicinal diol": "Może wytwarzać diol wiginalny",
+  "Carbocation": "Karbokacja",
+  "Carbocations, carbanions and radicals": "Węglowodory, karbaminiany i rodniki",
+  "Carbon chemistry and organic nomenclature": "Chemia węglowa i nazewnictwo organiczne",
+  "Carbon possesses an extraordinary ability to form stable molecular structures of different sizes, geometries and chemical properties.": "Węgiel posiada niezwykłą zdolność do tworzenia stabilnych struktur molekularnych o różnych rozmiarach, geometrii i właściwościach chemicznych.",
+  "Carbon skeleton": "Szkielet węglowy",
+  "Cathodic protection": "Ochrona katodowa",
+  "Całkowicie uwodorniono 15,6 g benzenu.": {
+    "pl": "Całkowicie uwodorniono 15,6 g benzenu.",
+    "en": "The total hydrogenation was 15.6 g of benzene."
+  },
+  "Całkowicie zastąpiono atomy wodoru w 0,1 mola etanu atomami chloru.": {
+    "pl": "Całkowicie zastąpiono atomy wodoru w 0,1 mola etanu atomami chloru.",
+    "en": "The hydrogen atoms were completely replaced in 0.1 moles of ethane with chlorine atoms."
+  },
+  "Centrum stereogeniczne": "Centrum stereogeniczne",
+  "Chair conformation": "Uformowanie przewodniczącej",
+  "Characteristic chemical reactions": "Charakterystyczne reakcje chemiczne",
+  "Characteristic mechanism": "Mechanizm charakterystyczny",
+  "Chemia organiczna": {
+    "pl": "Chemia organiczna",
+    "en": "Organic chemistry"
+  },
+  "Chemia — 15 maja 2015, Formuła 2015, zadania 14.1–14.2 (2 pkt)": {
+    "pl": "Chemia — 15 maja 2015, Formuła 2015, zadania 14.1–14.2 (2 pkt)",
+    "en": "Chemistry — May 15, 2015, Formula 2015, Tasks 14.1–14.2 (2 points)"
+  },
+  "Chemia — 15 maja 2023, Formuła 2015, zadanie 24 (2 pkt)": {
+    "pl": "Chemia — 15 maja 2023, Formuła 2015, zadanie 24 (2 pkt)",
+    "en": "Chemistry — May 15, 2023, Formula 2015, Task 24 (2 points)"
+  },
+  "Chemia — maj 2018, Formuła 2015, zadanie 24 (1 pkt)": {
+    "pl": "Chemia — maj 2018, Formuła 2015, zadanie 24 (1 pkt)",
+    "en": "Chemistry — May 2018, Formula 2015, Task 24 (1 point)"
+  },
+  "Chemia — maj 2020, Formuła 2007, zadania 19–20 (3 pkt)": {
+    "pl": "Chemia — maj 2020, Formuła 2007, zadania 19–20 (3 pkt)",
+    "en": "Chemistry — May 2020, Formula 2007, Tasks 19–20 (3 points)"
+  },
+  "Chemical analysis answers two fundamental questions": "Analiza chemiczna odpowiada na dwa podstawowe pytania:",
+  "Chirality and enantiomers": "Chiralność i enancjomery",
+  "Chromatografia": "Chromatografia",
+  "Chromatography": "Chromatografia",
+  "Ciemność, bez katalizatora": "Ciemność, bez katalizatora",
+  "Cis/trans and E/Z configurations": "Konfiguracje cis / trans i E / Z",
+  "Classify": "Utajnienie",
+  "Cl₂, light": "Cl, światło",
+  "Combined: 29 practice points.": "Łącznie: 29 punktów roboczych.",
+  "Complete and incomplete combustion": "Całkowite i niekompletne spalanie",
+  "Complete hydrogenation": "Uwodornienie całkowite",
+  "Compound": "Składnik",
+  "Compound I": "Złożony I",
+  "Compound II": "Składnik II",
+  "Condensed structural formula": "Skondensowany wzór strukturalny",
+  "Conformation": "Konformacja",
+  "Conjugation": "Konjugacja",
+  "Constitutional isomer": "Izomer konstytucyjny",
+  "Constitutional isomerism": "Izomeryzm konstytucyjny",
+  "Conventional catalytic hydration": "Konwencjonalne nawodnienie katalityczne",
+  "Corrosion represents another application of electrochemistry: spontaneous oxidation of materials through reactions with their surroundings.": "Korozja stanowi kolejne zastosowanie elektrochemii: spontaniczne utlenianie materiałów poprzez reakcje z otoczeniem.",
+  "Counting possible stereoisomers": "Liczenie możliwych stereoizomerów",
+  "Current efficiency": "Sprawność bieżąca",
+  "Curriculum presented, not independently demonstrated mastery. The complete official CKE syllabus audit remains outstanding.": "Program nauczania prezentowany, nie niezależnie wykazany mistrzostw.Kompletny oficjalny audyt CKE sylabus pozostaje nierozstrzygnięty.",
+  "Curriculum presented, not independently demonstrated mastery. The full official syllabus audit remains outstanding.": "Program nauczania prezentowany, nie niezależnie wykazany mistrzostwa. pełny oficjalny audyt sylabus pozostaje nierozstrzygnięty.",
+  "Cycloalkane": "Cykloalkan",
+  "Cycloalkanes and ring strain": "Cykloalkany i szczep pierścieniowy",
+  "Cykloalkan": "Cykloalkan",
+  "Cynkowanie": "Cynkonanie",
+  "Cztery odpowiedzi wymagane w oryginalnym zadaniu": "Cztery odpowie wymagane w oryginalnym zadaniu",
+  "Czy obecność dwóch asymetrycznych atomów węgla oznacza, że istnieją dokładnie cztery stereoizomery kwasu winowego? Uzasadnij odpowiedź.": {
+    "pl": "Czy obecność dwóch asymetrycznych atomów węgla oznacza, że istnieją dokładnie cztery stereoizomery kwasu winowego? Uzasadnij odpowiedź.",
+    "en": "Does the presence of two asymmetrical carbon atoms mean that there are exactly four stereoisomers of tartaric acid?"
+  },
+  "Czynność optyczna": "Częstotliwość optyczna",
+  "Czysty enancjomer w określonych warunkach pomiaru skręca płaszczyznę polaryzacji światła o +20°.": {
+    "pl": "Czysty enancjomer w określonych warunkach pomiaru skręca płaszczyznę polaryzacji światła o +20°.",
+    "en": "The pure enantiomer under certain measurement conditions turns the light polarity plane at +20°."
+  },
+  "Cząsteczka węglowodoru X zawiera łącznie 15 atomów węgla i wodoru.": {
+    "pl": "Cząsteczka węglowodoru X zawiera łącznie 15 atomów węgla i wodoru.",
+    "en": "The X-carbon molecule contains a total of 15 carbon and hydrogen atoms."
+  },
+  "Dany jest kwas winowy:": {
+    "pl": "Dany jest kwas winowy:",
+    "en": "The name is tartaric acid:"
+  },
+  "Degree of unsaturation": "Stopień nienasycenia",
+  "Diastereoizomer": "Diastereoizomer",
+  "Diastereomer": "Diastereomer",
+  "Diastereomers and meso compounds": "Diastereomery i związki mezoorganiczne",
+  "Dibromoalkane": "Dibromoalkan",
+  "Dibromoalkane, for one C=C": "Dibromoalkan, dla jednego C = C",
+  "Dibromoalkene": "Dibromoalkeny",
+  "Different products, depending on conditions": "Różne produkty, w zależności od warunków",
+  "Directing effect": "Efekt kierunkowy",
+  "Dla cząsteczki benzenu określ hybrydyzację atomów węgla, liczbę wiązań σ i liczbę elektronów π.": "Dla niektórych benzenu czas trwania hybrydyzacji atomów węgla, liczenie więdnięcia mbH i liczenie elektronów mbH.",
+  "Do całkowitego zobojętnienia 20 cm³ roztworu H₂SO₄ zużyto 30 cm³ NaOH o stężeniu 0,2 mol/dm³.": {
+    "pl": "Do całkowitego zobojętnienia 20 cm³ roztworu H₂SO₄ zużyto 30 cm³ NaOH o stężeniu 0,2 mol/dm³.",
+    "en": "30 cm3 NaOH at a concentration of 0.2 mol/dm3 was used to completely neutralise 20 cm3 H2SO4 solution."
+  },
+  "Dokładność": {
+    "pl": "Dokładność",
+    "en": "Accuracy"
+  },
+  "Dostępne odczynniki": "Dostêpne odczynniki",
+  "Double and triple bonds": "Obligacje podwójne i potrójne",
+  "Dwie grupy metylowe związane z drugim atomem węgla są równocenne konstytucyjnie.": "Die grupe metylowe zwięzłe z drugima atomem węgla są równinowe konstytucyjno.",
+  "Efekt kierujący podstawnika": "Efekt Kierunek podstawiony",
+  "Electrode reaction": "Reakcja elektrod",
+  "Electrolysis": "Elektroliza",
+  "Electrolytic cell": "Komórka elektrolityczna",
+  "Electron delocalization": "Delokalizacja elektronów",
+  "Electrophile": "Elektrofile",
+  "Electrophilic addition": "Dodatek elektrofilowy",
+  "Electrophilic aromatic substitution": "Elektrofilowa substytucja aromatyczna",
+  "Electrophilic substitution": "Zastąpienie elektrofilowe",
+  "Electrophilic substitution in the ring": "Zastąpienie elektrofilowe w pierścieniu",
+  "Electroplating": "Usługi galwanizacji",
+  "Electrorefining": "Elektrorafinacja",
+  "Elektrofil": "Elektrofil",
+  "Elektrofilowy / nukleofilowy / rodnikowy": "Elektrofilowy / nukleofilny / rodnikowy",
+  "Elektroliza": "Elektroliza",
+  "Elektrolizer": "Elektrolizer",
+  "Elektrorafinacja": "Elektrorafinacja",
+  "Eliminacja": "Eliminacja",
+  "Elimination": "Eliminacja",
+  "Enancjomer": "Enancjomer",
+  "Enantiomer": "Enancjomer",
+  "Etap 1 — Masa molowa": {
+    "pl": "Etap 1 — Masa molowa",
+    "en": "Step 1 — Molecular mass"
+  },
+  "Etap 2 — Wzór sumaryczny": "Estup 2 Sumaryczny",
+  "Etap 3 — Identyfikacja izomeru": "Etap 3: Identyfikacja izomeru",
+  "Ethanol and dimethyl ether": "Etanol i eter dimetylowy",
+  "Exam 1 — 10 June 2016, Formuła 2015, task 32 (2 points)": {
+    "pl": "Exam 1 — 10 June 2016, Formuła 2015, task 32 (2 points)",
+    "en": "Exam 1 — 10 June 2016, Formula 2015, Task 32 (2 points)"
+  },
+  "Exam 1 — 15 May 2015, Formuła 2015, task 29 (1 point)": {
+    "pl": "Exam 1 — 15 May 2015, Formuła 2015, task 29 (1 point)",
+    "en": "Exam 1 — 15 May 2015, Formula 2015, Task 29 (1 point)"
+  },
+  "Exam 1 — June 2018, Formuła 2015, task 23 (1 point)": {
+    "pl": "Exam 1 — June 2018, Formuła 2015, task 23 (1 point)",
+    "en": "Exam 1 — June 2018, Formula 2015, Task 23 (1 point)"
+  },
+  "Exam 2 — June 2026, Formuła 2015, task 20.1 (1 point)": {
+    "pl": "Exam 2 — June 2026, Formuła 2015, task 20.1 (1 point)",
+    "en": "Exam 2 — June 2026, Formula 2015, Task 20.1 (1 point)"
+  },
+  "Exam 2 — May 2017, Formuła 2015, task 33 (2 points)": {
+    "pl": "Exam 2 — May 2017, Formuła 2015, task 33 (2 points)",
+    "en": "Exam 2 — May 2017, Formula 2015, Task 33 (2 points)"
+  },
+  "Exam 2 — May 2022, Formuła 2015, task 22 (1 point)": {
+    "pl": "Exam 2 — May 2022, Formuła 2015, task 22 (1 point)",
+    "en": "Exam 2 — May 2022, Formula 2015, Task 22 (1 point)"
+  },
+  "Faza ruchoma": "Faza rucetamina",
+  "Faza stacjonarna": "Faza stacjonarna",
+  "FeBr₃": "FeBr",
+  "Fenyloalanina": "Fenyloalanina",
+  "Fischer projection": "Projekcja Fischer",
+  "Flame test": "Badanie płomienia",
+  "Flame tests and precipitate colours": "Testy płomieniowe i barwniki osuszające",
+  "Full CKE question-bank exercise 142": "Pełna CKE question-bank ćwiczenie 142",
+  "Functional group": "Grupa funkcjonalna",
+  "Galvanic cells convert chemical energy into electrical energy. Electrolytic cells use electrical energy to drive chemical transformations.": "Ogniwa galwaniczne przekształcają energię chemiczną w energię elektryczną. Ogniwa elektrolityczne wykorzystują energię elektryczną do napędzania przemian chemicznych.",
+  "Galvanizing": "Galwanizowanie",
+  "Galwanotechnika / galwanizacja": "Galwanotechnika / galwanizacja",
+  "General titration equation": "Ogólne równanie miareczkowania",
+  "Geometric isomerism": "Izomeryzm geometryczny",
+  "Gravimetric analysis": "Analiza grawimetryczna",
+  "Gravimetric and volumetric analysis": "Analiza grawitacyjna i objętościowa",
+  "Grupa alkilowa": "Grupa alkilowa",
+  "Grupa benzylowa": "Grupa benzylowa",
+  "Grupa fenylowa": "Grupa fenylowa",
+  "Grupa funkcyjna": "Grupa Funkcyjna",
+  "HBr, ordinary ionic conditions": "HBr, zwykłe warunki jonowe",
+  "HBr, suitable peroxides": "HBr, odpowiednie nadtlenki",
+  "Heterocyclic compound": "Związki heterocykliczne",
+  "Homologous series": "Seria homologiczna",
+  "Homolytic and heterolytic bond cleavage": "Homolityczne i heterolityczne rozszczepienie wiązań",
+  "Homolytic cleavage": "Rozcięcie homolityczne",
+  "Hydrocarbon": "Węglowodory",
+  "Hydrocarbon chains in biological lipids": "Łańcuchy węglowodorów w lipidach biologicznych",
+  "Hydrogenation": "Uwodornienie",
+  "Hydrogenation and hydration": "Uwodnienie i nawodnienie",
+  "Ideal gas law": "Idealne prawo gazowe",
+  "Identification of cations and anions": "Identyfikacja kationów i anionów",
+  "Identification of unsaturated hydrocarbons": "Identyfikacja nienasyconych węglowodorów",
+  "Incomplete combustion": "Niepełne spalanie",
+  "Inicjacja": "IndicjacjaCity in Ontario Canada",
+  "Initial solution": "Roztwór początkowy",
+  "Initiation": "Wszczęcie postępowania",
+  "Interferencja analityczna": "Interferencja analityczna",
+  "Introducing carbon–carbon double and triple bonds fundamentally changes molecular geometry and chemical reactivity.": "Wprowadzenie podwójnych i potrójnych wiązań węglowych zasadniczo zmienia geometrię molekularną i reaktywność chemiczną.",
+  "Isomerism": "Izomeryzm",
+  "It connects organic chemistry with geometry, symmetry, optics, pharmacology and molecular recognition.": "Łączy chemię organiczną z geometrią, symetrią, optyką, farmakologią i rozpoznawaniem molekularnym.",
+  "Izomer konstytucyjny": "Izomer konstytucyjny",
+  "Izomeria": "Izomeria",
+  "Izomeria geometryczna": "Izomia geometryczna",
+  "Izomeria położenia": {
+    "pl": "Izomeria położenia",
+    "en": "Position isomeric"
+  },
+  "Jeden punkt za każdy poprawny element rozwiązania.": "Jeden punkt za każdy inny element rozwiązujący.",
+  "Jest to propanon, zwyczajowo aceton.": {
+    "pl": "Jest to propanon, zwyczajowo aceton.",
+    "en": "It is propane, usually acetone."
+  },
+  "Jon nitroniowy": "Jon nitroniowy",
+  "Karbokation": "Karbokation",
+  "Każde zadanie wymaga poprawnego uzupełnienia wszystkich trzech pozycji tabeli.": {
+    "pl": "Każde zadanie wymaga poprawnego uzupełnienia wszystkich trzech pozycji tabeli.",
+    "en": "Each task requires the correct completion of all three items of the table."
+  },
+  "Klasa": "Klasa",
+  "Konfiguracja absolutna": "Konfiguracja absolutna",
+  "Konformacja": "Konformacja",
+  "Konformacja krzesłowa": {
+    "pl": "Konformacja krzesłowa",
+    "en": "Chair conformation"
+  },
+  "Krzywa kalibracyjna": "Krzywa kalibradyjna",
+  "Kwas 2,3-dimetylobutanowy": "Kwas 2,3- dimetylosutanowy",
+  "Kwas 2,3-dimetyloheksanowy": "Kwas 2,3- dimetyloheksanowy",
+  "K₂SiO₃": "KYSIO YOU",
+  "Laboratory analysis of biological samples": "Analiza laboratoryjna próbek biologicznych",
+  "Lesson 71 completes general and inorganic chemistry. We then enter Stage IV: organic chemistry and molecular biochemistry, the chemical foundation of living organisms.": "Lekcja 71 kończy się chemią ogólną i nieorganiczną. Następnie wkraczamy na Etap IV: chemia organiczna i biochemia molekularna, chemiczny fundament żywych organizmów.",
+  "Liczba": "Liczba",
+  "Liczba atomów wodoru": "Liczba atomów wodoru",
+  "Liczba atomów węgla": "Liczba atomów węgla",
+  "Lipid peroxidation": "Peroksydacja lipidów",
+  "Locant": "Lokalizacja",
+  "Lokant": "Lokant Przewodniczący",
+  "Markovnikov's rule": "Zasada Markownikowa",
+  "Masa molowa pewnego alkanu wynosi 114 g/mol.": {
+    "pl": "Masa molowa pewnego alkanu wynosi 114 g/mol.",
+    "en": "The molar mass of a certain alkane is 114 g/mol."
+  },
+  "Maximum configurations from": "Maksymalne konfiguracje z",
+  "Maximum enantiomeric pairs if all configurations are distinct and chiral": "Maksymalne pary enancjomerów, jeśli wszystkie konfiguracje są odrębne i chiral",
+  "Mechanizm": "Mechanizm",
+  "Mechanizm: rodnikowy.": "Mechanizm: rodnikowy.",
+  "Meso compound": "Meso compound",
+  "MgSiO₃": "MgSiO",
+  "Mg²⁺ remains in solution.": "Mg ² pozostaje w roztworze.",
+  "Mieszanina racemiczna": "Mieszanina racemiczna",
+  "Mieszanina zawiera 0,2 mola etenu oraz 0,3 mola etynu.": {
+    "pl": "Mieszanina zawiera 0,2 mola etenu oraz 0,3 mola etynu.",
+    "en": "The mixture contains 0.2 moles of ethylene and 0.3 moles of ethylene."
+  },
+  "Mieszanina zawiera 70% tego enancjomeru i 30% jego odbicia lustrzanego.": "Mieszanina zawiera 70% tego enancjomeru i 30% jego odbicia lustrzanego.",
+  "Mild oxidation with KMnO₄": "Łagodne utlenianie przy pomocy KMnO",
+  "Mobile phase": "Faza ruchoma",
+  "Molecular conformations and potential energy": "Formacje molekularne i energia potencjalna",
+  "Molecular mechanisms of enzyme catalysis": "Molekularne mechanizmy katalizy enzymów",
+  "Molten salt": "Sól moltenowa",
+  "Monocyclic cycloalkane": "Cykloalkan monocykliczny",
+  "Multiple bonds introduce new molecular geometries and reaction mechanisms, dramatically expanding the chemical possibilities available to carbon.": "Liczne wiązania wprowadzają nowe geometrie molekularne i mechanizmy reakcji, znacznie rozszerzając możliwości chemiczne dostępne dla węgla.",
+  "Na podstawie wzoru szkieletowego podaj wzór sumaryczny związku, liczbę atomów węgla oraz stopień nienasycenia.": {
+    "pl": "Na podstawie wzoru szkieletowego podaj wzór sumaryczny związku, liczbę atomów węgla oraz stopień nienasycenia.",
+    "en": "Based on the skeletal formula, specify the summatic formula of the compound, the number of carbon atoms and the degree of unsaturated."
+  },
+  "NaCl": "NaCl",
+  "Nadmiar enancjomeryczny": "Nadiar enancjomeryczny",
+  "Nadpotencjał": {
+    "pl": "Nadpotencjał",
+    "en": "Hypertensive"
+  },
+  "Nadtlenek": "NadtlenekCity in Germany",
+  "Należy rozdzielić je za pomocą kolejnych reakcji strącania osadów. W każdym etapie osad zostaje oddzielony od roztworu przed dodaniem następnego odczynnika.": "Należy rozkazać im za pomocą odpowiednich przepisów dotyczących osadów. W kazdym razie etapie zostają oddane od rozporządzenia przed przystąpieniem następnego dnia.",
+  "Naprężenie pierścieniowe": "Serwetka pierstowieniowa",
+  "Narysuj wszystkie izomery konstytucyjne o wzorze C₃H₈O zawierające grupę alkoholową albo eterową. Podaj ich nazwy.": {
+    "pl": "Narysuj wszystkie izomery konstytucyjne o wzorze C₃H₈O zawierające grupę alkoholową albo eterową. Podaj ich nazwy.",
+    "en": "Draw all constitutional isomers with a C3H8O formula containing an alcohol or ether group. Name them."
+  },
+  "Narysuj wzory półstrukturalne wszystkich pięciu izomerów konstytucyjnych heksanu i podaj ich nazwy systematyczne.": {
+    "pl": "Narysuj wzory półstrukturalne wszystkich pięciu izomerów konstytucyjnych heksanu i podaj ich nazwy systematyczne.",
+    "en": "Draw the semi-structure patterns of all five hexane constitutional isomers and give their systematic names."
+  },
+  "Narysuj wzory szkieletowe trzech izomerów konstytucyjnych dichlorobenzenu. Podaj ich nazwy systematyczne.": {
+    "pl": "Narysuj wzory szkieletowe trzech izomerów konstytucyjnych dichlorobenzenu. Podaj ich nazwy systematyczne.",
+    "en": "Draw the skeletal patterns of the three constitutional isomers of dichlorobenzene."
+  },
+  "Narysuj wzór półstrukturalny lub szkieletowy węglowodoru X.": {
+    "pl": "Narysuj wzór półstrukturalny lub szkieletowy węglowodoru X.",
+    "en": "Draw a semi-structured or skeletal pattern of X-carbon."
+  },
+  "Następnie powstaje 1-bromopropan.": "Nastêpnie rzuca 1- bromopropan.",
+  "Następnie zachodzi przemiana keto-enolowa.": "Nastêpnie zachodzi przemiana keto- enolowa.",
+  "Naświetlanie": "Najwietlanie",
+  "Na₂CrO₄": "Na RRO",
+  "Next lesson — Lesson 71/170": "Następna lekcja Lekcja 71 / 170",
+  "Next lesson — Lesson 72/170": "Następna lekcja Lekcja 72 / 170",
+  "Next lesson — Lesson 73/170": "Następna lekcja Lekcja 73 / 170",
+  "Next lesson — Lesson 74/170": "Następna lekcja Lekcja 74 / 170",
+  "Next lesson — Lesson 75/170": "Następna lekcja Lekcja 75 / 170",
+  "Next lesson — Lesson 76/170": "Następna lekcja Lekcja 76 / 170",
+  "Next lesson — Lesson 77/170": "Następna lekcja Lekcja 77 / 170",
+  "Niezgodnie z regułą Markownikowa.": {
+    "pl": "Niezgodnie z regułą Markownikowa.",
+    "en": "Not according to Markerov's rule."
+  },
+  "Nitration": "Nitracja",
+  "Nitronium ion": "Jon nitroniowy",
+  "Nitrowanie": "Nitrowanie",
+  "Nucleophile": "Nukleofil",
+  "Nucleophiles and electrophiles": "Nukleofile i elektrofile",
+  "Nukleofil": "Nukleofil",
+  "Objętości gazów odnoszą się do warunków normalnych.": "Objętość gazow odejmuje się do warunków normalnych.",
+  "Objętość wodoru": "Objęcie wadoru",
+  "Oblicz liczbę atomów węgla i podaj wzór półstrukturalny alkanu.": {
+    "pl": "Oblicz liczbę atomów węgla i podaj wzór półstrukturalny alkanu.",
+    "en": "Calculate the number of carbon atoms and give a semi-structural pattern of alkane."
+  },
+  "Oblicz liczbę moli AgCl, masę jonów chlorkowych w próbce oraz ich procentową zawartość.": {
+    "pl": "Oblicz liczbę moli AgCl, masę jonów chlorkowych w próbce oraz ich procentową zawartość.",
+    "en": "Calculate the number of AgCl moles, the mass of chloride ions in the sample and their percentage content."
+  },
+  "Oblicz liczbę moli benzenu, liczbę moli potrzebnego wodoru oraz masę otrzymanego cykloheksanu.": {
+    "pl": "Oblicz liczbę moli benzenu, liczbę moli potrzebnego wodoru oraz masę otrzymanego cykloheksanu.",
+    "en": "Calculate the number of moles of benzene, the number of moles of hydrogen needed and the mass of cyclohexane obtained."
+  },
+  "Oblicz liczbę moli propanu, objętość zużytego tlenu oraz masę powstałego CO₂.": {
+    "pl": "Oblicz liczbę moli propanu, objętość zużytego tlenu oraz masę powstałego CO₂.",
+    "en": "Calculate the number of moles of propane, the volume of oxygen consumed and the mass of CO2 generated."
+  },
+  "Oblicz liczbę moli wodoru potrzebnych do całkowitego uwodornienia mieszaniny, objętość tego wodoru w warunkach normalnych oraz całkowitą masę otrzymanego etanu.": {
+    "pl": "Oblicz liczbę moli wodoru potrzebnych do całkowitego uwodornienia mieszaniny, objętość tego wodoru w warunkach normalnych oraz całkowitą masę otrzymanego etanu.",
+    "en": "Calculate the number of moles of hydrogen needed to completely hydrogenate the mixture, the volume of this hydrogen under normal conditions and the total mass of ethane obtained."
+  },
+  "Oblicz liczbę moli zasady, liczbę moli kwasu oraz jego stężenie molowe.": {
+    "pl": "Oblicz liczbę moli zasady, liczbę moli kwasu oraz jego stężenie molowe.",
+    "en": "Calculate the number of moles of base, the number of moles of acid and its molar concentration."
+  },
+  "Oblicz maksymalną liczbę konfiguracji wynikających z obecności jednego, trzech oraz pięciu niezależnych tetraedrycznych centrów stereogenicznych.": {
+    "pl": "Oblicz maksymalną liczbę konfiguracji wynikających z obecności jednego, trzech oraz pięciu niezależnych tetraedrycznych centrów stereogenicznych.",
+    "en": "Calculate the maximum number of configurations resulting from the presence of one, three and five independent tetraedric stereogenic centers."
+  },
+  "Oblicz moc elektryczną, zużytą energię w dżulach i energię w watogodzinach.": {
+    "pl": "Oblicz moc elektryczną, zużytą energię w dżulach i energię w watogodzinach.",
+    "en": "Calculate the electrical power, the energy used in the joules, and the energy in the watt hours."
+  },
+  "Oblicz nadmiar enancjomeryczny oraz wypadkowy kąt skręcenia płaszczyzny polaryzacji przy jednakowym całkowitym stężeniu i tej samej długości drogi optycznej. Określ, czy mieszanina jest racemiczna.": {
+    "pl": "Oblicz nadmiar enancjomeryczny oraz wypadkowy kąt skręcenia płaszczyzny polaryzacji przy jednakowym całkowitym stężeniu i tej samej długości drogi optycznej. Określ, czy mieszanina jest racemiczna.",
+    "en": "Calculate the enantiomer excess and the accidental angle of the sprain of the polarization plane at the same total concentration and the same optical path length. Specify whether the mixture is racemic."
+  },
+  "Oblicz stopnie nienasycenia następujących węglowodorów:": {
+    "pl": "Oblicz stopnie nienasycenia następujących węglowodorów:",
+    "en": "Calculate the unsaturated degrees of the following hydrocarbons:"
+  },
+  "Oblicz teoretyczną masę miedzi, rzeczywistą masę miedzi oraz różnicę między nimi.": {
+    "pl": "Oblicz teoretyczną masę miedzi, rzeczywistą masę miedzi oraz różnicę między nimi.",
+    "en": "Calculate the theoretical copper mass, the actual copper mass and the difference between them."
+  },
+  "Oblicz wartości": {
+    "pl": "Oblicz wartości",
+    "en": "Calculate values"
+  },
+  "Oblicz ładunek elektryczny, który przepłynął przez roztwór.": {
+    "pl": "Oblicz ładunek elektryczny, który przepłynął przez roztwór.",
+    "en": "Calculate the electrical charge that went through the solution."
+  },
+  "Oblicz ładunek, liczbę moli elektronów oraz teoretyczną masę wydzielonego srebra.": {
+    "pl": "Oblicz ładunek, liczbę moli elektronów oraz teoretyczną masę wydzielonego srebra.",
+    "en": "Calculate the charge, the number of moles of electrons and the theoretical mass of silver separated."
+  },
+  "Oblicz średnią arytmetyczną, rozstęp wyników oraz błąd względny średniej.": {
+    "pl": "Oblicz średnią arytmetyczną, rozstęp wyników oraz błąd względny średniej.",
+    "en": "Calculate arithmetic mean, stretch marks and relative error of the mean."
+  },
+  "Ochrona katodowa": "Ochrona katodowa",
+  "Odczynnik": "Odczynnik",
+  "Odpowiedź B.": "Oddział B",
+  "Odpowiedź: metylocyklobutan.": "Oddział: metylocyklobutan.",
+  "Official CKE question bank — task 142.2 (1 point)": "Oficjalne zapytanie CKE bank support 142.2 (1 punkt)",
+  "Official CKE question-bank exercise": "Oficjalne ćwiczenie CKE-bank",
+  "Official marking scheme — page 10": "Oficjalny system znakowania strona 10",
+  "Official marking scheme — pages 19–20": "Oficjalny system znakowania strony 19 pages 20",
+  "Official marking scheme — pages 23–24": "Oficjalny system znakowania strony 23 pages 24",
+  "Określ hybrydyzację kolejnych atomów węgla oraz całkowitą liczbę wiązań σ i π w cząsteczce": {
+    "pl": "Określ hybrydyzację kolejnych atomów węgla oraz całkowitą liczbę wiązań σ i π w cząsteczce",
+    "en": "Determine the hybridization of successive carbon atoms and the total number of bonds ≤ and ≤ in the molecule"
+  },
+  "Określ hybrydyzację kolejnych atomów węgla oraz łączną liczbę wiązań σ i π w cząsteczce": {
+    "pl": "Określ hybrydyzację kolejnych atomów węgla oraz łączną liczbę wiązań σ i π w cząsteczce",
+    "en": "Determine the hybridization of successive carbon atoms and the total number of bonds  ⁇  and  ⁇  in the molecule"
+  },
+  "Określ liczbę możliwych monochloropochodnych będących izomerami konstytucyjnymi dla": "Określ liżę mogą być monochloropodróżne bedące izomerami konstytucyjnymi dla",
+  "Określ mechanizm nitrowania benzenu i wskaż drobinę bezpośrednio reagującą z jego pierścieniem aromatycznym.": "Określ mechanizm nitrozowania benzenu i wschodzi drobinę bezzwrotną z jego pierwszym aromatycznym.",
+  "Określ preferowane położenie kolejnego podstawnika podczas substytucji elektrofilowej dla następujących związków:": {
+    "pl": "Określ preferowane położenie kolejnego podstawnika podczas substytucji elektrofilowej dla następujących związków:",
+    "en": "Specify the preferred position of the next stand-up during electrophilic substitution for the following compounds:"
+  },
+  "Określ relację pomiędzy nimi, wskaż ich centra stereogeniczne i wyjaśnij, dlaczego mieszanina zawierająca jednakowe ilości obu związków nie wykazuje wypadkowej czynności optycznej.": "Określ relację pomiędzy nimi, a ich centrum stereogenetyczne i wychodzące, przez cały czas mieszała się tylko jedna ilościa mocy, której nie wyciąga żadna większa ilość energii.",
+  "Określ rodzaj izomerii występującej pomiędzy następującymi parami:": "Okólnik środków izomerycznych wychodzącej poniżej następujących parametrów:",
+  "Określ, które związki mogą wykazywać izomerię E/Z:": "Określ, który wiąże się z możliwą wymianą izomerów E / Z:",
+  "Optical activity": "Aktywność optyczna",
+  "Optical activity and polarized light": "Aktywność optyczna i światło spolaryzowane",
+  "Optical rotation": "Obrót optyczny",
+  "Organic chemistry": "Chemikalia organiczne",
+  "Original CKE examination — page 7": "Oryginalne badanie CKE strona 7",
+  "Original May 2018 question and scoring criteria": "Oryginalne pytania i kryteria punktowania w maju 2018",
+  "Original examination — page 14": "Egzamin pierwotny na stronie 14",
+  "Original examination — page 18": "Egzamin pierwotny strona 18",
+  "Original practice: 24 points, including 3 supplementary points. Historical practice: 2 points.": "Oryginalna praktyka: 24 punkty, w tym 3 punkty uzupełniające. Praktyka historyczna: 2 punkty.",
+  "Original practice: 24 points, including 3 supplementary points. Historical practice: 3 points.": "Oryginalna praktyka: 24 punkty, w tym 3 punkty uzupełniające. Praktyka historyczna: 3 punkty.",
+  "Original practice: 24 points. Historical examination: 1 point. CKE question bank: 1 point.": "Pierwotna praktyka: 24 punktów. Historyczne badanie: 1 punkt. CKE bank pytań: 1 punkt.",
+  "Original practice: 24 points. Historical examination: 2 points. Official CKE question bank: 3 points.": "Oryginalna praktyka: 24 punktów. Historyczne badanie: 2 punktów. Oficjalne CKE bank pytań: 3 punktów.",
+  "Original practice: 24 points. Historical supplementary practice: 3 points.": "Pierwotna praktyka: 24 punktów. Historyczna praktyka uzupełniająca: 3 punktów.",
+  "Original task 19 and scoring criteria": "Pierwotne zadanie 19 i kryteria punktowania",
+  "Original task 20 and scoring criteria": "Oryginalne zadanie 20 i kryteria punktowania",
+  "Ortho, meta and para isomers": "Orto, meta i paraizomery",
+  "Ostateczny produkt": "Ostateczny produkt",
+  "Overpotential": "Nadmierny potencjał",
+  "Oxygen required for complete combustion of 1 mol alkane": "Tlen wymagany do całkowitego spalania 1 mol alkanu",
+  "Parent chain": "Łańcuch rodzicielski",
+  "Part VII — Interactive stereochemistry classification": "Część VII: Interaktywna klasyfikacja stereochemii",
+  "Part VII — Reaction mechanism comparison": "Część VII Porównanie mechanizmu reagowania",
+  "Part VII — Reaction reference": "Część VII Odniesienie do reakcji",
+  "Part VIII — Formula sheet and terminology": "Część VIII Karta wzorów i terminologia",
+  "Passive layer": "Warstwa pasywna",
+  "Pent-1-en": "Pent- 1- en",
+  "Pent-2-en": "Pent- 2- en",
+  "Peroksydacja lipidów": "Peroksydacja lipidów",
+  "Peroxide": "Nadtlenek",
+  "Pewien rozgałęziony alkan spełnia następujące warunki": {
+    "pl": "Pewien rozgałęziony alkan spełnia następujące warunki",
+    "en": "One branched alkan meets the following conditions:"
+  },
+  "Pharmacology": "Farmakologia",
+  "Phenyl group": "Grupa fenylowa",
+  "Po dodaniu NaOH do roztworów zawierających jony Fe²⁺, Fe³⁺ i Cu²⁺ otrzymano przedstawione osady.": "Po dodaniu NaOH do rożworów zawiercających jony Fe ² RR, Fe ³ ophy Cu ² s ³ ootrzymano przedstawne osady.",
+  "Początkowo powstaje enol": "Początko podnosi enol",
+  "Podaj kolejność testów, przewidywane obserwacje i wnioski.": {
+    "pl": "Podaj kolejność testów, przewidywane obserwacje i wnioski.",
+    "en": "Specify the sequence of tests, the expected observations and conclusions."
+  },
+  "Podaj nazwy systematyczne": {
+    "pl": "Podaj nazwy systematyczne",
+    "en": "Enter systematic names"
+  },
+  "Podaj wzory nierozpuszczalnych soli powstających podczas poszczególnych etapów.": {
+    "pl": "Podaj wzory nierozpuszczalnych soli powstających podczas poszczególnych etapów.",
+    "en": "Enter the formulas of insoluble salts arising during the individual stages."
+  },
+  "Podaj wzory sumaryczne oktanu i cyklooktanu. Oblicz całkowitą liczbę wiązań σ w cząsteczce oktanu.": {
+    "pl": "Podaj wzory sumaryczne oktanu i cyklooktanu. Oblicz całkowitą liczbę wiązań σ w cząsteczce oktanu.",
+    "en": "Enter the summaristic formulas of octane and cyclooctane. Calculate the total number of bonds of the octane."
+  },
+  "Podaj wzory sumaryczne pentanu, heksenu zawierającego jedno wiązanie podwójne oraz heptynu zawierającego jedno wiązanie potrójne. Przyjmij budowę łańcuchową.": {
+    "pl": "Podaj wzory sumaryczne pentanu, heksenu zawierającego jedno wiązanie podwójne oraz heptynu zawierającego jedno wiązanie potrójne. Przyjmij budowę łańcuchową.",
+    "en": "Enter summary formulas of pentane, hexen containing one double bond and heptin containing one triple bond. Take a chain construction."
+  },
+  "Podaj wzory sumaryczne pentanu, pentenu oraz pentynu. Przyjmij budowę łańcuchową i obecność dokładnie jednego wiązania wielokrotnego w węglowodorach nienasyconych.": {
+    "pl": "Podaj wzory sumaryczne pentanu, pentenu oraz pentynu. Przyjmij budowę łańcuchową i obecność dokładnie jednego wiązania wielokrotnego w węglowodorach nienasyconych.",
+    "en": "Enter the summary formulas of pentane, penten and pentin. Take chain construction and the presence of exactly one multiple bond in unsaturated hydrocarbons."
+  },
+  "Podaj wzór produktu hydratacji propynu w obecności HgSO₄ i H₂SO₄.": {
+    "pl": "Podaj wzór produktu hydratacji propynu w obecności HgSO₄ i H₂SO₄.",
+    "en": "Enter the formula of the product of hydrated propylin in the presence of HgSO4 and H2SO4."
+  },
+  "Podczas chromatografii barwników roślinnych czoło rozpuszczalnika przemieściło się o 8 cm.": {
+    "pl": "Podczas chromatografii barwników roślinnych czoło rozpuszczalnika przemieściło się o 8 cm.",
+    "en": "During the chromatography of plant dyes, the solvent's forehead moved by 8 cm."
+  },
+  "Podczas redukcji jonów Cu²⁺ przez układ przepłynął ładunek 9650 C.": {
+    "pl": "Podczas redukcji jonów Cu²⁺ przez układ przepłynął ładunek 9650 C.",
+    "en": "During the reduction of Cu2+ ions, a charge of 9650 C passed through the system."
+  },
+  "Podstawnik": "Podstawnik",
+  "Polimeryzacja": "Polimeryzacja",
+  "Polymerization": "Polimeryzacja",
+  "Polymers": "Polimery",
+  "Porównaj ogniwo galwaniczne i elektrolizer pod względem biegunowości elektrod, zachodzących na nich procesów oraz kierunku przemiany energii.": {
+    "pl": "Porównaj ogniwo galwaniczne i elektrolizer pod względem biegunowości elektrod, zachodzących na nich procesów oraz kierunku przemiany energii.",
+    "en": "Compare the galvanic cell and electrolysis in terms of polarity of electrodes, their processes and the direction of energy change."
+  },
+  "Porównaj sposób upakowania prostych nasyconych łańcuchów kwasów tłuszczowych z łańcuchami zawierającymi wiązanie podwójne w konfiguracji cis.": {
+    "pl": "Porównaj sposób upakowania prostych nasyconych łańcuchów kwasów tłuszczowych z łańcuchami zawierającymi wiązanie podwójne w konfiguracji cis.",
+    "en": "Compare the way to pack simple saturated fatty acid chains with chains containing double bond in the cis configuration."
+  },
+  "Positional isomerism": "Izomeryzm pozycyjny",
+  "Powstający osad": "Powstające osad",
+  "Pozostałe pięć pozycji zawierających wodór daje pięć dodatkowych monochloropochodnych.": {
+    "pl": "Pozostałe pięć pozycji zawierających wodór daje pięć dodatkowych monochloropochodnych.",
+    "en": "The other five hydrogen-containing items give five additional monochloroderives."
+  },
+  "Prawidłowym związkiem jest 2-metyloheksan.": {
+    "pl": "Prawidłowym związkiem jest 2-metyloheksan.",
+    "en": "The correct compound is 2-methylhexane."
+  },
+  "Prawo Faradaya": "Prawo Faradaya",
+  "Precision": "Precyzja",
+  "Precyzja": "Precyzja",
+  "Primary carbon": "Węgiel pierwotny",
+  "Principle of sequential separation": "Zasada rozdzielenia sekwencyjnego",
+  "Probówka": "Probówka",
+  "Projekcja Fischera": "Projekt Fischera",
+  "Propagacja": "Propagacja",
+  "Propagation": "Rozpowszechnianie",
+  "Propanal": "Propanal",
+  "Propanon": "Propanon",
+  "Proteins": "Białka",
+  "Przedstaw w projekcji Fischera dwa stereoizomery kwasu winowego będące względem siebie diastereoizomerami.": "Przedstawić w projekcie Fischera dla stereoizomery kwa winnego będu względem siebie diastereoizomerami.",
+  "Przedstawiono dwa stereoizomery aldehydu glicerynowego.": "Przedłożone dla stereoizomery aldehydu glicerego.",
+  "Przez układ elektrolityczny przepłynął prąd o natężeniu 2 A w czasie 965 sekund.": {
+    "pl": "Przez układ elektrolityczny przepłynął prąd o natężeniu 2 A w czasie 965 sekund.",
+    "en": "The electrolytic system passed a current of 2 A over 965 seconds."
+  },
+  "Przyporządkuj związki odpowiednim klasom chemicznym": "Przywozowa deklaracja odnosząca się do parametrów chemicznych",
+  "Próba płomieniowa": {
+    "pl": "Próba płomieniowa",
+    "en": "Flame test"
+  },
+  "Quantitative analysis": "Analiza ilościowa",
+  "Quaternary carbon": "Czwartorzędowy węgiel",
+  "Racemic composition": "Skład racemiczny",
+  "Racemic mixture": "Mieszanina racemiczna",
+  "Radical addition": "Dodanie radykalne",
+  "Radical substitution": "Radykalna substytucja",
+  "Radical substitution in the side chain": "Radykalna substytucja w łańcuchu bocznym",
+  "Rdza": "Rdza",
+  "Reaction energy landscapes": "Krajobrazy energii reakcji",
+  "Reagent": "Odczynniki",
+  "Reagująca drobina": "Regująca drobina",
+  "Reakcja elektrodowa": "Reakcja elektrodowa",
+  "Reguła Markownikowa": {
+    "pl": "Reguła Markownikowa",
+    "en": "Marker Rule"
+  },
+  "Relative error": "Błąd względny",
+  "Relative ideal-gas density": "Względna gęstość gazów idealnych",
+  "Retention factor": "Współczynnik zatrzymywania",
+  "Reveal official solution": "Ujawnienie oficjalnego rozwiązania",
+  "Ring strain": "Odmiana pierścieniowa",
+  "Rodnik drugorzędowy.": "Rodnik drugorzowy.",
+  "Rodnikowy": "RodnikowyCity in Ontario Canada",
+  "Rodzaj produktu pośredniego": "Miejsce produkcji postępowego",
+  "Rozpad homolityczny": "Rozpad homolitowy",
+  "Rozpatrz addycję bromowodoru do propenu w dwóch różnych warunkach.": "Rozpatruje się bromowodoru do propenu w dwóch różnych warunkach.",
+  "Rozpatrz bromowanie toluenu w trzech probówkach. Stosunek molowy toluenu do bromu wynosi 1:1.": {
+    "pl": "Rozpatrz bromowanie toluenu w trzech probówkach. Stosunek molowy toluenu do bromu wynosi 1:1.",
+    "en": "Consider toluene bromide in three test tubes. The molar ratio of toluene to bromine is 1:1."
+  },
+  "Rozstrzygnij, czy 1,4-dibromobut-2-en wykazuje izomerię cis–trans. Uzasadnij odpowiedź na podstawie budowy cząsteczki.": "Rozstrzygnij, czy 1,4- dibromobut- 2- en usuwa izomerię cis contritrans. Usadnij odpowiadanie na poddanie budowy części.",
+  "Rust": "Rdza",
+  "Równania jonowe skrócone, dodatkowo wyjaśniające rozwiązanie": "Równina jonowe skrócone, dodanko zawierające rozbudowę",
+  "SN1, SN2, E1 and E2 mechanisms": "Mechanizmy SN1, SN2, E1 i E2",
+  "Sacrificial anode": "Anoda ofiarna",
+  "Saturated compound": "Związki nasycone",
+  "Saturated hydrocarbon": "Węglowodory nasycone",
+  "Selectivity": "Selektywność",
+  "Selektywność": "Selektywność",
+  "Separate AgCl precipitate.": "Oddzielny osad AgCl.",
+  "Separate BaCrO₄ precipitate.": "Oddzielny BaCRO osad.",
+  "Separate MgSiO₃ precipitate.": "Oddzielny osad MgSiO.",
+  "Side chain": "Łańcuch boczny",
+  "Skeletal formula": "Wzór szkieletowy",
+  "Skręcalność właściwa": {
+    "pl": "Skręcalność właściwa",
+    "en": "Specific rolling resistance"
+  },
+  "Spalanie niecałkowite": {
+    "pl": "Spalanie niecałkowite",
+    "en": "Non-complete combustion"
+  },
+  "Spalono całkowicie 11,2 dm³ propanu.": {
+    "pl": "Spalono całkowicie 11,2 dm³ propanu.",
+    "en": "The propane was completely burnt out."
+  },
+  "Specific rotation": "Rotacja specyficzna",
+  "Spectrophotometry": "Spektrofotometria",
+  "Spektrofotometria": "Spektofotometria",
+  "Sprzężenie": "Sprostanie",
+  "Stage I — NaCl": "Etap I: NaNaCl",
+  "Stage II — Na₂CrO₄": "Etap II",
+  "Stage III — K₂SiO₃": "Etap III",
+  "Stage IV — Organic chemistry and molecular biochemistry": "Etap IV: chemia organiczna i biochemia molekularna",
+  "Staggered and eclipsed ethane": "Etan zaćmiony i zapalony",
+  "Stationary phase": "Etap stacjonarny",
+  "Stała gazowa": {
+    "pl": "Stała gazowa",
+    "en": "Gas constant"
+  },
+  "Stereochemia": "Stereochemia",
+  "Stereochemistry": "Stereochemia",
+  "Stereochemistry explains how three-dimensional molecular architecture determines chemical and biological properties.": "Stereochemia wyjaśnia, jak trójwymiarowa architektura molekularna określa właściwości chemiczne i biologiczne.",
+  "Stereogenic centre": "Centrum stereogenne",
+  "Stereoisomer": "Stereoizomer",
+  "Stereoizomer": "Stereoizomer",
+  "Stereospecific enzymes and receptors": "Stereospecyficzne enzymy i receptory",
+  "Stopień nienasycenia": "Zatrzymanie nieestezji",
+  "Stopiona sól": "Stopiona sól",
+  "Structural isomerism": "Izomeryzm strukturalny",
+  "Structural isomerism and stereochemistry": "Izomeryzm strukturalny i stereochemia",
+  "Structure and properties of alkanes": "Struktura i właściwości alkanów",
+  "Substituent": "Zastępca",
+  "Substitution, addition and elimination": "Zastąpienie, dodanie i eliminacja",
+  "Substytucja elektrofilowa": "Substytucja elektrofilowa",
+  "Substytucja rodnikowa": "Substytucja rodnikowa",
+  "Sulfonation": "Siarczanie",
+  "Sulfonowanie": "SulfonowaneCity in Germany",
+  "Szereg homologiczny": "Stereg homologiczny",
+  "Szkielet węglowy": "Szkielet węglowy",
+  "Terminacja": "Terminacja",
+  "Termination": "Wypowiedzenie",
+  "Tetrabromoalkane, for one C≡C": "Tetrabromoalkan, dla jednego C",
+  "The next lesson explains why molecules containing exactly the same atoms, connected in exactly the same order, can nevertheless possess dramatically different biological properties.": "Następna lekcja wyjaśnia, dlaczego cząsteczki zawierające dokładnie te same atomy, połączone w dokładnie tej samej kolejności, mogą jednak posiadać znacznie inne właściwości biologiczne.",
+  "The next stage is where chemistry and biology begin to converge extensively. We will build from the electronic structure of carbon to increasingly complex molecular architectures, eventually reaching the molecules responsible for metabolism, genetic information and cellular organization.": "Kolejnym etapem jest to, gdzie chemia i biologia zaczynają się bardzo zbliżać. Będziemy budować od struktury elektronicznej węgla do coraz bardziej złożonych architektur molekularnych, ostatecznie docierając do molekuł odpowiedzialnych za metabolizm, informacje genetyczne i organizacji komórkowej.",
+  "The order matters. Adding chromate first could precipitate silver chromate alongside barium chromate, preventing the intended separation.": "Dodawanie chromianu może najpierw wytrącać srebrny chromianek obok chromianu baru, zapobiegając zamierzonej separacji.",
+  "The same element forms methane, DNA, neurotransmitters, hormones, proteins, pharmaceuticals, graphene and synthetic polymers.": "Ten sam pierwiastek tworzy metan, DNA, neuroprzekaźniki, hormony, białka, farmaceutyki, grafen i polimery syntetyczne.",
+  "These authentic questions combine the ideal gas law, stoichiometry, electrical charge and redox reactions. They are supplementary exercises, not Formuła 2015 requirements.": {
+    "pl": "These authentic questions combine the ideal gas law, stoichiometry, electrical charge and redox reactions. They are supplementary exercises, not Formuła 2015 requirements.",
+    "en": "These authentic questions combine the ideal gas law, stoichiometers, electrical charge and redox reactions. They are supplemental exercises, not Formula 2015 requirements."
+  },
+  "These questions form the foundation of experimental chemistry, medical diagnostics, pharmaceutical development, environmental monitoring and molecular biology.": "Pytania te stanowią podstawę eksperymentalnej chemii, diagnostyki medycznej, rozwoju farmaceutycznego, monitorowania środowiska i biologii molekularnej.",
+  "This authentic examination question tests the distinction between ordinary electrophilic addition and radical addition of HBr.": "To autentyczne pytanie testuje rozróżnienie między zwykłym dodatkiem elektrofilowym a radykalnym dodatkiem HBr.",
+  "This examination directly tests the mathematical limit": "Badanie to bezpośrednio bada limit matematyczny",
+  "This is an excellent integrated problem combining gas density, molar mass, molecular symmetry and structural isomerism. I verified it against page 18 of the original examination and pages 23–24 of the official marking scheme.": "Jest to doskonały, zintegrowany problem łączący gęstość gazu, masę molową, symetrię molekularną i izomeryzm strukturalny. Sprawdziłam go na stronie 18 oryginalnego badania oraz na stronach 23 i 24 oficjalnego systemu znakowania.",
+  "This is an official preparation exercise, rather than a question from a specific examination session.": "Jest to oficjalne przygotowanie, a nie pytanie z konkretnej sesji egzaminacyjnej.",
+  "This recent examination question combines molecular formulas, carbon degree and σ/π bonding.": "To ostatnie pytanie badające łączy wzory molekularne, stopień węgla i wiązania wyszło na jaw.",
+  "Today we connect carbon geometry with thermodynamics, molecular motion and reaction mechanisms.": "Dziś łączymy geometrię węgla z termodynamiką, ruchem molekularnym i mechanizmami reakcji.",
+  "Today we integrate precipitation, acid–base reactions, redox chemistry, spectroscopy, stoichiometry and experimental design.": "Dzisiaj integrujemy opady, kwaśne reakcje bazowe, chemię redoksową, spektroskopię, stechiometrię i projekt eksperymentalny.",
+  "Together, these processes explain metal refining, rechargeable batteries, industrial chemical production, material degradation and corrosion protection.": "Procesy te wyjaśniają łącznie rafinację metali, baterie wielokrotnego ładowania, produkcję chemiczną przemysłową, degradację materiału i ochronę przed korozją.",
+  "Toluen": "Toluen",
+  "Toluene": "Toluen",
+  "Total alkane σ bonds": "Obligacje alkanowe ogółem",
+  "Transmittance": "Przekazywanie",
+  "Treść w parafrazie": "Treść w parafrazie",
+  "Treść zadania w parafrazie": {
+    "pl": "Treść zadania w parafrazie",
+    "en": "Content of task in paraphrase"
+  },
+  "Tryptofan": "Tryptofan",
+  "Trzy barwniki przemieściły się odpowiednio o 2 cm, 4 cm i 6 cm.": {
+    "pl": "Trzy barwniki przemieściły się odpowiednio o 2 cm, 4 cm i 6 cm.",
+    "en": "Three dyes moved by 2 cm, 4 cm and 6 cm respectively."
+  },
+  "Trzy jednakowe próbki żelaza znajdują się w różnych środowiskach:": "Tylko niektóre z nich twierdzą, że znajdują się w różnych środkach:",
+  "Two molecules can contain exactly the same atoms, connected in exactly the same order, yet interact differently with enzymes, receptors and other biological structures.": "Dwie cząsteczki mogą zawierać dokładnie te same atomy, połączone w dokładnie tej samej kolejności, ale oddziałują inaczej z enzymami, receptorami i innymi strukturami biologicznymi.",
+  "Typ reakcji": "Typ reakcji",
+  "Tyrozyna": "Tyrozyna",
+  "Understanding the rules governing carbon chemistry allows us to interpret increasingly complex molecules without memorizing each structure independently.": "Zrozumienie zasad rządzących chemią węglową pozwala nam interpretować coraz bardziej złożone molekuły, bez samodzielnego zapamiętywania każdej struktury.",
+  "Unsaturated compound": "Związki nienasycone",
+  "Unsaturated fatty acids": "Kwasy tłuszczowe nienasycone",
+  "Unsaturated hydrocarbons participate in reactions that ordinary alkanes generally do not. These reactions form the basis of industrial polymer production, organic synthesis and numerous biological processes involving lipids and molecular signalling.": "Węglowodory nienasycone uczestniczą w reakcjach, których zwykle nie biorą. Reakcje te stanowią podstawę przemysłowej produkcji polimerów, syntezy organicznej i licznych procesów biologicznych obejmujących lipidy i sygnalizację molekularną.",
+  "Uporządkuj według rosnącej temperatury wrzenia": {
+    "pl": "Uporządkuj według rosnącej temperatury wrzenia",
+    "en": "Order according to the rising boiling temperature"
+  },
+  "Urządzenie elektrolityczne pracuje przy stałym napięciu 5 V i natężeniu 4 A przez 30 minut.": {
+    "pl": "Urządzenie elektrolityczne pracuje przy stałym napięciu 5 V i natężeniu 4 A przez 30 minut.",
+    "en": "The electrolytic device works at a constant voltage of 5 V and a power of 4 A for 30 minutes."
+  },
+  "Ustal główne produkty organiczne, typy reakcji oraz mechanizmy przemian.": {
+    "pl": "Ustal główne produkty organiczne, typy reakcji oraz mechanizmy przemian.",
+    "en": "Determine the main organic products, reaction types and mechanisms for transformation."
+  },
+  "Uwodornienie": "Uwodnienie",
+  "Uwzględnij delokalizację elektronów, stabilizację aromatyczną oraz charakterystyczne typy reakcji obu związków.": {
+    "pl": "Uwzględnij delokalizację elektronów, stabilizację aromatyczną oraz charakterystyczne typy reakcji obu związków.",
+    "en": "Include electron relocation, aromatic stabilization and characteristic reaction types of both compounds."
+  },
+  "Uwzględnij geometrię łańcuchów, ich upakowanie i płynność błony.": {
+    "pl": "Uwzględnij geometrię łańcuchów, ich upakowanie i płynność błony.",
+    "en": "Include chain geometry, packaging and membrane fluidity."
+  },
+  "Uwzględnij przestrzenną budowę cząsteczek, chiralność białek oraz oddziaływania z miejscem wiązania enzymu lub receptora.": {
+    "pl": "Uwzględnij przestrzenną budowę cząsteczek, chiralność białek oraz oddziaływania z miejscem wiązania enzymu lub receptora.",
+    "en": "Take into account the spatial structure of molecules, the chirality of proteins and the interaction with the site of enzyme or receptor binding."
+  },
+  "Uwzględnij skład chemiczny warstwy ochronnej w przypadku tytanu, wpływ tej warstwy na szybkość korozji oraz znaczenie ograniczania uwalniania jonów metalu.": {
+    "pl": "Uwzględnij skład chemiczny warstwy ochronnej w przypadku tytanu, wpływ tej warstwy na szybkość korozji oraz znaczenie ograniczania uwalniania jonów metalu.",
+    "en": "Consider the chemical composition of the protective layer in the case of titanium, the impact of this layer on corrosion rate and the importance of reducing metal ion release."
+  },
+  "Uzasadnij odpowiedzi.": "Uzasadnij odpowidzieli.",
+  "Verification and limitations: I checked the May 2015 question against the original examination page image and the June 2026 question against its archived text and scoring criteria. The nomenclature priority table is intentionally simplified. The remaining exercises are original, and the complete CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: Sprawdziłam pytanie z maja 2015 r. w stosunku do oryginalnego obrazu strony egzaminacyjnej i pytania z czerwca 2026 r. w stosunku do jego zarchiwizowanego tekstu i kryteriów punktowania. Tabela priorytetowa nomenklatury jest celowo uproszczona. Pozostałe ćwiczenia są oryginalne, a kompletny audyt sylabus CKE pozostaje nierozstrzygnięty.",
+  "Verification and limitations: I checked the May 2018 historical question and CKE question-bank exercise 142.2 against their archived texts and solutions. I did not independently inspect the original PDF pages. Both questions are paraphrased. The opening molecular-formula table includes alkanes, which have no multiple bonds, for comparison with monoalkenes and monoalkynes. Detailed conjugation and biochemical applications include supplementary material.": "Weryfikacja i ograniczenia: Sprawdziłem pytanie historyczne z maja 2018 roku i CKE question- ćwiczenie banku 142.2 z ich archiwizowanych tekstów i rozwiązań. Nie niezależnie przeglądałem oryginalne strony PDF. Oba pytania są parafrazowane. Otwarcie tabeli formuły figular- obejmuje alkany, które nie mają wielu obligacji, w porównaniu z monoalkenów i monoalkynes. Szczegółowe zastosowania koniugacyjne i biochemiczne obejmują materiał uzupełniający.",
+  "Verification and limitations: I checked the May 2020 historical questions and their scoring against the archived examination text on BiologHelp, rather than the original PDF. Electrolysis is supplementary to your Formuła 2015 preparation. The diagrams are schematic, and quantitative calculations assume idealized electrode reactions. The complete official CKE syllabus audit remains outstanding.": {
+    "pl": "Verification and limitations: I checked the May 2020 historical questions and their scoring against the archived examination text on BiologHelp, rather than the original PDF. Electrolysis is supplementary to your Formuła 2015 preparation. The diagrams are schematic, and quantitative calculations assume idealized electrode reactions. The complete official CKE syllabus audit remains outstanding.",
+    "en": "Verification and limits: I checked the May 2020 historical questions and their coordinating against the archived examination text on BiologyHelp, rather than the original PDF. Electrolysis is supplemental to your Formula 2015 formulation. The diagrams are schemaic, and quantum calculations assume idealized electrode reactions. The complete official CKE syllabus audit regains outside."
+  },
+  "Verification and limitations: June 2016 task 32 was verified against the original CKE examination and marking-scheme page images. May 2022 task 22 was verified against its online archive, not the original PDF. Both are paraphrased. The remaining exercises are original. Hückel's rule and detailed electronic mechanisms include supplementary material.": "Weryfikacja i ograniczenia: zadanie 32 z czerwca 2016 zostało zweryfikowane w stosunku do oryginalnego egzaminu CKE i obrazków strony schematów znakowania. Maj 2022 zadanie 22 zostało zweryfikowane w stosunku do jego archiwum online, a nie do oryginalnego PDF. Oba są parafrazowane. Pozostałe ćwiczenia są oryginalne. Reguła Hückel i szczegółowe elektroniczne mechanizmy zawierają materiał uzupełniający.",
+  "Verification and limitations: May 2023 task 24 was checked against the original examination and marking-scheme page images. Task 141 was checked against the archived CKE question bank. Other exercises are original. Detailed conformational analysis and quantitative radical selectivity are supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: Maj 2023 zadanie 24 został sprawdzony przeciwko oryginalnej egzaminu i znaczniki-schemat strony obrazy. Zadanie 141 został sprawdzony z archiwizowanym banku pytania CKE. Inne ćwiczenia są oryginalne. Szczegółowa analiza konformacji i radykalnej ilościowej selektywności są materiałem uzupełniającym. Kompletny oficjalny audyt CKE sylabus pozostaje nierozstrzygnięty.",
+  "Verification and limitations: both historical CKE questions were verified against their archived texts and scoring criteria on BiologHelp, rather than original PDF page images. The remaining exercises are original. Detailed R/S and E/Z nomenclature, polarimetry and enantiomeric-excess calculations are included as supplementary material. The complete official CKE syllabus audit remains outstanding.": "Weryfikacja i ograniczenia: zarówno historyczne pytania CKE zostały zweryfikowane w oparciu o ich archiwizowane teksty i kryteria oceny na Biologic Help, a nie oryginalne obrazy strony PDF. Pozostałe ćwiczenia są oryginalne. Szczegółowa nomenklatura R / S i E / Z, polarymetria i obliczenia enancjomeryczne są włączone jako materiał uzupełniający.",
+  "Verification and limitations: historical tasks 14.1–14.2 and their scoring were checked directly against both original CKE PDF page images. The remaining exercises are original. Advanced instrumental techniques are supplementary rather than a complete list of Formuła 2015 requirements.": {
+    "pl": "Verification and limitations: historical tasks 14.1–14.2 and their scoring were checked directly against both original CKE PDF page images. The remaining exercises are original. Advanced instrumental techniques are supplementary rather than a complete list of Formuła 2015 requirements.",
+    "en": "Verification and limits: historical tasks 14.1–14.2 and their coordinating were checked directly against both original CKE PDF page images. The remaining exercises are original. Advanced instrumental techniques are supplemental rather than a complete list of Formula 2015 requirements."
+  },
+  "Verified against page 14 of the original examination.": "Zweryfikowane na podstawie strony 14 pierwotnego badania.",
+  "Verified against page 7 of the original examination and page 10 of the official marking scheme. This question tests selective precipitation and experimental reasoning.": "Zweryfikowane na podstawie str. 7 pierwotnego badania i str. 10 urzędowego systemu znakowania. Pytanie to bada selektywne opady i rozumowanie doświadczalne.",
+  "Verified against the archived examination text and scoring criteria.": "Zweryfikowany pod kątem zarchiwizowanego tekstu egzaminacyjnego i kryteriów oceny.",
+  "Verified directly against page 18 of the original examination and pages 19–20 of the official marking scheme.": "Zweryfikowane bezpośrednio na stronie 18 pierwotnego badania oraz na stronach 19 i 20 urzędowego systemu znakowania.",
+  "Volumetric analysis": "Analiza objętości",
+  "W jednakowej temperaturze i pod jednakowym ciśnieniem, w modelu gazu doskonałego": {
+    "pl": "W jednakowej temperaturze i pod jednakowym ciśnieniem, w modelu gazu doskonałego",
+    "en": "At the same temperature and at the same pressure, in the excellent gas model"
+  },
+  "W mechanizmie rodnikowym preferowane jest powstanie względnie trwalszego rodnika": {
+    "pl": "W mechanizmie rodnikowym preferowane jest powstanie względnie trwalszego rodnika",
+    "en": "The radical mechanism prefers the formation of a relatively durable radical"
+  },
+  "W roztworze znajdują się trzy rodzaje kationów": "W związku z tym, że są trzy rodzaje kationów",
+  "W wyniku elektrolizy wodnego roztworu Na₂SO₄ otrzymano wodór.": "W przypadku elektryczności, gdy rozrost na polski jest tak samo ważny.",
+  "Warstwa pasywna": "Warstwa pasywna",
+  "Wartość odniesienia wynosi 20,5 g.": {
+    "pl": "Wartość odniesienia wynosi 20,5 g.",
+    "en": "The reference value is 20,5 g."
+  },
+  "We will examine the simplest organic molecular architectures before introducing double bonds, triple bonds and increasingly complex reaction mechanisms.": "Zanim wprowadzimy podwójne wiązania, potrójne wiązania i coraz bardziej złożone mechanizmy reakcji, zbadamy najprostszą architekturę molekularną.",
+  "We will move beyond memorizing organic reaction equations and begin predicting transformations by analysing electron movement, molecular structure and energetic stability.": "Wyjdziemy poza zapamiętywanie równań reakcji organicznej i zaczniemy przewidywać transformacje poprzez analizę ruchu elektronów, struktury molekularnej i stabilności energetycznej.",
+  "What is present in a sample? How much of it is present?": "Co jest obecne w próbce? Ile z niej jest obecne?",
+  "Wiązania π": "Wiązania --------------------------------------------------",
+  "Wiązania σ": "Wiązania --------------------------------------------------",
+  "Wiązanie podwójne": "Wiąże się z podwojonymi",
+  "Wiązanie potrójne": "Wiąże się z potrójnym",
+  "Wskaż aminokwas zawierający grupę fenolową, aminokwas zawierający układ indolowy oraz dwie grupy funkcyjne wspólne dla wszystkich trzech aminokwasów.": {
+    "pl": "Wskaż aminokwas zawierający grupę fenolową, aminokwas zawierający układ indolowy oraz dwie grupy funkcyjne wspólne dla wszystkich trzech aminokwasów.",
+    "en": "Indicate amino acid containing the phenolic group, amino acid containing the indole system and two function groups common to all three amino acids."
+  },
+  "Wskaż anodę, zapisz zachodzącą na niej reakcję oraz wyjaśnij mechanizm ochrony żelaza.": {
+    "pl": "Wskaż anodę, zapisz zachodzącą na niej reakcję oraz wyjaśnij mechanizm ochrony żelaza.",
+    "en": "Point to the anode, write down the reaction and explain the iron protection mechanism."
+  },
+  "Wskaż asymetryczne atomy węgla w podanych cząsteczkach:": "Asymetryczny atomy wchodzące w części:",
+  "Wskaż dwie grupy funkcyjne, podaj nazwę systematyczną alaniny i określ hybrydyzację każdego atomu węgla.": {
+    "pl": "Wskaż dwie grupy funkcyjne, podaj nazwę systematyczną alaniny i określ hybrydyzację każdego atomu węgla.",
+    "en": "Let me see two function groups, give me a systematic name for the alanin and determine the hybridization of each carbon atom."
+  },
+  "Wskaż środowisko, w którym korozja będzie zazwyczaj najszybsza, i wyjaśnij rolę wody oraz jonów soli.": {
+    "pl": "Wskaż środowisko, w którym korozja będzie zazwyczaj najszybsza, i wyjaśnij rolę wody oraz jonów soli.",
+    "en": "Indicate an environment where the corrosion will usually be the fastest, and explain the role of water and salt ions."
+  },
+  "Wybierz prawidłowe nazwy systematyczne obu związków.": {
+    "pl": "Wybierz prawidłowe nazwy systematyczne obu związków.",
+    "en": "Select the correct systematic names of both compounds."
+  },
+  "Wybierz trzy odczynniki i ustal właściwą kolejność ich zastosowania.": {
+    "pl": "Wybierz trzy odczynniki i ustal właściwą kolejność ich zastosowania.",
+    "en": "Select three reagents and establish the correct order of application."
+  },
+  "Wydajność prądowa": "Wydajność przyrządu",
+  "Wydajność prądowa wynosiła 80%.": {
+    "pl": "Wydajność prądowa wynosiła 80%.",
+    "en": "Current productivity was 80%."
+  },
+  "Wyjaśnij wpływ tej różnicy na płynność błony biologicznej przy pozostałych warunkach niezmienionych.": {
+    "pl": "Wyjaśnij wpływ tej różnicy na płynność błony biologicznej przy pozostałych warunkach niezmienionych.",
+    "en": "Explain the effect of this difference on the fluidity of the biological membrane under other unchanged conditions."
+  },
+  "Wyjaśnij wpływ wiązań podwójnych cis w łańcuchach kwasów tłuszczowych na budowę błony komórkowej.": {
+    "pl": "Wyjaśnij wpływ wiązań podwójnych cis w łańcuchach kwasów tłuszczowych na budowę błony komórkowej.",
+    "en": "Explain the effect of double cis bonds in fatty acids chains on the construction of the cell membrane."
+  },
+  "Wyjaśnij zależność, uwzględniając rozgałęzienie łańcucha i oddziaływania międzycząsteczkowe.": {
+    "pl": "Wyjaśnij zależność, uwzględniając rozgałęzienie łańcucha i oddziaływania międzycząsteczkowe.",
+    "en": "Explain the relationship, taking into account chain branching and interparticle interactions."
+  },
+  "Wyjaśnij znaczenie warstw pasywnych dla trwałości implantów metalowych.": {
+    "pl": "Wyjaśnij znaczenie warstw pasywnych dla trwałości implantów metalowych.",
+    "en": "Explain the importance of passive layers for the durability of metal implants."
+  },
+  "Wyjaśnij, dlaczego benzen nie reaguje z wodą bromową w taki sam sposób jak eten.": "Wysiadaj, daj Benzen nie reaguje z powodu bromowy w taki sam sposób jak eten.",
+  "Wyjaśnij, dlaczego dwa enancjomery tej samej substancji mogą wykazywać różną aktywność biologiczną.": "Wymiar, dla dobra tej samej subwencji może wytworzyć również aktywność biologiczną.",
+  "Wyjaśnij, dlaczego sam stopień nienasycenia nie wystarcza do stwierdzenia aromatyczności związku.": "Wymiar, dzień sam zatrzymuje nieasycencję nie wychodzi do stanu aromatyczności zwiędłego.",
+  "Wyniki trzech pomiarów masy": "Wyniki trzech pomiarow masy",
+  "Wyprowadź zależność między masą molową alkanu i liczbą atomów węgla. Oblicz liczbę atomów węgla oraz podaj wzór sumaryczny.": {
+    "pl": "Wyprowadź zależność między masą molową alkanu i liczbą atomów węgla. Oblicz liczbę atomów węgla oraz podaj wzór sumaryczny.",
+    "en": "So, you get the relationship between the molar mass of alkane and the number of carbon atoms, calculate the number of carbon atoms, and give the sum formula."
+  },
+  "Wyznacz współczynnik kierunkowy prostej kalibracyjnej, stężenie substancji oraz przewidywaną absorbancję po dwukrotnym rozcieńczeniu.": {
+    "pl": "Wyznacz współczynnik kierunkowy prostej kalibracyjnej, stężenie substancji oraz przewidywaną absorbancję po dwukrotnym rozcieńczeniu.",
+    "en": "Determine the directional coefficient of the calibration line, concentration of the substance and expected absorbance after twice dilution."
+  },
+  "Wzór półstrukturalny": {
+    "pl": "Wzór półstrukturalny",
+    "en": "Semi-structured formula"
+  },
+  "Wzór sumaryczny": "Wzor sumaryczny",
+  "Wzór sumaryczny: C₅H₁₀.": "Wzor sumaryczny: C",
+  "Wzór szkieletowy": "Wzor szkieletowy",
+  "Węgiel czwartorzędowy": "Węgiel świętorzowy",
+  "Węgiel pierwszorzędowy": "Węgiel pierwogórzowy",
+  "Węglowodór": "Węglowor",
+  "Węglowodór aromatyczny": "Węglowodór aromatyczny",
+  "Węglowodór nasycony": "Węglowodór nasycony",
+  "Z nadtlenkami": "Z nadtlenami",
+  "Z próbki o masie 2 g zawierającej chlorki otrzymano 1,435 g suchego AgCl.": "Z przebojów o masie 2 g zajętej chlorki otrzymano 1,435 g suchy AgCl.",
+  "Zadanie 1. Chemia": {
+    "pl": "Zadanie 1. Chemia",
+    "en": "Task 1. Chemistry"
+  },
+  "Zadanie 14.1 — 1 pkt": {
+    "pl": "Zadanie 14.1 — 1 pkt",
+    "en": "Task 14.1 — 1 point"
+  },
+  "Zadanie 14.2 — 1 pkt": {
+    "pl": "Zadanie 14.2 — 1 pkt",
+    "en": "Task 14.2 — 1 point"
+  },
+  "Zadanie 19 — 2 pkt": {
+    "pl": "Zadanie 19 — 2 pkt",
+    "en": "Task 19 — 2 point"
+  },
+  "Zadanie 2. Chemia": {
+    "pl": "Zadanie 2. Chemia",
+    "en": "Task 2. Chemistry"
+  },
+  "Zadanie 20 — 1 pkt": {
+    "pl": "Zadanie 20 — 1 pkt",
+    "en": "Task 20 — 1 point"
+  },
+  "Zadanie 3. Chemia": {
+    "pl": "Zadanie 3. Chemia",
+    "en": "Task 3. Chemistry"
+  },
+  "Zadanie 3. Chemia i fizyka [3 pkt]": {
+    "pl": "Zadanie 3. Chemia i fizyka [3 pkt]",
+    "en": "Task 3. Chemistry and Physics [3 pt]"
+  },
+  "Zadanie 33.1 — 1 pkt": {
+    "pl": "Zadanie 33.1 — 1 pkt",
+    "en": "Task 33.1 — 1 point"
+  },
+  "Zadanie 33.2 — 1 pkt": {
+    "pl": "Zadanie 33.2 — 1 pkt",
+    "en": "Task 33.2 — 1 point"
+  },
+  "Zadanie 4. Chemia": {
+    "pl": "Zadanie 4. Chemia",
+    "en": "Task 4. Chemistry"
+  },
+  "Zadanie 4. Chemia i matematyka": {
+    "pl": "Zadanie 4. Chemia i matematyka",
+    "en": "Task 4. Chemistry and mathematics"
+  },
+  "Zadanie 5. Chemia": {
+    "pl": "Zadanie 5. Chemia",
+    "en": "Task 5. Chemistry"
+  },
+  "Zadanie 5. Chemia i matematyka": {
+    "pl": "Zadanie 5. Chemia i matematyka",
+    "en": "Task 5. Chemistry and mathematics"
+  },
+  "Zadanie 6. Chemia": {
+    "pl": "Zadanie 6. Chemia",
+    "en": "Task 6. Chemistry"
+  },
+  "Zadanie 6. Chemia i fizyka": {
+    "pl": "Zadanie 6. Chemia i fizyka",
+    "en": "Task 6. Chemistry and Physics"
+  },
+  "Zadanie 6. Chemia i matematyka": {
+    "pl": "Zadanie 6. Chemia i matematyka",
+    "en": "Task 6. Chemistry and mathematics"
+  },
+  "Zadanie 7. Chemia": {
+    "pl": "Zadanie 7. Chemia",
+    "en": "Task 7. Chemistry"
+  },
+  "Zadanie 7. Chemia i biologia": {
+    "pl": "Zadanie 7. Chemia i biologia",
+    "en": "Task 7. Chemistry and Biology"
+  },
+  "Zadanie 7. Chemia i matematyka": {
+    "pl": "Zadanie 7. Chemia i matematyka",
+    "en": "Task 7. Chemistry and mathematics"
+  },
+  "Zadanie 7. Fizyka i chemia [ADV, 3 pkt]": {
+    "pl": "Zadanie 7. Fizyka i chemia [ADV, 3 pkt]",
+    "en": "Task 7. Physics and chemistry [ADV, 3 points]"
+  },
+  "Zadanie 8. Biologia i chemia": {
+    "pl": "Zadanie 8. Biologia i chemia",
+    "en": "Task 8. Biology and Chemistry"
+  },
+  "Zadanie 8. Chemia i biologia": {
+    "pl": "Zadanie 8. Chemia i biologia",
+    "en": "Task 8. Chemistry and Biology"
+  },
+  "Zadanie 8. Matematyka i chemia": {
+    "pl": "Zadanie 8. Matematyka i chemia",
+    "en": "Task 8. Mathematics and Chemistry"
+  },
+  "Zapisz równania całkowitego uwodornienia etynu oraz hydratacji etynu i propynu, podając końcowe produkty organiczne.": {
+    "pl": "Zapisz równania całkowitego uwodornienia etynu oraz hydratacji etynu i propynu, podając końcowe produkty organiczne.",
+    "en": "Write down the equations of total hydrogenation of ethylene and hydratation of ethylene and propylene, giving the final organic products."
+  },
+  "Zapisz równania jonowe skrócone reakcji umożliwiających wykrycie": "Zapis równiania jednych skór reaktorów łączących wycenę",
+  "Zapisz równania katodowe, anodowe oraz równanie sumaryczne elektrolizy stopionego chlorku magnezu.": {
+    "pl": "Zapisz równania katodowe, anodowe oraz równanie sumaryczne elektrolizy stopionego chlorku magnezu.",
+    "en": "Save the cathode, anode, and the sum totalized electrolysis equation for melted magnesium chloride."
+  },
+  "Zapisz równania reakcji benzenu:": "Zapis równinania reakcji benzenu:",
+  "Zapisz równania reakcji katodowej i anodowej.": "Zapis równinania reakcji katodowej i anodowskiej.",
+  "Zapisz równania reakcji propenu z": "Zapis równinania reakcji propenu z",
+  "Zapisz równania spalania całkowitego butanu oraz jego spalania niecałkowitego prowadzącego odpowiednio do powstania CO i C.": {
+    "pl": "Zapisz równania spalania całkowitego butanu oraz jego spalania niecałkowitego prowadzącego odpowiednio do powstania CO i C.",
+    "en": "Save the equations for the combustion of the total butane and its combustion not entirely leading to the formation of CO and C, respectively."
+  },
+  "Zapisz równanie monochlorowania etanu. Określ typ reakcji i jej mechanizm.": "Zapis równinanie monochlorowania etanu. Określ ten reakcji jej mechanizm.",
+  "Zapisz równanie polimeryzacji propenu. Podaj nazwę polimeru oraz masę molową jego jednostki powtarzalnej.": {
+    "pl": "Zapisz równanie polimeryzacji propenu. Podaj nazwę polimeru oraz masę molową jego jednostki powtarzalnej.",
+    "en": "Save the polymerization equation of the propene. Enter the polymer name and the molar mass of its repeatable unit."
+  },
+  "Zapisz równanie reakcji, określ jej mechanizm i oblicz liczbę zużytych cząsteczek chloru.": {
+    "pl": "Zapisz równanie reakcji, określ jej mechanizm i oblicz liczbę zużytych cząsteczek chloru.",
+    "en": "Write the reaction equation, determine its mechanism and calculate the number of chlorine molecules used."
+  },
+  "Zapisz wzory półstrukturalne": {
+    "pl": "Zapisz wzory półstrukturalne",
+    "en": "Save semi-structured templates"
+  },
+  "Zaprojektuj sposób rozróżnienia trzech roztworów: NaCl, Na₂CO₃ i Na₂SO₄, wykorzystując HNO₃ oraz Ba(NO₃)₂.": {
+    "pl": "Zaprojektuj sposób rozróżnienia trzech roztworów: NaCl, Na₂CO₃ i Na₂SO₄, wykorzystując HNO₃ oraz Ba(NO₃)₂.",
+    "en": "Design a way of distinguishing three solutions: NaCl, Na2CO3 and Na2SO4, using HNO3 and Ba(NO3)2."
+  },
+  "Załóż brak symetrii zmniejszającej liczbę stereoizomerów.": {
+    "pl": "Załóż brak symetrii zmniejszającej liczbę stereoizomerów.",
+    "en": "Create no symmetry to reduce the number of stereoisomers."
+  },
+  "Zgodnie z regułą Markownikowa.": {
+    "pl": "Zgodnie z regułą Markownikowa.",
+    "en": "According to Markerov's rule."
+  },
+  "Zgodność z regułą Markownikowa": {
+    "pl": "Zgodność z regułą Markownikowa",
+    "en": "Compliance with the Marker's Rule"
+  },
+  "Zidentyfikuj kationy i zapisz równania reakcji strącania.": "Określone kwoty i dane dotyczące reaktorów strączkowych.",
+  "Związek": "Zwiazek",
+  "Związek I": "Zwiazek I",
+  "Związek I zawiera grupę karboksylową. Łańcuch główny zawiera cztery atomy węgla, w tym atom węgla grupy karboksylowej. Podstawniki metylowe znajdują się przy atomach 2 i 3.": {
+    "pl": "Związek I zawiera grupę karboksylową. Łańcuch główny zawiera cztery atomy węgla, w tym atom węgla grupy karboksylowej. Podstawniki metylowe znajdują się przy atomach 2 i 3.",
+    "en": "The compound I contains a carboxylic group. The main chain contains four carbon atoms, including the carbon atom of the carboxylic group. The methyl bases are located at atoms 2 and 3."
+  },
+  "Związek II": "Związek II",
+  "Związek II jest ketonem. Jego dokładniejsza współczesna nazwa to 3-metylobutan-2-on.": {
+    "pl": "Związek II jest ketonem. Jego dokładniejsza współczesna nazwa to 3-metylobutan-2-on.",
+    "en": "Relationship II is a ketone. Its more accurate modern name is 3-methylbutan-2-one."
+  },
+  "Związek aromatyczny": "Zwiazek aromatyczny",
+  "Związek heterocykliczny": "Zwierzyk heterocykliczny",
+  "Związek mezo": "Zwierzzek mezo",
+  "Związek nasycony": "Zwięzek nasycony",
+  "Związek nienasycony": "Związek nienasycony",
+  "[ADV] — Supplementary material": "[ADV] Materiał dodatkowy",
+  "[ADV] — Supplementary material beyond the direct Formuła 2015 requirements": {
+    "pl": "[ADV] — Supplementary material beyond the direct Formuła 2015 requirements",
+    "en": "[ADV] — Supplementary material beyond the direct Formula 2015 requirements"
+  },
+  "and assume 100% current efficiency unless specified.": "i zakładać 100% wydajności prądu, chyba że podano.",
+  "cis-but-2-ene and trans-but-2-ene": "cys- but- 2- ene i trans- but- 2- ene",
+  "independent tetrahedral stereogenic centres": "niezależne centra stereogenne tetrahedralne",
+  "mol": "mol",
+  "wszystkich trzech barwników.": "we wszystkich trzech barwników.",
+  "Łańcuch boczny": {
+    "pl": "Łańcuch boczny",
+    "en": "Side string"
+  },
+  "Łańcuch główny": {
+    "pl": "Łańcuch główny",
+    "en": "Main Chain"
+  },
+  "Łańcuch rozgałęziony": {
+    "pl": "Łańcuch rozgałęziony",
+    "en": "Branched Chain"
+  },
+  "Łącznie powstaje sześć możliwych izomerów konstytucyjnych.": {
+    "pl": "Łącznie powstaje sześć możliwych izomerów konstytucyjnych.",
+    "en": "A total of six possible constitutional isomers are created."
+  },
+  "Żelazo połączono elektrycznie z cynkiem w środowisku wodnego elektrolitu.": {
+    "pl": "Żelazo połączono elektrycznie z cynkiem w środowisku wodnego elektrolitu.",
+    "en": "The iron was electrically linked to zinc in an aqueous electrolyte environment."
+  },
+  "– 2,2-Dimetylopropanu.": "Suge2,2-Dimetylopropanu.",
+  "– 2,2-dimetylopentanu.": "Suge2,2-dimetylopentanu.",
+  "– 2-Metylobutanu.": "Simpson2-Metylobutanu.",
+  "– 3-etyloheksanu.": "Amend3- etyloheksanu.",
+  "– 3-metylopent-1-enu.": "Metylopent- 1-enu.",
+  "– Bromem.": "- Tak.",
+  "– Bromowodorem, zgodnie z regułą Markownikowa.": {
+    "pl": "– Bromowodorem, zgodnie z regułą Markownikowa.",
+    "en": "– Bromowodor, according to the Marker's rule."
+  },
+  "– Jego cząsteczki są achiralne.": "Jego części są achiralne.",
+  "– Jonów chlorkowych.": "Xenów Jonów chlorkowycz.",
+  "– Jonów siarczanowych(VI).": "Jonów siarczanowski (VI).",
+  "– Jonów węglanowych.": "Xenom Jonów węglanów.",
+  "– Może tworzyć sześć monochloropochodnych będących izomerami konstytucyjnymi.": "Można tu wymienić monochloropodróżne będące izomerami konstytucyjnymi.",
+  "– Propanu.": "- \"Propanu\".",
+  "– Suche powietrze.": "Suche powietrze.",
+  "– W stanie gazowym posiada gęstość 50 razy większą od gęstości wodoru w tych samych warunkach.": "W stanie gazowym znajduje się 50 razy więcej niż ilość składników w tych samych warunkach.",
+  "– Woda zawierająca rozpuszczony tlen.": "Wada wymagająca rozwiązania tlen.",
+  "– Wodny roztwór NaCl zawierający rozpuszczony tlen.": "Względny rozmówca NaCl zapowiadający rozmowę tlen.",
+  "– Wodorem.": "XiWodorem.",
+  "– Z bromem w warunkach substytucji elektrofilowej.": "Z bromem w warunkach substytucji elektrofilowej.",
+  "– Z kwasem azotowym(V) w warunkach nitrowania.": "Z kwasem azotowym (V) w warunkach nitrowanii.",
+  "– Z wodorem w warunkach całkowitego uwodornienia pierścienia.": {
+    "pl": "– Z wodorem w warunkach całkowitego uwodornienia pierścienia.",
+    "en": "– With hydrogen under conditions of complete hydrogenation of the ring."
+  },
+  "— Biology Matura": "Biologiczna Matura",
+  "— Chemistry Matura": "Hiperchemia Matura",
+  "— Mathematics Matura": "Matura matematyka",
+  "— Physics Matura": "Physics Matura",
+  "— Supplementary material": "Materiały uzupełniające",
+  "0.5: Absorbancja 0.2": "0. 5: Absorbancja 0. 2",
+  "0: Absorbancja 0": "0: Absorbancja 0",
+  "1. How many valence electrons does carbon possess?": "1. Ile elektronów walencyjnych posiada węgiel?",
+  "1. How many π bonds are present in a carbon–carbon triple bond?": "1. Jak wiele '' więzów 'występuje w wiązaniu trójwęglanowym?",
+  "1. What does qualitative analysis determine?": "1. Co określa analiza jakościowa?",
+  "1. What is the general formula of acyclic alkanes?": "1. Jaka jest ogólna formuła alkanów alifatycznych?",
+  "1.5: Absorbancja 0.6": "1.5: Absorbancja 0,6",
+  "10. What is the characteristic mechanism of alkane chlorination?": "10. Jaki jest charakterystyczny mechanizm chlorowania alkanowego?",
+  "10. What is the product of conventional catalytic hydration of ethyne?": "10. Jaki jest produkt konwencjonalnego katalitycznego nawodnienia etyny?",
+  "10. What is the systematic name of CH₃CH(CH₃)CH₃?": "10. Jaka jest systematyczna nazwa CH RRRR (CH RRRR)?",
+  "10. Why must a precipitate be adequately dried before gravimetric analysis?": "10. Dlaczego osad musi być odpowiednio wysuszony przed analizą grawimetryczną?",
+  "11. What are the three stages of a radical chain reaction?": "11. Jakie są trzy etapy radykalnej reakcji łańcuchowej?",
+  "11. What is a tertiary carbon atom?": "11. Czym jest trzeci atom węgla?",
+  "11. What is the Beer–Lambert relationship?": "11. Co to jest związek piwnego Lamberta?",
+  "11. What is the product of conventional acid-catalysed hydration of propyne?": "11. Jaki jest produkt konwencjonalnego katalizowanego kwasem nawilżenia propinu?",
+  "12. How many constitutional monochlorination products can pentane form?": "12. Ile konstytucyjnych produktów monochlorowych może tworzyć pentan?",
+  "12. What is Rf in planar chromatography?": "12. Co to jest Rf w chromatografii planarnej?",
+  "12. What polymer is formed from ethene?": "12. Jaki polimer powstaje z etenu?",
+  "12. Which has higher nomenclature priority: –COOH or –OH?": "12. Co ma wyższy priorytet nomenklatury: BELGCOOH czy BELGOH?",
+  "13. Does precision guarantee accuracy?": "13. Czy precyzja gwarantuje dokładność?",
+  "13. How many can 2-methylbutane form?": "13. Ile może tworzyć 2- metylobutan?",
+  "13. What is conjugation?": "13. Co to jest koniugacja?",
+  "13. What is the degree of unsaturation of C₆H₆?": "13. Jaki jest stopień nienasycenia C YEAH?",
+  "14. Can an alkene and a cycloalkane share a molecular formula?": "14. Czy alkeny i cykloalkan mogą mieć wzór molekularny?",
+  "14. Does a correlation between a biomarker and disease establish causality?": "14. Czy korelacja między biomarkerem a chorobą wskazuje na związek przyczynowy?",
+  "14. Does each monochlorination product necessarily form in equal quantities?": "14. Czy każdy produkt monochlorowania musi tworzyć się w równych ilościach?",
+  "14. Why do cis-unsaturated fatty acid chains generally pack less closely?": "14. Dlaczego łańcuchy nienasyconych kwasów tłuszczowych są zwykle mniej dokładne?",
+  "15. Why do saturated lipid tails generally pack more closely than cis-unsaturated tails?": "15. Dlaczego nasycone lipidowe ogony zwykle pakują się bliżej niż nienasycone ogony?",
+  "1: Absorbancja 0.4": "1: Absorbancja 0,4",
+  "2. What does quantitative analysis determine?": "2. Co określa analiza ilościowa?",
+  "2. What is catenation?": "2. Co to jest catenation?",
+  "2. What is the general formula of monocyclic saturated hydrocarbons?": "2. Jaka jest ogólna formuła monocyklicznych węglowodorów nasyconych?",
+  "2. What is the hybridization of the double-bond carbon atoms in ethene?": "2. Czym jest hybrydyzacja atomów węgla w atomie węgla z wiązaniami podwójnymi w etynie?",
+  "2: Absorbancja 0.8": "2: Absorbancja 0,8",
+  "3. How many σ bonds does octane contain?": "3. Jak wiele '' obligacji 'zawiera oktane?",
+  "3. What is the molecular geometry around the carbon atoms in ethyne?": "3. Jaka jest geometria molekularna wokół atomów węgla w etynie?",
+  "3. Which hybridization corresponds to tetrahedral carbon?": "3. Która hybrydyzacja odpowiada węglowi tetrahedralnemu?",
+  "3. Which ions produce white AgCl precipitate?": "3. Które jony wytwarzają biały osad AgCl?",
+  "4. How many constitutional isomers does pentane possess?": "4. Ile konstytucyjnych izomerów posiada pentan?",
+  "4. What does an unlabelled vertex in a skeletal formula represent?": "4. Co reprezentuje nieoznakowany wierzchołek w formule szkieletowej?",
+  "4. Which ions produce white BaSO₄ precipitate?": "4. Które jony wytwarzają biały osad BaSO?",
+  "4. Why is rotation around C=C restricted?": "4. Dlaczego rotacja wokół C = C jest ograniczona?",
+  "5. Can propene exhibit E/Z isomerism?": "5. Czy propen może wykazywać izomeryzm E / Z?",
+  "5. What is the general formula of acyclic alkanes?": "5. Jaka jest ogólna formuła alkanów alifatycznych?",
+  "5. Which gas is released when carbonate ions react with acid?": "5. Który gaz jest uwalniany, gdy jony węglanowe reagują z kwasem?",
+  "5. Which pentane isomer has the lowest boiling point?": "5. Który izomer pentanu ma najniższą temperaturę wrzenia?",
+  "6. What colour is Fe(OH)₃?": "6. Jaki kolor ma Fe (OH)?",
+  "6. What group distinguishes successive members of a homologous series?": "6. Jaka grupa wyróżnia kolejnych członków serii homologicznej?",
+  "6. What is the characteristic reaction type of alkenes?": "6. Jaki jest charakterystyczny typ reakcji alkenów?",
+  "6. Which ethane conformation has lower energy?": "6. Która formacja etanu ma mniejszą energię?",
+  "7. What colour does Fe³⁺ typically produce with thiocyanate?": "7. Jaki kolor zazwyczaj wytwarza Fe ³ tiocyjanian?",
+  "7. What is the functional group of aldehydes?": "7. Jaka jest grupa funkcjonalna aldehydów?",
+  "7. What is the principal product of ordinary ionic HBr addition to propene?": "7. Jaki jest główny produkt zwykłego jonicznego HBr dodatek do propenu?",
+  "7. Which cyclohexane conformation is most stable?": "7. Która forma cykloheksanu jest najbardziej stabilna?",
+  "8. What causes ring strain?": "8. Co powoduje szczep pierścieniowy?",
+  "8. What is the functional group of carboxylic acids?": "8. Jaka jest grupa funkcjonalna kwasów karboksylowych?",
+  "8. What is the principal product of radical HBr addition to propene in the presence of suitable peroxides?": "8. Jaki jest główny produkt radykalnego HBr dodatek do propenu w obecności odpowiednich nadtlenków?",
+  "8. Which element gives an intense yellow flame?": "8. Który element daje intensywny żółty płomień?",
+  "9. How many moles of hydrogen are needed to completely hydrogenate one mole of ethyne?": "9. Ile moli wodoru jest potrzebnych do całkowitego uwodornienia jednego mola etyny?",
+  "9. What are the products of complete alkane combustion?": "9. Jakie są produkty całkowitego spalania alkanów?",
+  "9. What is the carbon-chain root for seven atoms?": "9. Czym jest korzeń łańcucha węglowego dla siedmiu atomów?",
+  "9. Which element gives a lilac flame?": "9. Który element daje płomień liliowy?",
+  "Alanina posiada wzór:": "Alanina posiada wsór:",
+  "Chemical analysis answers two fundamental questions:": "Analiza chemiczna odpowiada na dwa podstawowe pytania:",
+  "Dostępne odczynniki:": "Dostêpne odczynniki:",
+  "Określ hybrydyzację kolejnych atomów węgla oraz całkowitą liczbę wiązań σ i π w cząsteczce:": {
+    "pl": "Określ hybrydyzację kolejnych atomów węgla oraz całkowitą liczbę wiązań σ i π w cząsteczce:",
+    "en": "Specify the hybridization of the successive carbon atoms and the total number of bonds  ⁇  and  ⁇  in the molecule:"
+  },
+  "Określ hybrydyzację kolejnych atomów węgla oraz łączną liczbę wiązań σ i π w cząsteczce:": {
+    "pl": "Określ hybrydyzację kolejnych atomów węgla oraz łączną liczbę wiązań σ i π w cząsteczce:",
+    "en": "Specify the hybridisation of the successive carbon atoms and the total number of bonds  ⁇  and  ⁇  in the molecule:"
+  },
+  "Określ liczbę możliwych monochloropochodnych będących izomerami konstytucyjnymi dla:": "Określ liżę mogą być monochloropodróżne bedące izomerami konstytucyjnymi dla:",
+  "Pewien rozgałęziony alkan spełnia następujące warunki:": {
+    "pl": "Pewien rozgałęziony alkan spełnia następujące warunki:",
+    "en": "One branched alkane meets the following conditions:"
+  },
+  "Podaj nazwy systematyczne:": {
+    "pl": "Podaj nazwy systematyczne:",
+    "en": "Enter systematic names:"
+  },
+  "Przyporządkuj związki odpowiednim klasom chemicznym:": "Przywozowa deklaracja odnosząca się do parametrów chemicznych:",
+  "Uporządkuj według rosnącej temperatury wrzenia:": {
+    "pl": "Uporządkuj według rosnącej temperatury wrzenia:",
+    "en": "Order according to the rising boiling temperature:"
+  },
+  "W roztworze znajdują się trzy rodzaje kationów:": "W związku z tym są trzy rodzaje kationów:",
+  "Wyniki trzech pomiarów masy:": "Wyniki trzech pomiarow masy:",
+  "Zadanie 6. Chemia i fizyka [ADV, 3 pkt]": {
+    "pl": "Zadanie 6. Chemia i fizyka [ADV, 3 pkt]",
+    "en": "Task 6. Chemistry and Physics [ADV, 3 points]"
+  },
+  "Zadanie 8. Matematyka i chemia [3 pkt]": {
+    "pl": "Zadanie 8. Matematyka i chemia [3 pkt]",
+    "en": "Task 8. Mathematics and Chemistry [3 points]"
+  },
+  "Zapisz równania jonowe skrócone reakcji umożliwiających wykrycie:": "Zapis równiania jednych skrócone reaktorów łączących wycenę:",
+  "Zapisz równania reakcji propenu z:": "Zapis równinania reakcji propenu z:",
+  "Zapisz wzory półstrukturalne:": {
+    "pl": "Zapisz wzory półstrukturalne:",
+    "en": "Save semi-structured patterns:"
   }
 }
