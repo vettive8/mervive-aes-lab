@@ -21,9 +21,49 @@ function applyPreferences() {
   if (current) document.title = current.textContent + " · Mervive AES";
 
 }
+function sectionNumber(heading) {
+  return heading.innerText.trim().match(/^\d+(?:\.\d+)*(?=[.)\s])/)?.[0];
+}
+
+function lessonHeadings() {
+  return [...document.querySelectorAll("article h1, article h2, article h3")]
+    .filter(heading => heading.getClientRects().length);
+}
+
+function readingPosition() {
+  if (window.scrollY <= 0) return null;
+  const headings = lessonHeadings();
+  const topOf = heading => heading.getBoundingClientRect().top;
+  const visible = headings.find(heading => topOf(heading) >= 0 && topOf(heading) < innerHeight / 2);
+  const anchor = visible || headings.filter(heading => topOf(heading) <= 0).pop();
+  if (!anchor) return null;
+  const top = topOf(anchor);
+  const number = sectionNumber(anchor);
+  const peers = headings.filter(h => h.tagName === anchor.tagName && sectionNumber(h) === number);
+  const next = headings[headings.indexOf(anchor) + 1];
+  const fraction = !visible && next ? -top / (topOf(next) - top) : 0;
+  return {anchor, number, occurrence: peers.indexOf(anchor), top, fraction};
+}
+
+function restoreReadingPosition(position) {
+  if (!position) return;
+  const {anchor, number, occurrence, top, fraction} = position;
+  const headings = lessonHeadings();
+  const target = headings.includes(anchor) ? anchor : headings.filter(
+    h => h.tagName === anchor.tagName && sectionNumber(h) === number
+  )[occurrence];
+  if (!target) return;
+  const targetTop = target.getBoundingClientRect().top;
+  const next = headings[headings.indexOf(target) + 1];
+  const offset = fraction && next ? -fraction * (next.getBoundingClientRect().top - targetTop) : top;
+  window.scrollBy({top: targetTop - offset, behavior: "instant"});
+}
+
 lang.onclick = () => {
+  const position = readingPosition();
   localStorage.setItem("aes-lang", root.lang === "pl" ? "en" : "pl");
   applyPreferences();
+  restoreReadingPosition(position);
 };
 theme.onclick = () => {
   localStorage.setItem("aes-theme", root.dataset.theme === "dark" ? "light" : "dark");
