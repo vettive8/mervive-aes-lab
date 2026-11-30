@@ -466,5 +466,23 @@
     "pl": "Lekcja 76 · Izomeria konstytucyjna i stereochemia",
     "en": "Lesson 76 · Structural isomerism and stereochemistry",
     "prompt": "n"
+  },
+  {
+    "slug": "lesson-77",
+    "pl": "Lekcja 77 · Mechanizmy reakcji organicznych",
+    "en": "Lesson 77 · Organic reaction mechanisms",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-78",
+    "pl": "Lekcja 78 · Fluorowcopochodne węglowodorów",
+    "en": "Lesson 78 · Halogen derivatives",
+    "prompt": "n"
+  },
+  {
+    "slug": "lesson-79",
+    "pl": "Lekcja 79 · Alkohole i fenole",
+    "en": "Lesson 79 · Alcohols and phenols",
+    "prompt": "n"
   }
 ]

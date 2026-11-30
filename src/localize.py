@@ -17,7 +17,7 @@ def prepare(content):
             if not getattr(el, 'name', None):
                 continue
             title = el.get_text(strip=True) if el.name == 'h1' else ''
-            if title in ('Part I — English', 'Part II — Polish'):
+            if title in ('Part I — English', 'Part II — Polish', 'Part II — Polski'):
                 language = 'en' if title.endswith('English') else 'pl'
                 el.decompose()
                 continue
