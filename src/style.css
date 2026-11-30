@@ -105,6 +105,7 @@ article .equation-block, article p:has(.katex-display) { max-width:none; margin:
 }
 .polynomial-examples > div { text-align: center; line-height: 1.35; }
 .polynomial-examples .lesson-plot { max-width: 160px; margin: 0 auto .35rem; }
+.trigonometry .lesson-plot { max-width: 27rem; max-height: 18rem; }
 
 /* Keep a lesson's diagram, controls and measurements within one reading area. */
 .motion-lab {

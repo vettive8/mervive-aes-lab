@@ -17897,5 +17897,475 @@
   "Radians": "Radiany",
   "Conversion formulas:": "Wzory przeliczeniowe",
   "Radians are particularly important in rotational mechanics, oscillations and wave physics.": "Radiany są szczególnie przydatne w opisie ruchu obrotowego, drgań i fal.",
-  "2. Trigonometry in right-angled triangles [MF]": "2. Trygonometria w trójkącie prostokątnym [MF]"
+  "2. Trigonometry in right-angled triangles [MF]": "2. Trygonometria w trójkącie prostokątnym [MF]",
+  ", frequency": ", częstotliwość",
+  ", initial phase zero.": ", faza początkowa zero.",
+  ", measured in degrees; gravitational acceleration": ", mierzone w stopniach; przyspieszenie grawitacyjne",
+  ", measured in m/s; angle": ", zmierzony w m / s; kąt",
+  ", time": ", czas",
+  ", where": ", gdzie",
+  ". / Oblicz dokładną wartość.": {
+    "pl": ". / Oblicz dokładną wartość.",
+    "en": "/ Calculate the exact value."
+  },
+  ". / Oblicz.": {
+    "pl": ". / Oblicz.",
+    "en": "Count."
+  },
+  ". / Rozwiąż równanie.": ". / Rozwijanie równin.",
+  ". / Rozwiąż w przedziale": ". / Rozwijanie w przedzadzie",
+  ". / Uprość wyrażenie.": ". / Uprość wyrażenie.",
+  ". / Wyznacz okres i zbiór wartości.": {
+    "pl": ". / Wyznacz okres i zbiór wartości.",
+    "en": ". / Set the period and set of values."
+  },
+  ". In Polish Matura materials, the notation": ". W polskich materiałach Matura, notacja",
+  "A force of 200 N acts at 60° above the horizontal. An object moves horizontally through a displacement of 10 m. Calculate the horizontal and vertical force components and the mechanical work performed by the force.": "Siła 200 N działa na 60 ° powyżej poziomu. Obiekt porusza się poziomo przez przesunięcie 10 m. Obliczyć poziome i pionowe elementy siły oraz pracę mechaniczną wykonaną przez siłę.",
+  "A projectile is launched at 40 m/s at an angle of 30° and lands at its initial height. Calculate its initial velocity components, flight time, maximum height and horizontal range.": "Pocisk jest wystrzelany z prędkością 40 m / s pod kątem 30 ° i ląduje na wysokości początkowej. Obliczyć jego początkowe elementy prędkości, czas lotu, maksymalna wysokość i zakres poziomy.",
+  "A triangle has two sides of lengths 6 cm and 10 cm with an included angle of 120°. Calculate the third side, the area and the circumradius.": "Trójkąt ma dwa boki długości 6 cm i 10 cm z załączonym kątem 120 °. Obliczyć trzeci bok, obszar i obwodu.",
+  "Addition of cosines": "Dodanie cosinusów",
+  "Addition of sines": "Dodanie sinusów",
+  "Adjacent side": "Przylegająca strona",
+  "After restricting the solutions to the given interval / Po uwzględnieniu przedziału:": {
+    "pl": "After restricting the solutions to the given interval / Po uwzględnieniu przedziału:",
+    "en": "After restoring the solutions to the given interval / After considering the interval:"
+  },
+  "All three problems can be solved using the identities and equation-solving methods taught in this lesson.": "Wszystkie trzy problemy można rozwiązać przy użyciu tożsamości i metod rozwiązywania równań, które zostały podane w tej lekcji.",
+  "Amplituda": "Amplituda",
+  "Amplitude": "Amplituda",
+  "Amplitude:": "Amplituda:",
+  "An object of mass 20 kg slides down a frictionless inclined plane at 30°. Calculate the gravitational force, its components parallel and perpendicular to the incline, and the acceleration.": "Obiekt masy 20 kg zjeżdża w dół beztarcia nachylonej płaszczyzny w 30 °. Obliczyć siłę grawitacyjną, jej elementy równoległe i prostopadłe do nachylenia, i przyspieszenie.",
+  "Angle": "Kąt",
+  "Angular frequency:": "Częstotliwość kątowa:",
+  "Apply the difference-of-sines formula:": "Zastosuj różniczkę -of-sines formuła:",
+  "Apply:": "Zastosuj:",
+  "Approximately 138.56 m.": "Około 138,56 m.",
+  "Arbitrary angles and quadrants": "Kąty i kwadranty arbitrażowe",
+  "Arc length": "Długość łuku",
+  "Area:": "Obszar:",
+  "Auxiliary angle": "Kąt pomocniczy",
+  "Before proceeding to examination questions, solve these exercises independently.": "Przed przystąpieniem do badania pytań, rozwiązać te ćwiczenia niezależnie.",
+  "Below 39/48": "Poniżej 39 / 48",
+  "Both sine and cosine are negative in quadrant III. Sinus i cosinus są ujemne w III ćwiartce.": "Zarówno sinus jak i cosinus są ujemne w kwadrancie III. Sinus i cosinus są ujemne w III ćwiartce.",
+  "CKE · 2022 · 11": "KKE · 2022 · 11",
+  "CKE · 2023 · 12": "KKE · 2023 · 12",
+  "CKE · 2024 · 12": "CKE · 2024 · 12",
+  "Calculate the amplitude:": "Oblicz amplitudę:",
+  "Choose an auxiliary angle": "Wybierz kąt pomocniczy",
+  "Ciało o masie 20 kg zsuwa się po równi pochyłej nachylonej pod kątem 30° do poziomu. Pomiń tarcie. Oblicz siłę ciężkości, jej składowe względem równi oraz przyspieszenie ciała.": {
+    "pl": "Ciało o masie 20 kg zsuwa się po równi pochyłej nachylonej pod kątem 30° do poziomu. Pomiń tarcie. Oblicz siłę ciężkości, jej składowe względem równi oraz przyspieszenie ciała.",
+    "en": "The body weighing 20 kg slides down a slope inclined at 30° to the level. Skip the friction. Calculate the force of gravity, its components relative to the equal and the acceleration of the body."
+  },
+  "Ciało wyrzucono z szybkością 40 m/s pod kątem 30° do poziomu. Ciało wraca do wysokości początkowej. Oblicz składowe prędkości początkowej, czas lotu, maksymalną wysokość oraz zasięg.": {
+    "pl": "Ciało wyrzucono z szybkością 40 m/s pod kątem 30° do poziomu. Ciało wraca do wysokości początkowej. Oblicz składowe prędkości początkowej, czas lotu, maksymalną wysokość oraz zasięg.",
+    "en": "The body was thrown at a speed of 40 m/s at an angle of 30° to the level. The body returns to its initial height. Calculate the components of the initial speed, flight time, maximum height and range."
+  },
+  "Compare the ranges at 30°, 45° and 60°. The first and third angles produce equal ranges, but different maximum heights and flight times.": "Porównaj zakresy w zakresie 30 °, 45 ° i 60 °. Kąty pierwsze i trzecie zapewniają równe zakresy, ale różne maksymalne wysokości i czasy lotu.",
+  "Compare:": "Porównaj:",
+  "Complementary angles": "Kąty uzupełniające",
+  "Convert": "Przelicz",
+  "Convert 315° to radians. / Zamień 315° na radiany.": "Przelicz 315 ° do radianów. / Zamień 315 ° na radiany.",
+  "Cosine is negative in quadrant II.": "Kosina jest ujemna w kwadrancie II.",
+  "Cosine is negative in quadrant III. Cosinus jest ujemny w III ćwiartce.": {
+    "pl": "Cosine is negative in quadrant III. Cosinus jest ujemny w III ćwiartce.",
+    "en": "Cosine is negative in quadrant III. Cosinus is negative in the third quarter."
+  },
+  "Cosine rule:": "Zasada kosinusa:",
+  "Cosinus": "Cosinus",
+  "Curriculum position at the conclusion of Lesson 9.": "Stanowisko w ramach programu nauczania na zakończenie lekcji 9.",
+  "Częstotliwość": "Częstotliwość",
+  "Częstość kołowa": {
+    "pl": "Częstość kołowa",
+    "en": "Frequency"
+  },
+  "Degree": "Stopień",
+  "Degree conversion": "Konwersja stopnia",
+  "Degrees and radians": "Stopnie i radiany",
+  "Determine the period and range of": "Określić okres i zakres",
+  "Determining acute angles": "Określanie kątów ostrych",
+  "Displacement is expressed in metres and time in seconds. Determine the amplitude, angular frequency, period and frequency.": "Wykładziny wyraża się w metrach i czasie w sekundach. Określ amplitudę, częstotliwość kątową, okres i częstotliwość.",
+  "Divide by 2:": "Dzielimy przez 2:",
+  "Double angle": "Podwójny kąt",
+  "Double-angle identities": "Tożsamości z podwójnym kątem",
+  "Drganie": "Drganie",
+  "Długość fali": {
+    "pl": "Długość fali",
+    "en": "Wavelength"
+  },
+  "Długość łuku": {
+    "pl": "Długość łuku",
+    "en": "Arc length"
+  },
+  "English: Determine the maximum and minimum values of the function and all arguments at which they are attained.": "Angielski: Określić maksymalne i minimalne wartości funkcji i wszystkie argumenty, w których są one osiągane.",
+  "English: Given": "Angielski: Podane",
+  "English: Prove the identity for every real number": "Angielski: Udowodnij tożsamość dla każdej liczby rzeczywistej",
+  "English: Solve the equation in": "Angielski: Rozwiąż równanie w",
+  "English: Solve the inequality in": "Angielski: Rozwiąż nierówności w",
+  "Estimated learning time: 150–240 minutes, including independent problem-solving.": "Szacowany czas nauki: 150 minut 240 minut, w tym niezależne rozwiązywanie problemów.",
+  "Exact and approximate values": "Dokładne i przybliżone wartości",
+  "ExamCommission Bulletin": "Biuletyn Komisji Egzaminacyjnej",
+  "Examination competency": "Kompetencje egzaminacyjne",
+  "Examination score tracker": "Tracker wyników egzaminacyjnych",
+  "Exercise / Ćwiczenie": "Ćwiczenia / Ćwiczenie",
+  "Expand the square:": "Rozwiń kwadrat:",
+  "Faza": "FazaCity in New Jersey USA",
+  "Final answer / Odpowiedź:": "Odpowiedź końcowa / Odmowa:",
+  "Final answer:": "Odpowiedź ostateczna:",
+  "First case:": "Pierwszy przypadek:",
+  "Flight time:": "Czas lotu:",
+  "For": "Za",
+  "For cosine:": "Dla cosinusa:",
+  "Formula:": "Wzór:",
+  "Formulas:": "Formuły:",
+  "Formuła": {
+    "pl": "Formuła",
+    "en": "Formula"
+  },
+  "Frequency:": "Częstotliwość:",
+  "Fundamental identities": "Tożsamości podstawowe",
+  "Given": "Podana",
+  "Graphs and function properties": "Wykresy i właściwości funkcji",
+  "Gravitational force:": "Siła grawitacyjna:",
+  "Group the terms. / Grupujemy wyrazy.": "Zgrupować warunki. / Grupujemy wyrazi.",
+  "Harmonic motion and waves": "Ruch i fale harmoniczne",
+  "Historical task 1 — May 2022": "Historyczne zadanie 1 kwiecień maj 2022",
+  "Historical task 1 — May 2022 [M]": "Historyczne zadanie 1 kwiecień maj 2022 [M]",
+  "Historical task 2 — May 2023": "Historyczne zadanie 2 maja 2023",
+  "Historical task 2 — May 2023 [M]": "Historyczne zadanie 2 maja 2023 [M]",
+  "Historical task 3 — May 2024": "Historyczne zadanie 3 maja 2024",
+  "Historical task 3 — May 2024 [M]": "Historyczne zadanie 3 maja 2024 [M]",
+  "Horizontal component:": "Składnik poziomy:",
+  "Horizontal force": "Siła pozioma",
+  "Horizontal initial velocity": "Pozioma prędkość początkowa",
+  "Horizontal range:": "Zakres poziomy:",
+  "Horizontal velocity:": "Prędkość pozioma:",
+  "Hypotenuse": "Niedociśnienie",
+  "In English, tangent is usually abbreviated as": "W języku angielskim tangens jest zwykle skrócony jako",
+  "In the given interval:": "W danym przedziale czasu:",
+  "In the required interval:": "W wymaganym przedziale czasu:",
+  "Inclined plane": "Płaszczyzna zapięta",
+  "Inclined planes and projectiles": "Płaszczyzny i pociski, do nich przymocowane",
+  "Inclined-plane acceleration, without friction": "Przyspieszenie płaszczyzny przyłożonej, bez tarcia",
+  "Inputs: amplitude": "Wejście: amplituda",
+  "Inputs: initial speed": "Wloty: prędkość początkowa",
+  "Interpretation": "Interpretacja",
+  "Jedynka trygonometryczna": "Jedynka trygonometryczna",
+  "Kąt odniesienia": "Kąt odsieniowy",
+  "Kąt pomocniczy": "Kąt pomocniczy",
+  "Laboratory 1 — Projectile motion / Rzut ukośny [MF]": "Laboratorium 1 Projektywny ruch / Rzet ukosny [MF]",
+  "Laboratory 2 — Harmonic motion / Ruch harmoniczny [MF]": "Laboratorium 2 Ruch harmonijny / Ruch harmonijny [MF]",
+  "Lesson 10 — Vectors and coordinate systems (Wektory i układy współrzędnych).": {
+    "pl": "Lesson 10 — Vectors and coordinate systems (Wektory i układy współrzędnych).",
+    "en": "Lesson 10 — Vectors and coordinate systems."
+  },
+  "Lesson 9 complete / Lekcja 9 zakończona": "Lekcja 9 zakończona / Lekcja 9 zakoñczona",
+  "Lesson 9 — Trigonometry": "Lekcja 9: trygonometria",
+  "Mathematics / Matematyka": {
+    "pl": "Mathematics / Matematyka",
+    "en": "Mathematics / Mathematics"
+  },
+  "Maximum height above launch point:": "Maksymalna wysokość nad punktem startu:",
+  "Mechanical work:": "Roboty mechaniczne:",
+  "Move all terms to one side:": "Przesuńcie wszystkie terminy na jedną stronę:",
+  "Newton's second law along the incline:": "Drugie prawo Newtona wzdłuż nachylenia:",
+  "Okresowość": "OKRESOść",
+  "Okrąg jednostkowy": "Okręg jednostajny",
+  "Opposite side": "Strona przeciwna",
+  "Oscillation": "Oscylacja",
+  "Oscillation period": "Okres oscylacji",
+  "Parallel component:": "Składnik równoległy:",
+  "Part VI — Complete worked solutions and scoring criteria": "Część VI: Kompletne rozwiązania robocze i kryteria oceny",
+  "Part VIII — Essential formula sheet": "Część VIII Wzór zasadniczy arkusz",
+  "Part X — Examination requirement audit and mastery assessment": "Część X Kontrola wymagań w zakresie badania i ocena stanu opanowania",
+  "Period:": "Okres:",
+  "Periodicity": "Okresowość",
+  "Perpendicular component:": "Składnik przysadki mózgowej:",
+  "Physics / Fizyka": {
+    "pl": "Physics / Fizyka",
+    "en": "Physics / Physics"
+  },
+  "Po upływie jednej czwartej okresu ciało przechodzi przez położenie równowagi.": {
+    "pl": "Po upływie jednej czwartej okresu ciało przechodzi przez położenie równowagi.",
+    "en": "After a quarter of the period, the body passes through the equilibrium position."
+  },
+  "Podwojony kąt": "Podwojony kąt",
+  "Polski: Rozwiąż nierówność w przedziale": "Polski: Rozwijanie niemożności w przeznaczeniu",
+  "Polski: Rozwiąż równanie w przedziale": "Polski: Rozwijanie równin w przemówieniu",
+  "Polski: Udowodnij tożsamość dla dowolnej liczby rzeczywistej": "Polski: Udzielająca pomocy dla dalszej liczenia przez rzeczywioną",
+  "Polski: Wiedząc, że": "Polski: Wiedząc, że",
+  "Polski: Wyznacz największą i najmniejszą wartość funkcji oraz wszystkie argumenty, dla których są one osiągane.": {
+    "pl": "Polski: Wyznacz największą i najmniejszą wartość funkcji oraz wszystkie argumenty, dla których są one osiągane.",
+    "en": "Poland: Specify the largest and smallest value of functions and all arguments for which they are achieved."
+  },
+  "Pomiń opór powietrza. / Neglect air resistance.": "Okręg Okręgowy. / Niedbałość ruchu lotniczego.",
+  "Porównaj zasięgi dla kątów 30°, 45° i 60°. Kąty 30° i 60° dają jednakowe zasięgi, ale różne wysokości maksymalne i czasy lotu.": "Połówki zasiedziałe dla kątów 30 °, 45 ° i 60 °. Kąty 30 ° i 60 ° dajże jedno zasieje, ale inne wysoczności maksymalne i czasy lotu.",
+  "Position in the curriculum: Lesson 8 — Exponential and logarithmic functions; Lesson 9 — Trigonometry; Lesson 10 — Vectors and coordinate systems.": "Stanowisko w programie nauczania: Lekcja 8 Funkcje eksponujące i logarytmiczne; Lekcja 9 Trygonometria; Lekcja 10 Wektory i systemy współrzędnych.",
+  "Practice scoring — 4 points: correct double-angle identities (1), factorization (1), solving both branches (1), complete answer within the required interval (1).": "Ćwiczenie punktowania 4 punktów: poprawna tożsamość dwukątna (1), faktoryzacja (1), rozwiązanie obu gałęzi (1), pełna odpowiedź w wymaganym przedziale (1).",
+  "Practice scoring — 4 points: double-angle formula (1), factorization (1), correct elementary equations (1), complete final solution (1).": "Ćwiczenie punktacji 4 punkty: formuła dwukątna (1), faktoryzacja (1), poprawne równania podstawowe (1), kompletne rozwiązanie końcowe (1).",
+  "Practice scoring — 4 points: sum transformation (1), factorization (1), solving both branches (1), complete interval-restricted answer (1).": "Ćwiczenie punktacji 4 punkty: przekształcenie sumy (1), faktoryzacja (1), rozwiązanie obu gałęzi (1), pełna odpowiedź interval- ograniczona (1).",
+  "Projectile range, equal heights": "Zakres projekcji, równe wysokości",
+  "Promień okręgu opisanego": "Przedstawienie okresu opisanego",
+  "Przeciwprostokątna": "Przepis",
+  "Przed rozpoczęciem zadań maturalnych rozwiąż samodzielnie poniższe ćwiczenia.": "Przewidziano rozwiązanie kwestii zasadniczych, które samo w sobie przyczyniło się do poprawy.",
+  "Przyprostokątna przeciwległa": {
+    "pl": "Przyprostokątna przeciwległa",
+    "en": "Anti-angle"
+  },
+  "Przyprostokątna przyległa": {
+    "pl": "Przyprostokątna przyległa",
+    "en": "Adjacent"
+  },
+  "Pythagorean identity": "Tożsamość pitagorasa",
+  "Quadrant": "Kwadrant",
+  "Radian": "Radian",
+  "Reduction formula": "Wzór redukcji",
+  "Reduction formulas": "Wzory redukcji",
+  "Reference angle": "Kąt odniesienia",
+  "Restrict to": "Zrezygnuj z",
+  "Right triangle": "Trójkąt prostokątny",
+  "Ruch ciała w rzucie": {
+    "pl": "Ruch ciała w rzucie",
+    "en": "Body movement in the throw"
+  },
+  "Równia pochyła": {
+    "pl": "Równia pochyła",
+    "en": "Scavengers"
+  },
+  "Scoring: 1 point for each correctly calculated value, including its sign.": "Punktacja: 1 punkt dla każdej prawidłowo obliczonej wartości, w tym jej znak.",
+  "Scoring: amplitude (1), angular frequency (1), period (1), frequency (1).": "Nachylenie: amplituda (1), częstotliwość kątowa (1), okres (1), częstotliwość (1).",
+  "Scoring: amplitude (1), correct auxiliary angle and transformation (1), extremal values (1), all arguments attaining the extrema (1).": "Nachylenie: amplituda (1), poprawny kąt i transformacja pomocnicza (1), wartości skrajne (1), wszystkie argumenty osiągające skrajność (1).",
+  "Scoring: both velocity components (1), flight time (1), height (1), range (1).": "Punktacja: obie części prędkości (1), czas lotu (1), wysokość (1), zakres (1).",
+  "Scoring: cosine rule (1), third side (1), area (1), circumradius (1).": "Punktacja: zasada cosinusa (1), trzecia strona (1), obszar (1), obwód (1).",
+  "Scoring: expanding the square (1), Pythagorean identity (1), double-angle identity and conclusion (1).": "Punktacja: rozszerzenie kwadratu (1), tożsamości Pitagorasa (1), tożsamości z dwoma kątami i wniosku (1).",
+  "Scoring: general cosine inequality (1), argument transformation (1), complete intervals and correct endpoints (1).": "Punktacja: ogólna nierówność cosinusa (1), transformacja argumentu (1), pełne interwały i poprawne punkty końcowe (1).",
+  "Scoring: gravitational force (1), parallel component (1), perpendicular component (1), acceleration (1).": "Nachylenie: siła grawitacyjna (1), składnik równoległy (1), składnik prostopadły (1), przyspieszenie (1).",
+  "Scoring: horizontal component (1), vertical component (1), work (1).": "Punktacja: element poziomy (1), składnik pionowy (1), praca (1).",
+  "Scoring: transformation (1), first branch (1), second branch (1), complete solution (1).": "Punktacja: przekształcenie (1), pierwsza gałąź (1), druga gałąź (1), kompletne rozwiązanie (1).",
+  "Second case:": "Drugi przypadek:",
+  "Section": "Sekcja",
+  "Simplify": "Uproszczenie",
+  "Since:": "Od:",
+  "Sine and cosine of sums and differences": "Sinus i cosinus sum i różnic",
+  "Sine and cosine rules": "Zasady sine i cosinus",
+  "Sine is positive in quadrant II. Sinus jest dodatni w II ćwiartce.": {
+    "pl": "Sine is positive in quadrant II. Sinus jest dodatni w II ćwiartce.",
+    "en": "Sine is positive in quadrant II. Sinus is positive in the second quarter."
+  },
+  "Sine rule:": "Zasada SineName",
+  "Sinus": "Sinus",
+  "Siła o wartości 200 N działa pod kątem 60° do poziomu. Ciało przemieszcza się poziomo o 10 m. Oblicz obie składowe siły oraz wykonaną przez nią pracę.": {
+    "pl": "Siła o wartości 200 N działa pod kątem 60° do poziomu. Ciało przemieszcza się poziomo o 10 m. Oblicz obie składowe siły oraz wykonaną przez nią pracę.",
+    "en": "The force of 200 N is at 60° to the level. The body moves horizontally by 10 m. Calculate both components of the force and its work."
+  },
+  "Składowa wektora": {
+    "pl": "Składowa wektora",
+    "en": "Vector component"
+  },
+  "Solutions to historical Matura questions": "Rozwiązania dla historycznych pytań Matura",
+  "Solutions to original AES problems": "Rozwiązania dla oryginalnych problemów AES",
+  "Solve": "Rozwiąż",
+  "Solve in": "Rozwiąż",
+  "Step 1. Combine the first and third terms. / Łączymy pierwszy i trzeci składnik.": {
+    "pl": "Step 1. Combine the first and third terms. / Łączymy pierwszy i trzeci składnik.",
+    "en": "Step 1. Combine the first and third terms. / Combine the first and third ingredients."
+  },
+  "Step 2. Factorize. / Rozkładamy na czynniki.": {
+    "pl": "Step 2. Factorize. / Rozkładamy na czynniki.",
+    "en": "Step 2. Factorize. / We're taking the factor."
+  },
+  "Step 3. Solve both equations. / Rozwiązujemy oba równania.": "Krok 3. Rozwiąż oba równania. / Rozwięduje się pod różną nazwą.",
+  "Step 4. Combine the solutions. / Łączymy rozwiązania.": {
+    "pl": "Step 4. Combine the solutions. / Łączymy rozwiązania.",
+    "en": "Step 4. Combine the solutions. / We combine solutions."
+  },
+  "Stopień": "Stopień",
+  "Substitute:": "Zastępca:",
+  "Sum of cosines": "Suma cosinusów",
+  "Sum of sines": "Suma synów",
+  "Sums and differences of trigonometric functions": "Sumy i różnice funkcji trygonometrycznych",
+  "Tangens": "Tangens",
+  "Targeted revision required": "Wymagany docelowy przegląd",
+  "The acceleration is directed down the incline. / Przyspieszenie jest skierowane w dół równi.": {
+    "pl": "The acceleration is directed down the incline. / Przyspieszenie jest skierowane w dół równi.",
+    "en": "The acceleration is directed down the incline. / Acceleration is directed downwards equal."
+  },
+  "The diagrams are instructional, and some are schematic rather than strictly to scale. The auxiliary-angle method and travelling-wave equation extend the lesson's analytical capabilities beyond its minimum requirements. This lesson replaces the interrupted Lesson 9 in full; it does not change the numbering of subsequent lessons.": "Diagramy są instruktażowe, a niektóre są schematyczne, a nie tylko do skali. Metoda kąta dodatkowego i równanie fala traveling- rozszerzają możliwości analityczne lekcji ponad jej minimalne wymagania. Lekcja ta zastępuje przerwaną lekcję 9 w całości; nie zmienia numeracji kolejnych lekcji.",
+  "The displacement of an oscillating object is described by:": "Przemieszczenie obiektu oscylacyjnego opisane jest przez:",
+  "The equation cannot hold when cosine equals zero, so we may divide by cosine in this branch.": "Równanie nie może utrzymać się, gdy cosinus równa się zero, więc możemy podzielić przez cosinus w tej gałęzi.",
+  "The following tasks were created specifically for AES. They are not historical CKE questions. Point allocations are proposed practice scores.": "Następujące zadania zostały stworzone specjalnie dla AES. Nie są to historyczne pytania CKE. Przydziały punktów są proponowane oceny praktyki.",
+  "The following three questions come from published reproductions of actual Formuła 2015 examinations. Their mathematical conditions and original point allocations are retained. The worked solutions are independently constructed.": {
+    "pl": "The following three questions come from published reproductions of actual Formuła 2015 examinations. Their mathematical conditions and original point allocations are retained. The worked solutions are independently constructed.",
+    "en": "The following three questions come from published reproductions of actual Formula 2015 exhibitions. Their mathematical conditions and original point allocations are registered. The worked solutions are independently constructed."
+  },
+  "The historical tasks were checked against published reproductions of Formuła 2015 examination papers. Their solutions and detailed practice scoring breakdowns are independently constructed; the official CKE scoring documents were not separately verified. Physics problems are original AES exercises.": {
+    "pl": "The historical tasks were checked against published reproductions of Formuła 2015 examination papers. Their solutions and detailed practice scoring breakdowns are independently constructed; the official CKE scoring documents were not separately verified. Physics problems are original AES exercises.",
+    "en": "The historical tasks were checked against published reproductions of Formula 2015 exhibition papers. Their solutions and detailed practice coordinating breaks are independently constructed; the official CKE coordinating documents were not separately verified."
+  },
+  "The identity holds for all real": "Tożsamość jest prawdziwa.",
+  "The maximum occurs when:": "Maksymalne stężenie występuje, gdy:",
+  "The minimum occurs when:": "Minimalne stężenie występuje, gdy:",
+  "The period is 1 s. The angular frequency is": "Okres wynosi 1 s. Częstotliwość kątowa wynosi",
+  "The scoring breakdowns below are AES practice rubrics, not verbatim official CKE marking criteria.": "Poniższe podziały punktowe to praktyki AES w zakresie gumek, a nie oficjalne kryteria znakowania w języku angielskim.",
+  "The trigonometry requirements for Formuła 2015 are based on the 2012 general education curriculum, which CKE identifies as the examination basis from 2025 onwards. The audit below maps its trigonometric requirements to this lesson.": {
+    "pl": "The trigonometry requirements for Formuła 2015 are based on the 2012 general education curriculum, which CKE identifies as the examination basis from 2025 onwards. The audit below maps its trigonometric requirements to this lesson.",
+    "en": "The trigonometric requirements for Formula 2015 are based on the 2012 general educationcurriculum, which CKE identityfiies as the examination basis from 2025 onwards. The audit below maps its trigonometric requirements to this lesson."
+  },
+  "Then:": "Następnie:",
+  "Therefore:": "Dlatego też:",
+  "These results measure performance on this lesson's exercises, not predicted performance on an entire Matura examination.": "Wyniki te mierzą wydajność ćwiczeń tej lekcji, a nie przewidywały jej na całym badaniu Matura.",
+  "This lesson covers the Formuła 2015 requirements for angle measurement, trigonometric functions of arbitrary angles, periodicity, graphs, identities, sum and difference formulas, equations and inequalities. We will also introduce the geometric and physical applications developed in later lessons.": {
+    "pl": "This lesson covers the Formuła 2015 requirements for angle measurement, trigonometric functions of arbitrary angles, periodicity, graphs, identities, sum and difference formulas, equations and inequalities. We will also introduce the geometric and physical applications developed in later lessons.",
+    "en": "This lesson covers the Formula 2015 requirements for angle measurement, trigonometric functions of arbitrary English, periodical, graphs, identity, sum and difference formulas, equations and inequalities. We will also introduce the geometric and physical applications developed in later lessons."
+  },
+  "To prove / Do udowodnienia:": "Aby udowodnić / Czy udobrodynia:",
+  "Tożsamość jest prawdziwa dla każdej liczby rzeczywistej": {
+    "pl": "Tożsamość jest prawdziwa dla każdej liczby rzeczywistej",
+    "en": "Identity is true for each real number"
+  },
+  "Tożsamość trygonometryczna": "Tożsamość trygonometryczna",
+  "Trigonometric definitions": "Definicje trygonometryczne",
+  "Trigonometric equations": "Równania trygonometryczne",
+  "Trigonometric identity": "Tożsamość trygonometryczna",
+  "Trigonometric inequalities": "Nierówności trygonometryczne",
+  "Trigonometry connects geometry, algebra, rotation and periodic phenomena. It provides the mathematical language for waves, oscillations, optics, electromagnetism, mechanics and many other physical systems.": "Trygonometria łączy geometrię, algebrę, rotację i zjawiska okresowe. Zapewnia matematyczny język fal, oscylacji, optyki, elektromagnetyzmu, mechaniki i wielu innych systemów fizycznych.",
+  "Trigonometry — complete": "Kompletna trygonometria",
+  "Trygonometria": "Trygonometria",
+  "Trójkąt prostokątny": "Trójkąt prostokątny",
+  "Twierdzenie cosinusów": "Twierdzenie cosinusów",
+  "Twierdzenie sinusów": "Twierdzenie sinusów",
+  "Unit circle": "Okrąg jednostek",
+  "Use the double-angle formula. / Korzystamy ze wzoru na sinus podwojonego kąta.": {
+    "pl": "Use the double-angle formula. / Korzystamy ze wzoru na sinus podwojonego kąta.",
+    "en": "We use the double-angle formula."
+  },
+  "Use the identities:": "Użyj tożsamości:",
+  "Using the Pythagorean identity / Korzystając z jedynki trygonometrycznej:": "Korzystanie z tożsamości Pitagorasa / Korzystaniec z jednych trygonometrii:",
+  "Using the addition formula:": "Przy użyciu formuły dodawania:",
+  "Vector component": "Element wektorowy",
+  "Vector decomposition": "Rozkład wektora",
+  "Verification notes": "Uwagi do weryfikacji",
+  "Vertical component:": "Składnik pionowy:",
+  "Vertical force": "Siła pionowa",
+  "Vertical initial velocity": "Pionowa prędkość początkowa",
+  "Vertical velocity:": "Prędkość pionowa:",
+  "W trójkącie dwa boki mają długości 6 cm oraz 10 cm, a kąt między nimi wynosi 120°. Oblicz długość trzeciego boku, pole trójkąta oraz promień okręgu opisanego.": {
+    "pl": "W trójkącie dwa boki mają długości 6 cm oraz 10 cm, a kąt między nimi wynosi 120°. Oblicz długość trzeciego boku, pole trójkąta oraz promień okręgu opisanego.",
+    "en": "In the triangle, the two sides are 6 cm long and 10 cm long, and the angle between them is 120°. Calculate the length of the third side, the area of the triangle and the radius of the circle described."
+  },
+  "We will apply trigonometric functions to vector decomposition, resultant forces, mechanical work, relative velocity, equilibrium and multidimensional physical systems.": "Będziemy stosować trygonometryczne funkcje do rozkładu wektorów, sił wynikowych, pracy mechanicznej, prędkości względnej, równowagi i wielowymiarowych układów fizycznych.",
+  "Worked output for": "Obrobione wyjście dla",
+  "Worked output:": "Obrobione wyjście:",
+  "Worked solutions / Rozwiązania": "Obrobione rozwiązania / Rozwijanie",
+  "Wychylenie ciała wykonującego drgania opisuje powyższa funkcja. Wychylenie wyrażono w metrach, a czas w sekundach. Wyznacz amplitudę, częstość kołową, okres oraz częstotliwość.": {
+    "pl": "Wychylenie ciała wykonującego drgania opisuje powyższa funkcja. Wychylenie wyrażono w metrach, a czas w sekundach. Wyznacz amplitudę, częstość kołową, okres oraz częstotliwość.",
+    "en": "The tilt of the vibration body describes the above function. The tilt is expressed in meters and the time in seconds. Specify the amplitude, wheel rate, period and frequency."
+  },
+  "Wzór redukcyjny": "Przewodniczący",
+  "Zadanie 11 — 4 pkt.": {
+    "pl": "Zadanie 11 — 4 pkt.",
+    "en": "Task 11 — 4 point."
+  },
+  "Zadanie 12 — 4 pkt.": {
+    "pl": "Zadanie 12 — 4 pkt.",
+    "en": "Task 12 — 4 point."
+  },
+  "Zadanie 9.1 [M] — 3 pkt": {
+    "pl": "Zadanie 9.1 [M] — 3 pkt",
+    "en": "Task 9.1 [M] — 3 point"
+  },
+  "Zadanie 9.1 — 3 pkt": {
+    "pl": "Zadanie 9.1 — 3 pkt",
+    "en": "Task 9.1 — 3 points"
+  },
+  "Zadanie 9.10 [F] — 4 pkt": {
+    "pl": "Zadanie 9.10 [F] — 4 pkt",
+    "en": "Task 9.10 [F] — 4 point"
+  },
+  "Zadanie 9.10 — 4 pkt": {
+    "pl": "Zadanie 9.10 — 4 pkt",
+    "en": "Task 9.10 — 4 point"
+  },
+  "Zadanie 9.2 [M] — 4 pkt": {
+    "pl": "Zadanie 9.2 [M] — 4 pkt",
+    "en": "Task 9.2 [M] — 4 point"
+  },
+  "Zadanie 9.3 [M] — 3 pkt": {
+    "pl": "Zadanie 9.3 [M] — 3 pkt",
+    "en": "Task 9.3 [M] — 3 point"
+  },
+  "Zadanie 9.3 — 3 pkt": {
+    "pl": "Zadanie 9.3 — 3 pkt",
+    "en": "Task 9.3 — 3 points"
+  },
+  "Zadanie 9.4 [M] — 4 pkt": {
+    "pl": "Zadanie 9.4 [M] — 4 pkt",
+    "en": "Task 9.4 [M] — 4 point"
+  },
+  "Zadanie 9.4 — 4 pkt": {
+    "pl": "Zadanie 9.4 — 4 pkt",
+    "en": "Task 9.4 — 4 points"
+  },
+  "Zadanie 9.5 [M] — 3 pkt": {
+    "pl": "Zadanie 9.5 [M] — 3 pkt",
+    "en": "Task 9.5 [M] — 3 point"
+  },
+  "Zadanie 9.5 — 3 pkt": {
+    "pl": "Zadanie 9.5 — 3 pkt",
+    "en": "Task 9.5 — 3 points"
+  },
+  "Zadanie 9.6 [MF] — 4 pkt": {
+    "pl": "Zadanie 9.6 [MF] — 4 pkt",
+    "en": "Task 9.6 [MF] — 4 point"
+  },
+  "Zadanie 9.6 — 4 pkt": {
+    "pl": "Zadanie 9.6 — 4 pkt",
+    "en": "Task 9.6 — 4 points"
+  },
+  "Zadanie 9.7 [F] — 3 pkt": {
+    "pl": "Zadanie 9.7 [F] — 3 pkt",
+    "en": "Task 9.7 [F] — 3 point"
+  },
+  "Zadanie 9.7 — 3 pkt": {
+    "pl": "Zadanie 9.7 — 3 pkt",
+    "en": "Task 9.7 — 3 points"
+  },
+  "Zadanie 9.8 [F] — 4 pkt": {
+    "pl": "Zadanie 9.8 [F] — 4 pkt",
+    "en": "Task 9.8 [F] — 4 point"
+  },
+  "Zadanie 9.8 — 4 pkt": {
+    "pl": "Zadanie 9.8 — 4 pkt",
+    "en": "Task 9.8 — 4 point"
+  },
+  "Zadanie 9.9 [F] — 4 pkt": {
+    "pl": "Zadanie 9.9 [F] — 4 pkt",
+    "en": "Task 9.9 [F] — 4 point"
+  },
+  "Zadanie 9.9 — 4 pkt": {
+    "pl": "Zadanie 9.9 — 4 pkt",
+    "en": "Task 9.9 — 4 points"
+  },
+  "[ADV] — Supplementary knowledge": "[ADV] Wiedza uzupełniająca",
+  "and:": "oraz:",
+  "dla maturzysty": "dla maturzysty",
+  "in quadrant III, determine sine and tangent. / Wyznacz sinus i tangens w III ćwiartce.": {
+    "pl": "in quadrant III, determine sine and tangent. / Wyznacz sinus i tangens w III ćwiartce.",
+    "en": "in quadrant III, determine sine and tangent. / Set sine and tangent in 3rd quarter."
+  },
+  "is commonly used. They represent the same function.": "są powszechnie używane. Reprezentują one tę samą funkcję.",
+  "learninglab.rmit.edu.au": "learninglab.rmit.edu.au",
+  "lies in quadrant II, calculate": "leży w kwadrancie II, obliczyć",
+  "rad": "rad",
+  "such that:": "w taki sposób, aby:",
+  "to degrees. / Zamień na stopnie.": "do stopni. / Zamień na stopni.",
+  "where": "gdzie",
+  "with:": "o:",
+  "znajduje się w II ćwiartce, oblicz": {
+    "pl": "znajduje się w II ćwiartce, oblicz",
+    "en": "is in the second quarter, calculate"
+  },
+  "Ćwiartka układu współrzędnych": {
+    "pl": "Ćwiartka układu współrzędnych",
+    "en": "A quarter of the coordinate system"
+  }
 }
