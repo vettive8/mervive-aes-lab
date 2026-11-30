@@ -11,7 +11,7 @@
   });
   const mathFunctions = new Set(["abs", "cos", "sin", "tan", "exp", "log", "log10",
     "sqrt", "pow", "min", "max", "round", "ceil", "floor", "sign", "asin", "acos", "atan", "atan2"]);
-  const arrayFunctions = new Set(["some", "map", "filter", "reduce", "slice", "includes", "join", "fill"]);
+  const arrayFunctions = new Set(["some", "find", "map", "flatMap", "filter", "reduce", "slice", "includes", "join", "fill"]);
   const ops = {
     "+": (a,b) => a+b, "-": (a,b) => a-b, "*": (a,b) => a*b, "/": (a,b) => a/b,
     "**": (a,b) => a**b, "%": (a,b) => a%b, "===": (a,b) => a===b, "!==": (a,b) => a!==b,
@@ -30,7 +30,9 @@
     }
     if (obj === globals.Math && mathFunctions.has(key)) return Math[key];
     if (Array.isArray(obj) && arrayFunctions.has(key)) return (...args) => Array.prototype[key].apply(obj, args);
-    if (typeof obj === "number" && ["toFixed", "toLocaleString"].includes(key)) return (...args) => Number.prototype[key].apply(obj, args);
+    if (Array.isArray(obj) && key === "sort") return (...args) => obj.slice().sort(...args);
+    if (typeof obj === "string" && ["includes","split","toLowerCase","toUpperCase"].includes(key)) return (...args) => String.prototype[key].apply(obj,args);
+    if (typeof obj === "number" && ["toFixed", "toLocaleString","toPrecision","toExponential"].includes(key)) return (...args) => Number.prototype[key].apply(obj, args);
     return own(obj, key) && typeof obj !== "function" ? obj[key] : undefined;
   }
   function run(expr, scope) {

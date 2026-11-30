@@ -78,5 +78,60 @@
     "slug": "lesson-15",
     "pl": "Lekcja 15 · Enzymy, metabolizm i regulacja komórkowa",
     "en": "Lesson 15 · Enzymes, metabolism and cellular regulation"
+  },
+  {
+    "slug": "lesson-16",
+    "en": "Lesson 16 · Cellular respiration, photosynthesis and biological energy production",
+    "pl": "Lekcja 16 · Oddychanie komórkowe, fotosynteza i przemiany energetyczne"
+  },
+  {
+    "slug": "lesson-17",
+    "en": "Lesson 17 · Cell division, mitosis, meiosis and reproduction",
+    "pl": "Lekcja 17 · Podziały komórkowe, mitoza, mejoza i rozmnażanie"
+  },
+  {
+    "slug": "lesson-18",
+    "en": "Lesson 18 · Genetics, inheritance and biotechnology",
+    "pl": "Lekcja 18 · Genetyka, dziedziczenie i biotechnologia"
+  },
+  {
+    "slug": "lesson-19",
+    "en": "Lesson 19 · Viruses, bacteria, archaea, protists and fungi",
+    "pl": "Lekcja 19 · Wirusy, bakterie, archeony, protisty i grzyby"
+  },
+  {
+    "slug": "lesson-20",
+    "en": "Lesson 20 · Plant biology",
+    "pl": "Lekcja 20 · Biologia roślin"
+  },
+  {
+    "slug": "lesson-21",
+    "en": "Lesson 21 · Animal biology",
+    "pl": "Lekcja 21 · Biologia zwierząt"
+  },
+  {
+    "slug": "lesson-22",
+    "en": "Lesson 22 · Human anatomy, physiology, neuroscience and endocrinology",
+    "pl": "Lekcja 22 · Anatomia człowieka, fizjologia, neurobiologia i endokrynologia"
+  },
+  {
+    "slug": "lesson-23",
+    "en": "Lesson 23 · Evolution, natural selection and the history of life",
+    "pl": "Lekcja 23 · Ewolucja, dobór naturalny i historia życia na Ziemi"
+  },
+  {
+    "slug": "lesson-24",
+    "en": "Lesson 24 · Ecology, biodiversity and environmental biology",
+    "pl": "Lekcja 24 · Ekologia, różnorodność biologiczna i biologia środowiskowa"
+  },
+  {
+    "slug": "lesson-25",
+    "en": "Lesson 25 · Scientific methodology, experimental design, statistics and laboratory chemistry",
+    "pl": "Lekcja 25 · Metodologia naukowa, projektowanie doświadczeń, statystyka i chemia laboratoryjna"
+  },
+  {
+    "slug": "lesson-26",
+    "en": "Lesson 26 · Integrated examination preparation and curriculum audit",
+    "pl": "Lekcja 26 · Integracja materiału, audyt podstawy programowej i przygotowanie maturalne"
   }
 ]
