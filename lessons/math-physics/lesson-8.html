@@ -1,0 +1,1005 @@
+<h1>AES — Lesson 8: Advanced exponential and logarithmic functions</h1>
+<p>Mathematics &amp; Physics — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 90–150 minutes.</p>
+<p>[M] — Mathematics Matura<br/>
+[F] — Physics Matura<br/>
+[MF] — Both examinations<br/>
+[BC] — Biology and chemistry applications<br/>
+[ADV] — Beyond Matura</p>
+<p>Lesson 2 introduced powers and logarithms. Today we advance to complex equations, inequalities, parameters, scientific modelling and exponential transformations.</p>
+<h1>Part I — English</h1>
+<h2>1. Properties of exponential functions [MF]</h2>
+<p>The general exponential function is:</p>
+<p><span data-tex="f(x)=a^x,\qquad a&gt;0,\quad a\neq1">\[
+f(x)=a^x,\qquad a&gt;0,\quad a\neq1
+\]</span></p>
+<p>{@body const [base8,setBase8]=DIL.useState(2)}</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Exponential function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain</td>
+<td><span data-tex="\mathbb R">\(\mathbb R\)</span></td>
+</tr>
+<tr>
+<td>Range</td>
+<td><span data-tex="(0,\infty)">\((0,\infty)\)</span></td>
+</tr>
+<tr>
+<td>Vertical intercept</td>
+<td><span data-tex="(0,1)">\((0,1)\)</span></td>
+</tr>
+<tr>
+<td>Zeros</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Horizontal asymptote</td>
+<td><span data-tex="y=0">\(y=0\)</span></td>
+</tr>
+<tr>
+<td>Increasing</td>
+<td><span data-tex="a&gt;1">\(a&gt;1\)</span></td>
+</tr>
+<tr>
+<td>Decreasing</td>
+<td><span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>An exponential function never reaches zero, although its values can approach zero indefinitely.</p>
+<h2>2. Properties of logarithmic functions [M]</h2>
+<p><span data-tex="f(x)=\log_a x">\[
+f(x)=\log_a x
+\]</span></p>
+<p>The logarithmic function reverses exponentiation.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Logarithmic function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain</td>
+<td><span data-tex="(0,\infty)">\((0,\infty)\)</span></td>
+</tr>
+<tr>
+<td>Range</td>
+<td><span data-tex="\mathbb R">\(\mathbb R\)</span></td>
+</tr>
+<tr>
+<td>Zero</td>
+<td><span data-tex="x=1">\(x=1\)</span></td>
+</tr>
+<tr>
+<td>Vertical asymptote</td>
+<td><span data-tex="x=0">\(x=0\)</span></td>
+</tr>
+<tr>
+<td>Increasing</td>
+<td><span data-tex="a&gt;1">\(a&gt;1\)</span></td>
+</tr>
+<tr>
+<td>Decreasing</td>
+<td><span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The exponential and logarithmic functions with the same base are inverse functions.</p>
+<h2>3. Transformations of exponential functions [M]</h2>
+<p>Consider:</p>
+<p><span data-tex="f(x)=A\cdot a^{x-h}+k">\[
+f(x)=A\cdot a^{x-h}+k
+\]</span></p>
+<p>For <span data-tex="A\neq0">\(A\neq0\)</span>, the parameters control scaling, reflection and translation.</p>
+<p>{@body const [eh,setEh]=DIL.useState(1)}
+{@body const [ek,setEk]=DIL.useState(2)}
+{@body const [eA,setEA]=DIL.useState(1)}</p>
+<p>Example:</p>
+<p><span data-tex="f(x)=2^{x-3}+4">\[
+f(x)=2^{x-3}+4
+\]</span></p>
+<p>The graph is translated three units right and four units upwards.</p>
+<p>Its range is:</p>
+<p><span data-tex="(4,\infty)">\[
+(4,\infty)
+\]</span></p>
+<p>Its horizontal asymptote is <span data-tex="y=4">\(y=4\)</span>.</p>
+<h2>4. Advanced exponential equations [M]</h2>
+<h3>Method 1: Express both sides using the same base</h3>
+<p><span data-tex="4^{x+1}=8^{2x-1}">\[
+4^{x+1}=8^{2x-1}
+\]</span></p>
+<p>Rewrite:</p>
+<p><span data-tex="2^{2x+2}=2^{6x-3}">\[
+2^{2x+2}=2^{6x-3}
+\]</span></p>
+<p>Equate exponents:</p>
+<p><span data-tex="2x+2=6x-3">\[
+2x+2=6x-3
+\]</span></p>
+<p><span data-tex="\boxed{x=\frac54}">\[
+\boxed{x=\frac54}
+\]</span></p>
+<h3>Method 2: Substitution</h3>
+<p>Solve:</p>
+<p><span data-tex="4^x-5\cdot2^x+4=0">\[
+4^x-5\cdot2^x+4=0
+\]</span></p>
+<p>Notice that:</p>
+<p><span data-tex="4^x=(2^x)^2">\[
+4^x=(2^x)^2
+\]</span></p>
+<p>Substitute:</p>
+<p><span data-tex="t=2^x,\qquad t&gt;0">\[
+t=2^x,\qquad t&gt;0
+\]</span></p>
+<p>We obtain:</p>
+<p><span data-tex="t^2-5t+4=0">\[
+t^2-5t+4=0
+\]</span></p>
+<p><span data-tex="(t-1)(t-4)=0">\[
+(t-1)(t-4)=0
+\]</span></p>
+<p>Therefore:</p>
+<p><span data-tex="2^x=1\quad\text{or}\quad2^x=4">\[
+2^x=1\quad\text{or}\quad2^x=4
+\]</span></p>
+<p><span data-tex="\boxed{x\in\{0,2\}}">\[
+\boxed{x\in\{0,2\}}
+\]</span></p>
+<p>This connects exponential equations directly to the quadratic equations from Lesson 4.</p>
+<h3>Method 3: Taking logarithms</h3>
+<p><span data-tex="3^x=17">\[
+3^x=17
+\]</span></p>
+<p>Take logarithms:</p>
+<p><span data-tex="x\log3=\log17">\[
+x\log3=\log17
+\]</span></p>
+<p><span data-tex="\boxed{x=\frac{\log17}{\log3}}">\[
+\boxed{x=\frac{\log17}{\log3}}
+\]</span></p>
+<h2>5. Exponential inequalities [M]</h2>
+<p>The direction of the inequality depends on the base.</p>
+<p>For <span data-tex="a&gt;1">\(a&gt;1\)</span>:</p>
+<p><span data-tex="a^u&gt;a^v\iff u&gt;v">\[
+a^u&gt;a^v\iff u&gt;v
+\]</span></p>
+<p>For <span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span>:</p>
+<p><span data-tex="a^u&gt;a^v\iff u&lt;v">\[
+a^u&gt;a^v\iff u&lt;v
+\]</span></p>
+<h3>Example</h3>
+<p><span data-tex="\left(\frac12\right)^{3x-2}&gt;8">\[
+\left(\frac12\right)^{3x-2}&gt;8
+\]</span></p>
+<p>Rewrite 8:</p>
+<p><span data-tex="8=\left(\frac12\right)^{-3}">\[
+8=\left(\frac12\right)^{-3}
+\]</span></p>
+<p>Because the base is smaller than one:</p>
+<p><span data-tex="3x-2&lt;-3">\[
+3x-2&lt;-3
+\]</span></p>
+<p><span data-tex="\boxed{x&lt;-\frac13}">\[
+\boxed{x&lt;-\frac13}
+\]</span></p>
+<h3>Advanced example</h3>
+<p><span data-tex="9^x-4\cdot3^x+3\leq0">\[
+9^x-4\cdot3^x+3\leq0
+\]</span></p>
+<p>Substitute <span data-tex="t=3^x">\(t=3^x\)</span>:</p>
+<p><span data-tex="t^2-4t+3\leq0">\[
+t^2-4t+3\leq0
+\]</span></p>
+<p><span data-tex="(t-1)(t-3)\leq0">\[
+(t-1)(t-3)\leq0
+\]</span></p>
+<p><span data-tex="1\leq t\leq3">\[
+1\leq t\leq3
+\]</span></p>
+<p>Return to the original variable:</p>
+<p><span data-tex="1\leq3^x\leq3">\[
+1\leq3^x\leq3
+\]</span></p>
+<p><span data-tex="\boxed{x\in[0,1]}">\[
+\boxed{x\in[0,1]}
+\]</span></p>
+<h2>6. Advanced logarithmic equations [M]</h2>
+<p>The most important rule is to establish the domain before transforming the equation.</p>
+<p>Solve:</p>
+<p><span data-tex="\log_2(x-1)+\log_2(x+2)=3">\[
+\log_2(x-1)+\log_2(x+2)=3
+\]</span></p>
+<p>Domain:</p>
+<p><span data-tex="x-1&gt;0,\qquad x+2&gt;0">\[
+x-1&gt;0,\qquad x+2&gt;0
+\]</span></p>
+<p>Therefore:</p>
+<p><span data-tex="x&gt;1">\[
+x&gt;1
+\]</span></p>
+<p>Combine the logarithms:</p>
+<p><span data-tex="\log_2((x-1)(x+2))=3">\[
+\log_2((x-1)(x+2))=3
+\]</span></p>
+<p>Convert to exponential form:</p>
+<p><span data-tex="(x-1)(x+2)=8">\[
+(x-1)(x+2)=8
+\]</span></p>
+<p><span data-tex="x^2+x-10=0">\[
+x^2+x-10=0
+\]</span></p>
+<p>The potential solutions are:</p>
+<p><span data-tex="x=\frac{-1\pm\sqrt{41}}2">\[
+x=\frac{-1\pm\sqrt{41}}2
+\]</span></p>
+<p>Only the positive solution satisfies the domain:</p>
+<p><span data-tex="\boxed{x=\frac{-1+\sqrt{41}}2}">\[
+\boxed{x=\frac{-1+\sqrt{41}}2}
+\]</span></p>
+<h3>Logarithmic substitution</h3>
+<p><span data-tex="(\log_2x)^2-3\log_2x+2=0">\[
+(\log_2x)^2-3\log_2x+2=0
+\]</span></p>
+<p>Let:</p>
+<p><span data-tex="t=\log_2x">\[
+t=\log_2x
+\]</span></p>
+<p>Then:</p>
+<p><span data-tex="(t-1)(t-2)=0">\[
+(t-1)(t-2)=0
+\]</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\log_2x=1\quad\text{or}\quad\log_2x=2">\[
+\log_2x=1\quad\text{or}\quad\log_2x=2
+\]</span></p>
+<p><span data-tex="\boxed{x\in\{2,4\}}">\[
+\boxed{x\in\{2,4\}}
+\]</span></p>
+<h2>7. Logarithmic inequalities [M]</h2>
+<p>For <span data-tex="a&gt;1">\(a&gt;1\)</span>, logarithms preserve inequalities between positive arguments.</p>
+<p>For <span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span>, they reverse inequalities.</p>
+<p>Solve:</p>
+<p><span data-tex="\log_{\frac13}(x+2)\geq-1">\[
+\log_{\frac13}(x+2)\geq-1
+\]</span></p>
+<p>Domain:</p>
+<p><span data-tex="x&gt;-2">\[
+x&gt;-2
+\]</span></p>
+<p>Convert the inequality:</p>
+<p><span data-tex="x+2\leq\left(\frac13\right)^{-1}">\[
+x+2\leq\left(\frac13\right)^{-1}
+\]</span></p>
+<p><span data-tex="x+2\leq3">\[
+x+2\leq3
+\]</span></p>
+<p><span data-tex="x\leq1">\[
+x\leq1
+\]</span></p>
+<p>Combine with the domain:</p>
+<p><span data-tex="\boxed{x\in(-2,1]}">\[
+\boxed{x\in(-2,1]}
+\]</span></p>
+<h2>8. Equations with parameters [M]</h2>
+<p>Determine all values of <span data-tex="m">\(m\)</span> for which:</p>
+<p><span data-tex="4^x-m\cdot2^x+4=0">\[
+4^x-m\cdot2^x+4=0
+\]</span></p>
+<p>has exactly two distinct real solutions.</p>
+<p>Substitute:</p>
+<p><span data-tex="t=2^x&gt;0">\[
+t=2^x&gt;0
+\]</span></p>
+<p>Then:</p>
+<p><span data-tex="t^2-mt+4=0">\[
+t^2-mt+4=0
+\]</span></p>
+<p>We need two distinct positive roots.</p>
+<p>Using the discriminant and Vieta's formulas:</p>
+<p><span data-tex="\begin{cases}
+m^2-16&gt;0\\
+t_1+t_2=m&gt;0\\
+t_1t_2=4&gt;0
+\end{cases}">\[
+\begin{cases}
+m^2-16&gt;0\\
+t_1+t_2=m&gt;0\\
+t_1t_2=4&gt;0
+\end{cases}
+\]</span></p>
+<p>Combining these conditions:</p>
+<p><span data-tex="\boxed{m&gt;4}">\[
+\boxed{m&gt;4}
+\]</span></p>
+<p>This combines four previous competencies: exponential substitution, quadratic equations, discriminants and Vieta's formulas.</p>
+<h2>9. Compound interest and percentage growth [M]</h2>
+<p>Repeated percentage changes produce exponential relationships.</p>
+<p><span data-tex="K_n=K_0(1+r)^n">\[
+K_n=K_0(1+r)^n
+\]</span></p>
+<p>Where <span data-tex="r">\(r\)</span> is the growth rate per period, expressed as a decimal.</p>
+<p>{@body const [capital8,setCapital8]=DIL.useState("10000")}
+{@body const [rate8,setRate8]=DIL.useState(8)}
+{@body const [years8,setYears8]=DIL.useState(20)}
+{@body const k8=Math.max(0,Number(capital8)||0)}
+{@body const money8=n=&gt;Math.round(n).toLocaleString("en-US")}</p>
+<h3>Worked example</h3>
+<p>A quantity increases by 20% and subsequently decreases by 20%.</p>
+<p><span data-tex="K=K_0\cdot1.2\cdot0.8">\[
+K=K_0\cdot1.2\cdot0.8
+\]</span></p>
+<p><span data-tex="K=0.96K_0">\[
+K=0.96K_0
+\]</span></p>
+<p>The final value is 4% smaller than the original.</p>
+<p>Percentage increases and decreases are multiplicative, not additive.</p>
+<h2>10. Radioactive decay [MF]</h2>
+<p>Radioactive decay follows:</p>
+<p><span data-tex="N(t)=N_0e^{-\lambda t}">\[
+N(t)=N_0e^{-\lambda t}
+\]</span></p>
+<p>Where <span data-tex="\lambda">\(\lambda\)</span> is the decay constant.</p>
+<p>The half-life satisfies:</p>
+<p><span data-tex="\frac12=e^{-\lambda T_{1/2}}">\[
+\frac12=e^{-\lambda T_{1/2}}
+\]</span></p>
+<p>Taking natural logarithms:</p>
+<p><span data-tex="-\ln2=-\lambda T_{1/2}">\[
+-\ln2=-\lambda T_{1/2}
+\]</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{T_{1/2}=\frac{\ln2}{\lambda}}">\[
+\boxed{T_{1/2}=\frac{\ln2}{\lambda}}
+\]</span></p>
+<p>An equivalent expression is:</p>
+<p><span data-tex="N(t)=N_0\,2^{-t/T_{1/2}}">\[
+N(t)=N_0\,2^{-t/T_{1/2}}
+\]</span></p>
+<h3>Interactive decay model</h3>
+<p>{@body const [half8,setHalf8]=DIL.useState(5)}
+{@body const [time8,setTime8]=DIL.useState(10)}</p>
+<h3>Radioactive activity</h3>
+<p>Activity describes the expected number of nuclear decays per unit time.</p>
+<p><span data-tex="A=\lambda N">\[
+A=\lambda N
+\]</span></p>
+<p>Its SI unit is the becquerel:</p>
+<p><span data-tex="1\text{ Bq}=1\text{ s}^{-1}">\[
+1\text{ Bq}=1\text{ s}^{-1}
+\]</span></p>
+<p>Activity decreases according to the same exponential law:</p>
+<p><span data-tex="A(t)=A_0\,2^{-t/T_{1/2}}">\[
+A(t)=A_0\,2^{-t/T_{1/2}}
+\]</span></p>
+<h2>11. Exponential attenuation [F/ADV]</h2>
+<p>Radiation passing through a homogeneous absorbing material can follow an exponential attenuation model.</p>
+<p><span data-tex="I(x)=I_0e^{-\mu x}">\[
+I(x)=I_0e^{-\mu x}
+\]</span></p>
+<p>Where <span data-tex="\mu">\(\mu\)</span> is the attenuation coefficient and <span data-tex="x">\(x\)</span> is material thickness.</p>
+<p>The half-value layer is:</p>
+<p><span data-tex="d_{1/2}=\frac{\ln2}{\mu}">\[
+d_{1/2}=\frac{\ln2}{\mu}
+\]</span></p>
+<p>Notice the mathematical similarity between radioactive decay and radiation attenuation.</p>
+<p>One describes change with time. The other describes change with distance through a material.</p>
+<p>Applications include medical imaging, radiation shielding and spectroscopy.</p>
+<h2>12. Capacitor discharge [F/ADV]</h2>
+<p>A capacitor discharging through a resistor follows an exponential relationship in an ideal RC circuit.</p>
+<p><span data-tex="U(t)=U_0e^{-t/(RC)}">\[
+U(t)=U_0e^{-t/(RC)}
+\]</span></p>
+<p>The time constant is:</p>
+<p><span data-tex="\tau=RC">\[
+\tau=RC
+\]</span></p>
+<p>After one time constant:</p>
+<p><span data-tex="U(\tau)=\frac{U_0}{e}
+\approx0.368U_0">\[
+U(\tau)=\frac{U_0}{e}
+\approx0.368U_0
+\]</span></p>
+<p>After five time constants, approximately 0.67% of the initial voltage remains.</p>
+<p>The detailed RC discharge model is supplementary knowledge rather than a confirmed direct Formuła 2015 requirement.</p>
+<h2>13. Linearizing exponential data [MF/ADV]</h2>
+<p>Scientists can transform nonlinear data into linear relationships using logarithms.</p>
+<p>Start with:</p>
+<p><span data-tex="N(t)=N_0e^{kt}">\[
+N(t)=N_0e^{kt}
+\]</span></p>
+<p>Take the natural logarithm:</p>
+<p><span data-tex="\ln N=\ln N_0+kt">\[
+\ln N=\ln N_0+kt
+\]</span></p>
+<p>This has the linear form:</p>
+<p><span data-tex="y=ax+b">\[
+y=ax+b
+\]</span></p>
+<p>The slope of the transformed graph equals <span data-tex="k">\(k\)</span>.</p>
+<p>For radioactive decay:</p>
+<p><span data-tex="k=-\lambda">\[
+k=-\lambda
+\]</span></p>
+<p>This technique allows researchers to estimate physical constants from experimental measurements.</p>
+<h2>14. Exponential growth versus biological reality [BC/ADV]</h2>
+<p>Unlimited exponential growth assumes that resources never become limiting.</p>
+<p>Real biological populations frequently exhibit saturation.</p>
+<p>Exponential model:</p>
+<p><span data-tex="N(t)=N_0e^{rt}">\[
+N(t)=N_0e^{rt}
+\]</span></p>
+<p>Logistic model:</p>
+<p><span data-tex="N(t)=\frac{K}{1+Ae^{-rt}}">\[
+N(t)=\frac{K}{1+Ae^{-rt}}
+\]</span></p>
+<p>Here <span data-tex="K">\(K\)</span> represents the carrying capacity.</p>
+<p>This distinction is important in ecology, epidemiology, cellular proliferation and biotechnology.</p>
+<p>A mathematical model can be internally correct while failing to describe reality because its assumptions are incorrect.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 8: Zaawansowane funkcje wykładnicze i logarytmiczne</h1>
+<h2>1. Własności funkcji wykładniczej [MF]</h2>
+<p>Ogólna postać funkcji wykładniczej:</p>
+<p><span data-tex="f(x)=a^x,\qquad a&gt;0,\quad a\neq1">\[
+f(x)=a^x,\qquad a&gt;0,\quad a\neq1
+\]</span></p>
+<table>
+<thead>
+<tr>
+<th>Własność</th>
+<th>Funkcja wykładnicza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dziedzina</td>
+<td><span data-tex="\mathbb R">\(\mathbb R\)</span></td>
+</tr>
+<tr>
+<td>Zbiór wartości</td>
+<td><span data-tex="(0,\infty)">\((0,\infty)\)</span></td>
+</tr>
+<tr>
+<td>Punkt przecięcia z OY</td>
+<td><span data-tex="(0,1)">\((0,1)\)</span></td>
+</tr>
+<tr>
+<td>Miejsca zerowe</td>
+<td>Brak</td>
+</tr>
+<tr>
+<td>Asymptota pozioma</td>
+<td><span data-tex="y=0">\(y=0\)</span></td>
+</tr>
+<tr>
+<td>Rosnąca</td>
+<td><span data-tex="a&gt;1">\(a&gt;1\)</span></td>
+</tr>
+<tr>
+<td>Malejąca</td>
+<td><span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Funkcja wykładnicza nie przyjmuje wartości zero, chociaż jej wartości mogą dowolnie zbliżać się do zera.</p>
+<h2>2. Własności funkcji logarytmicznej [M]</h2>
+<p><span data-tex="f(x)=\log_a x">\[
+f(x)=\log_a x
+\]</span></p>
+<p>Funkcja logarytmiczna jest funkcją odwrotną do funkcji wykładniczej o tej samej podstawie.</p>
+<table>
+<thead>
+<tr>
+<th>Własność</th>
+<th>Funkcja logarytmiczna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dziedzina</td>
+<td><span data-tex="(0,\infty)">\((0,\infty)\)</span></td>
+</tr>
+<tr>
+<td>Zbiór wartości</td>
+<td><span data-tex="\mathbb R">\(\mathbb R\)</span></td>
+</tr>
+<tr>
+<td>Miejsce zerowe</td>
+<td><span data-tex="x=1">\(x=1\)</span></td>
+</tr>
+<tr>
+<td>Asymptota pionowa</td>
+<td><span data-tex="x=0">\(x=0\)</span></td>
+</tr>
+<tr>
+<td>Rosnąca</td>
+<td><span data-tex="a&gt;1">\(a&gt;1\)</span></td>
+</tr>
+<tr>
+<td>Malejąca</td>
+<td><span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Przekształcenia funkcji wykładniczych [M]</h2>
+<p><span data-tex="f(x)=A\cdot a^{x-h}+k">\[
+f(x)=A\cdot a^{x-h}+k
+\]</span></p>
+<p>Parametry określają przesunięcie, skalowanie oraz ewentualne odbicie wykresu.</p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=2^{x-3}+4">\[
+f(x)=2^{x-3}+4
+\]</span></p>
+<p>Wykres przesuwamy o trzy jednostki w prawo i cztery jednostki w górę.</p>
+<p>Zbiór wartości:</p>
+<p><span data-tex="(4,\infty)">\[
+(4,\infty)
+\]</span></p>
+<p>Asymptota pozioma:</p>
+<p><span data-tex="y=4">\[
+y=4
+\]</span></p>
+<h2>4. Zaawansowane równania wykładnicze [M]</h2>
+<h3>Metoda 1: Sprowadzenie do wspólnej podstawy</h3>
+<p><span data-tex="4^{x+1}=8^{2x-1}">\[
+4^{x+1}=8^{2x-1}
+\]</span></p>
+<p><span data-tex="2^{2x+2}=2^{6x-3}">\[
+2^{2x+2}=2^{6x-3}
+\]</span></p>
+<p>Porównujemy wykładniki:</p>
+<p><span data-tex="2x+2=6x-3">\[
+2x+2=6x-3
+\]</span></p>
+<p><span data-tex="\boxed{x=\frac54}">\[
+\boxed{x=\frac54}
+\]</span></p>
+<h3>Metoda 2: Podstawienie</h3>
+<p><span data-tex="4^x-5\cdot2^x+4=0">\[
+4^x-5\cdot2^x+4=0
+\]</span></p>
+<p>Podstawiamy:</p>
+<p><span data-tex="t=2^x,\qquad t&gt;0">\[
+t=2^x,\qquad t&gt;0
+\]</span></p>
+<p><span data-tex="t^2-5t+4=0">\[
+t^2-5t+4=0
+\]</span></p>
+<p><span data-tex="(t-1)(t-4)=0">\[
+(t-1)(t-4)=0
+\]</span></p>
+<p>Wracamy do pierwotnej niewiadomej:</p>
+<p><span data-tex="2^x=1\quad\text{lub}\quad2^x=4">\[
+2^x=1\quad\text{lub}\quad2^x=4
+\]</span></p>
+<p><span data-tex="\boxed{x\in\{0,2\}}">\[
+\boxed{x\in\{0,2\}}
+\]</span></p>
+<h3>Metoda 3: Logarytmowanie</h3>
+<p><span data-tex="3^x=17">\[
+3^x=17
+\]</span></p>
+<p>Logarytmujemy obie strony:</p>
+<p><span data-tex="x\log3=\log17">\[
+x\log3=\log17
+\]</span></p>
+<p><span data-tex="\boxed{x=\frac{\log17}{\log3}}">\[
+\boxed{x=\frac{\log17}{\log3}}
+\]</span></p>
+<h2>5. Nierówności wykładnicze [M]</h2>
+<p>Dla podstawy <span data-tex="a&gt;1">\(a&gt;1\)</span>:</p>
+<p><span data-tex="a^u&gt;a^v\iff u&gt;v">\[
+a^u&gt;a^v\iff u&gt;v
+\]</span></p>
+<p>Dla podstawy <span data-tex="0&lt;a&lt;1">\(0&lt;a&lt;1\)</span>:</p>
+<p><span data-tex="a^u&gt;a^v\iff u&lt;v">\[
+a^u&gt;a^v\iff u&lt;v
+\]</span></p>
+<p>Przykład:</p>
+<p><span data-tex="\left(\frac12\right)^{3x-2}&gt;8">\[
+\left(\frac12\right)^{3x-2}&gt;8
+\]</span></p>
+<p><span data-tex="\left(\frac12\right)^{3x-2}&gt;
+\left(\frac12\right)^{-3}">\[
+\left(\frac12\right)^{3x-2}&gt;
+\left(\frac12\right)^{-3}
+\]</span></p>
+<p>Ponieważ podstawa jest mniejsza od jedności:</p>
+<p><span data-tex="3x-2&lt;-3">\[
+3x-2&lt;-3
+\]</span></p>
+<p><span data-tex="\boxed{x&lt;-\frac13}">\[
+\boxed{x&lt;-\frac13}
+\]</span></p>
+<h3>Przykład zaawansowany</h3>
+<p><span data-tex="9^x-4\cdot3^x+3\leq0">\[
+9^x-4\cdot3^x+3\leq0
+\]</span></p>
+<p>Podstawiamy <span data-tex="t=3^x">\(t=3^x\)</span>:</p>
+<p><span data-tex="(t-1)(t-3)\leq0">\[
+(t-1)(t-3)\leq0
+\]</span></p>
+<p><span data-tex="1\leq t\leq3">\[
+1\leq t\leq3
+\]</span></p>
+<p><span data-tex="1\leq3^x\leq3">\[
+1\leq3^x\leq3
+\]</span></p>
+<p><span data-tex="\boxed{x\in[0,1]}">\[
+\boxed{x\in[0,1]}
+\]</span></p>
+<h2>6. Zaawansowane równania logarytmiczne [M]</h2>
+<p>Zawsze zaczynamy od wyznaczenia dziedziny.</p>
+<p><span data-tex="\log_2(x-1)+\log_2(x+2)=3">\[
+\log_2(x-1)+\log_2(x+2)=3
+\]</span></p>
+<p>Warunki:</p>
+<p><span data-tex="x-1&gt;0,\qquad x+2&gt;0">\[
+x-1&gt;0,\qquad x+2&gt;0
+\]</span></p>
+<p>Zatem:</p>
+<p><span data-tex="x&gt;1">\[
+x&gt;1
+\]</span></p>
+<p>Korzystamy z własności logarytmu iloczynu:</p>
+<p><span data-tex="\log_2((x-1)(x+2))=3">\[
+\log_2((x-1)(x+2))=3
+\]</span></p>
+<p><span data-tex="(x-1)(x+2)=8">\[
+(x-1)(x+2)=8
+\]</span></p>
+<p><span data-tex="x^2+x-10=0">\[
+x^2+x-10=0
+\]</span></p>
+<p><span data-tex="x=\frac{-1\pm\sqrt{41}}2">\[
+x=\frac{-1\pm\sqrt{41}}2
+\]</span></p>
+<p>Tylko jedno rozwiązanie należy do dziedziny:</p>
+<p><span data-tex="\boxed{x=\frac{-1+\sqrt{41}}2}">\[
+\boxed{x=\frac{-1+\sqrt{41}}2}
+\]</span></p>
+<h3>Podstawienie logarytmiczne</h3>
+<p><span data-tex="(\log_2x)^2-3\log_2x+2=0">\[
+(\log_2x)^2-3\log_2x+2=0
+\]</span></p>
+<p>Podstawiamy:</p>
+<p><span data-tex="t=\log_2x">\[
+t=\log_2x
+\]</span></p>
+<p><span data-tex="(t-1)(t-2)=0">\[
+(t-1)(t-2)=0
+\]</span></p>
+<p><span data-tex="\log_2x=1\quad\text{lub}\quad\log_2x=2">\[
+\log_2x=1\quad\text{lub}\quad\log_2x=2
+\]</span></p>
+<p><span data-tex="\boxed{x\in\{2,4\}}">\[
+\boxed{x\in\{2,4\}}
+\]</span></p>
+<h2>7. Nierówności logarytmiczne [M]</h2>
+<p>Dla podstawy większej od jedności zachowujemy zwrot nierówności.</p>
+<p>Dla podstawy należącej do przedziału <span data-tex="(0,1)">\((0,1)\)</span> zmieniamy zwrot nierówności.</p>
+<p>Rozwiążmy:</p>
+<p><span data-tex="\log_{\frac13}(x+2)\geq-1">\[
+\log_{\frac13}(x+2)\geq-1
+\]</span></p>
+<p>Dziedzina:</p>
+<p><span data-tex="x&gt;-2">\[
+x&gt;-2
+\]</span></p>
+<p>Przekształcamy:</p>
+<p><span data-tex="x+2\leq3">\[
+x+2\leq3
+\]</span></p>
+<p><span data-tex="x\leq1">\[
+x\leq1
+\]</span></p>
+<p>Uwzględniamy dziedzinę:</p>
+<p><span data-tex="\boxed{x\in(-2,1]}">\[
+\boxed{x\in(-2,1]}
+\]</span></p>
+<h2>8. Równania z parametrem [M]</h2>
+<p>Wyznacz wszystkie wartości parametru <span data-tex="m">\(m\)</span>, dla których równanie:</p>
+<p><span data-tex="4^x-m\cdot2^x+4=0">\[
+4^x-m\cdot2^x+4=0
+\]</span></p>
+<p>ma dokładnie dwa różne rozwiązania rzeczywiste.</p>
+<p>Podstawiamy:</p>
+<p><span data-tex="t=2^x&gt;0">\[
+t=2^x&gt;0
+\]</span></p>
+<p><span data-tex="t^2-mt+4=0">\[
+t^2-mt+4=0
+\]</span></p>
+<p>Potrzebujemy dwóch różnych dodatnich pierwiastków.</p>
+<p>Korzystamy z wyróżnika oraz wzorów Viète’a:</p>
+<p><span data-tex="\begin{cases}
+m^2-16&gt;0\\
+t_1+t_2=m&gt;0\\
+t_1t_2=4&gt;0
+\end{cases}">\[
+\begin{cases}
+m^2-16&gt;0\\
+t_1+t_2=m&gt;0\\
+t_1t_2=4&gt;0
+\end{cases}
+\]</span></p>
+<p>Wyznaczamy część wspólną warunków:</p>
+<p><span data-tex="\boxed{m&gt;4}">\[
+\boxed{m&gt;4}
+\]</span></p>
+<p>Zadanie łączy podstawienie wykładnicze, równania kwadratowe, wyróżnik i wzory Viète’a.</p>
+<h2>9. Procent składany [M]</h2>
+<p>Wielokrotne zmiany procentowe prowadzą do zależności wykładniczych.</p>
+<p><span data-tex="K_n=K_0(1+r)^n">\[
+K_n=K_0(1+r)^n
+\]</span></p>
+<p>Przykład: pewna wielkość wzrosła o 20%, a następnie zmalała o 20%.</p>
+<p><span data-tex="K=K_0\cdot1{,}2\cdot0{,}8">\[
+K=K_0\cdot1{,}2\cdot0{,}8
+\]</span></p>
+<p><span data-tex="K=0{,}96K_0">\[
+K=0{,}96K_0
+\]</span></p>
+<p>Wartość końcowa jest o 4% mniejsza od początkowej.</p>
+<p>Kolejne zmiany procentowe mnożymy, a nie dodajemy.</p>
+<h2>10. Rozpad promieniotwórczy [MF]</h2>
+<p>Prawo rozpadu promieniotwórczego:</p>
+<p><span data-tex="N(t)=N_0e^{-\lambda t}">\[
+N(t)=N_0e^{-\lambda t}
+\]</span></p>
+<p>Parametr <span data-tex="\lambda">\(\lambda\)</span> oznacza stałą rozpadu.</p>
+<p>Okres połowicznego rozpadu spełnia warunek:</p>
+<p><span data-tex="\frac12=e^{-\lambda T_{1/2}}">\[
+\frac12=e^{-\lambda T_{1/2}}
+\]</span></p>
+<p>Logarytmujemy:</p>
+<p><span data-tex="-\ln2=-\lambda T_{1/2}">\[
+-\ln2=-\lambda T_{1/2}
+\]</span></p>
+<p><span data-tex="\boxed{T_{1/2}=\frac{\ln2}{\lambda}}">\[
+\boxed{T_{1/2}=\frac{\ln2}{\lambda}}
+\]</span></p>
+<p>Równoważna postać:</p>
+<p><span data-tex="N(t)=N_0\,2^{-t/T_{1/2}}">\[
+N(t)=N_0\,2^{-t/T_{1/2}}
+\]</span></p>
+<h3>Aktywność promieniotwórcza</h3>
+<p>Aktywność określa oczekiwaną liczbę rozpadów jąder w jednostce czasu.</p>
+<p><span data-tex="A=\lambda N">\[
+A=\lambda N
+\]</span></p>
+<p>Jednostką aktywności jest bekerel:</p>
+<p><span data-tex="1\text{ Bq}=1\text{ s}^{-1}">\[
+1\text{ Bq}=1\text{ s}^{-1}
+\]</span></p>
+<p>Aktywność maleje zgodnie z zależnością:</p>
+<p><span data-tex="A(t)=A_0\,2^{-t/T_{1/2}}">\[
+A(t)=A_0\,2^{-t/T_{1/2}}
+\]</span></p>
+<h2>11. Wykładnicze osłabianie promieniowania [F/ADV]</h2>
+<p>Promieniowanie przechodzące przez jednorodny materiał pochłaniający może podlegać wykładniczemu osłabieniu.</p>
+<p><span data-tex="I(x)=I_0e^{-\mu x}">\[
+I(x)=I_0e^{-\mu x}
+\]</span></p>
+<p>Gdzie <span data-tex="\mu">\(\mu\)</span> oznacza współczynnik osłabienia, a <span data-tex="x">\(x\)</span> grubość materiału.</p>
+<p>Grubość warstwy połowiącej:</p>
+<p><span data-tex="d_{1/2}=\frac{\ln2}{\mu}">\[
+d_{1/2}=\frac{\ln2}{\mu}
+\]</span></p>
+<p>Rozpad promieniotwórczy opisuje zmianę w czasie, natomiast osłabianie promieniowania opisuje zmianę wraz z grubością materiału.</p>
+<p>Zastosowania obejmują diagnostykę obrazową, ochronę radiologiczną i spektroskopię.</p>
+<h2>12. Rozładowywanie kondensatora [F/ADV]</h2>
+<p>W idealnym obwodzie RC napięcie na rozładowywanym kondensatorze maleje wykładniczo.</p>
+<p><span data-tex="U(t)=U_0e^{-t/(RC)}">\[
+U(t)=U_0e^{-t/(RC)}
+\]</span></p>
+<p>Stała czasowa:</p>
+<p><span data-tex="\tau=RC">\[
+\tau=RC
+\]</span></p>
+<p>Po upływie jednej stałej czasowej:</p>
+<p><span data-tex="U(\tau)=\frac{U_0}{e}
+\approx0{,}368U_0">\[
+U(\tau)=\frac{U_0}{e}
+\approx0{,}368U_0
+\]</span></p>
+<p>Po upływie pięciu stałych czasowych pozostaje około 0,67% napięcia początkowego.</p>
+<p>Szczegółowy model rozładowywania kondensatora traktujemy jako wiedzę dodatkową.</p>
+<h2>13. Linearyzacja danych wykładniczych [MF/ADV]</h2>
+<p>Dane opisane zależnością wykładniczą można przekształcić do postaci liniowej za pomocą logarytmowania.</p>
+<p><span data-tex="N(t)=N_0e^{kt}">\[
+N(t)=N_0e^{kt}
+\]</span></p>
+<p><span data-tex="\ln N=\ln N_0+kt">\[
+\ln N=\ln N_0+kt
+\]</span></p>
+<p>Otrzymujemy postać funkcji liniowej.</p>
+<p>Współczynnik kierunkowy otrzymanej prostej wynosi <span data-tex="k">\(k\)</span>.</p>
+<p>Dla rozpadu promieniotwórczego:</p>
+<p><span data-tex="k=-\lambda">\[
+k=-\lambda
+\]</span></p>
+<p>Metoda pozwala wyznaczać stałe fizyczne na podstawie danych doświadczalnych.</p>
+<h2>14. Wzrost wykładniczy a rzeczywistość biologiczna [BC/ADV]</h2>
+<p>Model nieograniczonego wzrostu wykładniczego zakłada, że dostępność zasobów nie ogranicza wzrostu populacji.</p>
+<p>Model wykładniczy:</p>
+<p><span data-tex="N(t)=N_0e^{rt}">\[
+N(t)=N_0e^{rt}
+\]</span></p>
+<p>Model logistyczny:</p>
+<p><span data-tex="N(t)=\frac{K}{1+Ae^{-rt}}">\[
+N(t)=\frac{K}{1+Ae^{-rt}}
+\]</span></p>
+<p>Parametr <span data-tex="K">\(K\)</span> oznacza pojemność środowiska.</p>
+<p>Rozróżnienie tych modeli jest istotne w ekologii, epidemiologii, badaniach nad namnażaniem komórek oraz biotechnologii.</p>
+<p>Model matematyczny może być poprawny wewnętrznie, ale błędnie opisywać rzeczywistość ze względu na nieprawidłowe założenia.</p>
+<hr/>
+<h1>Part III — Practical exercises</h1>
+<h2>Level 1 — Exponential equations [M]</h2>
+<p>Solve:</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span data-tex="8^{x+1}=4^{2x-1}">\(8^{x+1}=4^{2x-1}\)</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td><span data-tex="25^x-6\cdot5^x+5=0">\(25^x-6\cdot5^x+5=0\)</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td><span data-tex="4^x-10\cdot2^x+16=0">\(4^x-10\cdot2^x+16=0\)</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="2^{2x}+2^x-6=0">\(2^{2x}+2^x-6=0\)</span></td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="7^x=30">\(7^x=30\)</span></td>
+</tr>
+</tbody>
+</table>
+<h2>Level 2 — Logarithmic equations [M]</h2>
+<p>Determine the domain and solve.</p>
+<p><span data-tex="\log_3(x-2)=2">\[
+\log_3(x-2)=2
+\]</span></p>
+<p><span data-tex="\log_2x+\log_2(x-2)=3">\[
+\log_2x+\log_2(x-2)=3
+\]</span></p>
+<p><span data-tex="\log_5(x+4)-\log_5x=1">\[
+\log_5(x+4)-\log_5x=1
+\]</span></p>
+<p><span data-tex="(\log_3x)^2-5\log_3x+6=0">\[
+(\log_3x)^2-5\log_3x+6=0
+\]</span></p>
+<h2>Level 3 — Inequalities [M]</h2>
+<p><span data-tex="2^{3x-1}\geq16">\[
+2^{3x-1}\geq16
+\]</span></p>
+<p><span data-tex="\left(\frac13\right)^{2x+1}&lt;9">\[
+\left(\frac13\right)^{2x+1}&lt;9
+\]</span></p>
+<p><span data-tex="4^x-3\cdot2^x+2\leq0">\[
+4^x-3\cdot2^x+2\leq0
+\]</span></p>
+<p><span data-tex="\log_2(x-3)&gt;2">\[
+\log_2(x-3)&gt;2
+\]</span></p>
+<p><span data-tex="\log_{\frac12}(x+1)\leq-2">\[
+\log_{\frac12}(x+1)\leq-2
+\]</span></p>
+<h2>Level 4 — Parameters [M]</h2>
+<p>Determine all values of <span data-tex="m">\(m\)</span> for which:</p>
+<p><span data-tex="9^x-m\cdot3^x+9=0">\[
+9^x-m\cdot3^x+9=0
+\]</span></p>
+<p>has two distinct real solutions.</p>
+<p>Then solve the same problem for:</p>
+<p><span data-tex="4^x-(m+2)2^x+m=0">\[
+4^x-(m+2)2^x+m=0
+\]</span></p>
+<h2>Level 5 — Physics [F]</h2>
+<p>Exercise 1. A radioactive isotope has a half-life of six hours. Its initial activity is 960 Bq. Calculate its activity after 24 hours.</p>
+<p>Exercise 2. A radioactive sample has lost 87.5% of its original radioactive nuclei after 15 days. Determine its half-life.</p>
+<p>Exercise 3. A material has a half-value layer of 3 cm. Calculate the percentage of radiation transmitted through 12 cm of this material under the exponential attenuation model.</p>
+<p>Exercise 4. An ideal RC circuit has a resistance of 2,000 Ω and a capacitance of 500 µF. Calculate its time constant and the fraction of initial voltage remaining after three seconds. [ADV]</p>
+<hr/>
+<h1>Part IV — Matura rozszerzona practice</h1>
+<p>The following are original examination-style exercises, not verified historical CKE questions.</p>
+<h2>Zadanie 1 [M] — 2 pkt</h2>
+<p>Rozwiąż równanie:</p>
+<p><span data-tex="9^x-10\cdot3^x+9=0">\[
+9^x-10\cdot3^x+9=0
+\]</span></p>
+<h2>Zadanie 2 [M] — 3 pkt</h2>
+<p>Rozwiąż nierówność:</p>
+<p><span data-tex="\log_{\frac12}(x^2-4)\geq-3">\[
+\log_{\frac12}(x^2-4)\geq-3
+\]</span></p>
+<p>Uwzględnij dziedzinę.</p>
+<h2>Zadanie 3 [M] — 4 pkt</h2>
+<p>Wyznacz wszystkie wartości parametru <span data-tex="m">\(m\)</span>, dla których równanie:</p>
+<p><span data-tex="4^x-(m+3)2^x+2m=0">\[
+4^x-(m+3)2^x+2m=0
+\]</span></p>
+<p>ma dwa różne rozwiązania rzeczywiste.</p>
+<h2>Zadanie 4 [M] — 3 pkt</h2>
+<p>Pewna wielkość zwiększa się każdego roku o 25%.</p>
+<p>Oblicz najmniejszą całkowitą liczbę lat, po której jej wartość będzie co najmniej trzykrotnie większa od wartości początkowej.</p>
+<h2>Zadanie 5 [F] — 3 pkt</h2>
+<p>Początkowa aktywność próbki promieniotwórczej wynosiła 1 600 Bq.</p>
+<p>Po 12 godzinach aktywność wynosiła 200 Bq.</p>
+<p>Oblicz okres połowicznego rozpadu oraz aktywność próbki po 20 godzinach od rozpoczęcia pomiaru.</p>
+<h2>Zadanie 6 [F] — 3 pkt</h2>
+<p>Na wykresie przedstawiono zależność liczby jąder promieniotwórczych od czasu.</p>
+<p>Wyznacz:</p>
+<p>a) Okres połowicznego rozpadu.</p>
+<p>b) Liczbę jąder, które uległy rozpadowi w ciągu pierwszych sześciu dni.</p>
+<p>c) Procent początkowej liczby jąder pozostałych po ośmiu dniach.</p>
+<h2>Answer verification</h2>
+<p>{#each [{n:1,a:"x = 0 lub x = 2."},{n:2,a:"x ∈ [−2√3, −2) ∪ (2, 2√3]."},{n:3,a:"m &gt; 0. Wyróżnik Δ = (m−1)²+8 &gt; 0, suma pierwiastków m+3 &gt; 0, iloczyn 2m &gt; 0."},{n:4,a:"5 lat, ponieważ 1,25⁴ &lt; 3, natomiast 1,25⁵ &gt; 3."},{n:5,a:"T = 4 h. Aktywność po 20 h: 50 Bq."},{n:6,a:"T = 2 dni; rozpadło się 700 000 jąder; pozostało 6,25%."}] as item}
+&lt;row align="center"&gt;
+&lt;text weight="medium"&gt;Zadanie {item.n}&lt;/text&gt;
+&lt;spacer/&gt;
+&lt;popover&gt;
+&lt;popover-trigger&gt;&lt;button variant="outline" size="sm"&gt;Reveal answer&lt;/button&gt;&lt;/popover-trigger&gt;
+&lt;popover-content&gt;{item.a}&lt;/popover-content&gt;
+&lt;/popover&gt;
+&lt;/row&gt;
+{/each}</p>
+<hr/>
+<h1>Part V — Mastery assessment</h1>
+<p>{@body const skills8=["Exponential function properties","Logarithmic function properties","Graph transformations","Exponential substitution","Exponential inequalities","Logarithmic equations and domains","Logarithmic inequalities","Parameter-dependent equations","Compound percentage growth","Radioactive decay and half-life","Radioactive activity","Exponential attenuation","Linearization of experimental data"]}
+{@body const [done8,setDone8]=DIL.useState([])}</p>
+<h2>AES curriculum progress</h2>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Progress</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mathematical foundations</td>
+<td>8/10 modules</td>
+</tr>
+<tr>
+<td>Mechanics and geometry</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Advanced mathematics and physical systems</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Full examination simulations</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<p>Historical CKE questions were not verified for this lesson. Natural exponential decay, RC circuits and experimental linearization include supplementary material; the exhaustive official curriculum audit remains outstanding.</p>
+<h1>Next lesson</h1>
+<p><strong>Lesson 9 — Trigonometry [MF]</strong></p>
+<p>We will cover the unit circle, radians, sine, cosine, tangent, trigonometric identities, reduction formulas, addition formulas, double angles, trigonometric equations and inequalities, the sine and cosine rules, oscillations and the decomposition of physical forces.</p>
+<p>&lt;AsyncImageGroup query={["unit circle trigonometry sine cosine radians labeled mathematical diagram","sine cosine waves unit circle relationship mathematical visualization","inclined plane physics force components trigonometry diagram"]} aspectRatio="4:3" layout="bento"/&gt;</p>
+<p>Trigonometry is the mathematical foundation of waves, rotations, optics, electromagnetism and two-dimensional mechanics.</p>

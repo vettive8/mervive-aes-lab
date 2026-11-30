@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "curriculum",
+    "pl": "Program nauki",
+    "en": "Curriculum"
+  },
+  {
+    "slug": "lesson-1",
+    "pl": "Lekcja 1 · Podstawowa budowa materii",
+    "en": "Lesson 1 · The fundamental structure of matter"
+  },
+  {
+    "slug": "lesson-2",
+    "pl": "Lekcja 2 · Konfiguracja elektronowa i układ okresowy",
+    "en": "Lesson 2 · Electronic structure and the periodic table"
+  },
+  {
+    "slug": "lesson-3",
+    "pl": "Lekcja 3 · Wiązania chemiczne i oddziaływania międzycząsteczkowe",
+    "en": "Lesson 3 · Chemical bonds and molecular interactions"
+  },
+  {
+    "slug": "lesson-4",
+    "pl": "Lekcja 4 · Reakcje chemiczne, mol i stechiometria",
+    "en": "Lesson 4 · Chemical reactions, the mole and stoichiometry"
+  },
+  {
+    "slug": "lesson-5",
+    "pl": "Lekcja 5 · Roztwory, stężenia, dyfuzja i osmoza",
+    "en": "Lesson 5 · Solutions, concentrations, diffusion and osmosis"
+  },
+  {
+    "slug": "lesson-6",
+    "pl": "Lekcja 6 · Kwasy, zasady, sole, pH i układy buforowe",
+    "en": "Lesson 6 · Acids, bases, salts, pH and biological buffer systems"
+  },
+  {
+    "slug": "lesson-7",
+    "pl": "Lekcja 7 · Termodynamika, kinetyka, równowaga chemiczna i energetyka organizmów",
+    "en": "Lesson 7 · Thermodynamics, kinetics, equilibrium and biological energy"
+  },
+  {
+    "slug": "lesson-8",
+    "pl": "Lekcja 8 · Chemia nieorganiczna — tlenki, wodorotlenki, kwasy, sole i analiza jakościowa",
+    "en": "Lesson 8 · Inorganic chemistry"
+  },
+  {
+    "slug": "lesson-9",
+    "pl": "Lekcja 9 · Reakcje utleniania-redukcji i elektrochemia",
+    "en": "Lesson 9 · Oxidation, reduction and electrochemistry"
+  },
+  {
+    "slug": "lesson-10",
+    "pl": "Lekcja 10 · Chemia organiczna — węgiel, węglowodory i różnorodność cząsteczek",
+    "en": "Lesson 10 · Organic chemistry — carbon, hydrocarbons and molecular diversity"
+  },
+  {
+    "slug": "lesson-11",
+    "pl": "Lekcja 11 · Grupy funkcyjne i reakcje związków organicznych",
+    "en": "Lesson 11 · Organic functional groups and chemical reactions"
+  },
+  {
+    "slug": "lesson-12",
+    "pl": "Lekcja 12 · Biochemia — węglowodany, lipidy i białka",
+    "en": "Lesson 12 · Biochemistry — carbohydrates, lipids and proteins"
+  },
+  {
+    "slug": "lesson-13",
+    "pl": "Lekcja 13 · Kwasy nukleinowe, DNA, RNA i informacja biologiczna",
+    "en": "Lesson 13 · Nucleic acids, DNA, RNA and biological information"
+  },
+  {
+    "slug": "lesson-14",
+    "pl": "Lekcja 14 · Biologia komórki",
+    "en": "Lesson 14 · Cell biology"
+  },
+  {
+    "slug": "lesson-15",
+    "pl": "Lekcja 15 · Enzymy, metabolizm i regulacja komórkowa",
+    "en": "Lesson 15 · Enzymes, metabolism and cellular regulation"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "curriculum",
+    "pl": "Program nauki",
+    "en": "Curriculum"
+  },
+  {
+    "slug": "lesson-1",
+    "pl": "Lekcja 1 · Liczby, pomiary i matematyczny opis rzeczywistości",
+    "en": "Lesson 1 · Numbers, measurement and the mathematical description of reality"
+  },
+  {
+    "slug": "lesson-2",
+    "pl": "Lekcja 2 · Potęgi, pierwiastki, logarytmy i zależności wykładnicze",
+    "en": "Lesson 2 · Powers, roots, logarithms and exponential relationships"
+  },
+  {
+    "slug": "lesson-3",
+    "pl": "Lekcja 3 · Algebra i modelowanie matematyczne",
+    "en": "Lesson 3 · Algebra and mathematical modelling"
+  },
+  {
+    "slug": "lesson-4",
+    "pl": "Lekcja 4 · Równania, nierówności i układy równań",
+    "en": "Lesson 4 · Equations, inequalities and systems of equations"
+  },
+  {
+    "slug": "lesson-5",
+    "pl": "Lekcja 5 · Funkcje, dziedziny i wykresy",
+    "en": "Lesson 5 · Functions, domains and graphs"
+  },
+  {
+    "slug": "lesson-6",
+    "pl": "Lekcja 6 · Funkcje liniowe i kwadratowe",
+    "en": "Lesson 6 · Linear and quadratic functions"
+  },
+  {
+    "slug": "lesson-7",
+    "pl": "Lekcja 7 · Funkcje wielomianowe i wymierne",
+    "en": "Lesson 7 · Polynomial and rational functions"
+  },
+  {
+    "slug": "lesson-8",
+    "pl": "Lekcja 8 · Zaawansowane funkcje wykładnicze i logarytmiczne",
+    "en": "Lesson 8 · Advanced exponential and logarithmic functions"
+  },
+  {
+    "slug": "lesson-9",
+    "pl": "Lekcja 9 · Trygonometria (fragment)",
+    "en": "Lesson 9 · Trigonometry (partial)"
+  },
+  {
+    "slug": "lesson-10",
+    "pl": "Lekcja 10 · Wektory i układy współrzędnych",
+    "en": "Lesson 10 · Vectors and coordinate systems"
+  },
+  {
+    "slug": "lesson-11",
+    "pl": "Lekcja 11 · Kinematyka — matematyczny opis ruchu",
+    "en": "Lesson 11 · Kinematics — the mathematics of motion"
+  },
+  {
+    "slug": "lesson-12",
+    "pl": "Lekcja 12 · Dynamika i zasady dynamiki Newtona",
+    "en": "Lesson 12 · Dynamics and Newton's laws"
+  },
+  {
+    "slug": "lesson-13",
+    "pl": "Lekcja 13 · Praca, energia, moc i pęd",
+    "en": "Lesson 13 · Work, energy, power and momentum"
+  },
+  {
+    "slug": "lesson-14",
+    "pl": "Lekcja 14 · Planimetria",
+    "en": "Lesson 14 · Plane geometry (Planimetria)"
+  },
+  {
+    "slug": "lesson-15",
+    "pl": "Lekcja 15 · Geometria analityczna",
+    "en": "Lesson 15 · Analytical geometry"
+  },
+  {
+    "slug": "lesson-16",
+    "pl": "Lekcja 16 · Stereometria",
+    "en": "Lesson 16 · Spatial geometry (Stereometria)"
+  },
+  {
+    "slug": "lesson-17",
+    "pl": "Lekcja 17 · Ruch po okręgu i dynamika bryły sztywnej",
+    "en": "Lesson 17 · Circular motion and rotational dynamics"
+  }
+]

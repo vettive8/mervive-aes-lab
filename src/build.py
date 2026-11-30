@@ -13,6 +13,10 @@ def href(p):return '/aes/'+p
 def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
+track_rows={'science/':ROWS}
+for route,_,_ in tracks[1:]:
+    track_rows[route]=json.loads((ROOT/'lessons'/route/'index.json').read_text('utf8'))
+
 def page(path,title,content,math=False):
     p=OUT/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
     extras='<link rel="stylesheet" href="/aes/katex/katex.min.css"><script defer src="/aes/katex/katex.min.js"></script><script defer src="/aes/katex/auto-render.min.js"></script><script defer src="/aes/math.js"></script>' if math else ''
@@ -20,8 +24,8 @@ def page(path,title,content,math=False):
     for route, pl, en in tracks:
         current = ' aria-current="page"' if path == route else ''
         links.append(f'<a href="{href(route)}"{current}>{bi(pl,en)}</a>')
-        if route == 'science/' and path.startswith(route):
-            for row in ROWS:
+        if path.startswith(route):
+            for row in track_rows[route]:
                 entry = route + row['slug'] + '/'
                 current = ' aria-current="page"' if entry.rstrip('/') == path.rstrip('/') else ''
                 links.append(f'<a class="lesson-link" href="{href(entry)}"{current}>{bi(row["pl"],row["en"])}</a>')
@@ -35,23 +39,25 @@ def page(path,title,content,math=False):
 <script src="/aes/reader.js"></script></body></html>""",'utf8')
 page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the extended Matura. Start with the four-subject curriculum.')+'</p>'+directories)
 for path,pl,en in tracks:
-    material=''.join(card('science/'+r['slug']+'/',r['pl'],r['en']) for r in ROWS) if path=='science/' else '<p>'+bi('Ta ścieżka czeka na pierwsze lekcje.','The first lessons for this track are pending.')+'</p>'+card(*tracks[0])
+    rows=track_rows[path]
+    material=''.join(card(path+r['slug']+'/',r['pl'],r['en']) for r in rows)
     page(path,pl,'<h1>'+bi(pl,en)+'</h1>'+material)
-for i,r in enumerate(ROWS):
-    slug=r['slug'];content=(ROOT/'lessons'/f'{slug}.html').read_text('utf8')
-    content=localize(content,translations)
-    if slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
-    if slug in {f'lesson-{n}' for n in range(8,80)}:
-        content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
-    nav=''
-    for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
-        if 0<=n<len(ROWS):nav+=card('science/'+ROWS[n]['slug']+'/',pl+' · '+ROWS[n]['pl'],en+' · '+ROWS[n]['en'])
-    prompt=r['prompt'].strip()
-    prompt_html=''
-    if prompt and prompt.casefold() != 'n':
-        prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
-    body=card('science/','Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
-    page('science/'+slug,r['pl'],body,True)
+    directory=ROOT/'lessons' if path=='science/' else ROOT/'lessons'/path
+    for i,r in enumerate(rows):
+        slug=r['slug'];content=(directory/f'{slug}.html').read_text('utf8')
+        content=localize(content,translations)
+        if path=='science/' and slug in ('lesson-2','lesson-3','lesson-4','lesson-5','lesson-7'): content=diagrams(content)+'<script defer src="/aes/diagrams.js"></script>'
+        if path=='science/' and slug in {f'lesson-{n}' for n in range(8,80)}:
+            content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
+        nav=''
+        for n,pl,en in [(i-1,'← Wstecz','← Previous'),(i+1,'Dalej →','Next →')]:
+            if 0<=n<len(rows):nav+=card(path+rows[n]['slug']+'/',pl+' · '+rows[n]['pl'],en+' · '+rows[n]['en'])
+        prompt=r.get('prompt','').strip()
+        prompt_html=''
+        if prompt and prompt.casefold() != 'n':
+            prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
+        body=card(path,'Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
+        page(path+slug,r['pl'],body,True)
 for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js']:shutil.copy(ROOT/'src'/name,OUT/name)
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
