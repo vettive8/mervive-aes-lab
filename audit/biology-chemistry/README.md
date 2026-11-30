@@ -4,9 +4,9 @@ The [requirement-by-requirement register](requirements.csv) maps 682 detailed re
 
 | Subject | Covered | Partial | Unverified | Total |
 |---|---:|---:|---:|---:|
-| Biology | 66 | 12 | 343 | 421 |
-| Chemistry | 30 | 15 | 216 | 261 |
-| Both | 96 | 27 | 559 | 682 |
+| Biology | 78 | 0 | 343 | 421 |
+| Chemistry | 42 | 3 | 216 | 261 |
+| Both | 120 | 3 | 559 | 682 |
 
 **Covered** means the reviewer identified written teaching or a worked example addressing the requirement. **Partial** means that the reviewer located relevant teaching and identified a clause or task that still needs evidence. **Unverified** means the reviewer has yet to confirm the full outcome against the text. An unverified row may already have full coverage elsewhere in the course. Reader links open the lesson. Source links preserve the revision reviewed.
 
@@ -30,3 +30,7 @@ The [requirement-by-requirement register](requirements.csv) maps 682 detailed re
 The numbers describe verification of the reader. A written investigation can teach the reasoning behind an experiment. A requirement asking pupils to carry it out also needs practical work. For instance, Lesson 8 explains the predicted change in mass on heating gypsum. A learner still needs to record observations and compare them with that prediction. Whole-course general objectives, recommended investigations and performance on unseen papers need separate assessment. No exam score is inferred from this register.
 
 The official basis is Annex 4 of the 2012 curriculum and CKE's Formuła 2015 materials. The register follows the project's transcriptions. Check the original when a symbol or subscript in the transcription is ambiguous. [Official curriculum](https://api.sejm.gov.pl/eli/acts/DU/2012/977/text/O/D20120977.pdf) · [CKE Formuła 2015](https://bip.cke.gov.pl/artykul/211/1658/egzamin-maturalny-w-formule-2015) · [Extended register](https://github.com/vettive8/mervive-learn/blob/7fd928b15ad174e65a2084bd4ecd295cb14b77a0/course/biology-chemistry/requirements-extended.csv) · [Foundation register](https://github.com/vettive8/mervive-learn/blob/7fd928b15ad174e65a2084bd4ecd295cb14b77a0/course/biology-chemistry/requirements-foundations.csv)
+
+## Review of the 27 previously partial outcomes
+
+Twenty-four now have evidence of written coverage. The updated register links each reviewed row to its source revision. Three chemistry outcomes still require a learner to perform and record an investigation in Lesson 8: classifying an oxide, testing quartz properties and checking gypsum mass loss. The reader supplies the tasks. Use a student observation record to assess practical performance. These results describe the source reader; verify the public pages after publication.
