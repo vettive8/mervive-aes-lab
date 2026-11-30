@@ -89,7 +89,7 @@
   "AES — Lesson 4/170": "AES Superior Lesson 4 / 170",
   "AES — Lesson 5/170": "AES Superior Lesson 5 / 170",
   "AES — Lesson 6/170": "AES Superior Lesson 6 / 170",
-  "AES — Progress": "AES Progress",
+  "AES — Progress": "AES — Postęp nauki",
   "Absolute and relative uncertainty": "Bezwzględna i względna niepewność",
   "Absolute value": "Wartość bezwzględna",
   "Absolute-value equations": "Równania wartości Absolutevalue",
@@ -4599,7 +4599,7 @@
   "Part IV — Actual historical CKE examination": "Część IV Rzeczywiste historyczne badanie CKE",
   "Part VII — Interactive circular motion laboratory": "Część VII Interaktywne okrągłe laboratorium ruchu",
   "Part VII — Interactive energy laboratory": "Część VII Interaktywne laboratorium energetyczne",
-  "Part VIII — Formula sheet": "Część VIII Wzór arkusza",
+  "Part VIII — Formula sheet": "Część VIII — Karta wzorów",
   "Perfectly inelastic collision": "Całkowicie nieelastyczne zderzenie",
   "Piłka o masie 0,4 kg porusza się w kierunku ściany z szybkością 12 m/s. Po odbiciu porusza się przeciwnie z szybkością 8 m/s.": {
     "pl": "Piłka o masie 0,4 kg porusza się w kierunku ściany z szybkością 12 m/s. Po odbiciu porusza się przeciwnie z szybkością 8 m/s.",
@@ -5098,8 +5098,8 @@
     "en": "Weight of balls"
   },
   "Mass / Masa": {
-    "pl": "Mass / Masa",
-    "en": "Mass / Mass"
+    "en": "Mass",
+    "pl": "Masa"
   },
   "Matter is not microscopically stationary. Atoms vibrate, molecules rotate and particles move through space, exchanging energy through interactions.": "Materia nie jest mikroskopowa stacjonarna. Atomy wibrują, molekuły obracają się i cząstki przemieszczają się w przestrzeni, wymieniając energię poprzez interakcje.",
   "May 2019 examination — complete paper, pages 10–11": "Maj 2019 egzamin do pełnego papieru, strony 10 do 11",
@@ -8940,7 +8940,7 @@
   "Empirical and molecular formula calculations": "Obliczenia wzoru empirycznego i molekularnego",
   "Empirical formula": "Wzór empiryczny",
   "Energia dysocjacji wiązania": "Energia dysocjacji wiązania",
-  "Entire integrated curriculum": "Całość zintegrowanego programu nauczania",
+  "Entire integrated curriculum": "Cały program zintegrowany",
   "Equilibrium bond length": "Długość wiązania wyrównawczego",
   "Exam 1 — 16 May 2022, task 2 (1 point)": "Egzamin 16 maja 2022 r., zadanie 2 (1 punkt)",
   "Exam 1 — Chemistry, 10 June 2019, Formuła 2015, task 2 (1 point)": {
@@ -8991,7 +8991,10 @@
   "Hydrated Na⁺": "Nawodniony Na",
   "Hydration": "Nawodnienie",
   "Hydrogen bond": "Wiązanie wodoru",
-  "Hydrogen bonding": "Złącza wodorowe",
+  "Hydrogen bonding": {
+    "en": "Hydrogen bonding",
+    "pl": "Wiązania wodorowe"
+  },
   "Hydrogen from combustion": "Wodór ze spalania",
   "Hydrogen-bond acceptor": "Akcesoria do wiązania wodorowego",
   "Hydrogen-bond donor": "Dawca obligacji wodorowych",
@@ -10604,7 +10607,10 @@
   "We will investigate how biological and chemical systems resist changes in pH and how acid–base reactions can be used to determine unknown concentrations experimentally.": "Zbadamy, w jaki sposób systemy biologiczne i chemiczne opierają się zmianom pH i jak kwaśne reakcje bazowe mogą być stosowane do określenia nieznanych stężeń doświadczalnie.",
   "We will investigate how much energy chemical reactions release or absorb, why breaking bonds requires energy and how living organisms couple energetically favourable reactions to processes requiring energy.": "Zbadamy, jak wiele reakcji chemicznych energii uwalniać lub absorbować, dlaczego łamanie więzi wymaga energii i jak żywe organizmy łączą energetycznie korzystne reakcje na procesy wymagające energii.",
   "We will now combine thermochemistry, kinetics and stoichiometry to predict the final composition of reversible chemical systems.": "Teraz połączymy termochemię, kinetykę i stechiometrię, aby przewidzieć ostateczny skład odwracalnych systemów chemicznych.",
-  "Weak acid approximation": "Niewielkie zbliżanie kwasu",
+  "Weak acid approximation": {
+    "en": "Weak acid approximation",
+    "pl": "Przybliżenie dla słabego kwasu"
+  },
   "Weak acid — HA": "Słabe kwas CHIHA",
   "Weak base approximation": "Niewielkie zbliżenie podstawy",
   "Weak electrolyte": "Słabe elektrolity",
@@ -12469,8 +12475,8 @@
     "en": "Determine the directional coefficient of the calibration line, concentration of the substance and expected absorbance after twice dilution."
   },
   "Wzór półstrukturalny": {
-    "pl": "Wzór półstrukturalny",
-    "en": "Semi-structured formula"
+    "en": "Condensed structural formula",
+    "pl": "Wzór półstrukturalny"
   },
   "Wzór sumaryczny": "Wzor sumaryczny",
   "Wzór sumaryczny: C₅H₁₀.": "Wzor sumaryczny: C",
@@ -12624,7 +12630,10 @@
     "en": "Compliance with the Marker's Rule"
   },
   "Zidentyfikuj kationy i zapisz równania reakcji strącania.": "Określone kwoty i dane dotyczące reaktorów strączkowych.",
-  "Związek": "Zwiazek",
+  "Związek": {
+    "en": "Compound",
+    "pl": "Związek"
+  },
   "Związek I": "Zwiazek I",
   "Związek I zawiera grupę karboksylową. Łańcuch główny zawiera cztery atomy węgla, w tym atom węgla grupy karboksylowej. Podstawniki metylowe znajdują się przy atomach 2 i 3.": {
     "pl": "Związek I zawiera grupę karboksylową. Łańcuch główny zawiera cztery atomy węgla, w tym atom węgla grupy karboksylowej. Podstawniki metylowe znajdują się przy atomach 2 i 3.",
@@ -12830,7 +12839,10 @@
   "1. What is the general formula of an acyclic saturated monohalogen derivative?": "1. Jaki jest ogólny wzór alifatycznej nasyconej pochodnej monohalogenu?",
   "10. What is the major product of ordinary HBr addition to propene?": "10. Jaki jest główny produkt zwykłego HBr dodatek do propen?",
   "10. What organic product forms when bromoethane reacts with aqueous KOH?": "10. Jakie organiczne formy produktu, gdy bromoetan reaguje z wodnym KOH?",
-  "100% in all four subjects": "100% u wszystkich czterech pacjentów",
+  "100% in all four subjects": {
+    "en": "100% in all four subjects",
+    "pl": "100% z każdego z czterech przedmiotów"
+  },
   "11. What organic product forms when bromoethane reacts with hot ethanolic KOH?": "11. Jakie organiczne formy produktów, gdy bromoetan reaguje z gorącym etanolem KOH?",
   "11. Why does benzene favour substitution over ordinary electrophilic addition?": "11. Dlaczego benzen preferuje substytucję zamiast zwykłego dodatku elektrofilowego?",
   "12. Which substitution mechanism contains a carbocation?": "12. Który mechanizm substytucyjny zawiera karbokację?",
@@ -12970,7 +12982,7 @@
   "Chlorofluorowęglowodór": "Chlorofluoroglowodór",
   "ClCH₂CH₂Cl": "CLCH RRRR",
   "Co decyduje o rzędowości fluorowcoalkanu?": "Co decyduje o różności fluorowcoalkanu?",
-  "Competency checklist": "Lista kontrolna kompetencji",
+  "Competency checklist": "Lista umiejętności",
   "Complete hydrolysis of 0.685 g of a saturated acyclic monobrominated hydrocarbon produces 0.940 g of AgBr.": "Kompletna hydroliza 0,685 g nasyconego, wielopierścieniowego węglowodorów o liczbie atomów węgla 0,940 g.",
   "Concentration": "Stężenie",
   "Connect organic mechanisms to enzyme catalysis. [B]": "Podłącz mechanizmy organiczne do analizy enzymatycznej [B]",
@@ -12982,8 +12994,14 @@
   "Constitutional isomerism and stereochemistry": "Izomeryzm konstytucyjny i stereochemia",
   "Counting substitution positions and isomers": "Liczenie pozycji substytucyjnych i izomerów",
   "Cumulative interdisciplinary connections": "Łączne połączenia interdyscyplinarne",
-  "Cumulative revision": "Łączna zmiana",
-  "Current application": "Bieżąca aplikacja",
+  "Cumulative revision": {
+    "en": "Cumulative revision",
+    "pl": "Powtórka z poprzednich lekcji"
+  },
+  "Current application": {
+    "en": "Current application",
+    "pl": "Zastosowanie w tej lekcji"
+  },
   "Current stage": "Obecny etap",
   "Curriculum presentation and demonstrated mastery remain separate measurements.": "Prezentacja programów nauczania i wykazane opanowanie pozostają oddzielnymi pomiarami.",
   "Czy enzym zmienia stałą równowagi?": {
@@ -13068,7 +13086,10 @@
   "Etap determinujący szybkość": "Estup determinacji szybkoci",
   "Etap elementarny": "Etap elementarny",
   "Ethanolic solution": "Roztwór etanolowy",
-  "Examination objective": "Cel badania",
+  "Examination objective": {
+    "en": "Examination objective",
+    "pl": "Cel egzaminacyjny"
+  },
   "Experiment": "Eksperyment",
   "Explain carbon–halogen bond polarization. / Wyjaśniam polaryzację wiązania C–X.": "Wyjaśnij polaryzację wiązania węglowego z halogenem. / Wyjaśniam polaryzację widzenia C.",
   "Explain radical halogenation. / Wyjaśniam halogenowanie rodnikowe.": "Wyjaśnij radykalny chlorowcowanie. / Wyjaśniam halogenowanie rodnikowe.",
@@ -13201,7 +13222,10 @@
   "Lessons 1–71": "Lekcje 1 kwartał 71",
   "Lessons 72–90": "Lekcje 72-90",
   "Lessons 91–112": "Lekcje 91 Pytania 112",
-  "Lessons presented": "Przedstawione wnioski",
+  "Lessons presented": {
+    "en": "Lessons presented",
+    "pl": "Liczba przedstawionych lekcji"
+  },
   "Matura core: 0/13": "Rdzeń Matura: 0 / 13",
   "Matura-oriented practice: 0/17": "Praktyka maturalna: 0 / 17",
   "Mechanizmy reakcji organicznych": "Mechanizmy reakcji organiczni",
@@ -13266,13 +13290,13 @@
   "Oryginalny arkusz CKE — PDF": "oryginalny Arkusz CKE PDF",
   "Oznaczenie": "OznaczenieCity in Germany",
   "Ozone depletion": "Uzupełnienie ozonu",
-  "Part III — Active recall and cumulative revision": "Część III Usprawnienie Odzyskiwanie i skumulowana rewizja",
-  "Part IV — Verified historical Matura questions": "Część IV Zweryfikowane pytania historyczne Matura",
-  "Part IX — English–Polish terminology": "Część IX: Angielski - polska terminologia",
-  "Part V — Original integrated examination problems": "Część V Adresy Oryginalne problemy z badaniem zintegrowanym",
-  "Part VI — Worked solutions and scoring criteria": "Część VI Rozwiązania i kryteria oceny",
+  "Part III — Active recall and cumulative revision": "Część III — Pytania z pamięci i powtórka materiału",
+  "Part IV — Verified historical Matura questions": "Część IV — Zadania z poprzednich egzaminów maturalnych",
+  "Part IX — English–Polish terminology": "Część IX — Słownik angielsko-polski",
+  "Part V — Original integrated examination problems": "Część V — Autorskie zadania łączące przedmioty",
+  "Part VI — Worked solutions and scoring criteria": "Część VI — Rozwiązania zadań i kryteria oceniania",
   "Part VII — Interactive interdisciplinary laboratory": "Część VII Interaktywne laboratorium interdyscyplinarne",
-  "Part X — Examination requirement audit": "Część X Kontrola wymogu badania",
+  "Part X — Examination requirement audit": "Część X — Sprawdzenie wymagań egzaminacyjnych",
   "Pharmaceuticals, toxicity, biodegradation": "Farmaceutyki, toksyczność, biodegradacja",
   "Photochemical halogenation": "Chlorowodór fotochemiczny",
   "Photon absorption and bond cleavage": "Absorpcja fotonów i rozwarstwienie wiązań",
@@ -13389,7 +13413,10 @@
     "en": "Solve quantitative precision and youth problems. / I solve drop tasks and calculate performance."
   },
   "Stage IV": "Etap IV",
-  "Stage IV presented": "Przedstawiony etap IV",
+  "Stage IV presented": {
+    "en": "Stage IV presented",
+    "pl": "Przedstawione lekcje etapu IV"
+  },
   "Stage IV — Organic chemistry and molecular foundations": "Etap IV: Chemia organiczna i fundamenty molekularne",
   "Stage IX": "Etap IX",
   "Stage V": "Etap V",
@@ -13562,7 +13589,7 @@
   "kJ/mol": "kJ / mol",
   "mol/(dm³·s)": "mol / (dm ³ · s)",
   "organic reactions involve the redistribution of electrons, resulting in the breaking and formation of chemical bonds.": "reakcje organiczne obejmują redystrybucję elektronów, co prowadzi do zerwania i tworzenia związków chemicznych.",
-  "(CH₃)₂CHCHO": "CHO",
+  "(CH₃)₂CHCHO": "(CH₃)₂CHCHO",
   "- A1: izomer związku A, którego utlenienie daje B.": "- A1: izomer związku A, który prowadzi badanie daje B.",
   "- B1: izomer związku B, którego redukcja daje A.": "- B1: izomer związku B, który zwalnia daje A.",
   "- C1: izomer związku C, powstający podczas utleniania B.": "- C1: izomer związku C, Powszechne poddanie się utlenianiu B.",
@@ -13593,9 +13620,12 @@
   "9. How many moles of ethanol can form from one mole of glucose during fermentation?": "9. Ile moli etanolu może tworzyć się z jednego mola glukozy podczas fermentacji?",
   "A hypothetical biological system completely converts 0.25 mol of ethanol to acetate through the ADH and ALDH pathway.": "Hipotetyczny system biologiczny całkowicie przekształca 0,25 mol etanolu w octan poprzez szlak ADH i ALDH.",
   "ADH and ALDH": "ADH i ALDH",
-  "AES — Lesson 79/170": "AES Complimentary Lesson 79 / 170",
+  "AES — Lesson 79/170": "AES — Lekcja 79/170",
   "Alcohol oxidation states": "Stan utleniania alkoholu",
-  "Alcohol stereochemistry": "Chemia alkoholowa",
+  "Alcohol stereochemistry": {
+    "en": "Alcohol stereochemistry",
+    "pl": "Stereochemia alkoholi"
+  },
   "Answer before revealing the solution.": "Odpowiedź przed ujawnieniem rozwiązania.",
   "Arkusz ECHP-R0-100-2305.": "Arkusz ECHP- R0- 100- 2305.",
   "Assume:": "Załóżmy:",
@@ -13604,7 +13634,7 @@
     "en": "Authorial visualization of the change pattern from the CKE task."
   },
   "Balance the oxidation of ethanol to ethanal by dichromate(VI) ions in acidic solution using the half-equation method.": "Zrównoważyć utlenianie etanolu do etanolu przez jony dichromianu (VI) w roztworze kwasowym przy użyciu metody półrównania.",
-  "CH₃COOCH₂CH₃": "CHCOOCH RRRR",
+  "CH₃COOCH₂CH₃": "CH₃COOCH₂CH₃",
   "CKE — 15 maja 2023 r.": "CKE YY15 maj 2023 r.",
   "Calculate the amount of NADH produced and the formal amount of electrons transferred to the NAD⁺ molecules. Explain why a sustained supply of NAD⁺ is necessary.": "Oblicz ilość wytwarzanego NADH oraz formalną ilość elektronów przeniesionych do cząsteczek NAD. Wyjaśnij, dlaczego konieczne jest stałe dostarczanie NAD.",
   "Calculate the approximate pH and degree of dissociation of a phenol solution with an initial concentration of 0.10 mol/dm³.": "Obliczyć przybliżony pH i stopień dysocjacji roztworu fenolu o stężeniu początkowym 0,10 mol / dm ³.",
@@ -13637,7 +13667,10 @@
   "Fermentation and NAD⁺ regeneration": "Fermentacja i regeneracja NAD",
   "Fermentation yield and combustion stoichiometry": "Wydajność fermentacji i stochiometria spalania",
   "Four exercises, worth a combined six points.": "Cztery ćwiczenia, warte 6 punktów.",
-  "Haloalkane hydrolysis": "Hydroliza haloalkanowa",
+  "Haloalkane hydrolysis": {
+    "en": "Haloalkane hydrolysis",
+    "pl": "Hydroliza fluorowcopochodnych alkanów"
+  },
   "Hipotetyczny układ biologiczny całkowicie przekształca 0,25 mola etanolu w octan za pośrednictwem ADH i ALDH. Oblicz liczbę moli powstałego NADH i formalną liczbę moli elektronów przekazanych cząsteczkom NAD⁺. Wyjaśnij, dlaczego konieczna jest stała dostępność NAD⁺.": {
     "pl": "Hipotetyczny układ biologiczny całkowicie przekształca 0,25 mola etanolu w octan za pośrednictwem ADH i ALDH. Oblicz liczbę moli powstałego NADH i formalną liczbę moli elektronów przekazanych cząsteczkom NAD⁺. Wyjaśnij, dlaczego konieczna jest stała dostępność NAD⁺.",
     "en": "The hypothetical biological system completely transforms 0.25 moles of ethanol into acetate via ADH and AldH. Calculate the number of moles formed by NADH and the formal number of moles of electrons transmitted to NAD+ molecules. Explain why constant availability of NAD+ is necessary."
@@ -13680,12 +13713,18 @@
     "pl": "Oblicz przybliżone pH oraz stopień dysocjacji roztworu fenolu o stężeniu początkowym 0,10 mol/dm³ i stałej dysocjacji podanej powyżej.",
     "en": "Calculate the approximate pH and the degree of dissociation of the phenol solution at the initial concentration of 0,10 mol/dm3 and the constant dissociation given above."
   },
-  "Oficjalne zasady oceniania CKE — strony 25–28": "Oficialne zaasady ocenianiaCKE Budapestrony 25 Budapest28",
+  "Oficjalne zasady oceniania CKE — strony 25–28": {
+    "en": "Official CKE marking scheme — pages 25–28",
+    "pl": "Oficjalne zasady oceniania CKE — strony 25–28"
+  },
   "Określ typ oraz mechanizm reakcji 3, prowadzącej do powstania 2,4,6-tribromofenolu.": {
     "pl": "Określ typ oraz mechanizm reakcji 3, prowadzącej do powstania 2,4,6-tribromofenolu.",
     "en": "Specify the type and mechanism of reaction 3 leading to the formation of 2.4-tribromophenol."
   },
-  "Oryginalny arkusz CKE — strony 20–21": "oryginalny Arczusz CKE Wierzchołek 20 Sięg21",
+  "Oryginalny arkusz CKE — strony 20–21": {
+    "en": "Original CKE examination paper — pages 20–21",
+    "pl": "Oryginalny arkusz CKE — strony 20–21"
+  },
   "Ostatnie zadanie stanowi również przygotowanie do lekcji 80 i 81.": {
     "pl": "Ostatnie zadanie stanowi również przygotowanie do lekcji 80 i 81.",
     "en": "The last task is also to prepare for lessons 80 and 81."
@@ -13708,7 +13747,7 @@
   "The previous lesson examined carbon–halogen bonds. Replacing a halogen with a hydroxyl group introduces a new set of physical, chemical and biological properties.": "W poprzedniej lekcji zbadano wiązania węglowe z halogenem. Zastąpienie halogenu grupą hydroksylową wprowadza nowy zestaw właściwości fizycznych, chemicznych i biologicznych.",
   "Three unlabelled test tubes contain aqueous solutions of ethanol, glycerol and phenol, at concentrations sufficient to observe their characteristic reactions.": "Trzy nieoznakowane probówki zawierają roztwory wodne etanolu, glicerolu i fenolu, w stężeniach wystarczających do zaobserwowania ich charakterystycznych reakcji.",
   "Trzy nieoznaczone probówki zawierają wodne roztwory etanolu, glicerolu i fenolu o stężeniach umożliwiających zaobserwowanie reakcji charakterystycznych. Wybierz dwa odczynniki pozwalające zidentyfikować wszystkie substancje. Opisz obserwacje i wnioski.": "Trzy nieokreślone przesłanki wskazują, że inne roźne etanolu, glicerolu i fenolu stanowią zagrożenie dla środowiska naturalnego.",
-  "Use / Przyjmij:": "Użyj / Przyjmij:",
+  "Use / Przyjmij:": "Przyjmij:",
   "Uzgodnij równanie reakcji utleniania etanolu do etanalu przez jony dichromianowe(VI) w środowisku kwasowym, stosując metodę bilansu jonowo-elektronowego.": "Uzgodnej równinie reakcjii utleniania etanolu do etalu przez jeden dichromianowe (VI) w środku kwasowemu, stosując metodę bilansu jonowo-elektronowego.",
   "Vaporization and intermolecular forces": "Odparowywanie i siły międzymolekularne",
   "Wskaż związek, którego cząsteczki są chiralne, i uzasadnij odpowiedź na podstawie ich budowy.": "Włączanie, które częściowo są chiralne, i uzurpuje sobie sprawę na podstawie ich budowy.",
@@ -13738,7 +13777,10 @@
     "en": "Propose semi-structured patterns of three relationships:"
   },
   "[B] Cellular metabolism": "[B] Metabolizm komórkowy",
-  "[B] Enzyme catalysis": "[B] Kataliza enzymów",
+  "[B] Enzyme catalysis": {
+    "en": "[B] Enzyme catalysis",
+    "pl": "[B] Kataliza enzymatyczna"
+  },
   "[C] Lesson 78": "[C] Lekcja 78",
   "[C] Oxidation and reduction": "[C] Otlenianie i redukcja",
   "[M] Logarithms": "[M] Logarytmy",
@@ -13942,7 +13984,10 @@
   "Air resistance and terminal velocity": "Oporność powietrza i prędkość końcowa",
   "Al and Cu": "Al i Cu",
   "Alcohol nomenclature and classification": "Nazewnictwo i klasyfikacja alkoholu",
-  "Alcohol oxidation": "Otlenianie alkoholu",
+  "Alcohol oxidation": {
+    "en": "Alcohol oxidation",
+    "pl": "Utlenianie alkoholi"
+  },
   "Alcohols, phenols, aldehydes, ketones, carboxylic acids, esters, amines, amides and optical isomerism.": "Alkohole, fenole, aldehydy, ketony, kwasy karboksylowe, estry, aminy, amidy i izomeryzm optyczny.",
   "Algebra and functions": "Algebra i funkcje",
   "Algebra and modelling": "Algebra i modelowanie",
@@ -13993,7 +14038,7 @@
   "Biological information flow": "Przepływ informacji biologicznych",
   "Biuret and xanthoproteic tests": "Badania na obecność biuretu i ksantoproteiny",
   "Bok": "BokCity in New Jersey USA",
-  "Butan-2-ol": "Butano- 2- ol",
+  "Butan-2-ol": "Butan-2-ol",
   "C/ADV": "C / ADV",
   "C3, C4 and CAM photosynthesis": "Fotosynteza C3, C4 i CAM",
   "Calculate the horizontal and vertical components.": "Obliczyć składniki poziome i pionowe.",
@@ -14777,7 +14822,7 @@
   "Prisms": "Więzienia",
   "Process": "Proces",
   "Propan-1-ol": "Propan- 1- ol",
-  "Propan-2-ol": "Propan- 2- ol",
+  "Propan-2-ol": "Propan-2-ol",
   "Prosta przechodząca przez punkty:": "Prosta przechodząca przez punkty:",
   "Protein denaturation": "Denaturacja białka",
   "Protein-stabilizing interactions": "Interakcje stabilizujące białko",
@@ -18367,5 +18412,674 @@
   "Ćwiartka układu współrzędnych": {
     "pl": "Ćwiartka układu współrzędnych",
     "en": "A quarter of the coordinate system"
-  }
+  },
+  "(CH₃)₂CHCH₂OH": "(CH₃)₂CHCH₂OH",
+  "(CH₃)₂CHCOOH": "(CH₃)₂CHCOOH",
+  "(CH₃)₃COH": "(CH₃)₃COH",
+  ", expressed as a fraction from 0 to 1.": {
+    "en": ", expressed as a fraction from 0 to 1.",
+    "pl": "wyrażony jako ułamek od 0 do 1."
+  },
+  "- 1 point — all systematic names.": "– 1 pkt za podanie wszystkich nazw systematycznych.",
+  "- 1 point — complete oxidation classification.": "– 1 pkt za poprawne określenie wyniku łagodnego utleniania każdego z czterech alkoholi.",
+  "- 2 points — all four structures; 1 point for three correct structures without additional incorrect ones.": "– 2 pkt za cztery poprawne wzory strukturalne lub 1 pkt za trzy poprawne wzory bez dodatkowych błędnych wzorów.",
+  "- Carbonyl groups in glucose, fructose and metabolic intermediates.": {
+    "en": "- Carbonyl groups in glucose, fructose and metabolic intermediates.",
+    "pl": "- Grupy karbonylowe w glukozie, fruktozie i pośrednich produktach metabolizmu."
+  },
+  "- Carbonyl groups, structure and hybridization.": "- Grupy karbonylowe, struktura i hybrydyzacja.",
+  "- Claiming tertiary alcohols cannot undergo any oxidation.": {
+    "en": "- Claiming tertiary alcohols cannot undergo any oxidation.",
+    "pl": "- Twierdzenie, że alkohole trzeciorzędowe nie ulegają utlenianiu w żadnych warunkach."
+  },
+  "- Classifying alcohols by their total carbon count instead of the OH-bearing carbon.": {
+    "en": "- Classifying alcohols by their total carbon count instead of the OH-bearing carbon.",
+    "pl": "- Określanie rzędowości alkoholu na podstawie całkowitej liczby atomów węgla w cząsteczce zamiast liczby atomów węgla połączonych z atomem węgla grupy C–OH."
+  },
+  "- Confusing a deep-blue copper complex with a redox reaction.": {
+    "en": "- Confusing a deep-blue copper complex with a redox reaction.",
+    "pl": "- Mylenie powstania szafirowego kompleksu miedzi z reakcją redoks."
+  },
+  "- Confusing the hydroxyl group with the hydroxide ion.": {
+    "en": "- Confusing the hydroxyl group with the hydroxide ion.",
+    "pl": "- Mylenie grupy hydroksylowej z jonem wodorotlenkowym."
+  },
+  "- Describing conclusions instead of observable experimental changes.": "- Opisując wnioski zamiast obserwowalnych zmian eksperymentalnych.",
+  "- Forgetting excess hydroxide when preparing sodium phenoxide from chlorobenzene.": "- Zapominanie o nadmiarze wodorotlenku podczas przygotowywania fenoksydu sodu z chlorobenzenu.",
+  "- Formaldehyde, acetaldehyde and acetone.": "- Formaldehyd, acetaldehyd i aceton.",
+  "- Ignoring the requested molecular, ionic or structural equation format.": "- Ignorowanie żądanego formatu molekularnego, jonowego lub strukturalnego równania.",
+  "- Iodoform reaction.": "- Reakcja jodoformowa.",
+  "- Nomenclature and isomerism.": "- Nazewnictwo i izomeryzm.",
+  "- Nucleophilic addition.": {
+    "en": "- Nucleophilic addition.",
+    "pl": "- Addycja nukleofilowa."
+  },
+  "- Oxidation and reduction.": {
+    "en": "- Oxidation and reduction.",
+    "pl": "- Utlenianie i redukcja."
+  },
+  "- Predicting aldehydes from secondary alcohols.": {
+    "en": "- Predicting aldehydes from secondary alcohols.",
+    "pl": "- Wskazywanie aldehydów jako produktów utleniania alkoholi drugorzędowych."
+  },
+  "- Tollens', Trommer's and Fehling's tests.": "- Testy Tollensa, Trommera i Fehlinga.",
+  "- Verified historical CKE exercises and integrated quantitative problems.": "- Zweryfikowane ćwiczenia historyczne i zintegrowane problemy ilościowe.",
+  "0.100 mol/dm³": "0, 100 mol / dm ³",
+  "0/3 pts": "0/3 pkt",
+  "0/4 pts": "0/4 pkt",
+  "1. Acidity and logarithmic functions [C][M]": "1. Kwasowość i funkcje logarytmiczne [C] [M]",
+  "1. What distinguishes alcohols from phenols? / Czym różnią się alkohole od fenoli?": {
+    "en": "1. What distinguishes alcohols from phenols?",
+    "pl": "Czym różnią się alkohole od fenoli?"
+  },
+  "10. Gas formed during ethanol reaction with sodium? / Wydzielający się gaz?": {
+    "en": "10. Gas formed during ethanol reaction with sodium?",
+    "pl": "10. Jaki gaz wydziela się w reakcji etanolu z sodem?"
+  },
+  "11. Successive ethanol oxidation products? / Kolejne produkty utleniania etanolu?": {
+    "en": "11. Successive ethanol oxidation products?",
+    "pl": "Kolejne produkty utleniania etanolu?"
+  },
+  "12. Oxidation product of propan-2-ol? / Produkt utleniania?": {
+    "en": "12. Oxidation product of propan-2-ol?",
+    "pl": "12. Co powstaje podczas utleniania propan-2-olu?"
+  },
+  "13. Why do tertiary alcohols resist mild oxidation? / Dlaczego są odporne na łagodne utlenianie?": {
+    "en": "13. Why do tertiary alcohols resist mild oxidation?",
+    "pl": "Dlaczego są odporne na łagodne utlenianie?"
+  },
+  "14. Observation during CuO reduction? / Obserwacja redukcji CuO?": {
+    "en": "14. Observation during CuO reduction?",
+    "pl": "Obserwacja redukcji CuO?"
+  },
+  "15. High-temperature dehydration product of ethanol? / Produkt odwodnienia?": {
+    "en": "15. High-temperature dehydration product of ethanol?",
+    "pl": "15. Jaki jest produkt odwodnienia etanolu w wysokiej temperaturze?"
+  },
+  "16. How to distinguish ethanol from glycerol? / Jak je odróżnić?": {
+    "en": "16. How to distinguish ethanol from glycerol?",
+    "pl": "16. Jak doświadczalnie odróżnić etanol od glicerolu?"
+  },
+  "17. Why is phenol more acidic? / Dlaczego fenol jest mocniejszym kwasem?": {
+    "en": "17. Why is phenol more acidic?",
+    "pl": "Dlaczego fenol jest mocniejszym kwasem?"
+  },
+  "18. Phenol + NaOH products? / Produkty reakcji?": {
+    "en": "18. Phenol + NaOH products?",
+    "pl": "18. Jakie produkty powstają w reakcji fenolu z NaOH?"
+  },
+  "19. Phenol + bromine water observations? / Obserwacje?": {
+    "en": "19. Phenol + bromine water observations?",
+    "pl": "19. Co można zaobserwować po dodaniu wody bromowej do fenolu?"
+  },
+  "2-Methylpropan-1-ol": "2-Metylopropan-1-ol",
+  "2-Methylpropan-2-ol": "2-Metylopropan-2-ol",
+  "2-Methylpropanal": "2-Metylopropanal",
+  "2. Fermentation mass balance [B][C][M]": {
+    "en": "2. Fermentation mass balance [B][C][M]",
+    "pl": "2. Bilans masy podczas fermentacji [B][C][M]"
+  },
+  "2. General formula of saturated acyclic monohydric alcohols? / Wzór ogólny?": {
+    "en": "2. General formula of saturated acyclic monohydric alcohols?",
+    "pl": "2. Jaki jest wzór ogólny nasyconych, acyklicznych alkoholi monohydroksylowych?"
+  },
+  "20 questions": "20 pytań",
+  "20. Principal ethanol-oxidizing enzymes? / Główne enzymy utleniające etanol?": {
+    "en": "20. Principal ethanol-oxidizing enzymes?",
+    "pl": "Główne enzymy utleniające etanol?"
+  },
+  "3. What determines alcohol degree? / Co decyduje o rzędowości?": {
+    "en": "3. What determines alcohol degree?",
+    "pl": "Co decyduje o rzędowości?"
+  },
+  "4 exercises, 6 points": "4 ćwiczenia, 6 punktów",
+  "4. Number of alcohol constitutional isomers of C₄H₁₀O? / Liczba izomerów?": {
+    "en": "4. Number of alcohol constitutional isomers of C₄H₁₀O?",
+    "pl": "4. Ile izomerów konstytucyjnych o wzorze C₄H₁₀O należy do alkoholi?"
+  },
+  "5. Which is chiral? / Który jest chiralny?": {
+    "en": "5. Which is chiral?",
+    "pl": "Który jest chiralny?"
+  },
+  "500 g glukozy poddano fermentacji alkoholowej. Reakcji ulega 90% glukozy. Oblicz masę etanolu i objętość CO₂ w podanych warunkach.": {
+    "pl": "500 g glukozy poddano fermentacji alkoholowej. Reakcji ulega 90% glukozy. Oblicz masę etanolu i objętość CO₂ w podanych warunkach.",
+    "en": "500 g of glucose has been fermented with alcohol, and the reaction is 90% glucose. Calculate the ethanol weight and CO2 volume under the conditions stated."
+  },
+  "500 g of glucose undergoes alcoholic fermentation at 90% conversion. Calculate the ethanol mass and CO₂ volume at 273.15 K and 101.325 kPa.": "Fermentacji alkoholowej poddano 500 g glukozy. Przereagowało 90% jej początkowej ilości. Oblicz masę powstałego etanolu oraz objętość CO₂ w temperaturze 273,15 K i pod ciśnieniem 101,325 kPa.",
+  "6 punktów.": {
+    "en": "6 points.",
+    "pl": "6 punktów."
+  },
+  "6. Why do alcohols have high boiling points? / Dlaczego mają wysokie temperatury wrzenia?": {
+    "en": "6. Why do alcohols have high boiling points?",
+    "pl": "Dlaczego mają wysokie temperatury wrzenia?"
+  },
+  "7. Why does water solubility generally decrease with chain length? / Dlaczego maleje rozpuszczalność?": {
+    "en": "7. Why does water solubility generally decrease with chain length?",
+    "pl": "Dlaczego maleje rozpuszczalność?"
+  },
+  "8. Hydration product of propene? / Produkt hydratacji propenu?": {
+    "en": "8. Hydration product of propene?",
+    "pl": "Produkt hydratacji propenu?"
+  },
+  "9. Moles of ethanol per mole of fermented glucose? / Liczba moli etanolu?": {
+    "en": "9. Moles of ethanol per mole of fermented glucose?",
+    "pl": "9. Ile moli etanolu powstaje podczas fermentacji jednego mola glukozy?"
+  },
+  "91 lessons remaining": {
+    "en": "91 lessons remaining",
+    "pl": "Pozostało 91 lekcji"
+  },
+  "A hypothetical biological system completely converts 0.25 mol of ethanol to acetate through ADH and ALDH. Calculate the amount of NADH produced, the formal amount of electrons transferred and explain why NAD⁺ availability is necessary.": "W modelowym układzie biologicznym 0,25 mola etanolu ulega całkowitemu utlenieniu do octanu przy udziale enzymów ADH i ALDH. Oblicz liczbę moli powstałego NADH i liczbę moli przekazanych elektronów. Wyjaśnij, dlaczego dostępność NAD⁺ ma znaczenie.",
+  "A1 jest alkoholem pierwszorzędowym, B1 ketonem, a C1 kwasem karboksylowym.": {
+    "en": "A1 is a primary alcohol, B1 is a ketone and C1 is a carboxylic acid.",
+    "pl": "A1 jest alkoholem pierwszorzędowym, B1 ketonem, a C1 kwasem karboksylowym."
+  },
+  "ADH and ALDH.": "ADH i ALDH.",
+  "Accounting for 90% conversion:": "Po uwzględnieniu tego, że przereagowało 90% glukozy:",
+  "Acetaldehyde": "Aldehyd octowy",
+  "Acetate": "Acetat",
+  "Acid dissociation / Dysocjacja kwasowa": {
+    "en": "Acid dissociation",
+    "pl": "Dysocjacja kwasowa"
+  },
+  "Acidity": "Kwasowość",
+  "Active recall": {
+    "en": "Active recall",
+    "pl": "Pytania do samodzielnej powtórki"
+  },
+  "Advanced: 0/3": "Zagadnienia dodatkowe: 0/3",
+  "Alcohol dehydrogenase": "Dehydrogenaza alkoholowa",
+  "Alcoholic fermentation": "Fermentacja alkoholowa",
+  "Aldehyd": "Aldehyd",
+  "Aldehyd octowy, etanal": "Oktowy aldehyd, etanal",
+  "Aldehyde": "Aldehyd",
+  "Aldehyde dehydrogenase": "Dehydrogenaza aldehydu",
+  "Aldehydy i ketony": "Aldehydy i ketony",
+  "Alkohol drugorzędowy": "Alkohol drugorzędowy",
+  "Alkohol pierwszorzędowy": "Alkohol pierwszorzędy",
+  "Alkohol polihydroksylowy": "Alkohol polihydroksylowy",
+  "Alkohol trzeciorzędowy": "Alkohol trzeciordzeniowy",
+  "Alkoxide ion": "Jon alkoksydu",
+  "All answers and marking criteria are presented directly below. The scoring rules are proposed AES criteria.": "Poniżej podano rozwiązania i proponowane przez AES zasady przyznawania punktów.",
+  "Amount of substance / Liczba moli": {
+    "en": "Amount of substance",
+    "pl": "Liczba moli"
+  },
+  "Answer independently before reading the final column.": {
+    "en": "Answer independently before reading the final column.",
+    "pl": "Odpowiedz samodzielnie, a potem przeczytaj odpowiedź w ostatniej kolumnie."
+  },
+  "Answer — Odpowiedź": {
+    "en": "Answer — Odpowiedź",
+    "pl": "Odpowiedź"
+  },
+  "Balance organic redox equations. / Bilans redoks.": {
+    "en": "Balance organic redox equations.",
+    "pl": "Bilans redoks."
+  },
+  "Balance the oxidation of ethanol to ethanal by dichromate(VI) ions in acidic solution using half-equations.": "Uzgodnij równanie utleniania etanolu do etanalu przez jony dichromianowe(VI) w środowisku kwasowym, stosując bilans jonowo-elektronowy.",
+  "Because dissociation is small:": "Ponieważ stopień dysocjacji jest mały, można przyjąć:",
+  "Black becomes reddish-brown. / Zmiana barwy czarnej na czerwonobrunatną.": {
+    "en": "Black becomes reddish-brown.",
+    "pl": "Zmiana barwy czarnej na czerwonobrunatną."
+  },
+  "Blue precipitate remains / Niebieski osad pozostaje": "Niebieski osad nie rozpuszcza się.",
+  "Boiling point": "Punkt doładowania",
+  "Both sides have a total charge of +6.": "Suma ładunków po każdej stronie równania wynosi +6.",
+  "Bromine water": "Woda bromowa",
+  "Butan-1-ol": "Butan-1-ol",
+  "Butan-2-one": "Butan-2-on",
+  "Butanal": "Butanal",
+  "CH₃COCH₂CH₃": "CH₃COCH₂CH₃",
+  "Calculate the approximate pH and degree of dissociation of a phenol solution.": "Oblicz przybliżone pH i stopień dysocjacji roztworu fenolu.",
+  "Carbon neighbours of the OH-bearing carbon. / Liczba sąsiednich atomów węgla.": {
+    "en": "Carbon neighbours of the OH-bearing carbon.",
+    "pl": "Liczba sąsiednich atomów węgla."
+  },
+  "Carbonyl group": "Grupa karbonylowa",
+  "Chemia rozszerzona, Formuła 2015, 15 maja 2023 r.": {
+    "pl": "Chemia rozszerzona, Formuła 2015, 15 maja 2023 r.",
+    "en": "Extended Chemistry, Formula 2015, May 15, 2023."
+  },
+  "Chlorobenzen poddano działaniu nadmiaru wodnego NaOH w podwyższonej temperaturze i pod ciśnieniem, otrzymując X. Zakwaszenie HCl prowadzi do Y, który reaguje z wodą bromową, tworząc 2,4,6-tribromofenol.": {
+    "en": "Chlorobenzene was treated with excess aqueous NaOH at elevated temperature and pressure to give X. Acidification with HCl produces Y, which reacts with bromine water to form 2,4,6-tribromophenol.",
+    "pl": "Chlorobenzen poddano działaniu nadmiaru wodnego NaOH w podwyższonej temperaturze i pod ciśnieniem, otrzymując X. Zakwaszenie HCl prowadzi do Y, który reaguje z wodą bromową, tworząc 2,4,6-tribromofenol."
+  },
+  "Cofactor": "Kofaktor",
+  "Common examination errors": {
+    "en": "Common examination errors",
+    "pl": "Typowe błędy maturalne"
+  },
+  "Concept / Pojęcie": {
+    "en": "Concept",
+    "pl": "Pojęcie"
+  },
+  "Connect alcohol chemistry with metabolism. / Powiązania metaboliczne [ADV].": {
+    "en": "Connect alcohol chemistry with metabolism.",
+    "pl": "Powiązania metaboliczne [ADV]."
+  },
+  "Conversion": {
+    "en": "Conversion",
+    "pl": "Stopień przereagowania"
+  },
+  "Core: 0/17": "Zakres podstawowy lekcji: 0/17",
+  "Decolourization and white precipitate / Odbarwienie i biały osad": "Woda bromowa odbarwia się i powstaje biały osad.",
+  "Decolourization, white precipitate. / Odbarwienie, biały osad.": {
+    "en": "Decolourization, white precipitate.",
+    "pl": "Odbarwienie, biały osad."
+  },
+  "Deep-blue solution / Szafirowy roztwór": "Powstaje szafirowy roztwór.",
+  "Degree of dissociation / Stopień dysocjacji": {
+    "en": "Degree of dissociation",
+    "pl": "Stopień dysocjacji"
+  },
+  "Dehydratacja, odwodnienie": "Dehydratacja, odwodnienie",
+  "Dehydration": "Odwodnienie",
+  "Dehydrogenaza aldehydowa": "Dehydrogenaza aldehydowa",
+  "Dehydrogenaza alkoholowa": "Dehydrogenaza alkoholowa",
+  "Determine alcohol degree and OH count. / Rzędowość i liczba OH.": {
+    "en": "Determine alcohol degree and OH count.",
+    "pl": "Rzędowość i liczba OH."
+  },
+  "Dissociation": {
+    "en": "Dissociation",
+    "pl": "Stopień dysocjacji"
+  },
+  "Distinguish ethanol, glycerol and phenol. / Identyfikacja doświadczalna.": {
+    "en": "Distinguish ethanol, glycerol and phenol.",
+    "pl": "Identyfikacja doświadczalna."
+  },
+  "Dla związków A, B i C z poprzedniego zadania znajdź trzy izomery: A1 utleniający się do B, B1 redukujący się do A oraz C1 otrzymywany przez utlenianie B.": {
+    "en": "Find three isomers of compounds A, B and C from the preceding task: A1 is oxidised to B, B1 is reduced to A, and C1 is formed by oxidising B.",
+    "pl": "Dla związków A, B i C z poprzedniego zadania znajdź trzy izomery: A1 utleniający się do B, B1 redukujący się do A oraz C1 otrzymywany przez utlenianie B."
+  },
+  "Dopuszczalny jest również zapis drugiego równania z H⁺.": {
+    "en": "Writing the second equation with H⁺ is also acceptable.",
+    "pl": "Dopuszczalny jest również zapis drugiego równania z H⁺."
+  },
+  "Draw and name all four constitutional alcohol isomers of C₄H₁₀O. Identify which produce aldehydes, which produces a ketone and which resists mild oxidation.": "Narysuj i nazwij wszystkie cztery alkohole o wzorze sumarycznym C₄H₁₀O, które są izomerami konstytucyjnymi. Wskaż, które w warunkach łagodnego utleniania tworzą aldehydy, który tworzy keton, a który nie ulega tej reakcji.",
+  "Dwa alkohole pierwszorzędowe dają aldehydy: butanal i 2-metylopropanal. Alkohol drugorzędowy daje butan-2-on. Alkohol trzeciorzędowy nie ulega typowemu łagodnemu utlenianiu.": {
+    "pl": "Dwa alkohole pierwszorzędowe dają aldehydy: butanal i 2-metylopropanal. Alkohol drugorzędowy daje butan-2-on. Alkohol trzeciorzędowy nie ulega typowemu łagodnemu utlenianiu.",
+    "en": "Two primary alcohols give aldehydes: butanal and 2-methylpropanal. Secondary alcohol gives butan-2-one. Tertiary alcohol does not undergo typical mild oxidation."
+  },
+  "Each NAD⁺ accepts the equivalent of two electrons:": "Każdy jon NAD⁺ przyjmuje równoważnik dwóch elektronów:",
+  "Entire integrated curriculum 79/170": "Całość zintegrowanego programu nauczania 79 / 170",
+  "Estryfikacja": "Estryfikacja",
+  "Etanolan sodu": "Etanolan sodu",
+  "Ethanal, ethanoic acid. / Etanal, kwas etanowy.": {
+    "en": "Ethanal, ethanoic acid.",
+    "pl": "Etanal, kwas etanowy."
+  },
+  "Ethanol / Etanol": {
+    "en": "Ethanol",
+    "pl": "Etanol"
+  },
+  "Ethene / Eten": {
+    "en": "Ethene",
+    "pl": "Eten"
+  },
+  "Ethylene glycol": "Glikol etylenowy",
+  "Expected observations. Phenol is tested with bromine water; glycerol and ethanol with Cu(OH)₂.": "Przewidywane obserwacje przy dodaniu wody bromowej do fenolu oraz Cu(OH)₂ do próbek glicerolu i etanolu.",
+  "Explain hydrogen bonding and physical properties. / Właściwości fizyczne.": {
+    "en": "Explain hydrogen bonding and physical properties.",
+    "pl": "Właściwości fizyczne."
+  },
+  "Explain phenol acidity. / Kwasowość fenolu.": {
+    "en": "Explain phenol acidity.",
+    "pl": "Kwasowość fenolu."
+  },
+  "Explain phenol bromination. / Bromowanie fenolu.": {
+    "en": "Explain phenol bromination.",
+    "pl": "Bromowanie fenolu."
+  },
+  "Fermentacja alkoholowa": "Fermentacja alkoholowa",
+  "Fermentation yield": "Wydajność fermentacji",
+  "For very weak or dilute acids, water autoionization must be included. The interactive calculation below uses the idealized charge-balance equation:": {
+    "en": "For very weak or dilute acids, water autoionization must be included. The interactive calculation below uses the idealized charge-balance equation:",
+    "pl": "W przypadku bardzo słabych kwasów lub bardzo rozcieńczonych roztworów trzeba uwzględnić autodysocjację wody. Poniższy model obliczeniowy wykorzystuje równanie bilansu ładunków:"
+  },
+  "Formula / Wzór": {
+    "en": "Formula",
+    "pl": "Wzór"
+  },
+  "Fresh Cu(OH)₂; glycerol gives a deep-blue solution. / Glicerol daje szafirowy roztwór.": {
+    "en": "Fresh Cu(OH)₂; glycerol gives a deep-blue solution.",
+    "pl": "Dodać świeżo strącony Cu(OH)₂. Z glicerolem powstaje szafirowy roztwór."
+  },
+  "Gas volume / Objętość gazu": {
+    "en": "Gas volume",
+    "pl": "Objętość gazu"
+  },
+  "Glicerol": "Glicerol",
+  "Glikol etylenowy": "Glikol etylenowy",
+  "Glucose mass": "Masa glukozowa",
+  "Glycerol": "Glicerol",
+  "Grupa hydroksylowa": "Grupa hydroksylowa",
+  "Grupa karbonylowa": "Grupa karbonylowa",
+  "Higroskopijny": "Higroskopijna",
+  "Hipotetyczny układ biologiczny całkowicie przekształca 0,25 mola etanolu w octan. Oblicz liczbę moli NADH oraz formalną liczbę moli przekazanych elektronów. Wyjaśnij znaczenie dostępności NAD⁺.": {
+    "pl": "Hipotetyczny układ biologiczny całkowicie przekształca 0,25 mola etanolu w octan. Oblicz liczbę moli NADH oraz formalną liczbę moli przekazanych elektronów. Wyjaśnij znaczenie dostępności NAD⁺.",
+    "en": "The hypothetical biological system completely transforms 0.25 moles of ethanol into acetate. Calculate the NADH moles and the formal moles of electrons transmitted. Explain the importance of NAD+ availability."
+  },
+  "Historical CKE exercises": {
+    "en": "Historical CKE exercises",
+    "pl": "Zadania z arkuszy CKE z ubiegłych lat"
+  },
+  "Historical tasks 26–29 were reverified against the original 15 May 2023 Formuła 2015 examination paper and the official CKE marking scheme, including visual inspection of pages 20–21 and 25–28 respectively.": {
+    "pl": "Historical tasks 26–29 were reverified against the original 15 May 2023 Formuła 2015 examination paper and the official CKE marking scheme, including visual inspection of pages 20–21 and 25–28 respectively.",
+    "en": "Historical tasks 26–29 were repeated against the original 15 May 2023 Formula 2015 exhibition paper and the official CKE branding scheme, including visual inspection of pages 20–21 and 25–28 specifically."
+  },
+  "Hydratacja, uwodnienie": "Hydratacja, uwodnienie",
+  "Hydride": "Wodorowodór",
+  "Hydrogen bonding. / Wiązania wodorowe.": {
+    "en": "Hydrogen bonding.",
+    "pl": "Wiązania wodorowe."
+  },
+  "Hydroxyl group": "Grupa hydroksylowa",
+  "Hygroscopic": "Higroskopijne",
+  "Ideal gas equation / Równanie gazu doskonałego": {
+    "en": "Ideal gas equation",
+    "pl": "Równanie gazu doskonałego"
+  },
+  "Identify constitutional and optical isomers. / Izomeria.": {
+    "en": "Identify constitutional and optical isomers.",
+    "pl": "Izomeria."
+  },
+  "Increasing hydrophobic region. / Wzrost części hydrofobowej.": {
+    "en": "Increasing hydrophobic region.",
+    "pl": "Wzrost części hydrofobowej."
+  },
+  "Initial concentration": {
+    "en": "Initial concentration",
+    "pl": "Stężenie początkowe"
+  },
+  "Inputs: glucose mass": {
+    "en": "Inputs: glucose mass",
+    "pl": "Dane wejściowe: masa glukozy"
+  },
+  "Inputs: pKa (dimensionless), initial acid concentration": {
+    "en": "Inputs: pKa (dimensionless), initial acid concentration",
+    "pl": "Dane wejściowe: pKa (wielkość bezwymiarowa), początkowe stężenie kwasu"
+  },
+  "Jon alkoholanowy": "Jon alkoholanowy",
+  "Jon fenolanowy": "Jon Fenolanowy",
+  "Jon wodorkowy": "Jon WodorkowyCity in Ontario Canada",
+  "Keton": "Keton",
+  "Ketone": "Keton",
+  "Kod arkusza: ECHP-R0-100-2305.": {
+    "en": "Paper code: ECHP-R0-100-2305.",
+    "pl": "Kod arkusza: ECHP-R0-100-2305."
+  },
+  "Kofaktor": "Kofaktor",
+  "Lepkość": "Lepkość",
+  "Let": "Niech",
+  "Mały stopień dysocjacji uzasadnia zastosowane przybliżenie. Przy tej dokładności można pominąć autodysocjację wody.": {
+    "pl": "Mały stopień dysocjacji uzasadnia zastosowane przybliżenie. Przy tej dokładności można pominąć autodysocjację wody.",
+    "en": "The low degree of dissociation justifies the approximation used. With this accuracy, you can skip the autodissociation of water."
+  },
+  "Mieszalność": "Mieszałność",
+  "Miscibility": "Niedobór",
+  "Mnożymy równanie utleniania przez trzy, dodajemy równania stronami i redukujemy jednakowe składniki.": {
+    "pl": "Mnożymy równanie utleniania przez trzy, dodajemy równania stronami i redukujemy jednakowe składniki.",
+    "en": "We multiply the oxidation equation by three, add the equations of the sides, and reduce the same components."
+  },
+  "Monohydric alcohol / Alkohol monohydroksylowy": {
+    "en": "Monohydric alcohol",
+    "pl": "Alkohol monohydroksylowy"
+  },
+  "Multiply the oxidation equation by three, add both equations and cancel electrons and excess H⁺.": "Pomnóż równanie połówkowe utleniania przez trzy i dodaj je do równania redukcji. Skróć elektrony i jony H⁺ występujące po obu stronach równania.",
+  "NAD⁺ is an electron-accepting cofactor. Without regeneration or replacement, its availability eventually limits further oxidation.": "NAD⁺ jest kofaktorem pełniącym funkcję akceptora elektronów. Jeżeli nie jest regenerowany ani uzupełniany, jego dostępność zaczyna ograniczać dalsze utlenianie etanolu.",
+  "NAD⁺ regeneration": {
+    "en": "NAD⁺ regeneration",
+    "pl": "Regeneracja NAD⁺"
+  },
+  "Na każdą cząsteczkę etanolu powstają dwie cząsteczki NADH. Bez odtwarzania lub uzupełniania NAD⁺ dalsze utlenianie zostanie ograniczone przez dostępność kofaktora.": {
+    "pl": "Na każdą cząsteczkę etanolu powstają dwie cząsteczki NADH. Bez odtwarzania lub uzupełniania NAD⁺ dalsze utlenianie zostanie ograniczone przez dostępność kofaktora.",
+    "en": "Two NADH molecules are formed for each ethanol molecule. Without NAD+ re-enrichment or replenishment, further oxidation will be limited by the availability of the cofactor."
+  },
+  "Name and draw alcohols and phenols. / Nazewnictwo i wzory.": {
+    "en": "Name and draw alcohols and phenols.",
+    "pl": "Nazewnictwo i wzory."
+  },
+  "Narysuj i nazwij cztery izomery konstytucyjne alkoholi C₄H₁₀O. Wskaż produkty ich utleniania oraz alkohol nieulegający typowemu łagodnemu utlenianiu.": {
+    "pl": "Narysuj i nazwij cztery izomery konstytucyjne alkoholi C₄H₁₀O. Wskaż produkty ich utleniania oraz alkohol nieulegający typowemu łagodnemu utlenianiu.",
+    "en": "Draw and name four constitutional isomers of C4H10O alcohols. Indicate the products of oxidation and alcohol not subject to typical mild oxidation."
+  },
+  "Next lesson — Lesson 80/170": "Następna lekcja — Lekcja 80/170",
+  "No hydrogen on the OH-bearing carbon. / Brak wodoru przy węglu grupy OH.": {
+    "en": "No hydrogen on the OH-bearing carbon.",
+    "pl": "Przy atomie węgla połączonym z OH nie ma atomu wodoru."
+  },
+  "No mild oxidation": "Nie ulega łagodnemu utlenianiu",
+  "Oblicz przybliżone pH i stopień dysocjacji roztworu fenolu.": {
+    "pl": "Oblicz przybliżone pH i stopień dysocjacji roztworu fenolu.",
+    "en": "Calculate approximate pH and degree of dissociation of the phenol solution."
+  },
+  "Observation / Obserwacja": "Obserwacja",
+  "Octan": "Okttan",
+  "Odpowiedź: A, czyli butan-2-ol. Drugi atom węgla jest połączony z czterema różnymi podstawnikami: H, OH, CH₃ i CH₂CH₃.": {
+    "en": "Answer: A, butan-2-ol. Its second carbon atom is bonded to four different substituents: H, OH, CH₃ and CH₂CH₃.",
+    "pl": "Odpowiedź: A, czyli butan-2-ol. Drugi atom węgla jest połączony z czterema różnymi podstawnikami: H, OH, CH₃ i CH₂CH₃."
+  },
+  "Odpowiedź: substytucja elektrofilowa.": {
+    "en": "Answer: electrophilic substitution.",
+    "pl": "Odpowiedź: substytucja elektrofilowa."
+  },
+  "Określ typ oraz mechanizm reakcji prowadzącej do powstania 2,4,6-tribromofenolu w powyższym schemacie.": {
+    "en": "Identify the reaction type and mechanism by which 2,4,6-tribromophenol forms in the sequence above.",
+    "pl": "Określ typ oraz mechanizm reakcji prowadzącej do powstania 2,4,6-tribromofenolu w powyższym schemacie."
+  },
+  "Original integrated exercises": "Autorskie zadania interdyscyplinarne",
+  "Oxidation / Utlenianie:": "Utlenianie:",
+  "Oxidation product": "Produkt utleniania",
+  "Phenol": "Fenol",
+  "Phenoxide ion": "Jon fenoksydu",
+  "Phenoxide resonance stabilization. / Stabilizacja rezonansowa fenolanu.": {
+    "en": "Phenoxide resonance stabilization.",
+    "pl": "Stabilizacja rezonansowa fenolanu."
+  },
+  "Polyhydric alcohol": "Alkohol polihydryczny",
+  "Poniższe polecenia są skróconymi parafrazami zweryfikowanych zadań. Łącznie:": {
+    "en": "The following questions paraphrase the verified tasks. Total:",
+    "pl": "Poniższe polecenia są skróconymi parafrazami zweryfikowanych zadań. Łącznie:"
+  },
+  "Powstaje 230 g etanolu i około 112 dm³ dwutlenku węgla.": {
+    "pl": "Powstaje 230 g etanolu i około 112 dm³ dwutlenku węgla.",
+    "en": "It produces 230 g ethanol and about 112 dm3 of carbon dioxide."
+  },
+  "Predict oxidation products. / Produkty utleniania.": {
+    "en": "Predict oxidation products.",
+    "pl": "Produkty utleniania."
+  },
+  "Preview only:": "Podgląd tylko:",
+  "Primary alcohol": "Alkohol pierwotny",
+  "Problem 79.1 — Structure and oxidation [C][M] (4 points)": "Zadanie 79.1 — Budowa cząsteczki i utlenianie [C][M] (4 pkt)",
+  "Problem 79.2 — Fermentation stoichiometry [B][C][M] (4 points)": "Zadanie 79.2 — Stechiometria fermentacji [B][C][M] (4 pkt)",
+  "Problem 79.3 — Redox balancing [C][M] (3 points)": "Zadanie 79.3 — Bilansowanie reakcji redoks [C][M] (3 pkt)",
+  "Problem 79.4 — Chemical identification [C] (3 points)": "Zadanie 79.4 — Identyfikacja związków chemicznych [C] (3 pkt)",
+  "Problem 79.5 — Weak acid equilibrium [C][M] (3 points)": "Zadanie 79.5 — Równowaga dysocjacji słabego kwasu [C][M] (3 pkt)",
+  "Problem 79.6 — Enzymatic oxidation [B][C][M][ADV] (3 points)": "Zadanie 79.6 — Utlenianie enzymatyczne [B][C][M][ADV] (3 pkt)",
+  "Propanone / Propanon": {
+    "en": "Propanone",
+    "pl": "Propanon"
+  },
+  "Punktacja: 1 pkt wymaga poprawnego określenia zarówno typu, jak i mechanizmu.": {
+    "en": "Scoring: for 1 point, both the type and the mechanism must be correct.",
+    "pl": "Punktacja: 1 pkt wymaga poprawnego określenia zarówno typu, jak i mechanizmu."
+  },
+  "Punktacja: 1 pkt za właściwy wybór wraz z poprawnym uzasadnieniem.": {
+    "pl": "Punktacja: 1 pkt za właściwy wybór wraz z poprawnym uzasadnieniem.",
+    "en": "Scoring: 1 point for the right choice with a correct justification."
+  },
+  "Punktacja: 2 pkt za oba poprawne równania, 1 pkt za jedno, 0 pkt za brak poprawnych równań.": {
+    "en": "Scoring: 2 points for two correct equations, 1 for one, and 0 for neither.",
+    "pl": "Punktacja: 2 pkt za oba poprawne równania, 1 pkt za jedno, 0 pkt za brak poprawnych równań."
+  },
+  "Punktacja: 2 pkt za trzy poprawne wzory, 1 pkt za dwa, 0 pkt za mniej niż dwa. Zastosowanie wzorów szkieletowych zamiast wymaganych półstrukturalnych powoduje utratę jednego punktu.": {
+    "en": "Scoring: 2 points for three correct formulas, 1 for two and 0 for fewer than two. Using skeletal formulas in place of the requested condensed structural formulas loses one point.",
+    "pl": "Punktacja: 2 pkt za trzy poprawne wzory, 1 pkt za dwa, 0 pkt za mniej niż dwa. Zastosowanie wzorów szkieletowych zamiast wymaganych półstrukturalnych powoduje utratę jednego punktu."
+  },
+  "Question — English / Polski": {
+    "en": "Question — English / Polski",
+    "pl": "Pytanie"
+  },
+  "Reaction yield / Wydajność": {
+    "en": "Reaction yield",
+    "pl": "Wydajność"
+  },
+  "Reduction / Redukcja:": "Redukcja:",
+  "Remaining glucose / Pozostała glukoza": {
+    "en": "Remaining glucose",
+    "pl": "Pozostała glukoza"
+  },
+  "Resonance stabilization": "Stabilizacja resonansu",
+  "Rozpatrywane są związki:": {
+    "en": "Consider the following compounds:",
+    "pl": "Rozpatrywane są związki:"
+  },
+  "Rozwiązanie:": {
+    "en": "Solution:",
+    "pl": "Rozwiązanie:"
+  },
+  "Scoring / Punktacja:": "Punktacja:",
+  "Scoring / Punktacja: 1 point for NADH, 1 for electron amount and 1 for the explanation.": "Punktacja: 1 pkt za obliczenie ilości NADH, 1 pkt za obliczenie liczby moli elektronów i 1 pkt za wyjaśnienie roli NAD⁺.",
+  "Scoring / Punktacja: 1 point for appropriate reagents, 1 for identifying phenol and 1 for distinguishing glycerol from ethanol.": "Punktacja: 1 pkt za dobór odczynników, 1 pkt za rozpoznanie fenolu i 1 pkt za odróżnienie glicerolu od etanolu.",
+  "Scoring / Punktacja: 1 point for the balanced equation, 1 for stoichiometry including conversion, 1 for ethanol mass and 1 for CO₂ volume.": "Punktacja: po 1 pkt za uzgodnienie równania reakcji, zastosowanie stechiometrii z uwzględnieniem stopnia przereagowania, obliczenie masy etanolu i obliczenie objętości CO₂.",
+  "Scoring / Punktacja: 1 point for the equilibrium method, 1 for pH and 1 for the degree of dissociation.": "Punktacja: po 1 pkt za poprawne zastosowanie zależności równowagowej, obliczenie pH i obliczenie stopnia dysocjacji.",
+  "Scoring / Punktacja: 1 point per correct half-equation and 1 point for the balanced overall equation.": "Punktacja: po 1 pkt za każde poprawne równanie połówkowe i 1 pkt za uzgodnione równanie sumaryczne.",
+  "Secondary alcohol": "Alkohol wtórny",
+  "Self-assessment only; not an independently verified result.": "Wyłącznie ocena Self; nie jest to wynik niezależnie zweryfikowany.",
+  "Self-assessment — original exercises": "Samoocena — zadania autorskie",
+  "Sodium ethoxide": "Etoksytlenek sodu",
+  "Sodium phenoxide and water. / Fenolan sodu i woda.": {
+    "en": "Sodium phenoxide and water.",
+    "pl": "Fenolan sodu i woda."
+  },
+  "Solution 79.1 — 4 points": "Rozwiązanie 79.1 — 4 pkt",
+  "Solution 79.2 — 4 points": "Rozwiązanie 79.2 — 4 pkt",
+  "Solution 79.3 — 3 points": "Rozwiązanie 79.3 — 3 pkt",
+  "Solution 79.4 — 3 points": "Rozwiązanie 79.4 — 3 pkt",
+  "Solution 79.5 — 3 points": "Rozwiązanie 79.5 — 3 pkt",
+  "Solution 79.6 — 3 points": "Rozwiązanie 79.6 — 3 pkt",
+  "Solve quantitative fermentation and equilibrium problems. / Zadania obliczeniowe.": {
+    "en": "Solve quantitative fermentation and equilibrium problems.",
+    "pl": "Zadania obliczeniowe."
+  },
+  "Stabilizacja rezonansowa": "Stabilizacja rezonansowa",
+  "Stała dysocjacji kwasowej": {
+    "pl": "Stała dysocjacji kwasowej",
+    "en": "Acid dissociation constant"
+  },
+  "Stosujemy wodę bromową do wykrycia fenolu, a następnie świeżo strącony Cu(OH)₂ do odróżnienia glicerolu od etanolu.": "Zastosuj bromovę do wykrzyki fenolu, a następnie swież strącony Cu (OH) do odrózniania glicerolu od etanolu.",
+  "Substance": "Substancja",
+  "Substitution and elimination": {
+    "en": "Substitution and elimination",
+    "pl": "Substytucja i eliminacja"
+  },
+  "Temperatura wrzenia": "Temperatura wrzenia",
+  "Tertiary alcohol": "Alkohol terpentynowy",
+  "The carbon environment of OH. / Rodzajem węgla połączonego z OH.": {
+    "en": "The carbon environment of OH.",
+    "pl": "Rodzaj atomu węgla, do którego przyłączona jest grupa OH."
+  },
+  "The following six exercises are original AES material, not historical CKE questions. Their original numbering and point allocations are preserved.": "Poniższe sześć zadań opracowano w ramach AES. Zachowano numerację i punktację z oryginalnej lekcji.",
+  "The replacement does not increment the lesson counter. Curriculum presentation remains separate from demonstrated mastery.": "Zastąpienie nie zwiększa licznika lekcji. Prezentacja programu nauczania pozostaje oddzielona od wykazanego opanowania.",
+  "The scientific diagrams are original, qualitative schematics. The laboratory calculations use idealized models. Biochemical mechanisms are included as advanced extensions; the full May 2027 examination requirement audit remains scheduled for Lessons 161–164.": "Schematy naukowe są oryginalne, jakościowe schematy. Obliczenia laboratoryjne wykorzystują wyidealizowane modele. Mechanizmy biochemiczne są włączone jako zaawansowane rozszerzenia; pełny maj 2027 badanie wymóg audytu pozostaje zaplanowane na lekcji 161 REY 164.",
+  "The six original exercises retain their numbering, numerical inputs and point allocations. The fermentation problem explicitly distinguishes glucose conversion from general product yield.": "Sześć oryginalnych ćwiczeń zachowuje swoją numerację, dane liczbowe i przydziały punktowe. Problem fermentacji wyraźnie odróżnia konwersja glukozy od ogólnego plonu produktu.",
+  "The weak acid approximation requires small dissociation and negligible contribution from water autoionization.": {
+    "en": "The weak acid approximation requires small dissociation and negligible contribution from water autoionization.",
+    "pl": "Przybliżenie dla słabego kwasu wymaga niewielkiego stopnia dysocjacji i pomijalnego udziału autodysocjacji wody."
+  },
+  "This replacement contains all ten sections, with every required worked answer and scoring criterion visible independently of the interactive controls.": "Ta wymiana zawiera wszystkie dziesięć sekcji, z każdym wymaganym sprawdzonym kryterium odpowiedzi i punktacji widocznym niezależnie od interaktywnych kontroli.",
+  "Three unlabelled test tubes contain aqueous solutions of ethanol, glycerol and phenol. Choose two reagents to identify all three and describe the observations and conclusions.": "W trzech nieoznaczonych probówkach znajdują się wodne roztwory etanolu, glicerolu i fenolu. Dobierz dwa odczynniki pozwalające rozpoznać wszystkie trzy substancje. Podaj obserwacje i wynikające z nich wnioski.",
+  "Total mass / Masa całkowita": {
+    "en": "Total mass",
+    "pl": "Masa całkowita"
+  },
+  "Total: 20 points.": "Łącznie 20 punktów.",
+  "Trzy nieoznaczone probówki zawierają wodne roztwory etanolu, glicerolu i fenolu. Dobierz dwa odczynniki, opisz obserwacje i wnioski. Przyjmij odpowiednio wysokie stężenia badanych substancji.": "Trzy niezaleznacze propoki zawiazaja sie wlasna rozbudowy etanolu, glicerolu i fenolu. Dobrz dla wszystkich, opisz obserwacje i wnoski. Przyjmiaj odpowiadanie wysokie badania substancji.",
+  "Two molecules of NADH form per molecule of ethanol oxidized to acetate.": "Na każdą cząsteczkę etanolu utlenioną do octanu powstają dwie cząsteczki NADH.",
+  "Units: mass in g, molar mass in g/mol, amount in mol, concentration in mol/dm³. For the ideal gas equation, use consistent pressure and volume units.": {
+    "en": "Units: mass in g, molar mass in g/mol, amount in mol, concentration in mol/dm³. For the ideal gas equation, use consistent pressure and volume units.",
+    "pl": "Jednostki: masa w g, masa molowa w g/mol, liczba moli w mol, stężenie w mol/dm³. W równaniu gazu doskonałego jednostki ciśnienia i objętości muszą być zgodne z jednostką stałej gazowej."
+  },
+  "Use bromine water to identify phenol. Then use freshly precipitated Cu(OH)₂ on separate samples of the remaining two substances.": "Fenol rozpoznaj za pomocą wody bromowej. Następnie do oddzielnych próbek dwóch pozostałych roztworów dodaj świeżo strącony Cu(OH)₂.",
+  "Uzgodnij równanie utleniania etanolu do etanalu przez jony dichromianowe(VI) w środowisku kwasowym, stosując bilans jonowo-elektronowy.": "Uzgotuj równinę utleniania etanolu do etalu przez jeden dichromianowe (VI) w środku kwasowym, stosuj bilans jonowy-elektronowy.",
+  "Vaporization": "Odparowywanie",
+  "Viscosity": "Lepkość",
+  "Wniosek: całkowita masa pozostaje zachowana. Model pomija powstawanie biomasy i produktów ubocznych.": {
+    "en": "Conclusion: total mass is conserved. The model neglects biomass and by-products.",
+    "pl": "Wniosek: całkowita masa pozostaje zachowana. Model pomija powstawanie biomasy i produktów ubocznych."
+  },
+  "Wniosek: zmniejszenie pKa o jednostkę zwiększa Ka dziesięciokrotnie, ale zmiana pH zależy od całej równowagi.": {
+    "en": "Conclusion: decreasing pKa by one increases Ka tenfold. The change in pH depends on the full equilibrium.",
+    "pl": "Wniosek: zmniejszenie pKa o jednostkę zwiększa Ka dziesięciokrotnie, ale zmiana pH zależy od całej równowagi."
+  },
+  "Woda bromowa": "Woda bromwa",
+  "Worked output: 180 g glucose at 80% conversion produces 73.6 g ethanol, 70.4 g CO₂ and leaves 36 g unreacted glucose.": {
+    "en": "Worked output: 180 g glucose at 80% conversion produces 73.6 g ethanol, 70.4 g CO₂ and leaves 36 g unreacted glucose.",
+    "pl": "Przykład: gdy przereaguje 80% ze 180 g glukozy, powstaje 73,6 g etanolu oraz 70,4 g CO₂, a pozostaje 36 g glukozy."
+  },
+  "Worked output: phenol with pKa = 10 and": {
+    "en": "Worked output: phenol with pKa = 10 and",
+    "pl": "Przykład: dla fenolu o pKa = 10 i stężeniu"
+  },
+  "Write alcohol preparation equations. / Otrzymywanie alkoholi.": {
+    "en": "Write alcohol preparation equations.",
+    "pl": "Otrzymywanie alkoholi."
+  },
+  "Write combustion, dehydration and esterification equations. / Spalanie, dehydratacja, estryfikacja.": {
+    "en": "Write combustion, dehydration and esterification equations.",
+    "pl": "Spalanie, dehydratacja, estryfikacja."
+  },
+  "Wskaż związek chiralny i uzasadnij wybór jego budową.": {
+    "en": "Identify the chiral compound and justify your choice using its structure.",
+    "pl": "Wskaż związek chiralny i uzasadnij wybór jego budową."
+  },
+  "Zapisz równania jonowe skrócone pierwszych dwóch przemian.": {
+    "en": "Write the net ionic equations for the first two transformations.",
+    "pl": "Zapisz równania jonowe skrócone pierwszych dwóch przemian."
+  },
+  "[ADV] — Material extending beyond the standard Matura requirements.": "[ADV] Materiał, który wykracza poza standardowe wymagania Matura.",
+  "[B] Biology — Fermentation, enzymes and cellular metabolism.": {
+    "en": "[B] Biology — Fermentation, enzymes and cellular metabolism.",
+    "pl": "[B] Biologia — Fermentacja, enzymy i metabolizm komórkowy."
+  },
+  "[B] Metabolism": "[B] Metabolizm",
+  "[C] Chemistry — Functional groups, oxidation, acidity and organic synthesis.": "[C] Chemia: grupy funkcjonalne, utlenianie, kwasowość i synteza organiczna.",
+  "[C] Redox chemistry": {
+    "en": "[C] Redox chemistry",
+    "pl": "[C] Reakcje redoks"
+  },
+  "[M] Mathematics — Stoichiometry, logarithms and chemical equilibria.": {
+    "en": "[M] Mathematics — Stoichiometry, logarithms and chemical equilibria.",
+    "pl": "[M] Matematyka — Stechiometria, logarytmy i równowagi chemiczne."
+  },
+  "[P] Physics — Hydrogen bonding, intermolecular forces and thermodynamics.": {
+    "en": "[P] Physics — Hydrogen bonding, intermolecular forces and thermodynamics.",
+    "pl": "[P] Fizyka — Wiązania wodorowe, oddziaływania międzycząsteczkowe i termodynamika."
+  },
+  "gives pH ≈ 5.50 and dissociation ≈ 0.00316%.": {
+    "en": "gives pH ≈ 5.50 and dissociation ≈ 0.00316%.",
+    "pl": "otrzymujemy pH ≈ 5,50 i stopień dysocjacji ≈ 0,00316%."
+  },
+  "in grams and conversion": {
+    "en": "in grams and conversion",
+    "pl": "w gramach i stopień przereagowania"
+  },
+  "in mol/dm³, temperature fixed at 25°C.": {
+    "en": "in mol/dm³, temperature fixed at 25°C.",
+    "pl": "w mol/dm³, temperatura 25°C."
+  },
+  "in the conventional concentration model at 25°C.": {
+    "en": "in the conventional concentration model at 25°C.",
+    "pl": "w modelu stężeniowym dla temperatury 25°C."
+  },
+  "pH, pKa and acid strength": {
+    "en": "pH, pKa and acid strength",
+    "pl": "pH, pKa i moc kwasu"
+  },
+  "pKa": "pKa",
+  "represent the concentration of dissociated phenol.": "oznacza stężenie zdysocjowanego fenolu."
 }
