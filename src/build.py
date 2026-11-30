@@ -20,6 +20,7 @@ track_rows={'science/':ROWS}
 motion_scripts = ['circular-motion.js', 'torque-lab.js', 'centre-of-mass.js']
 trig_scripts = ['trig-circle.js', 'trig-triangle.js', 'trig-models.js', 'trig-harmonic.js', 'trig-progress.js']
 alcohol_scripts = ['alcohol-labs.js', 'alcohol-progress.js']
+mp_widget_scripts = ['mp-widget-labels.js', 'mp-widgets.js']
 for route,_,_ in tracks[1:]:
     track_rows[route]=json.loads((ROOT/'lessons'/route/'index.json').read_text('utf8'))
 
@@ -59,6 +60,9 @@ for path,pl,en in tracks:
             content += f'<script defer src="/aes/functions-lab.js" data-lesson="{slug}"></script>'
         if path == 'math-physics/' and slug == 'lesson-17':
             content += ''.join(f'<script defer src="/aes/{name}"></script>' for name in motion_scripts)
+        if path == 'math-physics/' and 'data-mp-widget=' in content:
+            content = '<link rel="stylesheet" href="/aes/mp-widgets.css">' + content
+            content += ''.join(f'<script defer src="/aes/{name}"></script>' for name in mp_widget_scripts)
         if path == 'math-physics/' and slug == 'lesson-9':
             content = '<div class="trigonometry">' + content + '</div>'
             content += ''.join(f'<script defer src="/aes/{name}"></script>' for name in trig_scripts)
@@ -73,7 +77,7 @@ for path,pl,en in tracks:
             prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
         body=card(path,'Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
         page(path+slug,r['pl'],body,True)
-for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js',*motion_scripts,*trig_scripts,*alcohol_scripts]:shutil.copy(ROOT/'src'/name,OUT/name)
+for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js','mp-widgets.css',*mp_widget_scripts,*motion_scripts,*trig_scripts,*alcohol_scripts]:shutil.copy(ROOT/'src'/name,OUT/name)
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')

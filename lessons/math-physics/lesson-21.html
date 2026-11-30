@@ -1,0 +1,1789 @@
+<h1>AES — Lesson 21/33: Limits, derivatives and optimization</h1>
+<p>Granice, pochodne i optymalizacja — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 150–240 minutes.</p>
+<p>[M] — Mathematics<br/>
+[F] — Physics<br/>
+[MF] — Both examinations<br/>
+[ADV] — Supplementary knowledge</p>
+<p>Calculus provides the mathematical language for continuous change. It allows us to calculate instantaneous velocity, acceleration, growth rates, optimal dimensions and maximum efficiency.</p>
+<p>We will focus particularly on limits, rational functions, tangent equations, monotonicity, extrema and optimization — the central differential calculus competencies of Formuła 2015.</p>
+<h1>Part I — English</h1>
+<h2>1. The concept of a limit [M]</h2>
+<p>A limit describes the value that a function approaches as its argument approaches a specified point or infinity.</p>
+<p><span data-tex="\lim_{x\to a}f(x)=L">\lim_{x\to a}f(x)=L</span></p>
+<p>Consider:</p>
+<p><span data-tex="f(x)=\frac{x^2-4}{x-2}">f(x)=\frac{x^2-4}{x-2}</span></p>
+<p>This function is undefined at <span data-tex="x=2">x=2</span>. However, for every other real argument:</p>
+<p><span data-tex="f(x)=\frac{(x-2)(x+2)}{x-2}=x+2">f(x)=\frac{(x-2)(x+2)}{x-2}=x+2</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M40 195 H320 M40 195 V10","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",0,1,2,3,4,5,6],"map"],["fn",["n"],["el","fragment",{},[["el","line",{"x1":"40","x2":"315","y1":["-",195,["*",["var","n"],25]],"y2":["-",195,["*",["var","n"],25]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"30","y":["-",199,["*",["var","n"],25]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["var","n"]]]]]]],["call",["get",["arr",0,1,2,3,4],"map"],["fn",["n"],["el","fragment",{},[["el","text",{"x":["+",40,["*",["var","n"],55]],"y":"211","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","n"]]]]]]],["el","path",{"d":"M40 145 L260 45","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","path",{"d":"M150 195 V95 H40","stroke":"#2563eb","strokeDasharray":"4 3","fill":"none"},[]],["el","circle",{"cx":"150","cy":"95","r":"6","fill":"#ffffff","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","text",{"x":"161","y":"84","fontSize":"12","fill":"currentColor"},["(2,4)"]],["el","text",{"x":"186","y":"29","fontSize":"13","fill":"#0d9488"},["y = x + 2"]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th><span data-tex="x">x</span></th>
+<th><span data-tex="f(x)">f(x)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.9</td>
+<td>3.9</td>
+</tr>
+<tr>
+<td>1.99</td>
+<td>3.99</td>
+</tr>
+<tr>
+<td>1.999</td>
+<td>3.999</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Undefined</td>
+</tr>
+<tr>
+<td>2.001</td>
+<td>4.001</td>
+</tr>
+<tr>
+<td>2.01</td>
+<td>4.01</td>
+</tr>
+</tbody>
+</table>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{\lim_{x\to2}\frac{x^2-4}{x-2}=4}">\boxed{\lim_{x\to2}\frac{x^2-4}{x-2}=4}</span></p>
+<p>A function does not need to be defined at a point for its limit to exist there.</p>
+<h2>2. Laws of limits [M]</h2>
+<p>If <span data-tex="f(x)\to A">f(x)\to A</span> and <span data-tex="g(x)\to B">g(x)\to B</span>, where both limits are finite:</p>
+<p><span data-tex="\lim(f+g)=A+B">\lim(f+g)=A+B</span></p>
+<p><span data-tex="\lim(f-g)=A-B">\lim(f-g)=A-B</span></p>
+<p><span data-tex="\lim(fg)=AB">\lim(fg)=AB</span></p>
+<p><span data-tex="\lim\frac fg=\frac AB,\qquad B\neq0">\lim\frac fg=\frac AB,\qquad B\neq0</span></p>
+<p>For continuous functions, substitution is sufficient whenever the function is defined at the point.</p>
+<p>Example:</p>
+<p><span data-tex="\lim_{x\to3}(2x^2-5x+1)">\lim_{x\to3}(2x^2-5x+1)</span></p>
+<p><span data-tex="=2\cdot9-15+1">=2\cdot9-15+1</span></p>
+<p><span data-tex="\boxed{4}">\boxed{4}</span></p>
+<h2>3. Indeterminate forms [M]</h2>
+<p>Direct substitution sometimes produces an indeterminate expression such as:</p>
+<p><span data-tex="\frac00,\qquad\frac{\infty}{\infty},
+\qquad\infty-\infty">\frac00,\qquad\frac{\infty}{\infty},
+\qquad\infty-\infty</span></p>
+<p>These expressions are not numerical answers. They indicate that further transformations are required.</p>
+<h3>Method 1 — Factorization</h3>
+<p><span data-tex="\lim_{x\to3}\frac{x^2-9}{x-3}">\lim_{x\to3}\frac{x^2-9}{x-3}</span></p>
+<p><span data-tex="=\lim_{x\to3}(x+3)">=\lim_{x\to3}(x+3)</span></p>
+<p><span data-tex="\boxed{6}">\boxed{6}</span></p>
+<h3>Method 2 — Rationalization</h3>
+<p><span data-tex="\lim_{x\to4}\frac{\sqrt x-2}{x-4}">\lim_{x\to4}\frac{\sqrt x-2}{x-4}</span></p>
+<p>Multiply by the conjugate:</p>
+<p><span data-tex="\frac{\sqrt x-2}{x-4}
+\cdot\frac{\sqrt x+2}{\sqrt x+2}">\frac{\sqrt x-2}{x-4}
+\cdot\frac{\sqrt x+2}{\sqrt x+2}</span></p>
+<p><span data-tex="=\frac{x-4}{(x-4)(\sqrt x+2)}">=\frac{x-4}{(x-4)(\sqrt x+2)}</span></p>
+<p>For <span data-tex="x\neq4">x\neq4</span>:</p>
+<p><span data-tex="=\frac1{\sqrt x+2}">=\frac1{\sqrt x+2}</span></p>
+<p>Consequently:</p>
+<p><span data-tex="\boxed{\frac14}">\boxed{\frac14}</span></p>
+<h3>Method 3 — Dominant powers</h3>
+<p><span data-tex="\lim_{x\to+\infty}
+\frac{4x^3-2x+1}{2x^3+x^2-5}">\lim_{x\to+\infty}
+\frac{4x^3-2x+1}{2x^3+x^2-5}</span></p>
+<p>Divide numerator and denominator by <span data-tex="x^3">x^3</span>:</p>
+<p><span data-tex="\lim_{x\to+\infty}
+\frac{4-\frac2{x^2}+\frac1{x^3}}
+{2+\frac1x-\frac5{x^3}}">\lim_{x\to+\infty}
+\frac{4-\frac2{x^2}+\frac1{x^3}}
+{2+\frac1x-\frac5{x^3}}</span></p>
+<p><span data-tex="\boxed{2}">\boxed{2}</span></p>
+<p>This is the same principle we used for sequence limits in Lesson 20.</p>
+<h2>4. One-sided limits [M]</h2>
+<p>A function may behave differently depending on the direction from which its argument approaches a point.</p>
+<p><span data-tex="\lim_{x\to a^-}f(x)">\lim_{x\to a^-}f(x)</span></p>
+<p>denotes the left-hand limit.</p>
+<p><span data-tex="\lim_{x\to a^+}f(x)">\lim_{x\to a^+}f(x)</span></p>
+<p>denotes the right-hand limit.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M10 110 H150 M80 5 V140","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":"M15 95 L80 65 M80 30 L145 10","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"80","cy":"65","r":"4","fill":"#ffffff","stroke":"#0d9488","strokeWidth":"2"},[]],["el","circle",{"cx":"80","cy":"30","r":"4","fill":"#0d9488"},[]],["el","text",{"x":"87","y":"78","fontSize":"11","fill":"currentColor"},["L⁻"]],["el","text",{"x":"62","y":"20","fontSize":"11","fill":"currentColor"},["L⁺"]]]],["el","caption",{"textAlign":"center"},["Different one-sided limits"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M10 110 H150 M80 5 V140","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":"M15 100 Q48 95 80 50 Q112 5 145 10","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"80","cy":"50","r":"4","fill":"#0d9488"},[]],["el","text",{"x":"88","y":"65","fontSize":"11","fill":"currentColor"},["L"]]]],["el","caption",{"textAlign":"center"},["Equal one-sided limits"]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>A finite two-sided limit exists precisely when both one-sided limits exist and are equal.</p>
+<p>Example:</p>
+<p><span data-tex="f(x)=\frac{|x|}{x}">f(x)=\frac{|x|}{x}</span></p>
+<p>For negative arguments, <span data-tex="f(x)=-1">f(x)=-1</span>.</p>
+<p>For positive arguments, <span data-tex="f(x)=1">f(x)=1</span>.</p>
+<p>Thus:</p>
+<p><span data-tex="\lim_{x\to0^-}f(x)=-1">\lim_{x\to0^-}f(x)=-1</span></p>
+<p><span data-tex="\lim_{x\to0^+}f(x)=1">\lim_{x\to0^+}f(x)=1</span></p>
+<p>The two-sided limit does not exist.</p>
+<h2>5. Infinite limits and asymptotes [M]</h2>
+<p>Consider:</p>
+<p><span data-tex="f(x)=\frac1{x-2}">f(x)=\frac1{x-2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M25 110 H320 M85 10 V205","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":"M175 10 V205","stroke":"#d97706","strokeDasharray":"5 3","strokeWidth":"1.5"},[]],["el","defs",{},[["el","clipPath",{"id":"asym21"},[["el","rect",{"x":"25","y":"10","width":"295","height":"195"},[]]]]]],["el","g",{"clipPath":"url(#asym21)"},[["call",["get",["arr",["-",1],1],"map"],["fn",["s"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":160}],["fn",["_","i"],["block",["let","x",["*",["var","s"],["+",0.03,["*",["var","i"],0.025]]]],["str",["?",["===",["var","i"],0],"M","L"],["+",175,["*",45,["var","x"]]],",",["-",110,["/",35,["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]]]]]]]],["el","text",{"x":"181","y":"22","fontSize":"12","fill":"#d97706"},["x = 2"]],["el","text",{"x":"270","y":"101","fontSize":"12","fill":"currentColor"},["y = 0"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p><span data-tex="\lim_{x\to2^-}\frac1{x-2}=-\infty">\lim_{x\to2^-}\frac1{x-2}=-\infty</span></p>
+<p><span data-tex="\lim_{x\to2^+}\frac1{x-2}=+\infty">\lim_{x\to2^+}\frac1{x-2}=+\infty</span></p>
+<p>Therefore, <span data-tex="x=2">x=2</span> is a vertical asymptote.</p>
+<p>Furthermore:</p>
+<p><span data-tex="\lim_{x\to\pm\infty}\frac1{x-2}=0">\lim_{x\to\pm\infty}\frac1{x-2}=0</span></p>
+<p>Therefore, <span data-tex="y=0">y=0</span> is a horizontal asymptote.</p>
+<p>An oblique asymptote can be identified through polynomial division.</p>
+<p>For example:</p>
+<p><span data-tex="\frac{x^2+1}{x-1}=x+1+\frac2{x-1}">\frac{x^2+1}{x-1}=x+1+\frac2{x-1}</span></p>
+<p>Since the remaining fraction tends to zero at infinity, the oblique asymptote is:</p>
+<p><span data-tex="\boxed{y=x+1}">\boxed{y=x+1}</span></p>
+<h2>6. Continuity [M]</h2>
+<p>A function is continuous at <span data-tex="a">a</span> when:</p>
+<p><span data-tex="\boxed{\lim_{x\to a}f(x)=f(a)}">\boxed{\lim_{x\to a}f(x)=f(a)}</span></p>
+<p>This requires the function value and the finite limit to exist and agree.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 Q65 80 100 15","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]]]],["el","caption",{"textAlign":"center"},["Continuous"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 L100 15","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"57.5","cy":"50","r":"4.5","fill":"#fff","stroke":"#0d9488","strokeWidth":"2"},[]]]],["el","caption",{"textAlign":"center"},["Removable discontinuity"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 H60 M60 30 H100","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"60","cy":"85","r":"4.5","fill":"#fff","stroke":"#0d9488","strokeWidth":"2"},[]],["el","circle",{"cx":"60","cy":"30","r":"4.5","fill":"#0d9488"},[]]]],["el","caption",{"textAlign":"center"},["Jump discontinuity"]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Parameter-dependent example</h3>
+<p>Determine <span data-tex="a">a</span> so that the following function is continuous at <span data-tex="x=2">x=2</span>:</p>
+<p><span data-tex="f(x)=
+\begin{cases}
+x^2+1,&amp;x&lt;2\\
+ax+3,&amp;x\geq2
+\end{cases}">f(x)=
+\begin{cases}
+x^2+1,&amp;x&lt;2\\
+ax+3,&amp;x\geq2
+\end{cases}</span></p>
+<p>Left-hand limit:</p>
+<p><span data-tex="\lim_{x\to2^-}f(x)=5">\lim_{x\to2^-}f(x)=5</span></p>
+<p>Right-hand limit and function value:</p>
+<p><span data-tex="f(2)=2a+3">f(2)=2a+3</span></p>
+<p>Continuity requires:</p>
+<p><span data-tex="5=2a+3">5=2a+3</span></p>
+<p><span data-tex="\boxed{a=1}">\boxed{a=1}</span></p>
+<h2>7. Derivatives from first principles [MF]</h2>
+<p>The derivative measures the instantaneous rate of change of a function.</p>
+<p>Start with two points on a graph:</p>
+<p><span data-tex="P=(x,f(x))">P=(x,f(x))</span></p>
+<p><span data-tex="Q=(x+h,f(x+h))">Q=(x+h,f(x+h))</span></p>
+<p>The slope of the secant line passing through them is:</p>
+<p><span data-tex="m=\frac{f(x+h)-f(x)}h">m=\frac{f(x+h)-f(x)}h</span></p>
+<p>As <span data-tex="h">h</span> approaches zero, the secant slope can approach the tangent slope.</p>
+<p><span data-tex="\boxed{f'(x)=\lim_{h\to0}
+\frac{f(x+h)-f(x)}h}">\boxed{f'(x)=\lim_{h\to0}
+\frac{f(x+h)-f(x)}h}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interactive derivative laboratory"]],["el","math",{"block":true,"value":"f(x)=x^2"},[]],["el","svg",{"viewBox":"0 0 340 250","width":"100%"},[["call",["get",["arr",["-",2],["-",1],0,1,2,3],"map"],["fn",["x"],["el","fragment",{},[["el","line",{"x1":["+",125,["*",52,["var","x"]]],"x2":["+",125,["*",52,["var","x"]]],"y1":"15","y2":"215","stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":["+",125,["*",52,["var","x"]]],"y":"232","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","x"]]]]]]],["el","path",{"d":"M20 205 H320 M125 10 V215","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"der21"},[["el","rect",{"x":"20","y":"10","width":"300","height":"205"},[]]]]]],["el","g",{"clipPath":"url(#der21)"},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["+",["-",2],["*",["var","i"],0.025]]],["str",["?",["===",["var","i"],0],"M","L"],["+",125,["*",52,["var","x"]]],",",["-",205,["*",["*",20,["var","x"]],["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":["str","M21 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["*",2,["var","point21"]],["-",["-",2],["var","point21"]]]]]]," L281 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["*",2,["var","point21"]],["-",3,["var","point21"]]]]]]],"stroke":"#d97706","strokeWidth":"2","fill":"none"},[]],["el","path",{"d":["str","M21 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["+",["*",2,["var","point21"]],["var","delta21"]],["-",["-",2],["var","point21"]]]]]]," L281 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["+",["*",2,["var","point21"]],["var","delta21"]],["-",3,["var","point21"]]]]]]],"stroke":"#2563eb","strokeWidth":"2","strokeDasharray":"5 3","fill":"none"},[]]]],["el","circle",{"cx":["+",125,["*",52,["var","point21"]]],"cy":["-",205,["*",20,["**",["var","point21"],2]]],"r":"5","fill":"#d97706"},[]],["el","circle",{"cx":["+",125,["*",52,["+",["var","point21"],["var","delta21"]]]],"cy":["-",205,["*",20,["**",["+",["var","point21"],["var","delta21"]],2]]],"r":"5","fill":"#2563eb"},[]],["el","text",{"x":["-",["+",125,["*",52,["var","point21"]]],12],"y":["-",191,["*",20,["**",["var","point21"],2]]],"fontSize":"12","fill":"#d97706"},["P"]],["el","text",{"x":["+",135,["*",52,["+",["var","point21"],["var","delta21"]]]],"y":["-",205,["*",20,["**",["+",["var","point21"],["var","delta21"]],2]]],"fontSize":"12","fill":"#2563eb"},["Q"]]]],["el","row",{"wrap":"wrap","gap":3},[["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#0d9488"},[]],["el","caption",{},["Function"]]]],["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#2563eb"},[]],["el","caption",{},["Secant"]]]],["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#d97706"},[]],["el","caption",{},["Tangent"]]]]]],["el","row",{},[["el","label",{},["Point x"]],["el","spacer",{},[]],["el","text",{},[["var","point21"]]]]],["el","slider",{"min":["-",1],"max":1.5,"step":0.25,"value":["var","point21"],"onChange":["var","setPoint21"]},[]],["el","row",{},[["el","label",{},["Distance h"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","delta21"],"toFixed"],2]]]]],["el","slider",{"min":0.01,"max":1.01,"step":0.01,"value":["var","delta21"],"onChange":["var","setDelta21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Secant slope"]],["el","title",{"size":"xl"},[["call",["get",["+",["*",2,["var","point21"]],["var","delta21"]],"toFixed"],2]]]]],["el","grid-item",{},[["el","caption",{},["Tangent slope"]],["el","title",{"size":"xl"},[["call",["get",["*",2,["var","point21"]],"toFixed"],2]]]]]]]]],"vars":[["point21",1,"setPoint21"],["delta21",1,"setDelta21"]]}' data-widget-language="en"></figure>
+<p>Move <span data-tex="h">h</span> towards zero. The blue secant approaches the orange tangent.</p>
+<h3>Derivation for <span data-tex="f(x)=x^2">f(x)=x^2</span></h3>
+<p><span data-tex="f'(x)=\lim_{h\to0}
+\frac{(x+h)^2-x^2}{h}">f'(x)=\lim_{h\to0}
+\frac{(x+h)^2-x^2}{h}</span></p>
+<p>Expand:</p>
+<p><span data-tex="=\lim_{h\to0}
+\frac{2xh+h^2}{h}">=\lim_{h\to0}
+\frac{2xh+h^2}{h}</span></p>
+<p>For <span data-tex="h\neq0">h\neq0</span>:</p>
+<p><span data-tex="=\lim_{h\to0}(2x+h)">=\lim_{h\to0}(2x+h)</span></p>
+<p>Thus:</p>
+<p><span data-tex="\boxed{f'(x)=2x}">\boxed{f'(x)=2x}</span></p>
+<p>At <span data-tex="x=3">x=3</span>, the slope of the graph is 6.</p>
+<p>The derivative is a function that assigns a local rate of change to each point where it exists.</p>
+<h2>8. Differentiation rules [M]</h2>
+<p>The power rule is:</p>
+<p><span data-tex="\boxed{(x^n)'=nx^{n-1}}">\boxed{(x^n)'=nx^{n-1}}</span></p>
+<p>It holds for integer powers wherever the original function is defined. More general real powers require appropriate domain conditions.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Derivative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="c">c</span></td>
+<td>0</td>
+</tr>
+<tr>
+<td><span data-tex="x">x</span></td>
+<td>1</td>
+</tr>
+<tr>
+<td><span data-tex="x^2">x^2</span></td>
+<td><span data-tex="2x">2x</span></td>
+</tr>
+<tr>
+<td><span data-tex="x^3">x^3</span></td>
+<td><span data-tex="3x^2">3x^2</span></td>
+</tr>
+<tr>
+<td><span data-tex="x^n">x^n</span></td>
+<td><span data-tex="nx^{n-1}">nx^{n-1}</span></td>
+</tr>
+<tr>
+<td><span data-tex="1/x">1/x</span></td>
+<td><span data-tex="-1/x^2">-1/x^2</span></td>
+</tr>
+<tr>
+<td><span data-tex="1/x^2">1/x^2</span></td>
+<td><span data-tex="-2/x^3">-2/x^3</span></td>
+</tr>
+<tr>
+<td><span data-tex="\sqrt x">\sqrt x</span></td>
+<td><span data-tex="1/(2\sqrt x)">1/(2\sqrt x)</span>, for <span data-tex="x&gt;0">x&gt;0</span></td>
+</tr>
+</tbody>
+</table>
+<p>Linearity:</p>
+<p><span data-tex="(af+bg)'=af'+bg'">(af+bg)'=af'+bg'</span></p>
+<h3>Worked example</h3>
+<p><span data-tex="f(x)=4x^5-3x^3+7x-12">f(x)=4x^5-3x^3+7x-12</span></p>
+<p>Differentiate each term:</p>
+<p><span data-tex="\boxed{f'(x)=20x^4-9x^2+7}">\boxed{f'(x)=20x^4-9x^2+7}</span></p>
+<p>Constants disappear because they do not change with the argument.</p>
+<h2>9. Product, quotient and chain rules [M]</h2>
+<h3>Product rule</h3>
+<p><span data-tex="\boxed{(fg)'=f'g+fg'}">\boxed{(fg)'=f'g+fg'}</span></p>
+<p>Example:</p>
+<p><span data-tex="f(x)=(x^2+1)(3x-2)">f(x)=(x^2+1)(3x-2)</span></p>
+<p><span data-tex="f'(x)=2x(3x-2)+3(x^2+1)">f'(x)=2x(3x-2)+3(x^2+1)</span></p>
+<p><span data-tex="\boxed{f'(x)=9x^2-4x+3}">\boxed{f'(x)=9x^2-4x+3}</span></p>
+<h3>Quotient rule</h3>
+<p><span data-tex="\boxed{\left(\frac fg\right)'=
+\frac{f'g-fg'}{g^2}}">\boxed{\left(\frac fg\right)'=
+\frac{f'g-fg'}{g^2}}</span></p>
+<p>where <span data-tex="g\neq0">g\neq0</span>.</p>
+<p>Example:</p>
+<p><span data-tex="f(x)=\frac{x^2+1}{x-1}">f(x)=\frac{x^2+1}{x-1}</span></p>
+<p><span data-tex="f'(x)=
+\frac{2x(x-1)-(x^2+1)}{(x-1)^2}">f'(x)=
+\frac{2x(x-1)-(x^2+1)}{(x-1)^2}</span></p>
+<p><span data-tex="\boxed{f'(x)=\frac{x^2-2x-1}{(x-1)^2}}">\boxed{f'(x)=\frac{x^2-2x-1}{(x-1)^2}}</span></p>
+<p>The domain remains:</p>
+<p><span data-tex="x\neq1">x\neq1</span></p>
+<h3>Chain rule</h3>
+<p>For a composite function:</p>
+<p><span data-tex="\boxed{(f(g(x)))'=f'(g(x))g'(x)}">\boxed{(f(g(x)))'=f'(g(x))g'(x)}</span></p>
+<p>Example:</p>
+<p><span data-tex="f(x)=(3x^2+1)^4">f(x)=(3x^2+1)^4</span></p>
+<p><span data-tex="f'(x)=4(3x^2+1)^3\cdot6x">f'(x)=4(3x^2+1)^3\cdot6x</span></p>
+<p><span data-tex="\boxed{f'(x)=24x(3x^2+1)^3}">\boxed{f'(x)=24x(3x^2+1)^3}</span></p>
+<p>The chain rule is useful for simplifying polynomial differentiation and is essential in more advanced mathematical modelling.</p>
+<h2>10. Derivatives of transcendental functions [MF/ADV]</h2>
+<p>The following derivatives extend our analytical capabilities beyond rational functions.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Derivative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="e^x">e^x</span></td>
+<td><span data-tex="e^x">e^x</span></td>
+</tr>
+<tr>
+<td><span data-tex="a^x">a^x</span></td>
+<td><span data-tex="a^x\ln a">a^x\ln a</span></td>
+</tr>
+<tr>
+<td><span data-tex="\ln x">\ln x</span></td>
+<td><span data-tex="1/x">1/x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\log_a x">\log_a x</span></td>
+<td><span data-tex="1/(x\ln a)">1/(x\ln a)</span></td>
+</tr>
+<tr>
+<td><span data-tex="\sin x">\sin x</span></td>
+<td><span data-tex="\cos x">\cos x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\cos x">\cos x</span></td>
+<td><span data-tex="-\sin x">-\sin x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\tan x">\tan x</span></td>
+<td><span data-tex="1/\cos^2x">1/\cos^2x</span></td>
+</tr>
+</tbody>
+</table>
+<p>Logarithmic functions require positive arguments and valid bases. Trigonometric differentiation uses radians.</p>
+<p>Example:</p>
+<p><span data-tex="f(x)=5\cos(3x)">f(x)=5\cos(3x)</span></p>
+<p>Using the chain rule:</p>
+<p><span data-tex="\boxed{f'(x)=-15\sin(3x)}">\boxed{f'(x)=-15\sin(3x)}</span></p>
+<p>This is particularly important for harmonic motion.</p>
+<h2>11. Tangent equations [M]</h2>
+<p>The tangent to the graph of a differentiable function at <span data-tex="x=x_0">x=x_0</span> has equation:</p>
+<p><span data-tex="\boxed{y=f'(x_0)(x-x_0)+f(x_0)}">\boxed{y=f'(x_0)(x-x_0)+f(x_0)}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 215","width":"100%"},[["el","path",{"d":"M20 185 H320 M170 10 V205","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"tang21"},[["el","rect",{"x":"20","y":"10","width":"300","height":"195"},[]]]]]],["el","g",{"clipPath":"url(#tang21)"},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["+",["-",3],["*",["var","i"],0.03]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",45,["var","x"]]],",",["-",185,["*",["*",10,["var","x"]],["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M147.5 245 L305 105","stroke":"#d97706","strokeWidth":"2"},[]]]],["el","circle",{"cx":"260","cy":"145","r":"5","fill":"#2563eb"},[]],["el","path",{"d":"M260 145 V185 M170 145 H260","stroke":"#2563eb","strokeDasharray":"4 3","opacity":".7"},[]],["el","text",{"x":"252","y":"135","fontSize":"12","textAnchor":"end","fill":"currentColor"},["P(2,4)"]],["el","text",{"x":"49","y":"88","fontSize":"13","fill":"#0d9488"},["y = x²"]],["el","text",{"x":"228","y":"65","fontSize":"12","fill":"#d97706"},["y = 4x − 4"]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Worked example</h3>
+<p>Determine the tangent to:</p>
+<p><span data-tex="f(x)=x^2">f(x)=x^2</span></p>
+<p>at <span data-tex="x_0=2">x_0=2</span>.</p>
+<p>First:</p>
+<p><span data-tex="f(2)=4">f(2)=4</span></p>
+<p><span data-tex="f'(x)=2x">f'(x)=2x</span></p>
+<p><span data-tex="f'(2)=4">f'(2)=4</span></p>
+<p>Therefore:</p>
+<p><span data-tex="y=4(x-2)+4">y=4(x-2)+4</span></p>
+<p><span data-tex="\boxed{y=4x-4}">\boxed{y=4x-4}</span></p>
+<p>The normal line is perpendicular to the tangent. When <span data-tex="f'(x_0)\neq0">f'(x_0)\neq0</span>, its slope is:</p>
+<p><span data-tex="m_n=-\frac1{f'(x_0)}">m_n=-\frac1{f'(x_0)}</span></p>
+<p>If the tangent is horizontal, the normal line is vertical.</p>
+<h2>12. Monotonicity using derivatives [M]</h2>
+<p>The sign of the first derivative determines whether a differentiable function increases or decreases on an interval.</p>
+<table>
+<thead>
+<tr>
+<th>Derivative</th>
+<th>Function behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="f'(x)&gt;0">f'(x)&gt;0</span> throughout an interval</td>
+<td>Strictly increasing</td>
+</tr>
+<tr>
+<td><span data-tex="f'(x)&lt;0">f'(x)&lt;0</span> throughout an interval</td>
+<td>Strictly decreasing</td>
+</tr>
+<tr>
+<td><span data-tex="f'(x)=0">f'(x)=0</span> throughout an interval</td>
+<td>Constant</td>
+</tr>
+</tbody>
+</table>
+<p>Consider:</p>
+<p><span data-tex="f(x)=x^3-3x">f(x)=x^3-3x</span></p>
+<p><span data-tex="f'(x)=3x^2-3=3(x-1)(x+1)">f'(x)=3x^2-3=3(x-1)(x+1)</span></p>
+<p>The derivative equals zero at:</p>
+<p><span data-tex="x=-1,\qquad x=1">x=-1,\qquad x=1</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["el","path",{"d":"M20 105 H320 M170 10 V200","stroke":"currentColor","opacity":".45","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"mono21"},[["el","rect",{"x":"20","y":"10","width":"300","height":"190"},[]]]]]],["el","g",{"clipPath":"url(#mono21)"},[["call",["get",["arr",["obj",{"a":["-",2.3],"b":["-",1],"c":"#0d9488"}],["obj",{"a":["-",1],"b":1,"c":"#d97706"}],["obj",{"a":1,"b":2.3,"c":"#0d9488"}]],"map"],["fn",["p"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","x",["+",["get",["var","p"],"a"],["/",["*",["-",["get",["var","p"],"b"],["get",["var","p"],"a"]],["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",65,["var","x"]]],",",["-",105,["*",27,["-",["**",["var","x"],3],["*",3,["var","x"]]]]]]]]],"join"]," "],"stroke":["get",["var","p"],"c"],"strokeWidth":"3","fill":"none"},[]]]]]]]],["el","circle",{"cx":"105","cy":"51","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"235","cy":"159","r":"5","fill":"#2563eb"},[]],["el","path",{"d":"M105 51 V200 M235 159 V200","stroke":"currentColor","opacity":".3","strokeDasharray":"4 3"},[]],["el","text",{"x":"105","y":"40","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Maximum (−1,2)"]],["el","text",{"x":"235","y":"180","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Minimum (1,−2)"]],["el","text",{"x":"58","y":"218","fontSize":"13","textAnchor":"middle","fill":"#0d9488"},["f′ ","&gt;"," 0"]],["el","text",{"x":"170","y":"218","fontSize":"13","textAnchor":"middle","fill":"#d97706"},["f′ ","&lt;"," 0"]],["el","text",{"x":"283","y":"218","fontSize":"13","textAnchor":"middle","fill":"#0d9488"},["f′ ","&gt;"," 0"]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Sign of <span data-tex="f'">f'</span></th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="(-\infty,-1)">(-\infty,-1)</span></td>
+<td>Positive</td>
+<td>Increasing</td>
+</tr>
+<tr>
+<td><span data-tex="(-1,1)">(-1,1)</span></td>
+<td>Negative</td>
+<td>Decreasing</td>
+</tr>
+<tr>
+<td><span data-tex="(1,\infty)">(1,\infty)</span></td>
+<td>Positive</td>
+<td>Increasing</td>
+</tr>
+</tbody>
+</table>
+<p>The isolated zeros of the derivative can be included as endpoints of the corresponding monotonicity intervals.</p>
+<h2>13. Local and global extrema [M]</h2>
+<p>A local maximum is greater than or equal to nearby function values. A global maximum is greater than or equal to every value in the domain.</p>
+<p>The same distinction applies to minima.</p>
+<p>For differentiable functions, an interior extremum requires:</p>
+<p><span data-tex="f'(x_0)=0">f'(x_0)=0</span></p>
+<p>However, this condition alone is insufficient.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr",["obj",{"n":2,"a":["-",1],"t":"Local maximum"}],["obj",{"n":2,"a":1,"t":"Local minimum"}],["obj",{"n":3,"a":1,"t":"Stationary inflection"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 55 H105 M55 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","x",["+",["-",1.5],["*",["var","i"],0.03]]],["str",["?",["===",["var","i"],0],"M","L"],["+",55,["*",30,["var","x"]]],",",["-",55,["*",["*",12,["get",["var","p"],"a"]],["**",["var","x"],["get",["var","p"],"n"]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"55","cy":"55","r":"4","fill":"#2563eb"},[]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The first derivative test:</p>
+<table>
+<thead>
+<tr>
+<th>Sign change of <span data-tex="f'">f'</span></th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive to negative</td>
+<td>Local maximum</td>
+</tr>
+<tr>
+<td>Negative to positive</td>
+<td>Local minimum</td>
+</tr>
+<tr>
+<td>No change of sign</td>
+<td>No strict local extremum</td>
+</tr>
+</tbody>
+</table>
+<p>For example:</p>
+<p><span data-tex="f(x)=x^3,\quad f'(x)=3x^2">f(x)=x^3,\quad f'(x)=3x^2</span></p>
+<p>Although <span data-tex="f'(0)=0">f'(0)=0</span>, the function remains increasing on both sides of zero.</p>
+<p>Therefore, <span data-tex="x=0">x=0</span> is not an extremum.</p>
+<p>For a continuous function on a closed bounded interval, evaluate all relevant stationary points, nondifferentiable points and both endpoints to determine global extrema.</p>
+<h2>14. Second derivatives and curvature [MF/ADV]</h2>
+<p>The derivative of the first derivative is the second derivative:</p>
+<p><span data-tex="\boxed{f''(x)=(f'(x))'}">\boxed{f''(x)=(f'(x))'}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 130","width":"100%"},[["el","path",{"d":"M10 100 H150 M80 5 V125","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 15 Q80 185 145 15","fill":"none","stroke":"#0d9488","strokeWidth":"2.5"},[]]]],["el","caption",{"textAlign":"center"},["Convex: f″ ","&gt;"," 0"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 130","width":"100%"},[["el","path",{"d":"M10 100 H150 M80 5 V125","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 115 Q80 -55 145 115","fill":"none","stroke":"#0d9488","strokeWidth":"2.5"},[]]]],["el","caption",{"textAlign":"center"},["Concave: f″ ","&lt;"," 0"]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>At a stationary point, under the usual twice-differentiable conditions:</p>
+<p><span data-tex="f''(x_0)&gt;0">f''(x_0)&gt;0</span></p>
+<p>implies a strict local minimum.</p>
+<p><span data-tex="f''(x_0)&lt;0">f''(x_0)&lt;0</span></p>
+<p>implies a strict local maximum.</p>
+<p>If <span data-tex="f''(x_0)=0">f''(x_0)=0</span>, the test is inconclusive.</p>
+<p>For Matura optimization, the first derivative sign test is generally sufficient. Second derivatives are particularly valuable in physics because acceleration is the second derivative of position.</p>
+<h2>15. Optimization: maximum volume of a box [M]</h2>
+<p>A rectangular sheet measuring 24 cm by 18 cm is transformed into an open box by cutting equal squares from its corners and folding the sides.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 240","width":"100%"},[["el","rect",{"x":"50","y":"25","width":"240","height":"180","fill":"#0d9488","fillOpacity":".08","stroke":"currentColor","strokeWidth":"2"},[]],["call",["get",["arr",["arr",50,25],["arr",["-",290,["*",10,["var","box21"]]],25],["arr",50,["-",205,["*",10,["var","box21"]]]],["arr",["-",290,["*",10,["var","box21"]]],["-",205,["*",10,["var","box21"]]]]],"map"],["fn",["p"],["el","fragment",{},[["el","rect",{"x":["get",["var","p"],0],"y":["get",["var","p"],1],"width":["*",10,["var","box21"]],"height":["*",10,["var","box21"]],"fill":"#d97706","fillOpacity":".25","stroke":"#d97706","strokeDasharray":"4 3"},[]]]]]],["el","rect",{"x":["+",50,["*",10,["var","box21"]]],"y":["+",25,["*",10,["var","box21"]]],"width":["-",240,["*",20,["var","box21"]]],"height":["-",180,["*",20,["var","box21"]]],"fill":"#0d9488","fillOpacity":".14","stroke":"#0d9488","strokeDasharray":"5 3"},[]],["el","text",{"x":"170","y":"17","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["24 cm"]],["el","text",{"x":"305","y":"115","fontSize":"13","fill":"currentColor"},["18 cm"]],["el","text",{"x":"170","y":"111","textAnchor":"middle","fontSize":"13","fill":"#0d9488"},["Base"]],["el","text",{"x":"170","y":"129","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["(24−2x)(18−2x)"]],["el","text",{"x":"170","y":"228","fontSize":"12","textAnchor":"middle","fill":"#d97706"},["Remove four squares of side x"]]]],"vars":[["box21",2,"setBox21"]]}' data-widget-language="en"></figure>
+<p>The resulting box has dimensions:</p>
+<p><span data-tex="H=x,\quad L=24-2x,\quad W=18-2x">H=x,\quad L=24-2x,\quad W=18-2x</span></p>
+<p>The volume function is:</p>
+<p><span data-tex="V(x)=x(24-2x)(18-2x)">V(x)=x(24-2x)(18-2x)</span></p>
+<p>The physical domain is:</p>
+<p><span data-tex="0&lt;x&lt;9">0&lt;x&lt;9</span></p>
+<p>Expand:</p>
+<p><span data-tex="V(x)=4x^3-84x^2+432x">V(x)=4x^3-84x^2+432x</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="V'(x)=12x^2-168x+432">V'(x)=12x^2-168x+432</span></p>
+<p><span data-tex="V'(x)=12(x^2-14x+36)">V'(x)=12(x^2-14x+36)</span></p>
+<p>Solve:</p>
+<p><span data-tex="x^2-14x+36=0">x^2-14x+36=0</span></p>
+<p><span data-tex="x=7\pm\sqrt{13}">x=7\pm\sqrt{13}</span></p>
+<p>Only <span data-tex="7-\sqrt{13}">7-\sqrt{13}</span> belongs to the physical domain.</p>
+<p><span data-tex="\boxed{x_{\mathrm{opt}}=7-\sqrt{13}\approx3.39\text{ cm}}">\boxed{x_{\mathrm{opt}}=7-\sqrt{13}\approx3.39\text{ cm}}</span></p>
+<p>The derivative changes from positive to negative at this point, establishing the global maximum.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Box optimization simulator"]],["el","svg",{"viewBox":"0 0 340 180","width":"100%"},[["el","path",{"d":"M25 150 H320 M25 10 V150","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":181}],["fn",["_","i"],["block",["let","x",["/",["*",9,["var","i"]],180]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","x"]],9]],",",["-",150,["*",["*",["*",["var","x"],["-",24,["*",2,["var","x"]]]],["-",18,["*",2,["var","x"]]]],0.19]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","line",{"x1":["+",25,["/",["*",295,["-",7,["call",["get",["var","Math"],"sqrt"],13]]],9]],"x2":["+",25,["/",["*",295,["-",7,["call",["get",["var","Math"],"sqrt"],13]]],9]],"y1":"12","y2":"150","stroke":"#d97706","strokeDasharray":"4 3"},[]],["el","circle",{"cx":["+",25,["/",["*",295,["var","box21"]],9]],"cy":["-",150,["*",["*",["*",["var","box21"],["-",24,["*",2,["var","box21"]]]],["-",18,["*",2,["var","box21"]]]],0.19]],"r":"5","fill":"#2563eb"},[]],["el","text",{"x":"25","y":"167","fontSize":"11","fill":"currentColor"},["0"]],["el","text",{"x":"320","y":"167","fontSize":"11","textAnchor":"end","fill":"currentColor"},["9 cm"]],["el","text",{"x":"29","y":"12","fontSize":"11","fill":"currentColor"},["V (cm³)"]]]],["el","row",{},[["el","label",{},["Corner square side"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","box21"],"toFixed"],2]," cm"]]]],["el","slider",{"min":0.1,"max":8.9,"step":0.1,"value":["var","box21"],"onChange":["var","setBox21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Current volume"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",["var","box21"],["-",24,["*",2,["var","box21"]]]],["-",18,["*",2,["var","box21"]]]],"toFixed"],2]," cm³"]]]],["el","grid-item",{},[["el","caption",{},["Derivative"]],["el","title",{"size":"lg"},[["call",["get",["+",["-",["*",12,["**",["var","box21"],2]],["*",168,["var","box21"]]],432],"toFixed"],2]," cm²"]]]]]],["el","caption",{},["Maximum theoretical volume: ",["call",["get",["+",280,["*",104,["call",["get",["var","Math"],"sqrt"],13]]],"toFixed"],2]," cm³."]]]],"vars":[["box21",2,"setBox21"]]}' data-widget-language="en"></figure>
+<h2>16. Optimization: minimum surface area [M]</h2>
+<p>Recall the fixed-volume cylinder from Lesson 16.</p>
+<p>For a closed cylinder with prescribed volume <span data-tex="V_0">V_0</span>:</p>
+<p><span data-tex="H=\frac{V_0}{\pi r^2}">H=\frac{V_0}{\pi r^2}</span></p>
+<p>Surface area:</p>
+<p><span data-tex="S(r)=2\pi r^2+\frac{2V_0}{r}">S(r)=2\pi r^2+\frac{2V_0}{r}</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="S'(r)=4\pi r-\frac{2V_0}{r^2}">S'(r)=4\pi r-\frac{2V_0}{r^2}</span></p>
+<p>Set the derivative equal to zero:</p>
+<p><span data-tex="4\pi r^3=2V_0">4\pi r^3=2V_0</span></p>
+<p><span data-tex="\boxed{r=\sqrt[3]{\frac{V_0}{2\pi}}}">\boxed{r=\sqrt[3]{\frac{V_0}{2\pi}}}</span></p>
+<p>The derivative is negative below this radius and positive above it, so this is a global minimum for <span data-tex="r&gt;0">r&gt;0</span>.</p>
+<p>Substitute into the volume constraint:</p>
+<p><span data-tex="H=\frac{2\pi r^3}{\pi r^2}">H=\frac{2\pi r^3}{\pi r^2}</span></p>
+<p><span data-tex="\boxed{H=2r}">\boxed{H=2r}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Minimum-material cylinder"]],["el","caption",{},["Fixed volume: 500 cm³"]],["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["el","path",{"d":["str","M",["-",170,["*",14,["var","rad21"]]]," ",["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]]," V190 A",["*",14,["var","rad21"]]," ",["*",3.8,["var","rad21"]]," 0 0 0 ",["+",170,["*",14,["var","rad21"]]]," 190 V",["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]]],"fill":"#0d9488","fillOpacity":".12","stroke":"#0d9488","strokeWidth":"2"},[]],["el","ellipse",{"cx":"170","cy":["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]],"rx":["*",14,["var","rad21"]],"ry":["*",3.8,["var","rad21"]],"fill":"#0d9488","fillOpacity":".2","stroke":"#0d9488","strokeWidth":"2"},[]],["el","text",{"x":"170","y":"221","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Radius = ",["call",["get",["var","rad21"],"toFixed"],2]," cm"]]]],["el","row",{},[["el","label",{},["Radius"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","rad21"],"toFixed"],2]," cm"]]]],["el","slider",{"min":2,"max":9,"step":0.05,"value":["var","rad21"],"onChange":["var","setRad21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Height"]],["el","title",{"size":"lg"},[["call",["get",["/",500,["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]],"toFixed"],2]," cm"]]]],["el","grid-item",{},[["el","caption",{},["Total surface area"]],["el","title",{"size":"lg"},[["call",["get",["+",["*",["*",2,["get",["var","Math"],"PI"]],["**",["var","rad21"],2]],["/",1000,["var","rad21"]]],"toFixed"],2]," cm²"]]]]]],["el","caption",{},["The minimum occurs at r ≈ 4.30 cm and H ≈ 8.60 cm."]]]],"vars":[["rad21",4,"setRad21"]]}' data-widget-language="en"></figure>
+<p>Optimization is fundamentally the process of selecting the best feasible value under a set of constraints.</p>
+<h2>17. Calculus in mechanics [MF]</h2>
+<p>Position, velocity and acceleration are connected through differentiation:</p>
+<p><span data-tex="\boxed{v(t)=x'(t)}">\boxed{v(t)=x'(t)}</span></p>
+<p><span data-tex="\boxed{a(t)=v'(t)=x''(t)}">\boxed{a(t)=v'(t)=x''(t)}</span></p>
+<p>Consider:</p>
+<p><span data-tex="x(t)=t^3-3t^2+2t">x(t)=t^3-3t^2+2t</span></p>
+<p>where position is measured in metres and time in seconds.</p>
+<p>Velocity:</p>
+<p><span data-tex="v(t)=3t^2-6t+2">v(t)=3t^2-6t+2</span></p>
+<p>Acceleration:</p>
+<p><span data-tex="a(t)=6t-6">a(t)=6t-6</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Time (s)","series":["arr",["obj",{"dataKey":"x","label":"Position (m)"}]],"data":["arr",["obj",{"t":0,"x":0}],["obj",{"t":0.5,"x":0.375}],["obj",{"t":1,"x":0}],["obj",{"t":1.5,"x":["-",0.375]}],["obj",{"t":2,"x":0}],["obj",{"t":2.5,"x":1.875}],["obj",{"t":3,"x":6}]]}]},[]],["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Time (s)","series":["arr",["obj",{"dataKey":"v","label":"Velocity (m/s)"}]],"data":["arr",["obj",{"t":0,"v":2}],["obj",{"t":0.5,"v":["-",0.25]}],["obj",{"t":1,"v":["-",1]}],["obj",{"t":1.5,"v":["-",0.25]}],["obj",{"t":2,"v":2}],["obj",{"t":2.5,"v":5.75}],["obj",{"t":3,"v":11}]]}]},[]],["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Time (s)","series":["arr",["obj",{"dataKey":"a","label":"Acceleration (m/s²)"}]],"data":["arr",["obj",{"t":0,"a":["-",6]}],["obj",{"t":0.5,"a":["-",3]}],["obj",{"t":1,"a":0}],["obj",{"t":1.5,"a":3}],["obj",{"t":2,"a":6}],["obj",{"t":2.5,"a":9}],["obj",{"t":3,"a":12}]]}]},[]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>At <span data-tex="t=2\text{ s}">t=2\text{ s}</span>:</p>
+<p><span data-tex="x(2)=0\text{ m}">x(2)=0\text{ m}</span></p>
+<p><span data-tex="v(2)=2\text{ m/s}">v(2)=2\text{ m/s}</span></p>
+<p><span data-tex="a(2)=6\text{ m/s}^2">a(2)=6\text{ m/s}^2</span></p>
+<p>A body can occupy the origin while having nonzero velocity and acceleration. Position, velocity and acceleration describe different aspects of its state.</p>
+<h2>18. Harmonic motion and exponential decay [F/ADV]</h2>
+<p>For simple harmonic motion:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}">\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}</span></p>
+<p>Differentiate again:</p>
+<p><span data-tex="\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}">\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{a(t)=-\omega^2x(t)}">\boxed{a(t)=-\omega^2x(t)}</span></p>
+<p>Acceleration is proportional to displacement and oppositely directed.</p>
+<p>For radioactive decay:</p>
+<p><span data-tex="N(t)=N_0e^{-\lambda t}">N(t)=N_0e^{-\lambda t}</span></p>
+<p><span data-tex="\boxed{N'(t)=-\lambda N(t)}">\boxed{N'(t)=-\lambda N(t)}</span></p>
+<p>The instantaneous decay rate is proportional to the number of remaining radioactive nuclei in the continuous model.</p>
+<p>These are examples of differential equations. We will encounter this kind of relationship repeatedly in physics.</p>
+<h2>19. Integration and the fundamental theorem [ADV]</h2>
+<p>Differentiation determines a rate of change. Integration can recover accumulated change.</p>
+<p><span data-tex="v(t)=\frac{dx}{dt}">v(t)=\frac{dx}{dt}</span></p>
+<p>Consequently:</p>
+<p><span data-tex="\Delta x=\int_{t_1}^{t_2}v(t)\,dt">\Delta x=\int_{t_1}^{t_2}v(t)\,dt</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M35 155 H320 M35 10 V155","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":"M35 155 L275 35 V155 Z","fill":"#0d9488","fillOpacity":".18"},[]],["el","path",{"d":"M35 155 L275 35","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","path",{"d":"M275 35 V155","stroke":"currentColor","strokeDasharray":"4 3","opacity":".4"},[]],["el","text",{"x":"150","y":"119","fontSize":"14","fill":"#0d9488"},["Displacement"]],["el","text",{"x":"275","y":"173","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["t₂"]],["el","text",{"x":"35","y":"173","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["t₁"]],["el","text",{"x":"40","y":"14","fontSize":"12","fill":"currentColor"},["Velocity"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>For example:</p>
+<p><span data-tex="v(t)=2t">v(t)=2t</span></p>
+<p>Between zero and five seconds:</p>
+<p><span data-tex="\Delta x=\int_0^5 2t\,dt
+=[t^2]_0^5">\Delta x=\int_0^5 2t\,dt
+=[t^2]_0^5</span></p>
+<p><span data-tex="\boxed{\Delta x=25\text{ m}}">\boxed{\Delta x=25\text{ m}}</span></p>
+<p>Formal integral calculus is supplementary to Formuła 2015 mathematics. Interpreting areas under physical graphs, however, is important for physics.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 21/33: Granice, pochodne i optymalizacja</h1>
+<p>Rachunek różniczkowy pozwala matematycznie opisywać zmiany zachodzące w sposób ciągły. Umożliwia wyznaczanie prędkości chwilowej, przyspieszenia, tempa wzrostu, ekstremów funkcji oraz optymalnych parametrów układów.</p>
+<h2>1. Pojęcie granicy funkcji [M]</h2>
+<p>Granica określa wartość, do której dąży funkcja, gdy jej argument zbliża się do określonej liczby lub nieskończoności.</p>
+<p><span data-tex="\lim_{x\to a}f(x)=L">\lim_{x\to a}f(x)=L</span></p>
+<p>Rozważmy funkcję:</p>
+<p><span data-tex="f(x)=\frac{x^2-4}{x-2}">f(x)=\frac{x^2-4}{x-2}</span></p>
+<p>Dla <span data-tex="x\neq2">x\neq2</span>:</p>
+<p><span data-tex="f(x)=\frac{(x-2)(x+2)}{x-2}=x+2">f(x)=\frac{(x-2)(x+2)}{x-2}=x+2</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M40 195 H320 M40 195 V10","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",0,1,2,3,4,5,6],"map"],["fn",["n"],["el","fragment",{},[["el","line",{"x1":"40","x2":"315","y1":["-",195,["*",["var","n"],25]],"y2":["-",195,["*",["var","n"],25]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"30","y":["-",199,["*",["var","n"],25]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["var","n"]]]]]]],["call",["get",["arr",0,1,2,3,4],"map"],["fn",["n"],["el","fragment",{},[["el","text",{"x":["+",40,["*",["var","n"],55]],"y":"211","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","n"]]]]]]],["el","path",{"d":"M40 145 L260 45","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","path",{"d":"M150 195 V95 H40","stroke":"#2563eb","strokeDasharray":"4 3","fill":"none"},[]],["el","circle",{"cx":"150","cy":"95","r":"6","fill":"#ffffff","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","text",{"x":"161","y":"84","fontSize":"12","fill":"currentColor"},["Brak punktu (2,4)"]],["el","text",{"x":"186","y":"29","fontSize":"13","fill":"#0d9488"},["y = x + 2"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th><span data-tex="x">x</span></th>
+<th><span data-tex="f(x)">f(x)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,9</td>
+<td>3,9</td>
+</tr>
+<tr>
+<td>1,99</td>
+<td>3,99</td>
+</tr>
+<tr>
+<td>1,999</td>
+<td>3,999</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Nieokreślona</td>
+</tr>
+<tr>
+<td>2,001</td>
+<td>4,001</td>
+</tr>
+<tr>
+<td>2,01</td>
+<td>4,01</td>
+</tr>
+</tbody>
+</table>
+<p>Zatem:</p>
+<p><span data-tex="\boxed{\lim_{x\to2}\frac{x^2-4}{x-2}=4}">\boxed{\lim_{x\to2}\frac{x^2-4}{x-2}=4}</span></p>
+<p>Funkcja nie musi być określona w danym punkcie, aby posiadała w nim granicę.</p>
+<h2>2. Twierdzenia o działaniach na granicach [M]</h2>
+<p>Jeżeli granice funkcji <span data-tex="f">f</span> oraz <span data-tex="g">g</span> istnieją i wynoszą odpowiednio <span data-tex="A">A</span> oraz <span data-tex="B">B</span>, to:</p>
+<p><span data-tex="\lim(f+g)=A+B">\lim(f+g)=A+B</span></p>
+<p><span data-tex="\lim(f-g)=A-B">\lim(f-g)=A-B</span></p>
+<p><span data-tex="\lim(fg)=AB">\lim(fg)=AB</span></p>
+<p><span data-tex="\lim\frac fg=\frac AB,\qquad B\neq0">\lim\frac fg=\frac AB,\qquad B\neq0</span></p>
+<p>W przypadku funkcji ciągłych wystarczy często bezpośrednio podstawić odpowiednią wartość argumentu.</p>
+<p>Przykład:</p>
+<p><span data-tex="\lim_{x\to3}(2x^2-5x+1)">\lim_{x\to3}(2x^2-5x+1)</span></p>
+<p><span data-tex="=2\cdot9-15+1=\boxed{4}">=2\cdot9-15+1=\boxed{4}</span></p>
+<h2>3. Symbole nieoznaczone [M]</h2>
+<p>Bezpośrednie podstawienie może prowadzić do symboli nieoznaczonych:</p>
+<p><span data-tex="\frac00,\qquad\frac{\infty}{\infty},
+\qquad\infty-\infty">\frac00,\qquad\frac{\infty}{\infty},
+\qquad\infty-\infty</span></p>
+<p>Nie są to wyniki obliczeń. Informują nas o konieczności przekształcenia wyrażenia.</p>
+<h3>Metoda 1 — Rozkład na czynniki</h3>
+<p><span data-tex="\lim_{x\to3}\frac{x^2-9}{x-3}
+=\lim_{x\to3}(x+3)">\lim_{x\to3}\frac{x^2-9}{x-3}
+=\lim_{x\to3}(x+3)</span></p>
+<p><span data-tex="\boxed{6}">\boxed{6}</span></p>
+<h3>Metoda 2 — Mnożenie przez wyrażenie sprzężone</h3>
+<p><span data-tex="\lim_{x\to4}\frac{\sqrt x-2}{x-4}">\lim_{x\to4}\frac{\sqrt x-2}{x-4}</span></p>
+<p><span data-tex="=\lim_{x\to4}
+\frac{(\sqrt x-2)(\sqrt x+2)}
+{(x-4)(\sqrt x+2)}">=\lim_{x\to4}
+\frac{(\sqrt x-2)(\sqrt x+2)}
+{(x-4)(\sqrt x+2)}</span></p>
+<p><span data-tex="=\lim_{x\to4}\frac1{\sqrt x+2}">=\lim_{x\to4}\frac1{\sqrt x+2}</span></p>
+<p><span data-tex="\boxed{\frac14}">\boxed{\frac14}</span></p>
+<h3>Metoda 3 — Dzielenie przez najwyższą potęgę</h3>
+<p><span data-tex="\lim_{x\to+\infty}
+\frac{4x^3-2x+1}{2x^3+x^2-5}">\lim_{x\to+\infty}
+\frac{4x^3-2x+1}{2x^3+x^2-5}</span></p>
+<p>Dzielimy licznik oraz mianownik przez <span data-tex="x^3">x^3</span>:</p>
+<p><span data-tex="=\lim_{x\to+\infty}
+\frac{4-\frac2{x^2}+\frac1{x^3}}
+{2+\frac1x-\frac5{x^3}}">=\lim_{x\to+\infty}
+\frac{4-\frac2{x^2}+\frac1{x^3}}
+{2+\frac1x-\frac5{x^3}}</span></p>
+<p><span data-tex="\boxed{2}">\boxed{2}</span></p>
+<h2>4. Granice jednostronne [M]</h2>
+<p>Granica lewostronna:</p>
+<p><span data-tex="\lim_{x\to a^-}f(x)">\lim_{x\to a^-}f(x)</span></p>
+<p>Granica prawostronna:</p>
+<p><span data-tex="\lim_{x\to a^+}f(x)">\lim_{x\to a^+}f(x)</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M10 110 H150 M80 5 V140","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":"M15 95 L80 65 M80 30 L145 10","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"80","cy":"65","r":"4","fill":"#ffffff","stroke":"#0d9488","strokeWidth":"2"},[]],["el","circle",{"cx":"80","cy":"30","r":"4","fill":"#0d9488"},[]],["el","text",{"x":"87","y":"78","fontSize":"11","fill":"currentColor"},["L⁻"]],["el","text",{"x":"62","y":"20","fontSize":"11","fill":"currentColor"},["L⁺"]]]],["el","caption",{"textAlign":"center"},["Różne granice jednostronne"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 150","width":"100%"},[["el","path",{"d":"M10 110 H150 M80 5 V140","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":"M15 100 Q48 95 80 50 Q112 5 145 10","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"80","cy":"50","r":"4","fill":"#0d9488"},[]],["el","text",{"x":"88","y":"65","fontSize":"11","fill":"currentColor"},["L"]]]],["el","caption",{"textAlign":"center"},["Równe granice jednostronne"]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Skończona granica obustronna istnieje wtedy, gdy obie granice jednostronne istnieją i są sobie równe.</p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=\frac{|x|}{x}">f(x)=\frac{|x|}{x}</span></p>
+<p><span data-tex="\lim_{x\to0^-}f(x)=-1">\lim_{x\to0^-}f(x)=-1</span></p>
+<p><span data-tex="\lim_{x\to0^+}f(x)=1">\lim_{x\to0^+}f(x)=1</span></p>
+<p>Granica obustronna nie istnieje.</p>
+<h2>5. Granice niewłaściwe i asymptoty [M]</h2>
+<p>Rozważmy:</p>
+<p><span data-tex="f(x)=\frac1{x-2}">f(x)=\frac1{x-2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M25 110 H320 M85 10 V205","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":"M175 10 V205","stroke":"#d97706","strokeDasharray":"5 3","strokeWidth":"1.5"},[]],["el","defs",{},[["el","clipPath",{"id":"asym21pl"},[["el","rect",{"x":"25","y":"10","width":"295","height":"195"},[]]]]]],["el","g",{"clipPath":"url(#asym21pl)"},[["call",["get",["arr",["-",1],1],"map"],["fn",["s"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":160}],["fn",["_","i"],["block",["let","x",["*",["var","s"],["+",0.03,["*",["var","i"],0.025]]]],["str",["?",["===",["var","i"],0],"M","L"],["+",175,["*",45,["var","x"]]],",",["-",110,["/",35,["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]]]]]]]],["el","text",{"x":"181","y":"22","fontSize":"12","fill":"#d97706"},["x = 2"]],["el","text",{"x":"270","y":"101","fontSize":"12","fill":"currentColor"},["y = 0"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p><span data-tex="\lim_{x\to2^-}\frac1{x-2}=-\infty">\lim_{x\to2^-}\frac1{x-2}=-\infty</span></p>
+<p><span data-tex="\lim_{x\to2^+}\frac1{x-2}=+\infty">\lim_{x\to2^+}\frac1{x-2}=+\infty</span></p>
+<p>Asymptota pionowa:</p>
+<p><span data-tex="x=2">x=2</span></p>
+<p>Ponadto:</p>
+<p><span data-tex="\lim_{x\to\pm\infty}\frac1{x-2}=0">\lim_{x\to\pm\infty}\frac1{x-2}=0</span></p>
+<p>Asymptota pozioma:</p>
+<p><span data-tex="y=0">y=0</span></p>
+<p>Asymptotę ukośną możemy wyznaczyć poprzez dzielenie wielomianów.</p>
+<p><span data-tex="\frac{x^2+1}{x-1}=x+1+\frac2{x-1}">\frac{x^2+1}{x-1}=x+1+\frac2{x-1}</span></p>
+<p>Ponieważ ostatni składnik dąży do zera w nieskończoności:</p>
+<p><span data-tex="\boxed{y=x+1}">\boxed{y=x+1}</span></p>
+<h2>6. Ciągłość funkcji [M]</h2>
+<p>Funkcja jest ciągła w punkcie <span data-tex="a">a</span>, jeżeli:</p>
+<p><span data-tex="\boxed{\lim_{x\to a}f(x)=f(a)}">\boxed{\lim_{x\to a}f(x)=f(a)}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 Q65 80 100 15","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]]]],["el","caption",{"textAlign":"center"},["Ciągłość"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 L100 15","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"57.5","cy":"50","r":"4.5","fill":"#fff","stroke":"#0d9488","strokeWidth":"2"},[]]]],["el","caption",{"textAlign":"center"},["Nieciągłość usuwalna"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 95 H105 M15 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 85 H60 M60 30 H100","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"60","cy":"85","r":"4.5","fill":"#fff","stroke":"#0d9488","strokeWidth":"2"},[]],["el","circle",{"cx":"60","cy":"30","r":"4.5","fill":"#0d9488"},[]]]],["el","caption",{"textAlign":"center"},["Nieciągłość skokowa"]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<h3>Przykład z parametrem</h3>
+<p>Wyznacz wartość parametru <span data-tex="a">a</span>, dla którego funkcja jest ciągła w punkcie <span data-tex="x=2">x=2</span>:</p>
+<p><span data-tex="f(x)=
+\begin{cases}
+x^2+1,&amp;x&lt;2\\
+ax+3,&amp;x\geq2
+\end{cases}">f(x)=
+\begin{cases}
+x^2+1,&amp;x&lt;2\\
+ax+3,&amp;x\geq2
+\end{cases}</span></p>
+<p>Granica lewostronna:</p>
+<p><span data-tex="\lim_{x\to2^-}f(x)=5">\lim_{x\to2^-}f(x)=5</span></p>
+<p>Granica prawostronna i wartość funkcji:</p>
+<p><span data-tex="f(2)=2a+3">f(2)=2a+3</span></p>
+<p>Warunek ciągłości:</p>
+<p><span data-tex="5=2a+3">5=2a+3</span></p>
+<p><span data-tex="\boxed{a=1}">\boxed{a=1}</span></p>
+<h2>7. Definicja pochodnej [MF]</h2>
+<p>Pochodna określa chwilowe tempo zmiany funkcji.</p>
+<p>Współczynnik kierunkowy siecznej przechodzącej przez punkty:</p>
+<p><span data-tex="P=(x,f(x))">P=(x,f(x))</span></p>
+<p><span data-tex="Q=(x+h,f(x+h))">Q=(x+h,f(x+h))</span></p>
+<p>wynosi:</p>
+<p><span data-tex="m=\frac{f(x+h)-f(x)}h">m=\frac{f(x+h)-f(x)}h</span></p>
+<p>Gdy <span data-tex="h">h</span> dąży do zera, sieczna może dążyć do stycznej.</p>
+<p><span data-tex="\boxed{f'(x)=\lim_{h\to0}
+\frac{f(x+h)-f(x)}h}">\boxed{f'(x)=\lim_{h\to0}
+\frac{f(x+h)-f(x)}h}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interaktywne laboratorium pochodnej"]],["el","math",{"block":true,"value":"f(x)=x^2"},[]],["el","svg",{"viewBox":"0 0 340 250","width":"100%"},[["call",["get",["arr",["-",2],["-",1],0,1,2,3],"map"],["fn",["x"],["el","fragment",{},[["el","line",{"x1":["+",125,["*",52,["var","x"]]],"x2":["+",125,["*",52,["var","x"]]],"y1":"15","y2":"215","stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":["+",125,["*",52,["var","x"]]],"y":"232","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","x"]]]]]]],["el","path",{"d":"M20 205 H320 M125 10 V215","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"der21pl"},[["el","rect",{"x":"20","y":"10","width":"300","height":"205"},[]]]]]],["el","g",{"clipPath":"url(#der21pl)"},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["+",["-",2],["*",["var","i"],0.025]]],["str",["?",["===",["var","i"],0],"M","L"],["+",125,["*",52,["var","x"]]],",",["-",205,["*",["*",20,["var","x"]],["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":["str","M21 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["*",2,["var","point21"]],["-",["-",2],["var","point21"]]]]]]," L281 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["*",2,["var","point21"]],["-",3,["var","point21"]]]]]]],"stroke":"#d97706","strokeWidth":"2","fill":"none"},[]],["el","path",{"d":["str","M21 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["+",["*",2,["var","point21"]],["var","delta21"]],["-",["-",2],["var","point21"]]]]]]," L281 ",["-",205,["*",20,["+",["**",["var","point21"],2],["*",["+",["*",2,["var","point21"]],["var","delta21"]],["-",3,["var","point21"]]]]]]],"stroke":"#2563eb","strokeWidth":"2","strokeDasharray":"5 3","fill":"none"},[]]]],["el","circle",{"cx":["+",125,["*",52,["var","point21"]]],"cy":["-",205,["*",20,["**",["var","point21"],2]]],"r":"5","fill":"#d97706"},[]],["el","circle",{"cx":["+",125,["*",52,["+",["var","point21"],["var","delta21"]]]],"cy":["-",205,["*",20,["**",["+",["var","point21"],["var","delta21"]],2]]],"r":"5","fill":"#2563eb"},[]]]],["el","row",{"wrap":"wrap","gap":3},[["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#0d9488"},[]],["el","caption",{},["Funkcja"]]]],["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#2563eb"},[]],["el","caption",{},["Sieczna"]]]],["el","row",{"align":"center","gap":1},[["el","box",{"size":"9px","radius":"full","background":"#d97706"},[]],["el","caption",{},["Styczna"]]]]]],["el","row",{},[["el","label",{},["Argument x"]],["el","spacer",{},[]],["el","text",{},[["var","point21"]]]]],["el","slider",{"min":["-",1],"max":1.5,"step":0.25,"value":["var","point21"],"onChange":["var","setPoint21"]},[]],["el","row",{},[["el","label",{},["Przyrost h"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","delta21"],"toFixed"],2]]]]],["el","slider",{"min":0.01,"max":1.01,"step":0.01,"value":["var","delta21"],"onChange":["var","setDelta21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Nachylenie siecznej"]],["el","title",{"size":"xl"},[["call",["get",["+",["*",2,["var","point21"]],["var","delta21"]],"toFixed"],2]]]]],["el","grid-item",{},[["el","caption",{},["Nachylenie stycznej"]],["el","title",{"size":"xl"},[["call",["get",["*",2,["var","point21"]],"toFixed"],2]]]]]]]]],"vars":[["point21",1,"setPoint21"],["delta21",1,"setDelta21"]]}' data-widget-language="pl"></figure>
+<h3>Wyprowadzenie pochodnej funkcji kwadratowej</h3>
+<p><span data-tex="f(x)=x^2">f(x)=x^2</span></p>
+<p><span data-tex="f'(x)=\lim_{h\to0}
+\frac{(x+h)^2-x^2}{h}">f'(x)=\lim_{h\to0}
+\frac{(x+h)^2-x^2}{h}</span></p>
+<p><span data-tex="=\lim_{h\to0}
+\frac{2xh+h^2}{h}">=\lim_{h\to0}
+\frac{2xh+h^2}{h}</span></p>
+<p><span data-tex="=\lim_{h\to0}(2x+h)">=\lim_{h\to0}(2x+h)</span></p>
+<p><span data-tex="\boxed{f'(x)=2x}">\boxed{f'(x)=2x}</span></p>
+<p>Dla <span data-tex="x=3">x=3</span> współczynnik kierunkowy stycznej wynosi 6.</p>
+<h2>8. Podstawowe wzory na pochodne [M]</h2>
+<p><span data-tex="\boxed{(x^n)'=nx^{n-1}}">\boxed{(x^n)'=nx^{n-1}}</span></p>
+<table>
+<thead>
+<tr>
+<th>Funkcja</th>
+<th>Pochodna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="c">c</span></td>
+<td>0</td>
+</tr>
+<tr>
+<td><span data-tex="x">x</span></td>
+<td>1</td>
+</tr>
+<tr>
+<td><span data-tex="x^2">x^2</span></td>
+<td><span data-tex="2x">2x</span></td>
+</tr>
+<tr>
+<td><span data-tex="x^3">x^3</span></td>
+<td><span data-tex="3x^2">3x^2</span></td>
+</tr>
+<tr>
+<td><span data-tex="x^n">x^n</span></td>
+<td><span data-tex="nx^{n-1}">nx^{n-1}</span></td>
+</tr>
+<tr>
+<td><span data-tex="1/x">1/x</span></td>
+<td><span data-tex="-1/x^2">-1/x^2</span></td>
+</tr>
+<tr>
+<td><span data-tex="1/x^2">1/x^2</span></td>
+<td><span data-tex="-2/x^3">-2/x^3</span></td>
+</tr>
+<tr>
+<td><span data-tex="\sqrt x">\sqrt x</span></td>
+<td><span data-tex="1/(2\sqrt x)">1/(2\sqrt x)</span>, dla <span data-tex="x&gt;0">x&gt;0</span></td>
+</tr>
+</tbody>
+</table>
+<p>Pochodna kombinacji liniowej:</p>
+<p><span data-tex="(af+bg)'=af'+bg'">(af+bg)'=af'+bg'</span></p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=4x^5-3x^3+7x-12">f(x)=4x^5-3x^3+7x-12</span></p>
+<p><span data-tex="\boxed{f'(x)=20x^4-9x^2+7}">\boxed{f'(x)=20x^4-9x^2+7}</span></p>
+<h2>9. Pochodna iloczynu, ilorazu i funkcji złożonej [M]</h2>
+<h3>Iloczyn</h3>
+<p><span data-tex="\boxed{(fg)'=f'g+fg'}">\boxed{(fg)'=f'g+fg'}</span></p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=(x^2+1)(3x-2)">f(x)=(x^2+1)(3x-2)</span></p>
+<p><span data-tex="f'(x)=2x(3x-2)+3(x^2+1)">f'(x)=2x(3x-2)+3(x^2+1)</span></p>
+<p><span data-tex="\boxed{f'(x)=9x^2-4x+3}">\boxed{f'(x)=9x^2-4x+3}</span></p>
+<h3>Iloraz</h3>
+<p><span data-tex="\boxed{\left(\frac fg\right)'=
+\frac{f'g-fg'}{g^2}}">\boxed{\left(\frac fg\right)'=
+\frac{f'g-fg'}{g^2}}</span></p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=\frac{x^2+1}{x-1}">f(x)=\frac{x^2+1}{x-1}</span></p>
+<p><span data-tex="f'(x)=
+\frac{2x(x-1)-(x^2+1)}{(x-1)^2}">f'(x)=
+\frac{2x(x-1)-(x^2+1)}{(x-1)^2}</span></p>
+<p><span data-tex="\boxed{f'(x)=\frac{x^2-2x-1}{(x-1)^2}}">\boxed{f'(x)=\frac{x^2-2x-1}{(x-1)^2}}</span></p>
+<p>Dziedzina:</p>
+<p><span data-tex="x\neq1">x\neq1</span></p>
+<h3>Funkcja złożona</h3>
+<p><span data-tex="\boxed{(f(g(x)))'=f'(g(x))g'(x)}">\boxed{(f(g(x)))'=f'(g(x))g'(x)}</span></p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=(3x^2+1)^4">f(x)=(3x^2+1)^4</span></p>
+<p><span data-tex="f'(x)=4(3x^2+1)^3\cdot6x">f'(x)=4(3x^2+1)^3\cdot6x</span></p>
+<p><span data-tex="\boxed{f'(x)=24x(3x^2+1)^3}">\boxed{f'(x)=24x(3x^2+1)^3}</span></p>
+<h2>10. Pochodne funkcji wykładniczych, logarytmicznych i trygonometrycznych [MF/ADV]</h2>
+<table>
+<thead>
+<tr>
+<th>Funkcja</th>
+<th>Pochodna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="e^x">e^x</span></td>
+<td><span data-tex="e^x">e^x</span></td>
+</tr>
+<tr>
+<td><span data-tex="a^x">a^x</span></td>
+<td><span data-tex="a^x\ln a">a^x\ln a</span></td>
+</tr>
+<tr>
+<td><span data-tex="\ln x">\ln x</span></td>
+<td><span data-tex="1/x">1/x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\log_a x">\log_a x</span></td>
+<td><span data-tex="1/(x\ln a)">1/(x\ln a)</span></td>
+</tr>
+<tr>
+<td><span data-tex="\sin x">\sin x</span></td>
+<td><span data-tex="\cos x">\cos x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\cos x">\cos x</span></td>
+<td><span data-tex="-\sin x">-\sin x</span></td>
+</tr>
+<tr>
+<td><span data-tex="\operatorname{tg}x">\operatorname{tg}x</span></td>
+<td><span data-tex="1/\cos^2x">1/\cos^2x</span></td>
+</tr>
+</tbody>
+</table>
+<p>Należy uwzględnić dziedziny funkcji. Przy różniczkowaniu funkcji trygonometrycznych stosujemy miarę łukową.</p>
+<p>Przykład:</p>
+<p><span data-tex="f(x)=5\cos(3x)">f(x)=5\cos(3x)</span></p>
+<p><span data-tex="\boxed{f'(x)=-15\sin(3x)}">\boxed{f'(x)=-15\sin(3x)}</span></p>
+<p>Zależność ta znajdzie szczególne zastosowanie w opisie ruchu harmonicznego.</p>
+<h2>11. Równanie stycznej do wykresu funkcji [M]</h2>
+<p><span data-tex="\boxed{y=f'(x_0)(x-x_0)+f(x_0)}">\boxed{y=f'(x_0)(x-x_0)+f(x_0)}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 215","width":"100%"},[["el","path",{"d":"M20 185 H320 M170 10 V205","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"tang21pl"},[["el","rect",{"x":"20","y":"10","width":"300","height":"195"},[]]]]]],["el","g",{"clipPath":"url(#tang21pl)"},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["+",["-",3],["*",["var","i"],0.03]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",45,["var","x"]]],",",["-",185,["*",["*",10,["var","x"]],["var","x"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M147.5 245 L305 105","stroke":"#d97706","strokeWidth":"2"},[]]]],["el","circle",{"cx":"260","cy":"145","r":"5","fill":"#2563eb"},[]],["el","path",{"d":"M260 145 V185 M170 145 H260","stroke":"#2563eb","strokeDasharray":"4 3","opacity":".7"},[]],["el","text",{"x":"252","y":"135","fontSize":"12","textAnchor":"end","fill":"currentColor"},["P(2,4)"]],["el","text",{"x":"49","y":"88","fontSize":"13","fill":"#0d9488"},["y = x²"]],["el","text",{"x":"228","y":"65","fontSize":"12","fill":"#d97706"},["Styczna"]],["el","text",{"x":"228","y":"79","fontSize":"12","fill":"#d97706"},["y = 4x − 4"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Wyznacz styczną do wykresu funkcji:</p>
+<p><span data-tex="f(x)=x^2">f(x)=x^2</span></p>
+<p>w punkcie o pierwszej współrzędnej <span data-tex="x_0=2">x_0=2</span>.</p>
+<p><span data-tex="f(2)=4">f(2)=4</span></p>
+<p><span data-tex="f'(2)=4">f'(2)=4</span></p>
+<p><span data-tex="y=4(x-2)+4">y=4(x-2)+4</span></p>
+<p><span data-tex="\boxed{y=4x-4}">\boxed{y=4x-4}</span></p>
+<p>Prosta normalna jest prostopadła do stycznej.</p>
+<p>Jeżeli <span data-tex="f'(x_0)\neq0">f'(x_0)\neq0</span>, jej współczynnik kierunkowy wynosi:</p>
+<p><span data-tex="a_n=-\frac1{f'(x_0)}">a_n=-\frac1{f'(x_0)}</span></p>
+<h2>12. Monotoniczność funkcji [M]</h2>
+<table>
+<thead>
+<tr>
+<th>Znak pochodnej w przedziale</th>
+<th>Własność funkcji</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="f'(x)&gt;0">f'(x)&gt;0</span></td>
+<td>Rosnąca</td>
+</tr>
+<tr>
+<td><span data-tex="f'(x)&lt;0">f'(x)&lt;0</span></td>
+<td>Malejąca</td>
+</tr>
+<tr>
+<td><span data-tex="f'(x)=0">f'(x)=0</span> w całym przedziale</td>
+<td>Stała</td>
+</tr>
+</tbody>
+</table>
+<p>Rozważmy:</p>
+<p><span data-tex="f(x)=x^3-3x">f(x)=x^3-3x</span></p>
+<p><span data-tex="f'(x)=3(x-1)(x+1)">f'(x)=3(x-1)(x+1)</span></p>
+<p>Miejsca zerowe pochodnej:</p>
+<p><span data-tex="x=-1,\qquad x=1">x=-1,\qquad x=1</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["el","path",{"d":"M20 105 H320 M170 10 V200","stroke":"currentColor","opacity":".45","fill":"none"},[]],["el","defs",{},[["el","clipPath",{"id":"mono21pl"},[["el","rect",{"x":"20","y":"10","width":"300","height":"190"},[]]]]]],["el","g",{"clipPath":"url(#mono21pl)"},[["call",["get",["arr",["obj",{"a":["-",2.3],"b":["-",1],"c":"#0d9488"}],["obj",{"a":["-",1],"b":1,"c":"#d97706"}],["obj",{"a":1,"b":2.3,"c":"#0d9488"}]],"map"],["fn",["p"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","x",["+",["get",["var","p"],"a"],["/",["*",["-",["get",["var","p"],"b"],["get",["var","p"],"a"]],["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",65,["var","x"]]],",",["-",105,["*",27,["-",["**",["var","x"],3],["*",3,["var","x"]]]]]]]]],"join"]," "],"stroke":["get",["var","p"],"c"],"strokeWidth":"3","fill":"none"},[]]]]]]]],["el","circle",{"cx":"105","cy":"51","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"235","cy":"159","r":"5","fill":"#2563eb"},[]],["el","text",{"x":"105","y":"40","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Maksimum (−1,2)"]],["el","text",{"x":"235","y":"180","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Minimum (1,−2)"]],["el","text",{"x":"58","y":"218","fontSize":"12","textAnchor":"middle","fill":"#0d9488"},["Rosnąca"]],["el","text",{"x":"170","y":"218","fontSize":"12","textAnchor":"middle","fill":"#d97706"},["Malejąca"]],["el","text",{"x":"283","y":"218","fontSize":"12","textAnchor":"middle","fill":"#0d9488"},["Rosnąca"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Funkcja jest rosnąca w przedziałach:</p>
+<p><span data-tex="(-\infty,-1],\qquad[1,\infty)">(-\infty,-1],\qquad[1,\infty)</span></p>
+<p>Funkcja jest malejąca w przedziale:</p>
+<p><span data-tex="[-1,1]">[-1,1]</span></p>
+<h2>13. Ekstrema lokalne i globalne [M]</h2>
+<p>Ekstremum lokalne określa największą lub najmniejszą wartość funkcji w pewnym otoczeniu punktu.</p>
+<p>Ekstremum globalne odnosi się do całej rozpatrywanej dziedziny.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr",["obj",{"n":2,"a":["-",1],"t":"Maksimum lokalne"}],["obj",{"n":2,"a":1,"t":"Minimum lokalne"}],["obj",{"n":3,"a":1,"t":"Brak ekstremum"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 110","width":"100%"},[["el","path",{"d":"M5 55 H105 M55 5 V105","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","x",["+",["-",1.5],["*",["var","i"],0.03]]],["str",["?",["===",["var","i"],0],"M","L"],["+",55,["*",30,["var","x"]]],",",["-",55,["*",["*",12,["get",["var","p"],"a"]],["**",["var","x"],["get",["var","p"],"n"]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":"55","cy":"55","r":"4","fill":"#2563eb"},[]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>W wewnętrznym punkcie dziedziny, w którym funkcja jest różniczkowalna i posiada ekstremum:</p>
+<p><span data-tex="f'(x_0)=0">f'(x_0)=0</span></p>
+<p>Warunek ten jest konieczny, ale nie jest wystarczający.</p>
+<table>
+<thead>
+<tr>
+<th>Zmiana znaku pochodnej</th>
+<th>Wniosek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Z dodatniego na ujemny</td>
+<td>Maksimum lokalne</td>
+</tr>
+<tr>
+<td>Z ujemnego na dodatni</td>
+<td>Minimum lokalne</td>
+</tr>
+<tr>
+<td>Brak zmiany znaku, przy stałym ścisłym znaku po obu stronach</td>
+<td>Brak ekstremum</td>
+</tr>
+</tbody>
+</table>
+<p>Dla funkcji:</p>
+<p><span data-tex="f(x)=x^3">f(x)=x^3</span></p>
+<p><span data-tex="f'(x)=3x^2">f'(x)=3x^2</span></p>
+<p>Pochodna w zerze wynosi zero, ale funkcja pozostaje rosnąca.</p>
+<p>Podczas wyznaczania największej i najmniejszej wartości funkcji ciągłej w przedziale domkniętym należy sprawdzić punkty stacjonarne, punkty nieróżniczkowalności oraz końce przedziału.</p>
+<h2>14. Druga pochodna i wypukłość funkcji [MF/ADV]</h2>
+<p><span data-tex="\boxed{f''(x)=(f'(x))'}">\boxed{f''(x)=(f'(x))'}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 130","width":"100%"},[["el","path",{"d":"M10 100 H150 M80 5 V125","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 15 Q80 185 145 15","fill":"none","stroke":"#0d9488","strokeWidth":"2.5"},[]]]],["el","caption",{"textAlign":"center"},["Funkcja wypukła: f″ ","&gt;"," 0"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 130","width":"100%"},[["el","path",{"d":"M10 100 H150 M80 5 V125","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":"M15 115 Q80 -55 145 115","fill":"none","stroke":"#0d9488","strokeWidth":"2.5"},[]]]],["el","caption",{"textAlign":"center"},["Funkcja wklęsła: f″ ","&lt;"," 0"]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Jeżeli <span data-tex="f'(x_0)=0">f'(x_0)=0</span>, to przy odpowiednich założeniach różniczkowalności:</p>
+<p><span data-tex="f''(x_0)&gt;0">f''(x_0)&gt;0</span></p>
+<p>oznacza ścisłe minimum lokalne.</p>
+<p><span data-tex="f''(x_0)&lt;0">f''(x_0)&lt;0</span></p>
+<p>oznacza ścisłe maksimum lokalne.</p>
+<p>Jeżeli druga pochodna wynosi zero, kryterium nie rozstrzyga o istnieniu ekstremum.</p>
+<p>Na maturze zazwyczaj wystarczy badanie znaku pierwszej pochodnej.</p>
+<h2>15. Optymalizacja objętości pudełka [M]</h2>
+<p>Z prostokątnego arkusza o wymiarach 24 cm na 18 cm wycinamy cztery jednakowe kwadraty o boku <span data-tex="x">x</span>, a następnie zaginamy boki.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","svg",{"viewBox":"0 0 340 240","width":"100%"},[["el","rect",{"x":"50","y":"25","width":"240","height":"180","fill":"#0d9488","fillOpacity":".08","stroke":"currentColor","strokeWidth":"2"},[]],["call",["get",["arr",["arr",50,25],["arr",["-",290,["*",10,["var","box21"]]],25],["arr",50,["-",205,["*",10,["var","box21"]]]],["arr",["-",290,["*",10,["var","box21"]]],["-",205,["*",10,["var","box21"]]]]],"map"],["fn",["p"],["el","fragment",{},[["el","rect",{"x":["get",["var","p"],0],"y":["get",["var","p"],1],"width":["*",10,["var","box21"]],"height":["*",10,["var","box21"]],"fill":"#d97706","fillOpacity":".25","stroke":"#d97706","strokeDasharray":"4 3"},[]]]]]],["el","rect",{"x":["+",50,["*",10,["var","box21"]]],"y":["+",25,["*",10,["var","box21"]]],"width":["-",240,["*",20,["var","box21"]]],"height":["-",180,["*",20,["var","box21"]]],"fill":"#0d9488","fillOpacity":".14","stroke":"#0d9488","strokeDasharray":"5 3"},[]],["el","text",{"x":"170","y":"17","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["24 cm"]],["el","text",{"x":"305","y":"115","fontSize":"13","fill":"currentColor"},["18 cm"]],["el","text",{"x":"170","y":"111","textAnchor":"middle","fontSize":"13","fill":"#0d9488"},["Podstawa"]],["el","text",{"x":"170","y":"228","fontSize":"12","textAnchor":"middle","fill":"#d97706"},["Wycinamy cztery kwadraty"]]]],["el","row",{},[["el","label",{},["Bok wycinanego kwadratu"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","box21"],"toFixed"],2]," cm"]]]],["el","slider",{"min":0.1,"max":8.9,"step":0.1,"value":["var","box21"],"onChange":["var","setBox21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Objętość"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",["var","box21"],["-",24,["*",2,["var","box21"]]]],["-",18,["*",2,["var","box21"]]]],"toFixed"],2]," cm³"]]]],["el","grid-item",{},[["el","caption",{},["Pochodna objętości"]],["el","title",{"size":"lg"},[["call",["get",["+",["-",["*",12,["**",["var","box21"],2]],["*",168,["var","box21"]]],432],"toFixed"],2]," cm²"]]]]]]]],"vars":[["box21",2,"setBox21"]]}' data-widget-language="pl"></figure>
+<p>Wymiary pudełka:</p>
+<p><span data-tex="H=x,\quad L=24-2x,\quad W=18-2x">H=x,\quad L=24-2x,\quad W=18-2x</span></p>
+<p>Funkcja objętości:</p>
+<p><span data-tex="V(x)=x(24-2x)(18-2x)">V(x)=x(24-2x)(18-2x)</span></p>
+<p>Dziedzina wynikająca z warunków zadania:</p>
+<p><span data-tex="x\in(0,9)">x\in(0,9)</span></p>
+<p>Rozwijamy nawiasy:</p>
+<p><span data-tex="V(x)=4x^3-84x^2+432x">V(x)=4x^3-84x^2+432x</span></p>
+<p>Obliczamy pochodną:</p>
+<p><span data-tex="V'(x)=12x^2-168x+432">V'(x)=12x^2-168x+432</span></p>
+<p>Rozwiązujemy równanie:</p>
+<p><span data-tex="x^2-14x+36=0">x^2-14x+36=0</span></p>
+<p><span data-tex="x=7\pm\sqrt{13}">x=7\pm\sqrt{13}</span></p>
+<p>Tylko jedno rozwiązanie należy do dziedziny.</p>
+<p><span data-tex="\boxed{x=7-\sqrt{13}\approx3{,}39\text{ cm}}">\boxed{x=7-\sqrt{13}\approx3{,}39\text{ cm}}</span></p>
+<p>Pochodna zmienia znak z dodatniego na ujemny, dlatego otrzymujemy największą objętość.</p>
+<p><span data-tex="\boxed{V_{\max}=280+104\sqrt{13}\text{ cm}^3}">\boxed{V_{\max}=280+104\sqrt{13}\text{ cm}^3}</span></p>
+<h2>16. Optymalizacja pola powierzchni walca [M]</h2>
+<p>Dla zamkniętego walca o ustalonej objętości:</p>
+<p><span data-tex="V_0=\pi r^2H">V_0=\pi r^2H</span></p>
+<p><span data-tex="H=\frac{V_0}{\pi r^2}">H=\frac{V_0}{\pi r^2}</span></p>
+<p>Pole powierzchni całkowitej:</p>
+<p><span data-tex="P(r)=2\pi r^2+\frac{2V_0}{r}">P(r)=2\pi r^2+\frac{2V_0}{r}</span></p>
+<p>Obliczamy pochodną:</p>
+<p><span data-tex="P'(r)=4\pi r-\frac{2V_0}{r^2}">P'(r)=4\pi r-\frac{2V_0}{r^2}</span></p>
+<p>Przyrównujemy do zera:</p>
+<p><span data-tex="4\pi r^3=2V_0">4\pi r^3=2V_0</span></p>
+<p><span data-tex="\boxed{r=\sqrt[3]{\frac{V_0}{2\pi}}}">\boxed{r=\sqrt[3]{\frac{V_0}{2\pi}}}</span></p>
+<p>Pochodna zmienia znak z ujemnego na dodatni, więc otrzymujemy minimum globalne.</p>
+<p>Po podstawieniu do wzoru na wysokość:</p>
+<p><span data-tex="\boxed{H=2r}">\boxed{H=2r}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Minimalizacja zużycia materiału"]],["el","caption",{},["Stała objętość: 500 cm³"]],["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["el","path",{"d":["str","M",["-",170,["*",14,["var","rad21"]]]," ",["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]]," V190 A",["*",14,["var","rad21"]]," ",["*",3.8,["var","rad21"]]," 0 0 0 ",["+",170,["*",14,["var","rad21"]]]," 190 V",["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]]],"fill":"#0d9488","fillOpacity":".12","stroke":"#0d9488","strokeWidth":"2"},[]],["el","ellipse",{"cx":"170","cy":["-",190,["/",["*",4,500],["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]]],"rx":["*",14,["var","rad21"]],"ry":["*",3.8,["var","rad21"]],"fill":"#0d9488","fillOpacity":".2","stroke":"#0d9488","strokeWidth":"2"},[]]]],["el","row",{},[["el","label",{},["Promień"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","rad21"],"toFixed"],2]," cm"]]]],["el","slider",{"min":2,"max":9,"step":0.05,"value":["var","rad21"],"onChange":["var","setRad21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Wysokość"]],["el","title",{"size":"lg"},[["call",["get",["/",500,["*",["get",["var","Math"],"PI"],["**",["var","rad21"],2]]],"toFixed"],2]," cm"]]]],["el","grid-item",{},[["el","caption",{},["Pole powierzchni całkowitej"]],["el","title",{"size":"lg"},[["call",["get",["+",["*",["*",2,["get",["var","Math"],"PI"]],["**",["var","rad21"],2]],["/",1000,["var","rad21"]]],"toFixed"],2]," cm²"]]]]]],["el","caption",{},["Optymalna wysokość walca jest równa średnicy jego podstawy."]]]],"vars":[["rad21",4,"setRad21"]]}' data-widget-language="pl"></figure>
+<p>Udowodniliśmy wynik zapowiedziany w lekcji 16 dotyczącej stereometrii.</p>
+<h2>17. Rachunek różniczkowy w mechanice [MF]</h2>
+<p>Pochodne pozwalają powiązać położenie, prędkość i przyspieszenie.</p>
+<p><span data-tex="\boxed{v(t)=x'(t)}">\boxed{v(t)=x'(t)}</span></p>
+<p><span data-tex="\boxed{a(t)=v'(t)=x''(t)}">\boxed{a(t)=v'(t)=x''(t)}</span></p>
+<p>Dane równanie ruchu:</p>
+<p><span data-tex="x(t)=t^3-3t^2+2t">x(t)=t^3-3t^2+2t</span></p>
+<p>Prędkość:</p>
+<p><span data-tex="v(t)=3t^2-6t+2">v(t)=3t^2-6t+2</span></p>
+<p>Przyspieszenie:</p>
+<p><span data-tex="a(t)=6t-6">a(t)=6t-6</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Czas (s)","series":["arr",["obj",{"dataKey":"x","label":"Położenie (m)"}]],"data":["arr",["obj",{"t":0,"x":0}],["obj",{"t":0.5,"x":0.375}],["obj",{"t":1,"x":0}],["obj",{"t":1.5,"x":["-",0.375]}],["obj",{"t":2,"x":0}],["obj",{"t":2.5,"x":1.875}],["obj",{"t":3,"x":6}]]}]},[]],["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Czas (s)","series":["arr",["obj",{"dataKey":"v","label":"Prędkość (m/s)"}]],"data":["arr",["obj",{"t":0,"v":2}],["obj",{"t":0.5,"v":["-",0.25]}],["obj",{"t":1,"v":["-",1]}],["obj",{"t":1.5,"v":["-",0.25]}],["obj",{"t":2,"v":2}],["obj",{"t":2.5,"v":5.75}],["obj",{"t":3,"v":11}]]}]},[]],["el","Chart",{"content":["obj",{"chartType":"line","xKey":"t","xAxisScale":"linear","xAxisLabel":"Czas (s)","series":["arr",["obj",{"dataKey":"a","label":"Przyspieszenie (m/s²)"}]],"data":["arr",["obj",{"t":0,"a":["-",6]}],["obj",{"t":0.5,"a":["-",3]}],["obj",{"t":1,"a":0}],["obj",{"t":1.5,"a":3}],["obj",{"t":2,"a":6}],["obj",{"t":2.5,"a":9}],["obj",{"t":3,"a":12}]]}]},[]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Po dwóch sekundach:</p>
+<p><span data-tex="x(2)=0\text{ m}">x(2)=0\text{ m}</span></p>
+<p><span data-tex="v(2)=2\text{ m/s}">v(2)=2\text{ m/s}</span></p>
+<p><span data-tex="a(2)=6\text{ m/s}^2">a(2)=6\text{ m/s}^2</span></p>
+<p>Zerowe położenie nie oznacza zerowej prędkości ani zerowego przyspieszenia.</p>
+<h2>18. Ruch harmoniczny i rozpad promieniotwórczy [F/ADV]</h2>
+<p>Dla ruchu harmonicznego:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p>Prędkość:</p>
+<p><span data-tex="\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}">\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}</span></p>
+<p>Przyspieszenie:</p>
+<p><span data-tex="\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}">\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}</span></p>
+<p>Zatem:</p>
+<p><span data-tex="\boxed{a(t)=-\omega^2x(t)}">\boxed{a(t)=-\omega^2x(t)}</span></p>
+<p>Przyspieszenie jest wprost proporcjonalne do wychylenia, lecz ma przeciwny zwrot.</p>
+<p>Dla rozpadu promieniotwórczego:</p>
+<p><span data-tex="N(t)=N_0e^{-\lambda t}">N(t)=N_0e^{-\lambda t}</span></p>
+<p><span data-tex="\boxed{N'(t)=-\lambda N(t)}">\boxed{N'(t)=-\lambda N(t)}</span></p>
+<p>Tempo zmniejszania się liczby jąder jest proporcjonalne do liczby pozostałych jąder w modelu ciągłym.</p>
+<p>Są to przykłady równań różniczkowych.</p>
+<h2>19. Całkowanie [ADV]</h2>
+<p>Różniczkowanie pozwala wyznaczyć tempo zmian, natomiast całkowanie umożliwia obliczenie ich skumulowanego efektu.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M35 155 H320 M35 10 V155","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":"M35 155 L275 35 V155 Z","fill":"#0d9488","fillOpacity":".18"},[]],["el","path",{"d":"M35 155 L275 35","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","path",{"d":"M275 35 V155","stroke":"currentColor","strokeDasharray":"4 3","opacity":".4"},[]],["el","text",{"x":"150","y":"119","fontSize":"14","fill":"#0d9488"},["Przemieszczenie"]],["el","text",{"x":"275","y":"173","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["t₂"]],["el","text",{"x":"35","y":"173","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["t₁"]],["el","text",{"x":"40","y":"14","fontSize":"12","fill":"currentColor"},["Prędkość"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Przemieszczenie jest całką z prędkości względem czasu.</p>
+<p><span data-tex="\Delta x=\int_{t_1}^{t_2}v(t)\,dt">\Delta x=\int_{t_1}^{t_2}v(t)\,dt</span></p>
+<p>Przykład:</p>
+<p><span data-tex="v(t)=2t">v(t)=2t</span></p>
+<p><span data-tex="\Delta x=\int_0^5 2t\,dt
+=[t^2]_0^5">\Delta x=\int_0^5 2t\,dt
+=[t^2]_0^5</span></p>
+<p><span data-tex="\boxed{\Delta x=25\text{ m}}">\boxed{\Delta x=25\text{ m}}</span></p>
+<p>Formalny rachunek całkowy wykracza poza wymagania matematyczne Formuły 2015. Obliczanie pól pod wykresami wielkości fizycznych jest natomiast ważną umiejętnością maturalną.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Calculate <span data-tex="\lim_{x\to5}(x^2-25)/(x-5)">\lim_{x\to5}(x^2-25)/(x-5)</span>.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Calculate <span data-tex="\lim_{n\to\infty}(7n^2+3)/(2n^2-1)">\lim_{n\to\infty}(7n^2+3)/(2n^2-1)</span>.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Calculate <span data-tex="\lim_{x\to9}(\sqrt x-3)/(x-9)">\lim_{x\to9}(\sqrt x-3)/(x-9)</span>.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Differentiate <span data-tex="5x^4-3x^2+7">5x^4-3x^2+7</span>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Differentiate <span data-tex="1/x^3">1/x^3</span>.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Differentiate <span data-tex="(2x+1)^5">(2x+1)^5</span>.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Find the tangent to <span data-tex="f(x)=x^3">f(x)=x^3</span> at <span data-tex="x=2">x=2</span>.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Find the stationary points of <span data-tex="f(x)=x^3-12x">f(x)=x^3-12x</span>.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Determine velocity and acceleration if <span data-tex="x(t)=4t^2+3t">x(t)=4t^2+3t</span>.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Differentiate <span data-tex="N(t)=100e^{-0.2t}">N(t)=100e^{-0.2t}</span>.</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked solutions / Rozwiązania</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Method</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Factorize and cancel <span data-tex="x-5">x-5</span></td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Divide by <span data-tex="n^2">n^2</span></td>
+<td><span data-tex="7/2">7/2</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Multiply by conjugate</td>
+<td><span data-tex="1/6">1/6</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Power rule</td>
+<td><span data-tex="20x^3-6x">20x^3-6x</span></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Differentiate <span data-tex="x^{-3}">x^{-3}</span></td>
+<td><span data-tex="-3/x^4">-3/x^4</span></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Chain rule</td>
+<td><span data-tex="10(2x+1)^4">10(2x+1)^4</span></td>
+</tr>
+<tr>
+<td>7</td>
+<td><span data-tex="y=12(x-2)+8">y=12(x-2)+8</span></td>
+<td><span data-tex="y=12x-16">y=12x-16</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td><span data-tex="3x^2-12=0">3x^2-12=0</span></td>
+<td><span data-tex="x=\pm2">x=\pm2</span></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Differentiate twice</td>
+<td><span data-tex="v=8t+3,\ a=8">v=8t+3,\ a=8</span></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Exponential differentiation</td>
+<td><span data-tex="-20e^{-0.2t}">-20e^{-0.2t}</span></td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<h2>Historical task 1 — May 2025 [M]</h2>
+<p>Formuła 2015, zadanie 4 — 1 pkt.</p>
+<p>Oblicz granicę:</p>
+<p><span data-tex="\lim_{x\to2}\frac{x^3-8}{2x^2+2x-12}">\lim_{x\to2}\frac{x^3-8}{2x^2+2x-12}</span></p>
+<p>Source: <a href="https://matematykamatura.edu.pl/pewniaki/rozszerzony/granica-funkcji/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a> <a href="https://matematykamatura.edu.pl/pewniaki/rozszerzony/granica-funkcji/" rel="noopener noreferrer">Historical limit problems</a>.</p>
+<h3>Solution</h3>
+<p>Factorize the numerator:</p>
+<p><span data-tex="x^3-8=(x-2)(x^2+2x+4)">x^3-8=(x-2)(x^2+2x+4)</span></p>
+<p>Factorize the denominator:</p>
+<p><span data-tex="2x^2+2x-12=2(x-2)(x+3)">2x^2+2x-12=2(x-2)(x+3)</span></p>
+<p>For <span data-tex="x\neq2">x\neq2</span>:</p>
+<p><span data-tex="\frac{x^3-8}{2x^2+2x-12}
+=\frac{x^2+2x+4}{2(x+3)}">\frac{x^3-8}{2x^2+2x-12}
+=\frac{x^2+2x+4}{2(x+3)}</span></p>
+<p>Calculate the limit:</p>
+<p><span data-tex="\frac{4+4+4}{2(2+3)}
+=\boxed{\frac65}">\frac{4+4+4}{2(2+3)}
+=\boxed{\frac65}</span></p>
+<h2>Historical task 2 — June 2024 [M]</h2>
+<p>Formuła 2015, zadanie 4 — 1 pkt.</p>
+<p>Dana jest funkcja:</p>
+<p><span data-tex="f(x)=2x^3+4x^2-9">f(x)=2x^3+4x^2-9</span></p>
+<p>Wyznacz współczynnik kierunkowy stycznej do jej wykresu w punkcie <span data-tex="P=(-2,-9)">P=(-2,-9)</span>. <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:2},[[&quot;el&quot;,&quot;radio-group&quot;,{&quot;direction&quot;:&quot;col&quot;,&quot;value&quot;:[&quot;var&quot;,&quot;histSlope21&quot;],&quot;onChange&quot;:[&quot;var&quot;,&quot;setHistSlope21&quot;]},[[&quot;el&quot;,&quot;radio&quot;,{&quot;value&quot;:&quot;8&quot;},[&quot;A. 8&quot;]],[&quot;el&quot;,&quot;radio&quot;,{&quot;value&quot;:&quot;-2&quot;},[&quot;B. −2&quot;]],[&quot;el&quot;,&quot;radio&quot;,{&quot;value&quot;:&quot;-1&quot;},[&quot;C. −1&quot;]],[&quot;el&quot;,&quot;radio&quot;,{&quot;value&quot;:&quot;-11&quot;},[&quot;D. −11&quot;]]]],[&quot;?&quot;,[&quot;!==&quot;,[&quot;var&quot;,&quot;histSlope21&quot;],&quot;&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;text&quot;,{&quot;color&quot;:[&quot;?&quot;,[&quot;===&quot;,[&quot;var&quot;,&quot;histSlope21&quot;],&quot;8&quot;],&quot;success&quot;,&quot;danger&quot;],&quot;weight&quot;:&quot;medium&quot;},[[&quot;?&quot;,[&quot;===&quot;,[&quot;var&quot;,&quot;histSlope21&quot;],&quot;8&quot;],&quot;Correct — 1/1&quot;,&quot;Incorrect — 0/1&quot;]]],[&quot;el&quot;,&quot;math&quot;,{&quot;block&quot;:true,&quot;value&quot;:&quot;f'(-2)=6\\cdot4+8\\cdot(-2)=8&quot;},[]]]],null]]],&quot;vars&quot;:[[&quot;histSlope21&quot;,&quot;&quot;,&quot;setHistSlope21&quot;]]}" data-widget-language="en"></figure>
+<p>Complete solution:</p>
+<p><span data-tex="f'(x)=6x^2+8x">f'(x)=6x^2+8x</span></p>
+<p><span data-tex="f'(-2)=24-16">f'(-2)=24-16</span></p>
+<p><span data-tex="\boxed{a=8}">\boxed{a=8}</span></p>
+<p>Additional practice: the full tangent equation is:</p>
+<p><span data-tex="y=8(x+2)-9">y=8(x+2)-9</span></p>
+<p><span data-tex="\boxed{y=8x+7}">\boxed{y=8x+7}</span></p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2024 examination</a>.</p>
+<h2>Historical task 3 — June 2024 [M]</h2>
+<p>Formuła 2015, zadanie 5 — 2 pkt.</p>
+<p>Oblicz granicę ciągu:</p>
+<p><span data-tex="\lim_{n\to+\infty}
+\frac{15n+24}{2\sqrt{3n^2+4n-2}}">\lim_{n\to+\infty}
+\frac{15n+24}{2\sqrt{3n^2+4n-2}}</span></p>
+<p>Podaj cyfrę jedności oraz dwie pierwsze cyfry po przecinku rozwinięcia dziesiętnego wyniku. <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Solution</h3>
+<p>Since <span data-tex="n">n</span> is positive, divide the numerator and denominator by <span data-tex="n">n</span>:</p>
+<p><span data-tex="\lim_{n\to+\infty}
+\frac{15+\frac{24}{n}}
+{2\sqrt{3+\frac4n-\frac2{n^2}}}">\lim_{n\to+\infty}
+\frac{15+\frac{24}{n}}
+{2\sqrt{3+\frac4n-\frac2{n^2}}}</span></p>
+<p><span data-tex="=\frac{15}{2\sqrt3}">=\frac{15}{2\sqrt3}</span></p>
+<p>Rationalize:</p>
+<p><span data-tex="=\frac{5\sqrt3}{2}">=\frac{5\sqrt3}{2}</span></p>
+<p><span data-tex="\approx4.330127">\approx4.330127</span></p>
+<p>The required digits are:</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"justify":"center","gap":2},[["call",["get",["arr","4","3","3"],"map"],["fn",["digit"],["el","fragment",{},[["el","box",{"border":true,"radius":"sm","size":"48px","align":"center","justify":"center"},[["el","title",{"size":"2xl"},[["var","digit"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The examination requests digits from the decimal expansion, not rounding to two decimal places.</p>
+<h2>Historical task 4 — June 2025 [M]</h2>
+<p>Formuła 2015, zadanie 15 — 6 pkt.</p>
+<p>Rozważamy graniastosłupy prawidłowe trójkątne o polu powierzchni całkowitej równym <span data-tex="24\sqrt3">24\sqrt3</span>.</p>
+<p>Wyprowadź funkcję objętości w zależności od krawędzi podstawy <span data-tex="a">a</span>, a następnie oblicz jej największą wartość. <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["el","path",{"d":"M65 190 L275 190 L170 135 Z","fill":"#2563eb","fillOpacity":".08","stroke":"currentColor"},[]],["el","path",{"d":"M65 190 V80 L275 80 V190 M65 80 L170 25 L275 80 M170 25 V135","stroke":"currentColor","strokeWidth":"2","fill":"none"},[]],["el","path",{"d":"M65 80 L170 25 L275 80 Z","fill":"#0d9488","fillOpacity":".18","stroke":"#0d9488","strokeWidth":"2"},[]],["el","text",{"x":"170","y":"207","fontSize":"14","textAnchor":"middle","fill":"currentColor"},["a"]],["el","text",{"x":"290","y":"137","fontSize":"14","fill":"currentColor"},["H"]],["el","text",{"x":"170","y":"53","fontSize":"12","textAnchor":"middle","fill":"#0d9488"},["Base / Podstawa"]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Complete solution</h3>
+<p>The total surface area consists of two equilateral triangles and three rectangles.</p>
+<p><span data-tex="24\sqrt3=2\cdot\frac{a^2\sqrt3}{4}+3aH">24\sqrt3=2\cdot\frac{a^2\sqrt3}{4}+3aH</span></p>
+<p>Solve for height:</p>
+<p><span data-tex="H=\frac{24\sqrt3-\frac12a^2\sqrt3}{3a}">H=\frac{24\sqrt3-\frac12a^2\sqrt3}{3a}</span></p>
+<p>The physical conditions <span data-tex="a&gt;0">a&gt;0</span> and <span data-tex="H&gt;0">H&gt;0</span> give:</p>
+<p><span data-tex="a\in(0,4\sqrt3)">a\in(0,4\sqrt3)</span></p>
+<p>Volume:</p>
+<p><span data-tex="V(a)=\frac{a^2\sqrt3}{4}H">V(a)=\frac{a^2\sqrt3}{4}H</span></p>
+<p>After substitution and simplification:</p>
+<p><span data-tex="\boxed{V(a)=6a-\frac18a^3}">\boxed{V(a)=6a-\frac18a^3}</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="V'(a)=6-\frac38a^2">V'(a)=6-\frac38a^2</span></p>
+<p>Solve:</p>
+<p><span data-tex="6-\frac38a^2=0">6-\frac38a^2=0</span></p>
+<p><span data-tex="a^2=16">a^2=16</span></p>
+<p>Only the positive root is admissible:</p>
+<p><span data-tex="a=4">a=4</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M30 190 H320 M30 10 V190","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",0,4,8,12,16],"map"],["fn",["v"],["el","fragment",{},[["el","line",{"x1":"30","x2":"310","y1":["-",190,["*",10,["var","v"]]],"y2":["-",190,["*",10,["var","v"]]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"23","y":["-",194,["*",10,["var","v"]]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["var","v"]]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","a",["/",["*",["*",4,["call",["get",["var","Math"],"sqrt"],3]],["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",30,["/",["*",280,["var","i"]],200]],",",["-",190,["*",10,["-",["*",6,["var","a"]],["/",["**",["var","a"],3],8]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":["+",30,["/",280,["call",["get",["var","Math"],"sqrt"],3]]],"cy":"30","r":"5","fill":"#d97706"},[]],["el","line",{"x1":["+",30,["/",280,["call",["get",["var","Math"],"sqrt"],3]]],"x2":["+",30,["/",280,["call",["get",["var","Math"],"sqrt"],3]]],"y1":"30","y2":"190","stroke":"#d97706","strokeDasharray":"4 3"},[]],["el","text",{"x":["+",30,["/",280,["call",["get",["var","Math"],"sqrt"],3]]],"y":"18","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["(4,16)"]],["el","text",{"x":["+",30,["/",280,["call",["get",["var","Math"],"sqrt"],3]]],"y":"205","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["4"]],["el","text",{"x":"310","y":"205","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["4√3"]],["el","text",{"x":"40","y":"12","fontSize":"11","fill":"currentColor"},["V(a)"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The derivative is positive on <span data-tex="(0,4)">(0,4)</span> and negative on <span data-tex="(4,4\sqrt3)">(4,4\sqrt3)</span>.</p>
+<p>Therefore the global maximum occurs at:</p>
+<p><span data-tex="\boxed{a=4}">\boxed{a=4}</span></p>
+<p><span data-tex="V(4)=24-\frac{64}{8}">V(4)=24-\frac{64}{8}</span></p>
+<p><span data-tex="\boxed{V_{\max}=16}">\boxed{V_{\max}=16}</span></p>
+<p>Practice scoring: geometric constraint and volume function (2), derivative (1), stationary point (1), justification of maximum (1), maximum volume (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2025 examination, task 15</a>.</p>
+<p>This is the optimization problem introduced in Lesson 16. We can now solve every stage independently using differential calculus.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<h2>Zadanie 21.1 [M] — 3 pkt</h2>
+<p>Oblicz granice:</p>
+<p><span data-tex="\text{a)}\quad
+\lim_{x\to3}\frac{x^3-27}{x-3}">\text{a)}\quad
+\lim_{x\to3}\frac{x^3-27}{x-3}</span></p>
+<p><span data-tex="\text{b)}\quad
+\lim_{x\to16}\frac{\sqrt x-4}{x-16}">\text{b)}\quad
+\lim_{x\to16}\frac{\sqrt x-4}{x-16}</span></p>
+<p><span data-tex="\text{c)}\quad
+\lim_{x\to-\infty}\frac{\sqrt{x^2+9}}x">\text{c)}\quad
+\lim_{x\to-\infty}\frac{\sqrt{x^2+9}}x</span></p>
+<h2>Zadanie 21.2 [M] — 4 pkt</h2>
+<p>Wyznacz przedziały monotoniczności oraz ekstrema lokalne funkcji:</p>
+<p><span data-tex="f(x)=x^3-6x^2+9x+1">f(x)=x^3-6x^2+9x+1</span></p>
+<h2>Zadanie 21.3 [M] — 4 pkt</h2>
+<p>Dana jest funkcja:</p>
+<p><span data-tex="f(x)=\frac{x^2+4}{x}">f(x)=\frac{x^2+4}{x}</span></p>
+<p>Wyznacz dziedzinę, pochodną, przedziały monotoniczności oraz ekstrema lokalne.</p>
+<h2>Zadanie 21.4 [M] — 5 pkt</h2>
+<p>Wyznacz równania wszystkich stycznych do wykresu funkcji:</p>
+<p><span data-tex="f(x)=x^3-3x">f(x)=x^3-3x</span></p>
+<p>równoległych do prostej:</p>
+<p><span data-tex="y=9x+2">y=9x+2</span></p>
+<h2>Zadanie 21.5 [M] — 5 pkt</h2>
+<p>Z arkusza o wymiarach 30 cm na 30 cm wycinamy cztery jednakowe kwadraty o boku <span data-tex="x">x</span>. Pozostałą część składamy w pudełko bez pokrywki.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["el","rect",{"x":"75","y":"15","width":"190","height":"190","fill":"#0d9488","fillOpacity":".07","stroke":"currentColor","strokeWidth":"2"},[]],["call",["get",["arr",["arr",75,15],["arr",225,15],["arr",75,165],["arr",225,165]],"map"],["fn",["p"],["el","fragment",{},[["el","rect",{"x":["get",["var","p"],0],"y":["get",["var","p"],1],"width":"40","height":"40","fill":"#d97706","fillOpacity":".25","stroke":"#d97706"},[]]]]]],["el","rect",{"x":"115","y":"55","width":"110","height":"110","stroke":"#0d9488","strokeDasharray":"5 3","fill":"#0d9488","fillOpacity":".12"},[]],["el","text",{"x":"170","y":"221","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["30 cm"]],["el","text",{"x":"95","y":"39","fontSize":"15","textAnchor":"middle","fill":"#d97706"},["x"]],["el","text",{"x":"170","y":"114","fontSize":"14","textAnchor":"middle","fill":"#0d9488"},["30 − 2x"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Wyznacz funkcję objętości, jej dziedzinę, optymalną wartość <span data-tex="x">x</span> oraz największą objętość pudełka. Uzasadnij istnienie maksimum.</p>
+<h2>Zadanie 21.6 [MF] — 4 pkt</h2>
+<p>Położenie ciała opisuje funkcja:</p>
+<p><span data-tex="x(t)=2t^3-9t^2+12t">x(t)=2t^3-9t^2+12t</span></p>
+<p>dla <span data-tex="t\geq0">t\geq0</span>. Współrzędną podano w metrach, a czas w sekundach.</p>
+<p>Wyznacz funkcję prędkości, funkcję przyspieszenia oraz wszystkie chwile, w których ciało się zatrzymuje. Oblicz przyspieszenie w tych chwilach.</p>
+<h2>Zadanie 21.7 [M] — 4 pkt</h2>
+<p>Wyznacz największą i najmniejszą wartość funkcji:</p>
+<p><span data-tex="f(x)=x^3-3x^2+2">f(x)=x^3-3x^2+2</span></p>
+<p>w przedziale <span data-tex="[-1,4]">[-1,4]</span>.</p>
+<h2>Zadanie 21.8 [MF/ADV] — 3 pkt</h2>
+<p>Ruch harmoniczny opisuje równanie:</p>
+<p><span data-tex="x(t)=0.05\cos(4\pi t)">x(t)=0.05\cos(4\pi t)</span></p>
+<p>Wyznacz funkcję prędkości, funkcję przyspieszenia oraz maksymalną wartość szybkości.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 21.1 — 3 pkt</h2>
+<p>a) Difference of cubes:</p>
+<p><span data-tex="\frac{x^3-27}{x-3}=x^2+3x+9">\frac{x^3-27}{x-3}=x^2+3x+9</span></p>
+<p><span data-tex="\boxed{\lim_{x\to3}=27}">\boxed{\lim_{x\to3}=27}</span></p>
+<p>b) Rationalization:</p>
+<p><span data-tex="\frac{\sqrt x-4}{x-16}
+=\frac1{\sqrt x+4}">\frac{\sqrt x-4}{x-16}
+=\frac1{\sqrt x+4}</span></p>
+<p><span data-tex="\boxed{\lim_{x\to16}=\frac18}">\boxed{\lim_{x\to16}=\frac18}</span></p>
+<p>c) For negative <span data-tex="x">x</span>, <span data-tex="\sqrt{x^2}=|x|=-x">\sqrt{x^2}=|x|=-x</span>.</p>
+<p><span data-tex="\frac{\sqrt{x^2+9}}x
+=\frac{|x|}{x}\sqrt{1+\frac9{x^2}}">\frac{\sqrt{x^2+9}}x
+=\frac{|x|}{x}\sqrt{1+\frac9{x^2}}</span></p>
+<p><span data-tex="=-\sqrt{1+\frac9{x^2}}">=-\sqrt{1+\frac9{x^2}}</span></p>
+<p><span data-tex="\boxed{\lim_{x\to-\infty}=-1}">\boxed{\lim_{x\to-\infty}=-1}</span></p>
+<p>Scoring: one point per correctly calculated limit.</p>
+<h2>Zadanie 21.2 — 4 pkt</h2>
+<p><span data-tex="f'(x)=3x^2-12x+9">f'(x)=3x^2-12x+9</span></p>
+<p>Factorize:</p>
+<p><span data-tex="f'(x)=3(x-1)(x-3)">f'(x)=3(x-1)(x-3)</span></p>
+<p>Stationary points:</p>
+<p><span data-tex="x=1,\quad x=3">x=1,\quad x=3</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 120","width":"100%"},[["el","path",{"d":"M15 55 H325","stroke":"currentColor"},[]],["el","path",{"d":"M115 50 V60 M225 50 V60","stroke":"currentColor","strokeWidth":"2"},[]],["el","text",{"x":"115","y":"76","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["1"]],["el","text",{"x":"225","y":"76","fontSize":"13","textAnchor":"middle","fill":"currentColor"},["3"]],["el","text",{"x":"65","y":"40","fontSize":"20","textAnchor":"middle","fill":"#0d9488"},["+"]],["el","text",{"x":"170","y":"40","fontSize":"20","textAnchor":"middle","fill":"#d97706"},["−"]],["el","text",{"x":"275","y":"40","fontSize":"20","textAnchor":"middle","fill":"#0d9488"},["+"]],["el","text",{"x":"65","y":"105","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Increasing"]],["el","text",{"x":"170","y":"105","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Decreasing"]],["el","text",{"x":"275","y":"105","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["Increasing"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Increasing:</p>
+<p><span data-tex="(-\infty,1],\quad[3,\infty)">(-\infty,1],\quad[3,\infty)</span></p>
+<p>Decreasing:</p>
+<p><span data-tex="[1,3]">[1,3]</span></p>
+<p>Local maximum:</p>
+<p><span data-tex="f(1)=1-6+9+1=5">f(1)=1-6+9+1=5</span></p>
+<p>Local minimum:</p>
+<p><span data-tex="f(3)=27-54+27+1=1">f(3)=27-54+27+1=1</span></p>
+<p><span data-tex="\boxed{P_{\max}=(1,5),\quad P_{\min}=(3,1)}">\boxed{P_{\max}=(1,5),\quad P_{\min}=(3,1)}</span></p>
+<p>Scoring: derivative (1), stationary points (1), monotonicity (1), extrema (1).</p>
+<h2>Zadanie 21.3 — 4 pkt</h2>
+<p>Domain:</p>
+<p><span data-tex="D=\mathbb R\setminus\{0\}">D=\mathbb R\setminus\{0\}</span></p>
+<p>Rewrite:</p>
+<p><span data-tex="f(x)=x+\frac4x">f(x)=x+\frac4x</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="f'(x)=1-\frac4{x^2}">f'(x)=1-\frac4{x^2}</span></p>
+<p><span data-tex="\boxed{f'(x)=\frac{(x-2)(x+2)}{x^2}}">\boxed{f'(x)=\frac{(x-2)(x+2)}{x^2}}</span></p>
+<p>Since <span data-tex="x^2&gt;0">x^2&gt;0</span> throughout the domain, the numerator determines the sign.</p>
+<table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Sign</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="(-\infty,-2)">(-\infty,-2)</span></td>
+<td>+</td>
+<td>Increasing</td>
+</tr>
+<tr>
+<td><span data-tex="(-2,0)">(-2,0)</span></td>
+<td>−</td>
+<td>Decreasing</td>
+</tr>
+<tr>
+<td><span data-tex="(0,2)">(0,2)</span></td>
+<td>−</td>
+<td>Decreasing</td>
+</tr>
+<tr>
+<td><span data-tex="(2,\infty)">(2,\infty)</span></td>
+<td>+</td>
+<td>Increasing</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","path",{"d":"M20 110 H320 M170 10 V210","stroke":"currentColor","opacity":".5"},[]],["el","path",{"d":"M170 10 V210","stroke":"#d97706","strokeDasharray":"4 3"},[]],["el","defs",{},[["el","clipPath",{"id":"rat21"},[["el","rect",{"x":"20","y":"10","width":"300","height":"200"},[]]]]]],["el","g",{"clipPath":"url(#rat21)"},[["call",["get",["arr",["-",1],1],"map"],["fn",["s"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","x",["*",["var","s"],["+",0.04,["/",["*",4.96,["var","i"]],200]]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",29,["var","x"]]],",",["-",110,["*",17,["+",["var","x"],["/",4,["var","x"]]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]]]]]]]],["el","circle",{"cx":"112","cy":"178","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"228","cy":"42","r":"5","fill":"#2563eb"},[]],["el","text",{"x":"100","y":"196","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["(−2,−4)"]],["el","text",{"x":"240","y":"30","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["(2,4)"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Local maximum:</p>
+<p><span data-tex="f(-2)=-2-2=-4">f(-2)=-2-2=-4</span></p>
+<p>Local minimum:</p>
+<p><span data-tex="f(2)=2+2=4">f(2)=2+2=4</span></p>
+<p><span data-tex="\boxed{P_{\max}=(-2,-4)}">\boxed{P_{\max}=(-2,-4)}</span></p>
+<p><span data-tex="\boxed{P_{\min}=(2,4)}">\boxed{P_{\min}=(2,4)}</span></p>
+<p>Neither is a global extremum over the entire domain, which is unbounded in both function-value directions.</p>
+<p>Scoring: domain (1), derivative (1), monotonicity (1), extrema (1).</p>
+<h2>Zadanie 21.4 — 5 pkt</h2>
+<p>Parallel lines have equal slopes.</p>
+<p><span data-tex="f'(x)=3x^2-3">f'(x)=3x^2-3</span></p>
+<p>The required slope is 9:</p>
+<p><span data-tex="3x^2-3=9">3x^2-3=9</span></p>
+<p><span data-tex="x^2=4">x^2=4</span></p>
+<p><span data-tex="x=\pm2">x=\pm2</span></p>
+<p>At <span data-tex="x=2">x=2</span>:</p>
+<p><span data-tex="f(2)=8-6=2">f(2)=8-6=2</span></p>
+<p><span data-tex="y=9(x-2)+2">y=9(x-2)+2</span></p>
+<p><span data-tex="\boxed{y=9x-16}">\boxed{y=9x-16}</span></p>
+<p>At <span data-tex="x=-2">x=-2</span>:</p>
+<p><span data-tex="f(-2)=-8+6=-2">f(-2)=-8+6=-2</span></p>
+<p><span data-tex="y=9(x+2)-2">y=9(x+2)-2</span></p>
+<p><span data-tex="\boxed{y=9x+16}">\boxed{y=9x+16}</span></p>
+<p>Scoring: derivative (1), slope equation (1), points of tangency (1), two tangent equations (2).</p>
+<h2>Zadanie 21.5 — 5 pkt</h2>
+<p>Volume:</p>
+<p><span data-tex="V(x)=x(30-2x)^2">V(x)=x(30-2x)^2</span></p>
+<p>Domain:</p>
+<p><span data-tex="x\in(0,15)">x\in(0,15)</span></p>
+<p>Expand:</p>
+<p><span data-tex="V(x)=4x^3-120x^2+900x">V(x)=4x^3-120x^2+900x</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="V'(x)=12x^2-240x+900">V'(x)=12x^2-240x+900</span></p>
+<p><span data-tex="V'(x)=12(x-5)(x-15)">V'(x)=12(x-5)(x-15)</span></p>
+<p>The only stationary point inside the domain is:</p>
+<p><span data-tex="x=5">x=5</span></p>
+<p>For <span data-tex="x\in(0,5)">x\in(0,5)</span>, the derivative is positive. For <span data-tex="x\in(5,15)">x\in(5,15)</span>, it is negative.</p>
+<p>Thus:</p>
+<p><span data-tex="\boxed{x_{\mathrm{opt}}=5\text{ cm}}">\boxed{x_{\mathrm{opt}}=5\text{ cm}}</span></p>
+<p>The optimal box dimensions are:</p>
+<p><span data-tex="20\text{ cm}\times20\text{ cm}\times5\text{ cm}">20\text{ cm}\times20\text{ cm}\times5\text{ cm}</span></p>
+<p><span data-tex="\boxed{V_{\max}=2000\text{ cm}^3}">\boxed{V_{\max}=2000\text{ cm}^3}</span></p>
+<p>Scoring: function (1), domain (1), derivative (1), maximum justification (1), dimensions and volume (1).</p>
+<h2>Zadanie 21.6 — 4 pkt</h2>
+<p><span data-tex="x(t)=2t^3-9t^2+12t">x(t)=2t^3-9t^2+12t</span></p>
+<p>Velocity:</p>
+<p><span data-tex="\boxed{v(t)=6t^2-18t+12}">\boxed{v(t)=6t^2-18t+12}</span></p>
+<p>Acceleration:</p>
+<p><span data-tex="\boxed{a(t)=12t-18}">\boxed{a(t)=12t-18}</span></p>
+<p>The body stops whenever <span data-tex="v(t)=0">v(t)=0</span>:</p>
+<p><span data-tex="6(t-1)(t-2)=0">6(t-1)(t-2)=0</span></p>
+<p><span data-tex="\boxed{t_1=1\text{ s},\quad t_2=2\text{ s}}">\boxed{t_1=1\text{ s},\quad t_2=2\text{ s}}</span></p>
+<p>Acceleration at those moments:</p>
+<p><span data-tex="a(1)=12-18=-6">a(1)=12-18=-6</span></p>
+<p><span data-tex="a(2)=24-18=6">a(2)=24-18=6</span></p>
+<p><span data-tex="\boxed{a_1=-6\text{ m/s}^2,\quad a_2=6\text{ m/s}^2}">\boxed{a_1=-6\text{ m/s}^2,\quad a_2=6\text{ m/s}^2}</span></p>
+<p>Scoring: velocity (1), acceleration (1), stopping times (1), accelerations at both moments (1).</p>
+<h2>Zadanie 21.7 — 4 pkt</h2>
+<p><span data-tex="f'(x)=3x^2-6x=3x(x-2)">f'(x)=3x^2-6x=3x(x-2)</span></p>
+<p>Stationary points:</p>
+<p><span data-tex="x=0,\quad x=2">x=0,\quad x=2</span></p>
+<p>Both belong to the specified interval.</p>
+<p>Evaluate them and both endpoints:</p>
+<table>
+<thead>
+<tr>
+<th>Argument</th>
+<th>Function value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−1</td>
+<td>−2</td>
+</tr>
+<tr>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>−2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>18</td>
+</tr>
+</tbody>
+</table>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{f_{\max}=18\text{ at }x=4}">\boxed{f_{\max}=18\text{ at }x=4}</span></p>
+<p><span data-tex="\boxed{f_{\min}=-2\text{ at }x=-1,2}">\boxed{f_{\min}=-2\text{ at }x=-1,2}</span></p>
+<p>Scoring: derivative (1), stationary points (1), evaluation of candidates (1), complete extrema (1).</p>
+<h2>Zadanie 21.8 — 3 pkt</h2>
+<p><span data-tex="x(t)=0.05\cos(4\pi t)">x(t)=0.05\cos(4\pi t)</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="\boxed{v(t)=-0.2\pi\sin(4\pi t)}">\boxed{v(t)=-0.2\pi\sin(4\pi t)}</span></p>
+<p>Differentiate again:</p>
+<p><span data-tex="\boxed{a(t)=-0.8\pi^2\cos(4\pi t)}">\boxed{a(t)=-0.8\pi^2\cos(4\pi t)}</span></p>
+<p>The magnitude of sine cannot exceed one.</p>
+<p><span data-tex="\boxed{v_{\max}=0.2\pi\text{ m/s}}">\boxed{v_{\max}=0.2\pi\text{ m/s}}</span></p>
+<p>Approximately:</p>
+<p><span data-tex="v_{\max}\approx0.628\text{ m/s}">v_{\max}\approx0.628\text{ m/s}</span></p>
+<p>Scoring: velocity (1), acceleration (1), maximum speed (1).</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Laboratory 1 — Position, velocity and acceleration</h2>
+<p>Consider a particle moving according to:</p>
+<p><span data-tex="x(t)=t^3-3t^2+2t">x(t)=t^3-3t^2+2t</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Motion and derivatives / Ruch i pochodne"]],["el","svg",{"viewBox":"0 0 340 300","width":"100%"},[["call",["get",["arr",["obj",{"base":55,"scale":6,"c":"#0d9488","label":"Position / Położenie (m)","fn":["fn",["t"],["+",["-",["**",["var","t"],3],["*",["*",3,["var","t"]],["var","t"]]],["*",2,["var","t"]]]]}],["obj",{"base":145,"scale":5,"c":"#2563eb","label":"Velocity / Prędkość (m/s)","fn":["fn",["t"],["+",["-",["*",["*",3,["var","t"]],["var","t"]],["*",6,["var","t"]]],2]]}],["obj",{"base":235,"scale":3.5,"c":"#d97706","label":"Acceleration / Przyspieszenie (m/s²)","fn":["fn",["t"],["-",["*",6,["var","t"]],6]]}]],"map"],["fn",["p"],["el","fragment",{},[["el","path",{"d":["str","M35 ",["get",["var","p"],"base"]," H320"],"stroke":"currentColor","opacity":".25"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":151}],["fn",["_","i"],["block",["let","t",["/",["*",3,["var","i"]],150]],["str",["?",["===",["var","i"],0],"M","L"],["+",35,["/",["*",285,["var","t"]],3]],",",["-",["get",["var","p"],"base"],["*",["get",["var","p"],"scale"],["call",["get",["var","p"],"fn"],["var","t"]]]]]]]],"join"]," "],"stroke":["get",["var","p"],"c"],"strokeWidth":"2.5","fill":"none"},[]],["el","circle",{"cx":["+",35,["/",["*",285,["var","time21"]],3]],"cy":["-",["get",["var","p"],"base"],["*",["get",["var","p"],"scale"],["call",["get",["var","p"],"fn"],["var","time21"]]]],"r":"5","fill":["get",["var","p"],"c"]},[]],["el","text",{"x":"35","y":["-",["get",["var","p"],"base"],43],"fontSize":"11","fill":["get",["var","p"],"c"]},[["get",["var","p"],"label"]]]]]]],["el","line",{"x1":["+",35,["/",["*",285,["var","time21"]],3]],"x2":["+",35,["/",["*",285,["var","time21"]],3]],"y1":"10","y2":"265","stroke":"currentColor","strokeDasharray":"5 4","opacity":".45"},[]],["call",["get",["arr",0,1,2,3],"map"],["fn",["t"],["el","fragment",{},[["el","text",{"x":["+",35,["*",95,["var","t"]]],"y":"285","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","t"]," s"]]]]]]]],["el","row",{},[["el","label",{},["Time / Czas"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","time21"],"toFixed"],2]," s"]]]],["el","slider",{"min":0,"max":3,"step":0.01,"value":["var","time21"],"onChange":["var","setTime21"]},[]],["el","grid",{"columns":3},[["el","grid-item",{},[["el","caption",{},["Position"]],["el","title",{"size":"lg"},[["call",["get",["+",["-",["**",["var","time21"],3],["*",3,["**",["var","time21"],2]]],["*",2,["var","time21"]]],"toFixed"],2]," m"]]]],["el","grid-item",{},[["el","caption",{},["Velocity"]],["el","title",{"size":"lg"},[["call",["get",["+",["-",["*",3,["**",["var","time21"],2]],["*",6,["var","time21"]]],2],"toFixed"],2]," m/s"]]]],["el","grid-item",{},[["el","caption",{},["Acceleration"]],["el","title",{"size":"lg"},[["call",["get",["-",["*",6,["var","time21"]],6],"toFixed"],2]," m/s²"]]]]]]]],"vars":[["time21",2,"setTime21"]]}' data-widget-language="en"></figure>
+<p>Input: time <span data-tex="t">t</span>, measured in seconds.</p>
+<p>Formulas:</p>
+<p><span data-tex="x(t)=t^3-3t^2+2t">x(t)=t^3-3t^2+2t</span></p>
+<p><span data-tex="v(t)=3t^2-6t+2">v(t)=3t^2-6t+2</span></p>
+<p><span data-tex="a(t)=6t-6">a(t)=6t-6</span></p>
+<p>Worked output for <span data-tex="t=2\text{ s}">t=2\text{ s}</span>:</p>
+<p><span data-tex="x=0\text{ m},\quad v=2\text{ m/s},\quad a=6\text{ m/s}^2">x=0\text{ m},\quad v=2\text{ m/s},\quad a=6\text{ m/s}^2</span></p>
+<p>Find the times at which velocity equals zero. These correspond to stationary points of the position function.</p>
+<p><span data-tex="3t^2-6t+2=0">3t^2-6t+2=0</span></p>
+<p><span data-tex="\boxed{t=1\pm\frac{\sqrt3}{3}}">\boxed{t=1\pm\frac{\sqrt3}{3}}</span></p>
+<p>At these moments the particle reverses its direction.</p>
+<p>Położenie ciała osiąga w tych chwilach ekstrema lokalne, ponieważ prędkość zmienia znak.</p>
+<h2>Laboratory 2 — Gradient descent and artificial intelligence [ADV]</h2>
+<p>Optimization is also the mathematical foundation of modern machine learning.</p>
+<p>Suppose we want to minimize a loss function:</p>
+<p><span data-tex="L(w)=(w-3)^2+1">L(w)=(w-3)^2+1</span></p>
+<p>The derivative is:</p>
+<p><span data-tex="L'(w)=2(w-3)">L'(w)=2(w-3)</span></p>
+<p>Gradient descent updates the parameter using:</p>
+<p><span data-tex="\boxed{w_{n+1}=w_n-\eta L'(w_n)}">\boxed{w_{n+1}=w_n-\eta L'(w_n)}</span></p>
+<p>where <span data-tex="\eta">\eta</span> is the learning rate.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Gradient descent simulator"]],["el","math",{"block":true,"value":"L(w)=(w-3)^2+1"},[]],["el","svg",{"viewBox":"0 0 340 240","width":"100%"},[["el","path",{"d":"M25 210 H320 M25 10 V210","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","w",["/",["*",6,["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","i"]],200]],",",["-",210,["*",19,["+",["**",["-",["var","w"],3],2],1]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["call",["get",["var","gd21"],"map"],["fn",["w","i"],["el","fragment",{},[["el","circle",{"cx":["+",25,["/",["*",295,["var","w"]],6]],"cy":["-",210,["*",19,["+",["**",["-",["var","w"],3],2],1]]],"r":["?",["===",["var","i"],["-",["get",["var","gd21"],"length"],1]],6,3.5],"fill":["?",["===",["var","i"],["-",["get",["var","gd21"],"length"],1]],"#d97706","#2563eb"],"opacity":["?",["===",["var","i"],["-",["get",["var","gd21"],"length"],1]],1,0.6]},[]]]]]],["call",["get",["arr",0,1,2,3,4,5,6],"map"],["fn",["w"],["el","fragment",{},[["el","text",{"x":["+",25,["/",["*",295,["var","w"]],6]],"y":"226","fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["var","w"]]]]]]],["el","text",{"x":"172","y":"177","textAnchor":"middle","fontSize":"11","fill":"#0d9488"},["Minimum: (3,1)"]]]],["el","row",{},[["el","label",{},["Learning rate η"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","lr21"],"toFixed"],2]]]]],["el","slider",{"min":0.05,"max":0.95,"step":0.05,"value":["var","lr21"],"onChange":["var","setLr21"]},[]],["el","row",{},[["el","label",{},["Iterations"]],["el","spacer",{},[]],["el","text",{},[["var","iterations21"]]]]],["el","slider",{"min":0,"max":20,"step":1,"value":["var","iterations21"],"onChange":["var","setIterations21"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Current parameter w"]],["el","title",{"size":"xl"},[["call",["get",["get",["var","gd21"],["var","iterations21"]],"toFixed"],5]]]]],["el","grid-item",{},[["el","caption",{},["Current loss"]],["el","title",{"size":"xl"},[["call",["get",["+",["**",["-",["get",["var","gd21"],["var","iterations21"]],3],2],1],"toFixed"],5]]]]]]],["el","table",{},[["el","table-row",{},[["el","table-cell",{},[["el","caption",{},["Iteration"]]]],["el","table-cell",{"align":"end"},[["el","caption",{},["Parameter"]]]],["el","table-cell",{"align":"end"},[["el","caption",{},["Loss"]]]]]],["call",["get",["call",["get",["var","gd21"],"slice"],0,7],"map"],["fn",["w","i"],["el","fragment",{},[["el","table-row",{},[["el","table-cell",{},[["var","i"]]],["el","table-cell",{"align":"end"},[["call",["get",["var","w"],"toFixed"],4]]],["el","table-cell",{"align":"end"},[["call",["get",["+",["**",["-",["var","w"],3],2],1],"toFixed"],4]]]]]]]]]]]]],"vars":[["lr21",0.2,"setLr21"],["iterations21",5,"setIterations21"],["gd21",["call",["get",["var","Array"],"from"],["obj",{"length":["+",["var","iterations21"],1]}],["fn",["_","i"],["-",3,["*",3,["**",["-",1,["*",2,["var","lr21"]]],["var","i"]]]]]]]]}' data-widget-language="en"></figure>
+<p>Starting from <span data-tex="w_0=0">w_0=0</span> and choosing <span data-tex="\eta=0.2">\eta=0.2</span>:</p>
+<p><span data-tex="w_1=0-0.2(-6)=1.2">w_1=0-0.2(-6)=1.2</span></p>
+<p><span data-tex="w_2=1.2-0.2(-3.6)=1.92">w_2=1.2-0.2(-3.6)=1.92</span></p>
+<p><span data-tex="w_3=2.352">w_3=2.352</span></p>
+<p>The successive values approach <span data-tex="w=3">w=3</span>, where the derivative equals zero and the loss reaches its minimum.</p>
+<p>There is also a direct connection to Lesson 20:</p>
+<p><span data-tex="w_{n+1}-3=(1-2\eta)(w_n-3)">w_{n+1}-3=(1-2\eta)(w_n-3)</span></p>
+<p>The error forms a geometric sequence.</p>
+<p>For this specific loss function, convergence requires:</p>
+<p><span data-tex="|1-2\eta|&lt;1">|1-2\eta|&lt;1</span></p>
+<p><span data-tex="\boxed{0&lt;\eta&lt;1}">\boxed{0&lt;\eta&lt;1}</span></p>
+<h3>Polski</h3>
+<p>Metoda spadku gradientowego wykorzystuje pochodne do stopniowego zmniejszania wartości funkcji straty.</p>
+<p>W każdym kroku aktualizujemy parametr w kierunku przeciwnym do gradientu:</p>
+<p><span data-tex="w_{n+1}=w_n-\eta L'(w_n)">w_{n+1}=w_n-\eta L'(w_n)</span></p>
+<p>Dla odpowiednio dobranego współczynnika uczenia kolejne wartości parametru zbliżają się do minimum funkcji.</p>
+<p>W rzeczywistych sieciach neuronowych funkcja straty zależy od wielu parametrów, dlatego stosujemy pochodne cząstkowe, gradienty oraz algorytmy optymalizacji wielowymiarowej.</p>
+<p>This laboratory is intentionally beyond Matura. It demonstrates how the same mathematics connects examination calculus, numerical optimization and AI engineering.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Derivative definition</td>
+<td><span data-tex="f'(x)=\lim_{h\to0}(f(x+h)-f(x))/h">f'(x)=\lim_{h\to0}(f(x+h)-f(x))/h</span></td>
+</tr>
+<tr>
+<td>Power rule</td>
+<td><span data-tex="(x^n)'=nx^{n-1}">(x^n)'=nx^{n-1}</span></td>
+</tr>
+<tr>
+<td>Constant</td>
+<td><span data-tex="(c)'=0">(c)'=0</span></td>
+</tr>
+<tr>
+<td>Linearity</td>
+<td><span data-tex="(af+bg)'=af'+bg'">(af+bg)'=af'+bg'</span></td>
+</tr>
+<tr>
+<td>Product</td>
+<td><span data-tex="(fg)'=f'g+fg'">(fg)'=f'g+fg'</span></td>
+</tr>
+<tr>
+<td>Quotient</td>
+<td><span data-tex="(f/g)'=(f'g-fg')/g^2">(f/g)'=(f'g-fg')/g^2</span></td>
+</tr>
+<tr>
+<td>Composite function</td>
+<td><span data-tex="(f\circ g)'=(f'\circ g)g'">(f\circ g)'=(f'\circ g)g'</span></td>
+</tr>
+<tr>
+<td>Square root</td>
+<td><span data-tex="(\sqrt x)'=1/(2\sqrt x)">(\sqrt x)'=1/(2\sqrt x)</span></td>
+</tr>
+<tr>
+<td>Exponential</td>
+<td><span data-tex="(e^x)'=e^x">(e^x)'=e^x</span></td>
+</tr>
+<tr>
+<td>Natural logarithm</td>
+<td><span data-tex="(\ln x)'=1/x">(\ln x)'=1/x</span></td>
+</tr>
+<tr>
+<td>Sine</td>
+<td><span data-tex="(\sin x)'=\cos x">(\sin x)'=\cos x</span></td>
+</tr>
+<tr>
+<td>Cosine</td>
+<td><span data-tex="(\cos x)'=-\sin x">(\cos x)'=-\sin x</span></td>
+</tr>
+<tr>
+<td>Tangent equation</td>
+<td><span data-tex="y=f'(x_0)(x-x_0)+f(x_0)">y=f'(x_0)(x-x_0)+f(x_0)</span></td>
+</tr>
+<tr>
+<td>Velocity</td>
+<td><span data-tex="v=x'">v=x'</span></td>
+</tr>
+<tr>
+<td>Acceleration</td>
+<td><span data-tex="a=x''">a=x''</span></td>
+</tr>
+<tr>
+<td>Harmonic acceleration</td>
+<td><span data-tex="a=-\omega^2x">a=-\omega^2x</span></td>
+</tr>
+<tr>
+<td>Gradient descent [ADV]</td>
+<td><span data-tex="w_{n+1}=w_n-\eta L'(w_n)">w_{n+1}=w_n-\eta L'(w_n)</span></td>
+</tr>
+</tbody>
+</table>
+<h2>Universal optimization procedure</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":1},[["call",["get",["arr","Identify variables and constraints","Express the quantity to optimize as a function of one variable","Determine its physical or mathematical domain","Calculate the derivative","Find admissible stationary points and other candidates","Analyze derivative signs and relevant endpoints","Calculate the optimum and justify the conclusion"],"map"],["fn",["step","i"],["el","fragment",{},[["el","row",{"align":"center","gap":3},[["el","box",{"size":"27px","radius":"full","background":"surface-tertiary","align":"center","justify":"center"},[["el","text",{"weight":"medium"},[["+",["var","i"],1]]]]],["el","box",{"flex":1},[["el","text",{},[["var","step"]]]]]]],["?",["&lt;",["var","i"],6],["el","fragment",{},[["el","box",{"padding":["obj",{"left":3}]},[["el","box",{"width":"1px","height":10,"background":"border"},[]]]]]],null]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>This procedure should become automatic. Finding a zero of a derivative alone does not establish a maximum or minimum.</p>
+<hr/>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calculus</td>
+<td>Rachunek różniczkowy i całkowy</td>
+</tr>
+<tr>
+<td>Differential calculus</td>
+<td>Rachunek różniczkowy</td>
+</tr>
+<tr>
+<td>Limit</td>
+<td>Granica</td>
+</tr>
+<tr>
+<td>Left-hand limit</td>
+<td>Granica lewostronna</td>
+</tr>
+<tr>
+<td>Right-hand limit</td>
+<td>Granica prawostronna</td>
+</tr>
+<tr>
+<td>Infinite limit</td>
+<td>Granica niewłaściwa</td>
+</tr>
+<tr>
+<td>Indeterminate form</td>
+<td>Symbol nieoznaczony</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Ciągłość</td>
+</tr>
+<tr>
+<td>Discontinuity</td>
+<td>Nieciągłość</td>
+</tr>
+<tr>
+<td>Derivative</td>
+<td>Pochodna</td>
+</tr>
+<tr>
+<td>Differentiation</td>
+<td>Różniczkowanie</td>
+</tr>
+<tr>
+<td>Difference quotient</td>
+<td>Iloraz różnicowy</td>
+</tr>
+<tr>
+<td>Increment</td>
+<td>Przyrost</td>
+</tr>
+<tr>
+<td>Rate of change</td>
+<td>Tempo zmian</td>
+</tr>
+<tr>
+<td>Secant line</td>
+<td>Sieczna</td>
+</tr>
+<tr>
+<td>Tangent line</td>
+<td>Styczna</td>
+</tr>
+<tr>
+<td>Normal line</td>
+<td>Prosta normalna</td>
+</tr>
+<tr>
+<td>Product rule</td>
+<td>Wzór na pochodną iloczynu</td>
+</tr>
+<tr>
+<td>Quotient rule</td>
+<td>Wzór na pochodną ilorazu</td>
+</tr>
+<tr>
+<td>Chain rule</td>
+<td>Reguła różniczkowania funkcji złożonej</td>
+</tr>
+<tr>
+<td>Stationary point</td>
+<td>Punkt stacjonarny</td>
+</tr>
+<tr>
+<td>Local maximum</td>
+<td>Maksimum lokalne</td>
+</tr>
+<tr>
+<td>Local minimum</td>
+<td>Minimum lokalne</td>
+</tr>
+<tr>
+<td>Global maximum</td>
+<td>Maksimum globalne</td>
+</tr>
+<tr>
+<td>Global minimum</td>
+<td>Minimum globalne</td>
+</tr>
+<tr>
+<td>Inflection point</td>
+<td>Punkt przegięcia</td>
+</tr>
+<tr>
+<td>Convex function</td>
+<td>Funkcja wypukła</td>
+</tr>
+<tr>
+<td>Concave function</td>
+<td>Funkcja wklęsła</td>
+</tr>
+<tr>
+<td>Optimization</td>
+<td>Optymalizacja</td>
+</tr>
+<tr>
+<td>Objective function</td>
+<td>Funkcja celu</td>
+</tr>
+<tr>
+<td>Constraint</td>
+<td>Ograniczenie</td>
+</tr>
+<tr>
+<td>Integral</td>
+<td>Całka</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td>Całkowanie</td>
+</tr>
+<tr>
+<td>Differential equation</td>
+<td>Równanie różniczkowe</td>
+</tr>
+<tr>
+<td>Gradient descent</td>
+<td>Metoda spadku gradientowego</td>
+</tr>
+<tr>
+<td>Learning rate</td>
+<td>Współczynnik uczenia</td>
+</tr>
+<tr>
+<td>Loss function</td>
+<td>Funkcja straty</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<p>The published curriculum identifies six principal differential calculus requirements at the extended mathematics level. All six are addressed in this lesson. <a href="https://lodz.oke.gov.pl/lodz.oke.gov.pl/wp-content/uploads/2021/12/Podstawa-programowa-edukacja-matematyczna-i-techniczna_formula-2022.pdf?utm_source=chatgpt.com" rel="noopener noreferrer">lodz.oke.gov.pl</a></p>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Lesson sections</th>
+<th>Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limits and one-sided limits</td>
+<td>1–6</td>
+<td>Introduced</td>
+</tr>
+<tr>
+<td>Differentiation of rational functions</td>
+<td>8–9</td>
+<td>Introduced</td>
+</tr>
+<tr>
+<td>Geometric and physical interpretation</td>
+<td>7, 11, 17</td>
+<td>Introduced</td>
+</tr>
+<tr>
+<td>Monotonicity using derivatives</td>
+<td>12</td>
+<td>Introduced</td>
+</tr>
+<tr>
+<td>Extrema of polynomial and rational functions</td>
+<td>13</td>
+<td>Introduced</td>
+</tr>
+<tr>
+<td>Optimization problems</td>
+<td>15–16</td>
+<td>Introduced</td>
+</tr>
+</tbody>
+</table>
+<p>Second derivatives, integration, transcendental differentiation and gradient descent provide supplementary mathematical and scientific preparation.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Lesson 21 mastery"]],["el","spacer",{},[]],["el","title",{"size":"xl"},[["call",["get",["var","Math"],"round"],["/",["*",100,["get",["var","mastered21"],"length"]],["get",["var","skills21"],"length"]]],"%"]]]],["el","box",{"height":7,"background":"surface-tertiary","radius":"full","clip":true},[["el","box",{"height":7,"background":"#0d9488","width":["str",["/",["*",100,["get",["var","mastered21"],"length"]],["get",["var","skills21"],"length"]],"%"]},[]]]],["call",["get",["var","skills21"],"map"],["fn",["skill","i"],["el","fragment",{},[["el","checkbox",{"checked":["call",["get",["var","mastered21"],"includes"],["var","i"]],"onChange":["fn",["v"],["call",["var","setMastered21"],["fn",["old"],["?",["var","v"],["arr",["spread",["var","old"]],["var","i"]],["call",["get",["var","old"],"filter"],["fn",["n"],["!==",["var","n"],["var","i"]]]]]]]]},[["var","skill"]]]]]]],["el","caption",{},[["get",["var","mastered21"],"length"]," of ",["get",["var","skills21"],"length"]," competencies independently mastered."]]]],"vars":[["skills21",["arr","Function limits","Sequence limits","Indeterminate forms","One-sided limits","Continuity and asymptotes","Derivative from first principles","Polynomial differentiation","Product and quotient rules","Chain rule","Tangent equations","Monotonicity","Local extrema","Global extrema on intervals","Polynomial optimization","Rational-function optimization","Physical interpretation of derivatives","Second derivatives","Scientific and computational applications"]],["mastered21",["arr"],"setMastered21"]]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Examination practice score"]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Total points"]],["el","title",{"size":"2xl"},[["var","total21"],"/42"]]]],["el","grid-item",{},[["el","caption",{},["Accuracy"]],["el","title",{"size":"2xl"},[["call",["get",["/",["*",100,["var","total21"]],42],"toFixed"],1],"%"]]]]]],["el","box",{"height":7,"background":"surface-tertiary","radius":"full","clip":true},[["el","box",{"height":7,"background":"#0d9488","width":["str",["/",["*",100,["var","total21"]],42],"%"]},[]]]],["call",["get",["var","exam21"],"map"],["fn",["e","i"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"flex":1},[["el","text",{"size":"sm"},[["get",["var","e"],0]]]]],["el","select",{"size":"sm","block":false,"value":["get",["var","scores21"],["var","i"]],"options":["call",["get",["var","Array"],"from"],["obj",{"length":["+",["get",["var","e"],1],1]}],["fn",["_","n"],["obj",{"label":["str",["var","n"],"/",["get",["var","e"],1]],"value":["call",["var","String"],["var","n"]]}]]],"onChange":["fn",["v"],["call",["var","setScores21"],["fn",["old"],["call",["get",["var","old"],"map"],["fn",["n","j"],["?",["===",["var","i"],["var","j"]],["var","v"],["var","n"]]]]]]]},[]]]]]]]],["el","button",{"variant":"outline","onClick":["fn",[],["call",["var","setScores21"],["call",["get",["call",["var","Array"],12],"fill"],"0"]]]},["Reset scores"]]]],"vars":[["exam21",["arr",["arr","May 2025 — task 4",1],["arr","June 2024 — task 4",1],["arr","June 2024 — task 5",2],["arr","June 2025 — task 15",6],["arr","AES 21.1",3],["arr","AES 21.2",4],["arr","AES 21.3",4],["arr","AES 21.4",5],["arr","AES 21.5",5],["arr","AES 21.6",4],["arr","AES 21.7",4],["arr","AES 21.8",3]]],["scores21",["call",["get",["call",["var","Array"],12],"fill"],"0"],"setScores21"],["total21",["call",["get",["var","scores21"],"reduce"],["fn",["a","b"],["+",["var","a"],["call",["var","Number"],["var","b"]]]],0]]]}' data-widget-language="en"></figure>
+<p>Verification notes: the four historical questions were checked against published reproductions of Formuła 2015 examinations. Their instructions are adapted, and the worked solutions and detailed scoring criteria are independently constructed. Official marking schemes were not separately verified. The curriculum requirements were checked against the education curriculum published by OKE Łódź. Interactive diagrams are instructional rather than independently validated simulation software.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["21/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],21],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["63.64% of the planned lessons delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Lessons</th>
+<th>Domain</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–10</td>
+<td>Mathematical foundations</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>11–13</td>
+<td>Classical mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>14–16</td>
+<td>Geometry</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Rotational dynamics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Gravitation</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Fluid mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Sequences and series</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Limits, derivatives and optimization</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>22–33</td>
+<td>Remaining curriculum</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<h1>Next lesson — Lesson 22/33</h1>
+<p><strong>Thermodynamics and molecular physics — Termodynamika i fizyka molekularna [MF/BC]</strong></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","caption",{},["Molecular theory of gases"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","caption",{},["Thermodynamic processes"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"2"},[]],["el","caption",{},["Heat engines and efficiency"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"3"},[]],["el","caption",{},["Temperature and statistical physics"]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Blink Activity | BlinkLearning" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/odbDo7262DVrBBhcE0JxCS2YbQ3Rj1GTkC6QA6h39MqDjekgbyl8mzaBxDsEM4a8wQug7qXrqSpR52t3Bgv4Dtddv9FOjnTt8vp2ay2LuTYpqKGxYmZktzhGG8N6LtKvv8YLD_Mi29AWvqnmgt4Dknle5TBt9O7eG-y5kKWxnFvDooql3e2byYyuzOs7Ih-b?purpose=fullsize"/><figcaption><a href="https://www.blinklearning.com/coursePlayer/clases2.php?idclase=40495519&amp;idcurso=788639" rel="noopener noreferrer">Blink Activity | BlinkLearning</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="PPT - Energy in thermal processes PowerPoint Presentation, free download - ID:3480002" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7Ft1k2bPtcdRBRWfA7ZGaIXSeMtkgSJfbZxVFEoNGu2my2RJTF2IfHe7FYu9kUkCz3Nt-cb7UMHZ2e8nfBkNG9jA950HRURY7Nqd6SstaURjlpJD0Wq5oAQtGDgEq37LBZMd5Iq3L0STnDAIgDYymdb7TxEhXoOTrMEPAss1OnAoW1xfcgymQK88ywi9Q3hQ?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/ziven/energy-in-thermal-processes" rel="noopener noreferrer">PPT - Energy in thermal processes PowerPoint Presentation, free download - ID:3480002</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="PPT - Maximizing Efficiency: Heat Engines and the Second Law of Thermodynamics PowerPoint Presentation - ID:9531467" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/D3FJu-6v1Cb5xAMe-spQGLU5_8cF8p_gU8M0ZwsYpDCAlr7K6pPePYQuWkCzzj-tOLAwyQilLQ8cxIJ0oeK1zw1LC8P6Mf9iw0zYVOONY2H_iygMKGU7J0cdH62BHckSBAK6dV5YoCTMe07Fl0O61Xyr7JxhEONnT6xGRVkWIggv28wG67IZbZbVOr4Y1N94?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/clementineb/19-second-law-thermo-powerpoint-ppt-presentation" rel="noopener noreferrer">PPT - Maximizing Efficiency: Heat Engines and the Second Law of Thermodynamics PowerPoint Presentation - ID:9531467</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="Kinetic Molecular Theory Infographic - Kanan Jadeja, Chem P. 7/8 by Kanan Jadeja - Infogram" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/FIDHKuoiR9O6rxq9CiLJs0lkEedFnhVAUxk5oWJwT48-7kYmu-uP_A4lvUDSMiwgQFgME_foLHzAcFNoheUGxExqFLevWG8pccE4zcXvbDnWW77JY0s-CBZ_bS4Mtr6bZh7AfiieM7RRbCWe0qisy8jL3unmGaJ1fc8CPPyNJ0BXf4ojwzzqLRzrBdt3nOpj?purpose=fullsize"/><figcaption><a href="https://infogram.com/kinetic-molecular-theory-infographic-kanan-jadeja-chem-p-78-1h7v4pw3vxeoj6k" rel="noopener noreferrer">Kinetic Molecular Theory Infographic - Kanan Jadeja, Chem P. 7/8 by Kanan Jadeja - Infogram</a></figcaption></figure></section></div></figure>
+<p>We will study temperature, molecular motion, internal energy, ideal gases, gas transformations, heat capacity, phase transitions, the laws of thermodynamics, heat engines and entropy.</p>
+<p><span data-tex="pV=nRT">pV=nRT</span></p>
+<p><span data-tex="\Delta U=Q+W_{\text{on}}">\Delta U=Q+W_{\text{on}}</span></p>
+<p><span data-tex="Q=mc\Delta T">Q=mc\Delta T</span></p>
+<p><span data-tex="\eta_{\text{Carnot}}=1-\frac{T_c}{T_h}">\eta_{\text{Carnot}}=1-\frac{T_c}{T_h}</span></p>
+<p>Thermodynamics will connect our mathematics and physics curriculum directly with chemistry, cellular metabolism, biological systems and the fundamental limitations of energy conversion.</p>

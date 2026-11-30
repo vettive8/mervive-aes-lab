@@ -33,6 +33,17 @@ python -m http.server 8000 --directory dist
 
 Open http://localhost:8000/aes/. To add a reply, run `python src/import_lesson.py "paste.txt" lesson-7`, add its original prompt and bilingual navigation titles to `lessons/index.json`, then rebuild. The importer retains safe formatting and HTTP(S) links. It removes scripts, event handlers and embedded documents.
 
+### Import a maths and physics lesson
+
+For the numbered MP track, import the original message arrays from the Mervive Browser export. Keep the replies for one lesson in reading order in `lesson-N-source.json`, including their media metadata. When a lesson is split across replies, both language sections and the progress section must be present. The importer can process a batch:
+
+```sh
+python -m pip install markdown-it-py tree-sitter tree-sitter-javascript
+python src/import_mp.py PATH_TO_EXPORTS 18 19
+```
+
+Add any new shared Polish or English text to `src/english-polish.json` before building. The committed HTML contains the original equations, gallery credits and declarative widget models. The static reader interprets the supported model operations locally.
+
 ## The export experiment
 
 The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. On the real Lesson 1, a second trace showed the viewer open on the DNA double-helix slide while the old code kept walking up the page in search of a publisher link. The fix scopes the search to the image viewer and makes the publisher link optional. The regression test now also covers a middle slide without a credit. The exact cause of the learner’s earlier, unlogged click cannot be established retrospectively. Export start, completion and exceptions are reported in the browser console.

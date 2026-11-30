@@ -88,5 +88,50 @@
     "slug": "lesson-17",
     "pl": "Lekcja 17 · Ruch po okręgu i dynamika bryły sztywnej",
     "en": "Lesson 17 · Circular motion and rotational dynamics"
+  },
+  {
+    "slug": "lesson-18",
+    "en": "Lesson 18 · Gravitation and orbital mechanics",
+    "pl": "Lekcja 18 · Grawitacja i mechanika orbitalna"
+  },
+  {
+    "slug": "lesson-19",
+    "en": "Lesson 19 · Fluid mechanics",
+    "pl": "Lekcja 19 · Mechanika płynów"
+  },
+  {
+    "slug": "lesson-20",
+    "en": "Lesson 20 · Sequences and series",
+    "pl": "Lekcja 20 · Ciągi liczbowe i szeregi"
+  },
+  {
+    "slug": "lesson-21",
+    "en": "Lesson 21 · Limits, derivatives and optimization",
+    "pl": "Lekcja 21 · Granice, pochodne i optymalizacja"
+  },
+  {
+    "slug": "lesson-22",
+    "en": "Lesson 22 · Thermodynamics and molecular physics",
+    "pl": "Lekcja 22 · Termodynamika i fizyka molekularna"
+  },
+  {
+    "slug": "lesson-23",
+    "en": "Lesson 23 · Oscillations and harmonic motion",
+    "pl": "Lekcja 23 · Drgania i ruch harmoniczny"
+  },
+  {
+    "slug": "lesson-24",
+    "en": "Lesson 24 · Mechanical waves, acoustics and interference",
+    "pl": "Lekcja 24 · Fale mechaniczne, akustyka i interferencja"
+  },
+  {
+    "slug": "lesson-25",
+    "en": "Lesson 25 · Electrostatics and electric fields",
+    "pl": "Lekcja 25 · Elektrostatyka i pole elektryczne"
+  },
+  {
+    "slug": "lesson-26",
+    "en": "Lesson 26 · Electric current and electrical circuits",
+    "pl": "Lekcja 26 · Prąd elektryczny i obwody elektryczne"
   }
 ]

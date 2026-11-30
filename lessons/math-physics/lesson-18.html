@@ -1,0 +1,1359 @@
+<h1>AES — Lesson 18/33: Gravitation and orbital mechanics</h1>
+<p>Mathematics &amp; Physics — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 120–180 minutes.</p>
+<p>[M] — Mathematics<br/>
+[F] — Physics<br/>
+[MF] — Both examinations<br/>
+[ADV] — Beyond Matura</p>
+<p>Newton's law of universal gravitation connects the motion of falling objects, planets, stars, satellites and entire astronomical systems.</p>
+<p>Today we combine the mathematical and physical principles from Lessons 1–17 into a unified description of gravitational systems.</p>
+<h1>Part I — English</h1>
+<h2>1. Newton's law of universal gravitation [F]</h2>
+<p>Every pair of masses attracts each other gravitationally.</p>
+<p><span data-tex="\boxed{F=G\frac{Mm}{r^2}}">\boxed{F=G\frac{Mm}{r^2}}</span></p>
+<p>Where:</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>SI unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="F">F</span></td>
+<td>Gravitational force</td>
+<td>N</td>
+</tr>
+<tr>
+<td><span data-tex="M,m">M,m</span></td>
+<td>Masses</td>
+<td>kg</td>
+</tr>
+<tr>
+<td><span data-tex="r">r</span></td>
+<td>Distance between centres</td>
+<td>m</td>
+</tr>
+<tr>
+<td><span data-tex="G">G</span></td>
+<td>Gravitational constant</td>
+<td>N·m²/kg²</td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="G\approx6.6743\cdot10^{-11}">G\approx6.6743\cdot10^{-11}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 155","width":"100%"},[["el","defs",{},[["el","marker",{"id":"grav18","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#d97706"},[]]]]]],["el","circle",{"cx":"65","cy":"70","r":"44","fill":"#2563eb","fillOpacity":".15","stroke":"#2563eb","strokeWidth":"2"},[]],["el","circle",{"cx":"275","cy":"70","r":"23","fill":"#0d9488","fillOpacity":".15","stroke":"#0d9488","strokeWidth":"2"},[]],["el","line",{"x1":"65","y1":"70","x2":"140","y2":"70","stroke":"#d97706","strokeWidth":"3","markerEnd":"url(#grav18)"},[]],["el","line",{"x1":"275","y1":"70","x2":"200","y2":"70","stroke":"#d97706","strokeWidth":"3","markerEnd":"url(#grav18)"},[]],["el","text",{"x":"65","y":"52","textAnchor":"middle","fill":"currentColor","fontSize":"15"},["M"]],["el","text",{"x":"275","y":"56","textAnchor":"middle","fill":"currentColor","fontSize":"15"},["m"]],["el","text",{"x":"125","y":"58","fill":"#d97706","fontSize":"13"},["F"]],["el","text",{"x":"207","y":"58","fill":"#d97706","fontSize":"13"},["F"]],["el","path",{"d":"M65 120 V130 H275 V120","stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","text",{"x":"170","y":"148","textAnchor":"middle","fill":"currentColor","fontSize":"13"},["Centre-to-centre distance r"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The two gravitational forces have equal magnitudes and opposite orientations, in accordance with Newton's third law.</p>
+<p>This formula applies to point masses and nonoverlapping spherically symmetric bodies.</p>
+<h3>Worked example</h3>
+<p>Two 1,000 kg masses are separated by 2 m. Treat them as point masses.</p>
+<p><span data-tex="F=6.6743\cdot10^{-11}
+\frac{1000^2}{2^2}">F=6.6743\cdot10^{-11}
+\frac{1000^2}{2^2}</span></p>
+<p><span data-tex="\boxed{F\approx1.67\cdot10^{-5}\text{ N}}">\boxed{F\approx1.67\cdot10^{-5}\text{ N}}</span></p>
+<p>Gravity between ordinary objects is extremely weak. It becomes dominant on astronomical scales because astronomical bodies possess enormous masses.</p>
+<h2>2. The inverse-square law [MF]</h2>
+<p>Gravitational force decreases with the square of distance:</p>
+<p><span data-tex="F\propto\frac1{r^2}">F\propto\frac1{r^2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"r","xAxisScale":"linear","xAxisLabel":"Distance multiplier","series":["arr",["obj",{"dataKey":"f","label":"Original gravitational force (%)"}]],"data":["arr",["obj",{"r":1,"f":100}],["obj",{"r":1.5,"f":44.44}],["obj",{"r":2,"f":25}],["obj",{"r":2.5,"f":16}],["obj",{"r":3,"f":11.11}],["obj",{"r":4,"f":6.25}],["obj",{"r":5,"f":4}],["obj",{"r":6,"f":2.78}],["obj",{"r":8,"f":1.5625}],["obj",{"r":10,"f":1}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Distance change</th>
+<th>Remaining force</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Doubles</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Triples</td>
+<td>11.11%</td>
+</tr>
+<tr>
+<td>Quadruples</td>
+<td>6.25%</td>
+</tr>
+<tr>
+<td>Increases tenfold</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Halves</td>
+<td>400%</td>
+</tr>
+</tbody>
+</table>
+<p>The same mathematical relationship appears in electrostatics and the intensity of radiation from an ideal point source.</p>
+<h2>3. Gravitational fields [F]</h2>
+<p>A gravitational field describes the gravitational influence of mass throughout space.</p>
+<p>Its field strength is defined as force per unit test mass:</p>
+<p><span data-tex="\boxed{\vec g=\frac{\vec F}{m}}">\boxed{\vec g=\frac{\vec F}{m}}</span></p>
+<p>Outside a spherically symmetric body:</p>
+<p><span data-tex="\boxed{g=\frac{GM}{r^2}}">\boxed{g=\frac{GM}{r^2}}</span></p>
+<p>The units N/kg and m/s² are equivalent.</p>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;grid&quot;,{&quot;columns&quot;:2,&quot;gap&quot;:3},[[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;svg&quot;,{&quot;viewBox&quot;:&quot;0 0 160 160&quot;,&quot;width&quot;:&quot;100%&quot;},[[&quot;el&quot;,&quot;defs&quot;,{},[[&quot;el&quot;,&quot;marker&quot;,{&quot;id&quot;:&quot;field18&quot;,&quot;markerWidth&quot;:&quot;6&quot;,&quot;markerHeight&quot;:&quot;6&quot;,&quot;refX&quot;:&quot;5&quot;,&quot;refY&quot;:&quot;3&quot;,&quot;orient&quot;:&quot;auto&quot;},[[&quot;el&quot;,&quot;path&quot;,{&quot;d&quot;:&quot;M0 0 L5 3 L0 6 Z&quot;,&quot;fill&quot;:&quot;#2563eb&quot;},[]]]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Array&quot;],&quot;from&quot;],[&quot;obj&quot;,{&quot;length&quot;:12}],[&quot;fn&quot;,[&quot;_&quot;,&quot;i&quot;],[&quot;/&quot;,[&quot;*&quot;,[&quot;var&quot;,&quot;i&quot;],[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;PI&quot;]],6]]],&quot;map&quot;],[&quot;fn&quot;,[&quot;a&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;line&quot;,{&quot;x1&quot;:[&quot;+&quot;,80,[&quot;*&quot;,72,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;cos&quot;],[&quot;var&quot;,&quot;a&quot;]]]],&quot;y1&quot;:[&quot;+&quot;,80,[&quot;*&quot;,72,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;sin&quot;],[&quot;var&quot;,&quot;a&quot;]]]],&quot;x2&quot;:[&quot;+&quot;,80,[&quot;*&quot;,25,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;cos&quot;],[&quot;var&quot;,&quot;a&quot;]]]],&quot;y2&quot;:[&quot;+&quot;,80,[&quot;*&quot;,25,[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;sin&quot;],[&quot;var&quot;,&quot;a&quot;]]]],&quot;stroke&quot;:&quot;#2563eb&quot;,&quot;strokeWidth&quot;:&quot;1.5&quot;,&quot;markerEnd&quot;:&quot;url(#field18)&quot;},[]]]]]],[&quot;el&quot;,&quot;circle&quot;,{&quot;cx&quot;:&quot;80&quot;,&quot;cy&quot;:&quot;80&quot;,&quot;r&quot;:&quot;22&quot;,&quot;fill&quot;:&quot;#64748b&quot;,&quot;stroke&quot;:&quot;currentColor&quot;},[]],[&quot;el&quot;,&quot;text&quot;,{&quot;x&quot;:&quot;80&quot;,&quot;y&quot;:&quot;85&quot;,&quot;fill&quot;:&quot;white&quot;,&quot;fontSize&quot;:&quot;13&quot;,&quot;textAnchor&quot;:&quot;middle&quot;},[&quot;M&quot;]]]],[&quot;el&quot;,&quot;title&quot;,{},[&quot;Central field&quot;]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Field strength and direction vary with position.&quot;]]]],[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;svg&quot;,{&quot;viewBox&quot;:&quot;0 0 160 160&quot;,&quot;width&quot;:&quot;100%&quot;},[[&quot;el&quot;,&quot;defs&quot;,{},[[&quot;el&quot;,&quot;marker&quot;,{&quot;id&quot;:&quot;uniform18&quot;,&quot;markerWidth&quot;:&quot;6&quot;,&quot;markerHeight&quot;:&quot;6&quot;,&quot;refX&quot;:&quot;5&quot;,&quot;refY&quot;:&quot;3&quot;,&quot;orient&quot;:&quot;auto&quot;},[[&quot;el&quot;,&quot;path&quot;,{&quot;d&quot;:&quot;M0 0 L5 3 L0 6 Z&quot;,&quot;fill&quot;:&quot;#2563eb&quot;},[]]]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;arr&quot;,20,50,80,110,140],&quot;map&quot;],[&quot;fn&quot;,[&quot;x&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;line&quot;,{&quot;x1&quot;:[&quot;var&quot;,&quot;x&quot;],&quot;y1&quot;:&quot;15&quot;,&quot;x2&quot;:[&quot;var&quot;,&quot;x&quot;],&quot;y2&quot;:&quot;125&quot;,&quot;stroke&quot;:&quot;#2563eb&quot;,&quot;strokeWidth&quot;:&quot;1.5&quot;,&quot;markerEnd&quot;:&quot;url(#uniform18)&quot;},[]]]]]],[&quot;el&quot;,&quot;rect&quot;,{&quot;x&quot;:&quot;5&quot;,&quot;y&quot;:&quot;135&quot;,&quot;width&quot;:&quot;150&quot;,&quot;height&quot;:&quot;15&quot;,&quot;fill&quot;:&quot;#64748b&quot;,&quot;opacity&quot;:&quot;.45&quot;},[]]]],[&quot;el&quot;,&quot;title&quot;,{},[&quot;Uniform field&quot;]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Approximately valid near Earth's surface over small distances.&quot;]]]]]],&quot;vars&quot;:[]}" data-widget-language="en"></figure>
+<p>A central gravitational field points towards the attracting mass. A uniform gravitational field has approximately constant magnitude and direction throughout the region considered.</p>
+<h2>4. Surface gravity and planetary properties [MF]</h2>
+<p>At the surface of a spherical planet of radius <span data-tex="R">R</span>:</p>
+<p><span data-tex="\boxed{g=\frac{GM}{R^2}}">\boxed{g=\frac{GM}{R^2}}</span></p>
+<p>Approximate values, neglecting rotational effects:</p>
+<table>
+<thead>
+<tr>
+<th>Celestial body</th>
+<th>Mass (kg)</th>
+<th>Radius (km)</th>
+<th>Surface gravity (m/s²)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moon</td>
+<td><span data-tex="7.34\cdot10^{22}">7.34\cdot10^{22}</span></td>
+<td>1,737</td>
+<td>1.62</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td><span data-tex="6.42\cdot10^{23}">6.42\cdot10^{23}</span></td>
+<td>3,390</td>
+<td>3.71</td>
+</tr>
+<tr>
+<td>Earth</td>
+<td><span data-tex="5.97\cdot10^{24}">5.97\cdot10^{24}</span></td>
+<td>6,371</td>
+<td>9.81</td>
+</tr>
+<tr>
+<td>Neptune</td>
+<td><span data-tex="1.02\cdot10^{26}">1.02\cdot10^{26}</span></td>
+<td>24,622</td>
+<td>11.2</td>
+</tr>
+<tr>
+<td>Jupiter</td>
+<td><span data-tex="1.90\cdot10^{27}">1.90\cdot10^{27}</span></td>
+<td>69,911</td>
+<td>25.9</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td><span data-tex="1.99\cdot10^{30}">1.99\cdot10^{30}</span></td>
+<td>696,000</td>
+<td>274</td>
+</tr>
+</tbody>
+</table>
+<p>For gas giants, the radius refers to a conventional reference level rather than a solid surface.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":2},[["call",["get",["arr",["obj",{"n":"Moon","g":1.62}],["obj",{"n":"Mars","g":3.71}],["obj",{"n":"Earth","g":9.81}],["obj",{"n":"Neptune","g":11.2}],["obj",{"n":"Jupiter","g":25.9}]],"map"],["fn",["p"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"width":"65px"},[["el","text",{"size":"sm"},[["get",["var","p"],"n"]]]]],["el","box",{"flex":1,"height":18,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"height":18,"width":["str",["/",["*",100,["get",["var","p"],"g"]],25.9],"%"],"background":"#2563eb"},[]]]],["el","text",{"size":"sm","tabularNums":true},[["get",["var","p"],"g"]," m/s²"]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Gravity and density</h3>
+<p>For a spherical planet of average density <span data-tex="\rho">\rho</span>:</p>
+<p><span data-tex="M=\frac43\pi R^3\rho">M=\frac43\pi R^3\rho</span></p>
+<p>Substitute into the surface gravity equation:</p>
+<p><span data-tex="g=\frac{G\frac43\pi R^3\rho}{R^2}">g=\frac{G\frac43\pi R^3\rho}{R^2}</span></p>
+<p><span data-tex="\boxed{g=\frac43\pi G\rho R}">\boxed{g=\frac43\pi G\rho R}</span></p>
+<p>For planets of equal average density, surface gravity is directly proportional to radius.</p>
+<h2>5. Gravity at altitude [F]</h2>
+<p>The distance from Earth's centre is:</p>
+<p><span data-tex="r=R+h">r=R+h</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{g(h)=\frac{GM}{(R+h)^2}}">\boxed{g(h)=\frac{GM}{(R+h)^2}}</span></p>
+<p>Relative to surface gravity:</p>
+<p><span data-tex="\boxed{\frac{g(h)}{g_0}=
+\left(\frac R{R+h}\right)^2}">\boxed{\frac{g(h)}{g_0}=
+\left(\frac R{R+h}\right)^2}</span></p>
+<p>At an altitude equal to Earth's radius:</p>
+<p><span data-tex="h=R">h=R</span></p>
+<p><span data-tex="g=\frac{g_0}{4}">g=\frac{g_0}{4}</span></p>
+<p><span data-tex="\boxed{g\approx2.45\text{ m/s}^2}">\boxed{g\approx2.45\text{ m/s}^2}</span></p>
+<p>Gravity does not suddenly disappear when an object leaves Earth's atmosphere.</p>
+<h2>6. Superposition of gravitational fields [MF]</h2>
+<p>When several bodies generate gravitational fields, the resultant field is their vector sum:</p>
+<p><span data-tex="\boxed{\vec g=\vec g_1+\vec g_2+\ldots}">\boxed{\vec g=\vec g_1+\vec g_2+\ldots}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 160","width":"100%"},[["el","defs",{},[["el","marker",{"id":"super18","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#2563eb"},[]]]]]],["el","circle",{"cx":"55","cy":"65","r":"37","fill":"#64748b","fillOpacity":".25","stroke":"currentColor"},[]],["el","circle",{"cx":"295","cy":"65","r":"18","fill":"#64748b","fillOpacity":".25","stroke":"currentColor"},[]],["el","circle",{"cx":"215","cy":"65","r":"4","fill":"currentColor"},[]],["el","line",{"x1":"215","y1":"65","x2":"163","y2":"65","stroke":"#2563eb","strokeWidth":"2.5","markerEnd":"url(#super18)"},[]],["el","line",{"x1":"215","y1":"65","x2":"267","y2":"65","stroke":"#2563eb","strokeWidth":"2.5","markerEnd":"url(#super18)"},[]],["el","text",{"x":"55","y":"70","textAnchor":"middle","fill":"currentColor","fontSize":"14"},["4M"]],["el","text",{"x":"295","y":"70","textAnchor":"middle","fill":"currentColor","fontSize":"12"},["M"]],["el","text",{"x":"215","y":"42","textAnchor":"middle","fontSize":"13","fill":"currentColor"},["P"]],["el","path",{"d":"M55 112 V121 H215 V112 M215 112 V121 H295 V112","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","text",{"x":"135","y":"140","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["2d/3"]],["el","text",{"x":"255","y":"140","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["d/3"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Suppose two masses, <span data-tex="4M">4M</span> and <span data-tex="M">M</span>, are separated by distance <span data-tex="d">d</span>.</p>
+<p>Find the point between them where the resultant gravitational field is zero.</p>
+<p>Let <span data-tex="x">x</span> be its distance from the larger mass.</p>
+<p><span data-tex="\frac{4GM}{x^2}
+=\frac{GM}{(d-x)^2}">\frac{4GM}{x^2}
+=\frac{GM}{(d-x)^2}</span></p>
+<p>Cancel common factors:</p>
+<p><span data-tex="\frac2x=\frac1{d-x}">\frac2x=\frac1{d-x}</span></p>
+<p><span data-tex="2d-2x=x">2d-2x=x</span></p>
+<p><span data-tex="\boxed{x=\frac{2d}{3}}">\boxed{x=\frac{2d}{3}}</span></p>
+<p>The zero-field point is closer to the smaller mass.</p>
+<p>This is not generally the same as a Lagrange point in a rotating orbital system.</p>
+<h2>7. Gravitational potential energy [F]</h2>
+<p>For a constant gravitational field near Earth's surface, we previously used:</p>
+<p><span data-tex="E_p=mgh">E_p=mgh</span></p>
+<p>For large distances, gravitational acceleration changes. We therefore require the general expression:</p>
+<p><span data-tex="\boxed{E_p=-\frac{GMm}{r}}">\boxed{E_p=-\frac{GMm}{r}}</span></p>
+<p>The zero of potential energy is conventionally chosen at infinite separation.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M35 10 V190 H320 M35 25 H320","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","r",["+",1,["/",["*",9,["var","i"]],200]]],["str",["?",["===",["var","i"],0],"M","L"],["+",35,["*",["-",["var","r"],1],31]],",",["+",25,["/",150,["var","r"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["call",["get",["arr",1,2,4,6,8,10],"map"],["fn",["n"],["el","fragment",{},[["el","text",{"x":["+",35,["*",["-",["var","n"],1],31]],"y":"205","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","n"],"R"]]]]]],["el","text",{"x":"27","y":"29","fontSize":"11","textAnchor":"end","fill":"currentColor"},["0"]],["el","text",{"x":"40","y":"187","fontSize":"11","fill":"currentColor"},["−GMm/R"]],["el","text",{"x":"190","y":"67","fontSize":"13","fill":"#0d9488"},["Eₚ = −GMm/r"]],["el","text",{"x":"320","y":"218","fontSize":"11","textAnchor":"end","fill":"currentColor"},["Distance r"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>As separation increases, gravitational potential energy increases towards zero.</p>
+<p>The negative sign indicates that work must be supplied to separate gravitationally bound masses to infinity.</p>
+<h3>Change in potential energy</h3>
+<p><span data-tex="\Delta E_p
+=-\frac{GMm}{r_2}+\frac{GMm}{r_1}">\Delta E_p
+=-\frac{GMm}{r_2}+\frac{GMm}{r_1}</span></p>
+<p><span data-tex="\boxed{\Delta E_p=GMm
+\left(\frac1{r_1}-\frac1{r_2}\right)}">\boxed{\Delta E_p=GMm
+\left(\frac1{r_1}-\frac1{r_2}\right)}</span></p>
+<p>Gravitational work:</p>
+<p><span data-tex="\boxed{W_g=-\Delta E_p}">\boxed{W_g=-\Delta E_p}</span></p>
+<h2>8. Why satellites remain in orbit [F]</h2>
+<p>An orbit is a continuous gravitational free fall.</p>
+<p>A satellite has tangential velocity while gravity accelerates it towards the central body. With the appropriate initial conditions, it continually falls around the body rather than colliding with its surface.</p>
+<section class="gallery"><figure><img alt="Visual Physics Online" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Wtk0A35rAGh6YWHEMNZH8lJm7TRGzsCDVAF2DIS_jVZF4OQdrNPJqgGcx9Pm0sScPbLMv9S4jB3jvnrXQ5uh8PJKGvpj7EBec-RBOVA8F7IrplYvBm3VKH5MCPUJJlWb0sowgOhtJSzp55bgxaOG24UaWw-j8w1n4b7_ymYd2tAB2wLWovc-ln3nIbLy0lYh?purpose=fullsize"/><figcaption><a href="https://d-arora.github.io/VisualPhysics/mod5new/m53E.htm" rel="noopener noreferrer">Visual Physics Online</a></figcaption></figure><figure><img alt="Satellite Motion - Student Academic Success" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/TKfBXi6JLL14hCesDbkyfgBUsdddSovMuOXIzx8u66-H5U7k-f2r7IkPfyVDjNW6PuQUz5UKnUVk8XWX94lLe751oxQ7jMFtmT19SgWlcSglBpOvPstde21lls_ijdX9igB0wCoBUO0HuDmpQu-Rg0HmZ_VsNGtaPG0c_7ISyC6ptpy4Jvzk514M4pKLPI3_?purpose=fullsize"/><figcaption><a href="https://www.monash.edu/student-academic-success/physics/application-of-field-concepts/satellite-motion" rel="noopener noreferrer">Satellite Motion - Student Academic Success</a></figcaption></figure><figure><img alt="13.5: Satellite Orbits and Energy - Physics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/GtBeH9IqLlT-UaORv5vOECLehBYehb4FVoqtCFz5qzvXgPL0nZQqTEBxCHhfeb1J4FykT2yD-RVLchC-a2ln8VFcw1BAw1BrRPZlSL4aCIHN3Mjc775BZdp35dAeM2izd2E82kQQOVIoP2ySRB6YEzJir724w7gNZdzyobq12rd53UBA7iuHd0weJk7gUepl?purpose=fullsize"/><figcaption><a href="https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/13%3A_Gravitation/13.05%3A_Satellite_Orbits_and_Energy" rel="noopener noreferrer">13.5: Satellite Orbits and Energy - Physics LibreTexts</a></figcaption></figure><figure><img alt="5.4: Motions of Satellites and Spacecraft - Physics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/H2f-uGWi6sMPLCup3hVtpUIvDD4v1nTr2iTSMrJmmeG1S31Fp9MUY5NKEiftK2K5v6tjoErOChMXKPVlJXRY_HtuKIVPgHfr55PvcToNizQNRyMzbVdVpZfNUBvodQQloZksxzh-0FLu1RqNwPqXXJZ7nnH7oFt2Rzecw3yjVIDTGNihIcEzzg9UNfgVRfM2?purpose=fullsize"/><figcaption><a href="https://phys.libretexts.org/Courses/De_Anza_College/Astronomy_2e_Openstax_Dr._Mastrapa/05%3A_Physics_and_Gravity/5.04%3A_Motions_of_Satellites_and_Spacecraft" rel="noopener noreferrer">5.4: Motions of Satellites and Spacecraft - Physics LibreTexts</a></figcaption></figure><figure><img alt="Aerospaceweb.org | Ask Us - 
+Space Shuttle Speed in Orbit" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/lTKzVPzn4BoAZF_602Z7ziZiYQvUxm9_jai4pUE_ijfuAKqns3kIo7wRfDpUGmyYpa_9jrXF19fLfmc3OLEfiwwylAbfRUdjUo1kfwYcvUOBOvkJ5nG2HvTLbQhhDG6wOfa9oXbcFMngl9etdvxIMxN0IZLGEQ7MTrrUW3mCASs6-jx9u0ym2gflXSlS-k0d?purpose=fullsize"/><figcaption><a href="https://aerospaceweb.org/question/spacecraft/q0164.shtml" rel="noopener noreferrer">Aerospaceweb.org | Ask Us - 
+Space Shuttle Speed in Orbit</a></figcaption></figure><figure><img alt="Science Learning Hub" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/a7AZwIHsiG6GXvlaM_VpDhP_pc8TGAhRT56rC8XL7qUCmlT6iE8DyGQ0Wx-7qOLNOF18CzPa4AqjPj7U2S387pRsUhKKiYcY0iR37yXNl1A15i3VsE-5XuPBSpTs7LSReS1a25Ec_itoNTylh7R2EJsRTzlSQqgtTv9JF0Q8eLB5-aaSuN9HF7SI70DP2j2I?purpose=fullsize"/><figcaption><a href="https://www.sciencelearn.org.nz/images/261-satellite-speed-and-force-directions" rel="noopener noreferrer">Science Learning Hub</a></figcaption></figure><figure><img alt="인공위성의 운동 (속력, 주기) 및 탈출속도" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/_vQ1gsCtYWWX21E-LTJ2sh3e3ahM5UdOyUwQzXiFdq5mDid3kqihTarslXa1pg5nNTg53MWnxQ3ET5QwKagSlpbWKH5iJV9WUOuRzP9tPo1M2Q2Av8_NGX_pGsT4e4EpKMCZzZNI0ZckUOFg2Vl16V5mt4Bc7wKYIAfL4XmH8dwLdAPgE7zou94LaYs-Vyyp?purpose=fullsize"/><figcaption><a href="https://jcspirit.tistory.com/630" rel="noopener noreferrer">인공위성의 운동 (속력, 주기) 및 탈출속도</a></figcaption></figure><figure><img alt="Satellites In Orbit Worksheet From Times Tutorials" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/2bbico8_keLJwFVetJVeyEf5TN8VC02H1h2ZDzvExSmSDOylGTPAShF8oqI5fBx5jMECCdAi2EwCFRCBHTBQ5NyKA1nST6Ikcf3e8CHSvq51JLeZGVD2f1quMznQr6tE3RLwOD-7uMF3mGUk497FgKXTMQIbqf-L-MsQX66Ne8gPn-ow1Xf2mrD1zKeOy-BP?purpose=fullsize"/><figcaption><a href="https://narodnatribuna.info/lists/w/satellites-in-orbit-worksheet-from-times-tutorials/" rel="noopener noreferrer">Satellites In Orbit Worksheet From Times Tutorials</a></figcaption></figure><figure><img alt="ASTR 1210, O'CONNELL.  Study Guide 8" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/fRTpC3bmaLjpwpvPpmoRNg-fxQ9XrhzEvpLSwxYgR7vFe2zidcF85MSHcj59ofaQ_83LPcf_MYoBj_toUAkpgZxcn3uF4v8c2j5KUXqGcwFMYhGKkb0uimslQlnMRz_mHoD1KzDdQ4ZlefO2YEfDLE6GktrxqT8yEOg-JiGyjuVHQXWXk4YE6pXGAl9vNQQ2?purpose=fullsize"/><figcaption><a href="https://rwoconne.github.io/rwoclass/astr1210/guide08.html" rel="noopener noreferrer">ASTR 1210, O'CONNELL.  Study Guide 8</a></figcaption></figure></section>
+<p>For a circular orbit:</p>
+<p><span data-tex="F_g=F_c">F_g=F_c</span></p>
+<p><span data-tex="\frac{GMm}{r^2}=\frac{mv^2}{r}">\frac{GMm}{r^2}=\frac{mv^2}{r}</span></p>
+<p>Cancel the satellite mass:</p>
+<p><span data-tex="\frac{GM}{r}=v^2">\frac{GM}{r}=v^2</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{v=\sqrt{\frac{GM}{r}}}">\boxed{v=\sqrt{\frac{GM}{r}}}</span></p>
+<p>Important consequences:</p>
+<ul>
+<li>Orbital speed is independent of satellite mass in the negligible-satellite-mass approximation.</li>
+<li>Higher circular orbits have lower orbital speeds.</li>
+<li>Greater central mass produces greater orbital speed at the same radius.</li>
+</ul>
+<h2>9. Orbital period [MF]</h2>
+<p>For uniform circular motion:</p>
+<p><span data-tex="v=\frac{2\pi r}{T}">v=\frac{2\pi r}{T}</span></p>
+<p>Substitute the orbital velocity:</p>
+<p><span data-tex="\frac{2\pi r}{T}=\sqrt{\frac{GM}{r}}">\frac{2\pi r}{T}=\sqrt{\frac{GM}{r}}</span></p>
+<p>Rearrange:</p>
+<p><span data-tex="T^2=\frac{4\pi^2r^3}{GM}">T^2=\frac{4\pi^2r^3}{GM}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac{r^3}{GM}}}">\boxed{T=2\pi\sqrt{\frac{r^3}{GM}}}</span></p>
+<p>This combines Newton's law of gravitation with the equations of circular motion.</p>
+<p>For satellites orbiting the same central mass:</p>
+<p><span data-tex="T\propto r^{3/2}">T\propto r^{3/2}</span></p>
+<p>Doubling the orbital radius increases the period by <span data-tex="2\sqrt2">2\sqrt2</span>, approximately 2.83 times.</p>
+<h2>10. Interactive orbital mechanics laboratory [MF]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Earth orbital simulator / Symulator orbity okołoziemskiej"]],["el","svg",{"viewBox":"0 0 340 245","width":"100%"},[["el","defs",{},[["el","marker",{"id":"orbv18","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#2563eb"},[]]]],["el","marker",{"id":"orbg18","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#d97706"},[]]]]]],["el","circle",{"cx":"170","cy":"122","r":["/",["*",105,6371000],["var","orbitR18"]],"fill":"#2563eb","fillOpacity":".18","stroke":"#2563eb","strokeWidth":"1.5"},[]],["el","circle",{"cx":"170","cy":"122","r":"105","stroke":"currentColor","strokeDasharray":"4 4","opacity":".55","fill":"none"},[]],["el","circle",{"cx":"170","cy":"122","r":"3","fill":"currentColor"},[]],["el","line",{"x1":"170","y1":"122","x2":"254","y2":"59","stroke":"currentColor","strokeDasharray":"4 3","opacity":".6"},[]],["el","rect",{"x":"248","y":"53","width":"12","height":"12","rx":"2","fill":"#0d9488"},[]],["el","path",{"d":"M229 54 H248 V64 H229 Z M260 54 H279 V64 H260 Z","fill":"#64748b"},[]],["el","line",{"x1":"254","y1":"59","x2":"217","y2":"9.67","stroke":"#2563eb","strokeWidth":"2.5","markerEnd":"url(#orbv18)"},[]],["el","line",{"x1":"254","y1":"59","x2":"207","y2":"94.25","stroke":"#d97706","strokeWidth":"2.5","markerEnd":"url(#orbg18)"},[]],["el","text",{"x":"204","y":"17","fontSize":"13","fill":"#2563eb"},["v"]],["el","text",{"x":"224","y":"99","fontSize":"13","fill":"#d97706"},["g"]],["el","text",{"x":"170","y":"144","textAnchor":"middle","fill":"currentColor","fontSize":"12"},["Earth / Ziemia"]],["el","text",{"x":"282","y":"76","fontSize":"11","fill":"currentColor"},["Satellite"]],["el","text",{"x":"170","y":"242","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["Circular orbit / Orbita kołowa"]]]],["el","row",{},[["el","label",{},["Altitude / Wysokość"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","orbitH18"],"toLocaleString"],"en-US"]," km"]]]],["el","slider",{"min":400,"max":40000,"step":100,"value":["var","orbitH18"],"onChange":["var","setOrbitH18"]},[]],["el","row",{},[["el","label",{},["Satellite mass / Masa satelity"]],["el","spacer",{},[]],["el","text",{},[["var","satM18"]," kg"]]]],["el","slider",{"min":100,"max":5000,"step":100,"value":["var","satM18"],"onChange":["var","setSatM18"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Orbital radius"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","orbitR18"],1000],"toFixed"],0]," km"]]]],["el","grid-item",{},[["el","caption",{},["Orbital speed"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","orbitV18"],1000],"toFixed"],3]," km/s"]]]],["el","grid-item",{},[["el","caption",{},["Orbital period"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","orbitT18"],3600],"toFixed"],3]," h"]]]],["el","grid-item",{},[["el","caption",{},["Gravitational acceleration"]],["el","title",{"size":"lg"},[["call",["get",["var","orbitG18"],"toFixed"],3]," m/s²"]]]],["el","grid-item",{},[["el","caption",{},["Gravitational force"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","satM18"],["var","orbitG18"]],"toFixed"],1]," N"]]]],["el","grid-item",{},[["el","caption",{},["Total orbital energy"]],["el","title",{"size":"lg"},[["call",["get",["/",["/",["*",["-",["var","mu18"]],["var","satM18"]],["*",2,["var","orbitR18"]]],1000000000.0],"toFixed"],3]," GJ"]]]]]],["el","button",{"variant":"outline","onClick":["fn",[],["block",["call",["var","setOrbitH18"],400],["call",["var","setSatM18"],1000]]]},["Reset / Resetuj"]],["el","caption",{},["Ideal circular orbit around a spherical Earth. The drawing rescales with orbital radius; vector lengths are schematic."]]]],"vars":[["orbitH18",400,"setOrbitH18"],["satM18",1000,"setSatM18"],["orbitR18",["+",6371000,["*",["var","orbitH18"],1000]]],["mu18",398600000000000.0],["orbitV18",["call",["get",["var","Math"],"sqrt"],["/",["var","mu18"],["var","orbitR18"]]]],["orbitT18",["/",["*",["*",2,["get",["var","Math"],"PI"]],["var","orbitR18"]],["var","orbitV18"]]],["orbitG18",["/",["var","mu18"],["**",["var","orbitR18"],2]]]]}' data-widget-language="en"></figure>
+<p>For the initial example:</p>
+<p><span data-tex="h=400\text{ km},\quad m=1000\text{ kg}">h=400\text{ km},\quad m=1000\text{ kg}</span></p>
+<p><span data-tex="r=6.771\cdot10^6\text{ m}">r=6.771\cdot10^6\text{ m}</span></p>
+<p><span data-tex="GM\approx3.986\cdot10^{14}\text{ m}^3/\text{s}^2">GM\approx3.986\cdot10^{14}\text{ m}^3/\text{s}^2</span></p>
+<p>Results:</p>
+<p><span data-tex="v\approx7.67\text{ km/s}">v\approx7.67\text{ km/s}</span></p>
+<p><span data-tex="T\approx92.4\text{ min}">T\approx92.4\text{ min}</span></p>
+<p><span data-tex="g\approx8.69\text{ m/s}^2">g\approx8.69\text{ m/s}^2</span></p>
+<p><span data-tex="F_g\approx8694\text{ N}">F_g\approx8694\text{ N}</span></p>
+<p>Change the satellite's mass. The gravitational force changes, but its orbital speed and period do not.</p>
+<h2>11. Weightlessness [F]</h2>
+<section class="gallery"><figure><img alt="Physics: Weightlessness in Orbit Infographic | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/fFqFl1b15zREEmZC6yAmQ_08-26nkhKHurRDJQf-IcWsDkwOxFdZoEvOhUr89wtA1zNkM2RDnVpuEEJOwlvk6zRTJHjavZyyBviQUYF53raXhjjE-ehMyqKymYOKRh6o1rS3dBBFH6saU98oqcJVhp3vfypdHcNfB1iiS_hv-fXmDMpK6Zg3d6YNDJfd7mBs?purpose=fullsize"/><figcaption><a href="https://livephysics.com/infographics/physics-weightlessness-in-orbit/" rel="noopener noreferrer">Physics: Weightlessness in Orbit Infographic | LivePhysics™</a></figcaption></figure></section>
+<p>Astronauts aboard an orbiting spacecraft experience apparent weightlessness because they and the spacecraft accelerate gravitationally together.</p>
+<p>At approximately 400 km altitude, Earth's gravitational field is still nearly 89% as strong as at the surface.</p>
+<p>The support force approaches zero:</p>
+<p><span data-tex="N\approx0">N\approx0</span></p>
+<p>But the gravitational force remains substantial:</p>
+<p><span data-tex="F_g\neq0">F_g\neq0</span></p>
+<p>Weightlessness is not the absence of gravity.</p>
+<h2>12. Kepler's first law [F]</h2>
+<p>Planets follow elliptical orbits, with the Sun at one focus of each ellipse.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","ellipse",{"cx":"170","cy":"110","rx":"145","ry":"100","stroke":"#0d9488","strokeWidth":"2","fill":"#0d9488","fillOpacity":".04"},[]],["el","path",{"d":"M25 110 H315 M170 10 V210","stroke":"currentColor","opacity":".25","strokeDasharray":"4 3"},[]],["el","circle",{"cx":"65","cy":"110","r":"15","fill":"#d97706","opacity":".8"},[]],["el","circle",{"cx":"275","cy":"110","r":"3","fill":"currentColor"},[]],["el","circle",{"cx":"170","cy":"110","r":"3","fill":"currentColor"},[]],["el","circle",{"cx":"25","cy":"110","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"315","cy":"110","r":"5","fill":"#2563eb"},[]],["el","text",{"x":"65","y":"86","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Sun"]],["el","text",{"x":"275","y":"99","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["Focus 2"]],["el","text",{"x":"25","y":"135","fontSize":"11","fill":"currentColor"},["Perihelion"]],["el","text",{"x":"320","y":"135","fontSize":"11","fill":"currentColor","textAnchor":"end"},["Aphelion"]],["el","path",{"d":"M170 181 V190 H315 V181","stroke":"#2563eb","fill":"none"},[]],["el","text",{"x":"242","y":"205","textAnchor":"middle","fontSize":"12","fill":"#2563eb"},["Semi-major axis a"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>An ellipse has two foci, a semi-major axis <span data-tex="a">a</span>, a semi-minor axis <span data-tex="b">b</span> and eccentricity <span data-tex="e">e</span>.</p>
+<p><span data-tex="e=\sqrt{1-\frac{b^2}{a^2}}">e=\sqrt{1-\frac{b^2}{a^2}}</span></p>
+<p>For a bound elliptical orbit:</p>
+<p><span data-tex="0\leq e&lt;1">0\leq e&lt;1</span></p>
+<p>A circular orbit is the special case <span data-tex="e=0">e=0</span>.</p>
+<p>Closest and farthest distances from the central body:</p>
+<p><span data-tex="\boxed{r_p=a(1-e)}">\boxed{r_p=a(1-e)}</span></p>
+<p><span data-tex="\boxed{r_a=a(1+e)}">\boxed{r_a=a(1+e)}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="a=\frac{r_p+r_a}{2}">a=\frac{r_p+r_a}{2}</span></p>
+<h2>13. Kepler's second law [F]</h2>
+<p>A line connecting a planet to the Sun sweeps out equal areas during equal time intervals.</p>
+<section class="gallery"><figure><img alt="Notes for D.1.2 Orbital motion and Kepler’s laws - IB | RevisionDojo" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/oRtEXWVZlfoRqydJaZjkPXyU3NY7iln9veyZeGns6MeQUubZudj_2XE44Zs47GNadImDxHna1bGHQu-TtHgaic4JsB8arIByjusR7b7oE763pt20WATrY4OftmooqiGGP-d0jyxMJwnpsleBnwOPbPbe8ukU_SoJ4d5Gkgunj30UJwivkV5vgb9BopEwi8_g?purpose=fullsize"/><figcaption><a href="https://www.revisiondojo.com/ib/ib-physics-new/ib-physics-new-d12-orbital-motion-and-keplers-laws/notes" rel="noopener noreferrer">Notes for D.1.2 Orbital motion and Kepler’s laws - IB | RevisionDojo</a></figcaption></figure></section>
+<p>A planet moves faster when closer to the Sun and slower when farther away.</p>
+<p>This follows from conservation of angular momentum because gravity acts along the line connecting the masses and therefore generates zero torque about the central body.</p>
+<p>At periapsis and apoapsis, the velocity is perpendicular to the radius:</p>
+<p><span data-tex="mr_pv_p=mr_av_a">mr_pv_p=mr_av_a</span></p>
+<p><span data-tex="\boxed{r_pv_p=r_av_a}">\boxed{r_pv_p=r_av_a}</span></p>
+<h3>Example</h3>
+<p>If:</p>
+<p><span data-tex="r_a=3r_p">r_a=3r_p</span></p>
+<p>then:</p>
+<p><span data-tex="\boxed{v_p=3v_a}">\boxed{v_p=3v_a}</span></p>
+<h2>14. Kepler's third law [MF]</h2>
+<p>For bodies orbiting the same central mass:</p>
+<p><span data-tex="\boxed{\frac{T^2}{a^3}=\text{constant}}">\boxed{\frac{T^2}{a^3}=\text{constant}}</span></p>
+<p>For negligible satellite or planet mass:</p>
+<p><span data-tex="\boxed{\frac{T^2}{a^3}=\frac{4\pi^2}{GM}}">\boxed{\frac{T^2}{a^3}=\frac{4\pi^2}{GM}}</span></p>
+<p>For a circular orbit, <span data-tex="a=r">a=r</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"r","xAxisScale":"linear","xAxisLabel":"Orbital radius or semi-major axis (AU)","series":["arr",["obj",{"dataKey":"t","label":"Orbital period around the Sun (years)"}]],"data":["arr",["obj",{"r":0.5,"t":0.3536}],["obj",{"r":1,"t":1}],["obj",{"r":2,"t":2.8284}],["obj",{"r":3,"t":5.1962}],["obj",{"r":4,"t":8}],["obj",{"r":5,"t":11.1803}],["obj",{"r":6,"t":14.6969}],["obj",{"r":7,"t":18.5203}],["obj",{"r":8,"t":22.6274}],["obj",{"r":9,"t":27}],["obj",{"r":10,"t":31.6228}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Suppose a planet orbits the Sun at a semi-major axis four times Earth's.</p>
+<p><span data-tex="\frac{T_2^2}{T_1^2}=
+\frac{a_2^3}{a_1^3}=4^3=64">\frac{T_2^2}{T_1^2}=
+\frac{a_2^3}{a_1^3}=4^3=64</span></p>
+<p><span data-tex="\boxed{T_2=8\text{ years}}">\boxed{T_2=8\text{ years}}</span></p>
+<p>The more general Newtonian two-body form is:</p>
+<p><span data-tex="T^2=\frac{4\pi^2a^3}{G(M+m)}">T^2=\frac{4\pi^2a^3}{G(M+m)}</span></p>
+<p>Here <span data-tex="a">a</span> describes the relative orbit of the two bodies. This form is useful when neither mass is negligible.</p>
+<h2>15. Determining the mass of astronomical objects [MF]</h2>
+<p>Rearrange Kepler's third law:</p>
+<p><span data-tex="\boxed{M=\frac{4\pi^2a^3}{GT^2}}">\boxed{M=\frac{4\pi^2a^3}{GT^2}}</span></p>
+<p>For a negligible-mass satellite on a circular orbit:</p>
+<p><span data-tex="\boxed{M=\frac{rv^2}{G}}">\boxed{M=\frac{rv^2}{G}}</span></p>
+<p>Astronomers use these relationships to estimate the masses of stars, planets and compact astronomical objects from the motion of surrounding bodies.</p>
+<section class="gallery"><figure><img alt="The motion of a star around the central black hole in the Milky Way | ESO" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/1IXKauQiVyq8DpvoHvrAUZwmlfb3L3PzT8078egb8PdQ-8XOsF7bkIYmJrAhttjrYfBzA4rUMye318Yjn-HOUtdCzAZ4osWvGs0uNqvPQAq5qucesKhmrWMoXTSRNkPbaBAFxb4I54o0KWEDOUDSkEIRXKb2Zt8szHtSkBlTrBj1dWoRHlIheuyPMAR94R1x?purpose=fullsize"/><figcaption><a href="https://www.eso.org/public/images/eso0226c/" rel="noopener noreferrer">The motion of a star around the central black hole in the Milky Way | ESO</a></figcaption></figure></section>
+<p>Even when a central object cannot be observed directly in visible light, its gravitational influence provides information about its mass.</p>
+<h2>16. Geostationary satellites [F]</h2>
+<p>A geostationary satellite appears stationary relative to Earth's surface.</p>
+<p>Its orbit must be:</p>
+<ul>
+<li>Circular.</li>
+<li>In the equatorial plane.</li>
+<li>In the same direction as Earth's rotation.</li>
+<li>Synchronized with Earth's sidereal rotation period, approximately 23 h 56 min.</li>
+</ul>
+<section class="gallery"><figure><img alt="Physics: Geostationary Orbits Infographic | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/K2pJZuQmRL7XOU-3sZ0P4WAjMvrp1-bRmyBtAGRpY9jzxT1xnG-yPbrUdSbsNBC5u12DYtLyopE0gGmWy3uoSWK7K0NjQKtQ5PY0ZOY_TsVIXO7znXU_fH9FXa1n2BqQ6aoqzz4uxVpNZQWU9OfLE5mUhA_qxwO7fZ6lcX3l6PTGDTxo1QBSxC_GaIw1WmZw?purpose=fullsize"/><figcaption><a href="https://livephysics.com/infographics/physics-geostationary-orbits/" rel="noopener noreferrer">Physics: Geostationary Orbits Infographic | LivePhysics™</a></figcaption></figure></section>
+<p>Calculate the required orbital radius:</p>
+<p><span data-tex="r=\sqrt[3]{\frac{GMT^2}{4\pi^2}}">r=\sqrt[3]{\frac{GMT^2}{4\pi^2}}</span></p>
+<p>For Earth:</p>
+<p><span data-tex="T\approx86164\text{ s}">T\approx86164\text{ s}</span></p>
+<p><span data-tex="r\approx42164\text{ km}">r\approx42164\text{ km}</span></p>
+<p>Subtract Earth's equatorial radius:</p>
+<p><span data-tex="\boxed{h\approx35786\text{ km}}">\boxed{h\approx35786\text{ km}}</span></p>
+<p>Geostationary satellites are useful for telecommunications and continuous weather observation.</p>
+<p>Not every satellite with a one-sidereal-day period is geostationary. An inclined or elliptical orbit with that period is geosynchronous but not stationary relative to the surface.</p>
+<h2>17. First cosmic velocity [F]</h2>
+<p>The first cosmic velocity is the ideal circular orbital speed immediately above a celestial body's surface.</p>
+<p><span data-tex="\boxed{v_1=\sqrt{\frac{GM}{R}}=\sqrt{gR}}">\boxed{v_1=\sqrt{\frac{GM}{R}}=\sqrt{gR}}</span></p>
+<p>For Earth:</p>
+<p><span data-tex="v_1=\sqrt{9.81\cdot6.371\cdot10^6}">v_1=\sqrt{9.81\cdot6.371\cdot10^6}</span></p>
+<p><span data-tex="\boxed{v_1\approx7.9\text{ km/s}}">\boxed{v_1\approx7.9\text{ km/s}}</span></p>
+<p>This idealized calculation neglects the atmosphere, surface obstacles and planetary rotation.</p>
+<h2>18. Second cosmic velocity — escape velocity [F]</h2>
+<p>Escape velocity is the minimum initial speed required to escape an isolated body's gravitational field without further propulsion, in an idealized model.</p>
+<p>At the minimum escape speed, the object's speed tends to zero at infinity.</p>
+<p>Energy conservation:</p>
+<p><span data-tex="\frac12mv_e^2-\frac{GMm}{R}=0">\frac12mv_e^2-\frac{GMm}{R}=0</span></p>
+<p>Rearrange:</p>
+<p><span data-tex="\boxed{v_e=\sqrt{\frac{2GM}{R}}}">\boxed{v_e=\sqrt{\frac{2GM}{R}}}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{v_e=\sqrt2\,v_1}">\boxed{v_e=\sqrt2\,v_1}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["call",["get",["arr",["obj",{"n":"Moon","v":1.68,"e":2.38}],["obj",{"n":"Mars","v":3.55,"e":5.03}],["obj",{"n":"Earth","v":7.91,"e":11.19}],["obj",{"n":"Jupiter","v":42.6,"e":60.2}]],"map"],["fn",["p"],["el","fragment",{},[["el","box",{"gap":1},[["el","title",{},[["get",["var","p"],"n"]]],["el","row",{"align":"center"},[["el","box",{"width":"65px"},[["el","caption",{},["Orbital"]]]],["el","box",{"flex":1,"height":12,"radius":"sm","background":"surface-tertiary","clip":true},[["el","box",{"height":12,"width":["str",["/",["*",100,["get",["var","p"],"v"]],61],"%"],"background":"#2563eb"},[]]]],["el","text",{"size":"sm"},[["get",["var","p"],"v"]," km/s"]]]],["el","row",{"align":"center"},[["el","box",{"width":"65px"},[["el","caption",{},["Escape"]]]],["el","box",{"flex":1,"height":12,"radius":"sm","background":"surface-tertiary","clip":true},[["el","box",{"height":12,"width":["str",["/",["*",100,["get",["var","p"],"e"]],61],"%"],"background":"#0d9488"},[]]]],["el","text",{"size":"sm"},[["get",["var","p"],"e"]," km/s"]]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Approximate theoretical speeds at conventional reference radii.</p>
+<p>For Earth, the second cosmic velocity is approximately 11.2 km/s.</p>
+<p>It is not the speed required for every real rocket launch, which can involve continuous propulsion and multiple gravitational interactions.</p>
+<h2>19. Orbital energy [F]</h2>
+<p>For a satellite in a circular orbit:</p>
+<p><span data-tex="E_k=\frac12mv^2">E_k=\frac12mv^2</span></p>
+<p>Substituting <span data-tex="v^2=GM/r">v^2=GM/r</span>:</p>
+<p><span data-tex="\boxed{E_k=\frac{GMm}{2r}}">\boxed{E_k=\frac{GMm}{2r}}</span></p>
+<p>Potential energy:</p>
+<p><span data-tex="\boxed{E_p=-\frac{GMm}{r}}">\boxed{E_p=-\frac{GMm}{r}}</span></p>
+<p>Total mechanical energy:</p>
+<p><span data-tex="E=E_k+E_p">E=E_k+E_p</span></p>
+<p><span data-tex="\boxed{E=-\frac{GMm}{2r}}">\boxed{E=-\frac{GMm}{2r}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","path",{"d":"M15 90 H325","stroke":"currentColor","opacity":".5"},[]],["el","rect",{"x":"45","y":"35","width":"55","height":"55","fill":"#2563eb","opacity":".8"},[]],["el","rect",{"x":"143","y":"90","width":"55","height":"110","fill":"#d97706","opacity":".8"},[]],["el","rect",{"x":"240","y":"90","width":"55","height":"55","fill":"#0d9488","opacity":".8"},[]],["el","text",{"x":"72.5","y":"26","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["+1"]],["el","text",{"x":"170.5","y":"214","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["−2"]],["el","text",{"x":"267.5","y":"159","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["−1"]],["el","text",{"x":"72.5","y":"110","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Kinetic"]],["el","text",{"x":"170.5","y":"80","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Potential"]],["el","text",{"x":"267.5","y":"80","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Total"]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["Energy in units of GMm/(2r)."]],"vars":[]}' data-widget-language="en"></figure>
+<p>For circular orbits:</p>
+<p><span data-tex="E_p=-2E_k">E_p=-2E_k</span></p>
+<p><span data-tex="E=-E_k">E=-E_k</span></p>
+<p>A satellite in a higher circular orbit has greater total mechanical energy, despite having lower kinetic energy and lower speed.</p>
+<p>For an elliptical orbit:</p>
+<p><span data-tex="E=-\frac{GMm}{2a}">E=-\frac{GMm}{2a}</span></p>
+<h2>20. Orbital trajectories and escape [F/ADV]</h2>
+<section class="gallery"><figure><img alt="PPT - Orbital Mechanics Overview PowerPoint Presentation, free download - ID:3580001" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/sGLgy0nmov9NXPSf9YrpJyJq3V_y48cLF8WHbIh6oUVfGIPlag4Qu0WoiFJtnC7v2mjLqatpY4Citf-FavhRppCxOagx8RJAjdgIfLec5_AJRBdYVrfNqDqwx1O45fmMbXntkcaq3loibsTVqXj1PeyeV3Tyq-d-iI815kb8Z4tvg1gF4b4fk0mKHfHhcwLQ?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/dane/orbital-mechanics-overview" rel="noopener noreferrer">PPT - Orbital Mechanics Overview PowerPoint Presentation, free download - ID:3580001</a></figcaption></figure></section>
+<table>
+<thead>
+<tr>
+<th>Total mechanical energy</th>
+<th>Ideal noncollision orbit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="E&lt;0">E&lt;0</span></td>
+<td>Bound ellipse or circle</td>
+</tr>
+<tr>
+<td><span data-tex="E=0">E=0</span></td>
+<td>Parabolic escape trajectory</td>
+</tr>
+<tr>
+<td><span data-tex="E&gt;0">E&gt;0</span></td>
+<td>Hyperbolic trajectory</td>
+</tr>
+</tbody>
+</table>
+<p>The vis-viva equation determines the speed at any point in an elliptical orbit:</p>
+<p><span data-tex="\boxed{v^2=GM\left(\frac2r-\frac1a\right)}">\boxed{v^2=GM\left(\frac2r-\frac1a\right)}</span></p>
+<p>This can be derived directly from:</p>
+<p><span data-tex="\frac12mv^2-\frac{GMm}{r}
+=-\frac{GMm}{2a}">\frac12mv^2-\frac{GMm}{r}
+=-\frac{GMm}{2a}</span></p>
+<p>The vis-viva equation is supplementary knowledge, but the conservation-of-energy reasoning behind it is central to Matura physics.</p>
+<h2>21. Tidal forces and modern gravitation [ADV]</h2>
+<section class="gallery"><figure><img alt="File:Tide moon gravity differential.png - Wikimedia Commons" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/LFgDv5kPn4DJ6c9-NWFKphPW8HZ8dyeyf9rvGRaxKH4TrC8Dz8U10fj9fM4NDP-hO192-FXPbj4MDBRkGcIKOwUzgvbHjNzyD37u8dYD0M3WYJ6aCPEoPfk0NpAv1Lq9V1af7RVPmqByZUcE3t-2EJlYRaKNNXLeV0tyzHYAEnP1sdajxen1HOsYZiK2dHR5?purpose=fullsize"/><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ATide_moon_gravity_differential.png" rel="noopener noreferrer">File:Tide moon gravity differential.png - Wikimedia Commons</a></figcaption></figure><figure><img alt="Do Space and Time Follow Quantum Rules? These Mind-Bending Experiments Aim to Find Out | Scientific American" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/et-wm9L3gXWpUlSeyOt8wH39oPt7fUsMbEMNkjuyboQQh9SlzArlaguqpxzCYoDt6s2bn81jYAQWV9QcBupxFK2kmJWpbweZVb1WPGri39IbmKmXb2DxrlYaut1P5bKTkvPzvyku_bPLUbrjNEJq4fAjeM45cNZUuto0h-7TT_G_N6EEbpOwZz4DH82muRlD?purpose=fullsize"/><figcaption><a href="https://www.scientificamerican.com/article/do-space-and-time-follow-quantum-rules-these-mind-bending-experiments-aim-to-find-out/" rel="noopener noreferrer">Do Space and Time Follow Quantum Rules? These Mind-Bending Experiments Aim to Find Out | Scientific American</a></figcaption></figure><figure><img alt="Skąd się biorą pływy i dlaczego są dwa na dobę?" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/WDXNpjbIejhWtSOC95gV65nYwvqg27gitPQA3Mh3MeqzzM2gpeTcpgsfm5lwuIAMeqNtjOO_0NrFlrCdGxLZHLyx-y828R3Dqz1xIAo_WhZ_vdjkuN23l5d65rlspO2JPTW2auGixrlq9GOWvMpBOG-ZnXQf4vT9NfMFb689nkvh0Pc__HBbVCKGq-TH7JeN?purpose=fullsize"/><figcaption><a href="https://fri.info.pl/skad-sie-biora-plywy/" rel="noopener noreferrer">Skąd się biorą pływy i dlaczego są dwa na dobę?</a></figcaption></figure><figure><img alt="Ask Ethan #50: Why didn’t the Universe become a black hole? | by Ethan Siegel | Starts With A Bang! | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/BkEL7mRdLaO1_e2brgESKBe8ejWiQcENaouyIXsw7hk40Rm_6_8_c9DfDAugZ2s6hH1OFb9Ap1QZsLVUOHZnhinhSL922DmqPoJj4a7Y1q-eY39zMBYGLagbRpGBt5lVB6WuJJHV8olYXbvMLVFDxFzDsXuzwkCWetQSOm1aTbe6LShZzWMumwBb4WpaoHqo?purpose=fullsize"/><figcaption><a href="https://medium.com/starts-with-a-bang/ask-ethan-50-why-didnt-the-universe-become-a-black-hole-f4da68466e21" rel="noopener noreferrer">Ask Ethan #50: Why didn’t the Universe become a black hole? | by Ethan Siegel | Starts With A Bang! | Medium</a></figcaption></figure><figure><img alt="Gezeiten - Lexikon der Physik" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/4p_DP3_hJebeGdEEiOmWdqnkhNi7JxgwRAtKxj5HICqTSfHTCiKeZFTDJn1BKAimsqLGULrQq8Vs5bwymnTxZ7PMRM13IuwJAuAeJqzwQ5IiMQLufumbZbcmZKfG9FAqAVmYQi651Hd8TiHni_A-5qt3BJFH9YwXRgIkbDe4hSXGWM4wkRSjJIizdrNjMfuO?purpose=fullsize"/><figcaption><a href="https://www.spektrum.de/lexikon/physik/gezeiten/5828" rel="noopener noreferrer">Gezeiten - Lexikon der Physik</a></figcaption></figure><figure><img alt="¿De qué está hecho el espacio-tiempo?" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7-1VvZcnOKf2MfHjgvoyXjzRTCXV_H_urB76imzVXSs76ljO7dPsG_v4e40RJvPdsZ2PfbW9t3KG3Eyfs1cLhTcKCRfNexovxKFYZi3LvvpNMQS_Z9e3UjpwOrs_XG7_FzfxwPjcav9q6kFhiOUKlX6hxWHDBBysPf82OrgJwHtjaz28ii9xFnmmV9Liuu4n?purpose=fullsize"/><figcaption><a href="https://www.abc.es/ciencia/abci-esta-hecho-espacio-tiempo-202106080119_noticia.html" rel="noopener noreferrer">¿De qué está hecho el espacio-tiempo?</a></figcaption></figure><figure><img alt="時空のゆがみ ｜ ギャラリー ｜ 国立天文台 重力波プロジェクト" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ovDhxtxwdzbM4xnry8NjPXAYM_LJJ9tYhzF5UXvknlMDCOxWjjsQTw5-mKbr_OcbwW5T687ZP0iHv7q8ZPfu0ZqwAMgP9rO6Q3lUAz2_zcWLyMWd4Nl0IEaK0eBB4PMP20kqZeRzR4Ovq6VunF0EBeAp_cCz17rOFHHc4pEhfT0JU7lmbr8JuWMRx-NwDGY5?purpose=fullsize"/><figcaption><a href="https://gwpo.nao.ac.jp/gallery/000027.html" rel="noopener noreferrer">時空のゆがみ ｜ ギャラリー ｜ 国立天文台 重力波プロジェクト</a></figcaption></figure></section>
+<p>Tidal forces arise because the gravitational field varies across an extended object.</p>
+<p>For a small radial separation <span data-tex="L">L</span> compared with distance <span data-tex="r">r</span>:</p>
+<p><span data-tex="\Delta g\approx\frac{2GML}{r^3}">\Delta g\approx\frac{2GML}{r^3}</span></p>
+<p>Tidal effects therefore decrease approximately with the cube of distance.</p>
+<p>Newtonian gravity is an excellent approximation for many physical systems, but Einstein's general relativity provides a more fundamental description of gravitation through spacetime geometry.</p>
+<p>Relativistic gravitational effects become particularly important around compact massive objects and in precision satellite navigation.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 18/33: Grawitacja i mechanika orbitalna</h1>
+<p>Grawitacja łączy ruch spadających ciał, planet, gwiazd, satelitów oraz całych układów astronomicznych.</p>
+<p>W tej lekcji wykorzystamy poznane wcześniej zasady dynamiki Newtona, ruch po okręgu, zasadę zachowania energii oraz zasadę zachowania momentu pędu.</p>
+<h2>1. Prawo powszechnego ciążenia Newtona [F]</h2>
+<p>Każde dwa ciała posiadające masę przyciągają się grawitacyjnie.</p>
+<p><span data-tex="\boxed{F=G\frac{Mm}{r^2}}">\boxed{F=G\frac{Mm}{r^2}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 155","width":"100%"},[["el","defs",{},[["el","marker",{"id":"grav18pl","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#d97706"},[]]]]]],["el","circle",{"cx":"65","cy":"70","r":"44","fill":"#2563eb","fillOpacity":".15","stroke":"#2563eb","strokeWidth":"2"},[]],["el","circle",{"cx":"275","cy":"70","r":"23","fill":"#0d9488","fillOpacity":".15","stroke":"#0d9488","strokeWidth":"2"},[]],["el","line",{"x1":"65","y1":"70","x2":"140","y2":"70","stroke":"#d97706","strokeWidth":"3","markerEnd":"url(#grav18pl)"},[]],["el","line",{"x1":"275","y1":"70","x2":"200","y2":"70","stroke":"#d97706","strokeWidth":"3","markerEnd":"url(#grav18pl)"},[]],["el","text",{"x":"65","y":"52","textAnchor":"middle","fill":"currentColor","fontSize":"15"},["M"]],["el","text",{"x":"275","y":"56","textAnchor":"middle","fill":"currentColor","fontSize":"15"},["m"]],["el","text",{"x":"125","y":"58","fill":"#d97706","fontSize":"13"},["F"]],["el","text",{"x":"207","y":"58","fill":"#d97706","fontSize":"13"},["F"]],["el","path",{"d":"M65 120 V130 H275 V120","stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","text",{"x":"170","y":"148","textAnchor":"middle","fill":"currentColor","fontSize":"13"},["Odległość między środkami r"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Znaczenie</th>
+<th>Jednostka SI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="F">F</span></td>
+<td>Siła grawitacji</td>
+<td>N</td>
+</tr>
+<tr>
+<td><span data-tex="M,m">M,m</span></td>
+<td>Masy ciał</td>
+<td>kg</td>
+</tr>
+<tr>
+<td><span data-tex="r">r</span></td>
+<td>Odległość między środkami</td>
+<td>m</td>
+</tr>
+<tr>
+<td><span data-tex="G">G</span></td>
+<td>Stała grawitacji</td>
+<td>N·m²/kg²</td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="G\approx6{,}6743\cdot10^{-11}">G\approx6{,}6743\cdot10^{-11}</span></p>
+<p>Siły wzajemnego oddziaływania mają jednakowe wartości i przeciwne zwroty, zgodnie z trzecią zasadą dynamiki Newtona.</p>
+<p>Wzór obowiązuje dla mas punktowych oraz niepokrywających się ciał o sferycznie symetrycznym rozkładzie masy.</p>
+<h3>Przykład</h3>
+<p>Dwie masy punktowe po 1000 kg znajdują się w odległości 2 m.</p>
+<p><span data-tex="F=6{,}6743\cdot10^{-11}
+\frac{1000^2}{2^2}">F=6{,}6743\cdot10^{-11}
+\frac{1000^2}{2^2}</span></p>
+<p><span data-tex="\boxed{F\approx1{,}67\cdot10^{-5}\text{ N}}">\boxed{F\approx1{,}67\cdot10^{-5}\text{ N}}</span></p>
+<h2>2. Prawo odwrotności kwadratu odległości [MF]</h2>
+<p><span data-tex="F\propto\frac1{r^2}">F\propto\frac1{r^2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"r","xAxisScale":"linear","xAxisLabel":"Wielokrotność odległości początkowej","series":["arr",["obj",{"dataKey":"f","label":"Procent początkowej siły grawitacji"}]],"data":["arr",["obj",{"r":1,"f":100}],["obj",{"r":1.5,"f":44.44}],["obj",{"r":2,"f":25}],["obj",{"r":2.5,"f":16}],["obj",{"r":3,"f":11.11}],["obj",{"r":4,"f":6.25}],["obj",{"r":5,"f":4}],["obj",{"r":6,"f":2.78}],["obj",{"r":8,"f":1.5625}],["obj",{"r":10,"f":1}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th>Zmiana odległości</th>
+<th>Pozostała wartość siły</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dwukrotny wzrost</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Trzykrotny wzrost</td>
+<td>11,11%</td>
+</tr>
+<tr>
+<td>Czterokrotny wzrost</td>
+<td>6,25%</td>
+</tr>
+<tr>
+<td>Dziesięciokrotny wzrost</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Dwukrotne zmniejszenie</td>
+<td>400%</td>
+</tr>
+</tbody>
+</table>
+<p>Analogiczna zależność występuje w elektrostatyce i opisie natężenia promieniowania emitowanego przez idealne źródło punktowe.</p>
+<h2>3. Pole grawitacyjne [F]</h2>
+<p>Natężenie pola grawitacyjnego jest stosunkiem siły grawitacji działającej na masę próbną do wartości tej masy.</p>
+<p><span data-tex="\boxed{\vec g=\frac{\vec F}{m}}">\boxed{\vec g=\frac{\vec F}{m}}</span></p>
+<p>Na zewnątrz ciała o sferycznie symetrycznym rozkładzie masy:</p>
+<p><span data-tex="\boxed{g=\frac{GM}{r^2}}">\boxed{g=\frac{GM}{r^2}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 160","width":"100%"},[["el","defs",{},[["el","marker",{"id":"field18pl","markerWidth":"6","markerHeight":"6","refX":"5","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L5 3 L0 6 Z","fill":"#2563eb"},[]]]]]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":12}],["fn",["_","i"],["/",["*",["var","i"],["get",["var","Math"],"PI"]],6]]],"map"],["fn",["a"],["el","fragment",{},[["el","line",{"x1":["+",80,["*",72,["call",["get",["var","Math"],"cos"],["var","a"]]]],"y1":["+",80,["*",72,["call",["get",["var","Math"],"sin"],["var","a"]]]],"x2":["+",80,["*",25,["call",["get",["var","Math"],"cos"],["var","a"]]]],"y2":["+",80,["*",25,["call",["get",["var","Math"],"sin"],["var","a"]]]],"stroke":"#2563eb","strokeWidth":"1.5","markerEnd":"url(#field18pl)"},[]]]]]],["el","circle",{"cx":"80","cy":"80","r":"22","fill":"#64748b","stroke":"currentColor"},[]],["el","text",{"x":"80","y":"85","fill":"white","fontSize":"13","textAnchor":"middle"},["M"]]]],["el","title",{},["Pole centralne"]]]],["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 160","width":"100%"},[["el","defs",{},[["el","marker",{"id":"uniform18pl","markerWidth":"6","markerHeight":"6","refX":"5","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L5 3 L0 6 Z","fill":"#2563eb"},[]]]]]],["call",["get",["arr",20,50,80,110,140],"map"],["fn",["x"],["el","fragment",{},[["el","line",{"x1":["var","x"],"y1":"15","x2":["var","x"],"y2":"125","stroke":"#2563eb","strokeWidth":"1.5","markerEnd":"url(#uniform18pl)"},[]]]]]],["el","rect",{"x":"5","y":"135","width":"150","height":"15","fill":"#64748b","opacity":".45"},[]]]],["el","title",{},["Pole jednorodne"]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>W polu centralnym wektory natężenia skierowane są do środka ciała przyciągającego, a ich wartości zależą od odległości.</p>
+<p>W polu jednorodnym wektory natężenia mają jednakowe wartości, kierunki i zwroty.</p>
+<p>Pole grawitacyjne w niewielkim obszarze w pobliżu powierzchni Ziemi możemy w przybliżeniu traktować jako jednorodne.</p>
+<p>Jednostka:</p>
+<p><span data-tex="1\text{ N/kg}=1\text{ m/s}^2">1\text{ N/kg}=1\text{ m/s}^2</span></p>
+<h2>4. Przyspieszenie grawitacyjne na powierzchni planety [MF]</h2>
+<p>Dla planety o masie <span data-tex="M">M</span> i promieniu <span data-tex="R">R</span>:</p>
+<p><span data-tex="\boxed{g=\frac{GM}{R^2}}">\boxed{g=\frac{GM}{R^2}}</span></p>
+<table>
+<thead>
+<tr>
+<th>Ciało niebieskie</th>
+<th>Przybliżone <span data-tex="g">g</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Księżyc</td>
+<td>1,62 m/s²</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td>3,71 m/s²</td>
+</tr>
+<tr>
+<td>Ziemia</td>
+<td>9,81 m/s²</td>
+</tr>
+<tr>
+<td>Neptun</td>
+<td>11,2 m/s²</td>
+</tr>
+<tr>
+<td>Jowisz</td>
+<td>25,9 m/s²</td>
+</tr>
+<tr>
+<td>Słońce</td>
+<td>274 m/s²</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"planet","series":["arr",["obj",{"dataKey":"g","label":"Przyspieszenie grawitacyjne (m/s²)"}]],"data":["arr",["obj",{"planet":"Księżyc","g":1.62}],["obj",{"planet":"Mars","g":3.71}],["obj",{"planet":"Ziemia","g":9.81}],["obj",{"planet":"Neptun","g":11.2}],["obj",{"planet":"Jowisz","g":25.9}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Wartości są przybliżone i pomijają wpływ obrotu ciał niebieskich.</p>
+<h3>Zależność od gęstości</h3>
+<p>Masa kulistej planety:</p>
+<p><span data-tex="M=\rho V=\frac43\pi R^3\rho">M=\rho V=\frac43\pi R^3\rho</span></p>
+<p>Podstawiamy:</p>
+<p><span data-tex="g=\frac{G\frac43\pi R^3\rho}{R^2}">g=\frac{G\frac43\pi R^3\rho}{R^2}</span></p>
+<p><span data-tex="\boxed{g=\frac43\pi G\rho R}">\boxed{g=\frac43\pi G\rho R}</span></p>
+<p>Dla planet o jednakowej średniej gęstości przyspieszenie grawitacyjne na powierzchni jest wprost proporcjonalne do promienia.</p>
+<h2>5. Grawitacja na określonej wysokości [F]</h2>
+<section class="gallery"><figure><img alt='A satellite is to be placed in equatorial geostationary orbit around the earth for communication.  (a) Calculate height of such a satellite  (b) Find out the minimum number of satellites that are needed to cover entire earth, so that atleast one satellite is visible from any point on the equator.    `[M = 6 xx 10^(24) kg, R = 6400 km, T = 24 h, G = 6.67 xx 10^(-11) " SI unit "]`' loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/z9ZOEhSrrQWV6gDQFY4OazinOEWxsEQjnnsgSZQLujNwt2rMgoOt9gP-FR1kQPACRm6CUfb53_0l4d4WwNvP3FxbzUHSuBCaMqoMz3oWpcgHeasJnd_3s2PdQhbeyPbEurvwGwVvoc-m7lUsj2W6WgEor0mLh1R-tq4nnmzsX2y1-ht8SEb1ZY7CnTK3FxA5?purpose=fullsize"/><figcaption><a href="https://allen.in/dn/qna/642749312" rel="noopener noreferrer">A satellite is to be placed in equatorial geostationary orbit around the earth for communication.  (a) Calculate height of such a satellite  (b) Find out the minimum number of satellites that are needed to cover entire earth, so that atleast one satellite is visible from any point on the equator.    `[M = 6 xx 10^(24) kg, R = 6400 km, T = 24 h, G = 6.67 xx 10^(-11) " SI unit "]`</a></figcaption></figure></section>
+<p>Odległość od środka Ziemi:</p>
+<p><span data-tex="r=R+h">r=R+h</span></p>
+<p>Przyspieszenie grawitacyjne:</p>
+<p><span data-tex="\boxed{g(h)=\frac{GM}{(R+h)^2}}">\boxed{g(h)=\frac{GM}{(R+h)^2}}</span></p>
+<p>Stosunek do wartości na powierzchni:</p>
+<p><span data-tex="\boxed{\frac{g(h)}{g_0}=
+\left(\frac R{R+h}\right)^2}">\boxed{\frac{g(h)}{g_0}=
+\left(\frac R{R+h}\right)^2}</span></p>
+<p>Dla wysokości równej promieniowi Ziemi:</p>
+<p><span data-tex="h=R">h=R</span></p>
+<p><span data-tex="g=\frac{g_0}{4}">g=\frac{g_0}{4}</span></p>
+<p><span data-tex="\boxed{g\approx2{,}45\text{ m/s}^2}">\boxed{g\approx2{,}45\text{ m/s}^2}</span></p>
+<p>Należy rozróżniać wysokość nad powierzchnią od odległości od środka planety.</p>
+<h2>6. Zasada superpozycji pól grawitacyjnych [MF]</h2>
+<p>Wypadkowe natężenie pola grawitacyjnego jest sumą wektorową natężeń poszczególnych pól.</p>
+<p><span data-tex="\boxed{\vec g=\vec g_1+\vec g_2+\ldots}">\boxed{\vec g=\vec g_1+\vec g_2+\ldots}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 160","width":"100%"},[["el","defs",{},[["el","marker",{"id":"super18pl","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#2563eb"},[]]]]]],["el","circle",{"cx":"55","cy":"65","r":"37","fill":"#64748b","fillOpacity":".25","stroke":"currentColor"},[]],["el","circle",{"cx":"295","cy":"65","r":"18","fill":"#64748b","fillOpacity":".25","stroke":"currentColor"},[]],["el","circle",{"cx":"215","cy":"65","r":"4","fill":"currentColor"},[]],["el","line",{"x1":"215","y1":"65","x2":"163","y2":"65","stroke":"#2563eb","strokeWidth":"2.5","markerEnd":"url(#super18pl)"},[]],["el","line",{"x1":"215","y1":"65","x2":"267","y2":"65","stroke":"#2563eb","strokeWidth":"2.5","markerEnd":"url(#super18pl)"},[]],["el","text",{"x":"55","y":"70","textAnchor":"middle","fill":"currentColor","fontSize":"14"},["4M"]],["el","text",{"x":"295","y":"70","textAnchor":"middle","fill":"currentColor","fontSize":"12"},["M"]],["el","text",{"x":"215","y":"42","textAnchor":"middle","fontSize":"13","fill":"currentColor"},["P"]],["el","path",{"d":"M55 112 V121 H215 V112 M215 112 V121 H295 V112","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","text",{"x":"135","y":"140","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["2d/3"]],["el","text",{"x":"255","y":"140","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["d/3"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Dwa ciała o masach <span data-tex="4M">4M</span> i <span data-tex="M">M</span> znajdują się w odległości <span data-tex="d">d</span>.</p>
+<p>Wyznaczamy punkt między nimi, w którym wypadkowe natężenie pola wynosi zero.</p>
+<p><span data-tex="\frac{4GM}{x^2}=\frac{GM}{(d-x)^2}">\frac{4GM}{x^2}=\frac{GM}{(d-x)^2}</span></p>
+<p><span data-tex="2(d-x)=x">2(d-x)=x</span></p>
+<p><span data-tex="\boxed{x=\frac{2d}{3}}">\boxed{x=\frac{2d}{3}}</span></p>
+<p>Punkt znajduje się bliżej ciała o mniejszej masie.</p>
+<p>Nie należy automatycznie utożsamiać tego punktu z punktem Lagrange'a w obracającym się układzie odniesienia.</p>
+<h2>7. Energia potencjalna grawitacji [F]</h2>
+<p>W jednorodnym polu grawitacyjnym stosujemy:</p>
+<p><span data-tex="E_p=mgh">E_p=mgh</span></p>
+<p>W centralnym polu grawitacyjnym:</p>
+<p><span data-tex="\boxed{E_p=-\frac{GMm}{r}}">\boxed{E_p=-\frac{GMm}{r}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","path",{"d":"M35 10 V190 H320 M35 25 H320","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","r",["+",1,["/",["*",9,["var","i"]],200]]],["str",["?",["===",["var","i"],0],"M","L"],["+",35,["*",["-",["var","r"],1],31]],",",["+",25,["/",150,["var","r"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["call",["get",["arr",1,2,4,6,8,10],"map"],["fn",["n"],["el","fragment",{},[["el","text",{"x":["+",35,["*",["-",["var","n"],1],31]],"y":"205","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","n"],"R"]]]]]],["el","text",{"x":"27","y":"29","fontSize":"11","textAnchor":"end","fill":"currentColor"},["0"]],["el","text",{"x":"40","y":"187","fontSize":"11","fill":"currentColor"},["−GMm/R"]],["el","text",{"x":"190","y":"67","fontSize":"13","fill":"#0d9488"},["Eₚ = −GMm/r"]],["el","text",{"x":"320","y":"218","fontSize":"11","textAnchor":"end","fill":"currentColor"},["Odległość r"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Przyjmujemy zerowy poziom energii potencjalnej w nieskończoności.</p>
+<p>Wraz ze wzrostem odległości energia potencjalna wzrasta i dąży do zera.</p>
+<p>Zmiana energii potencjalnej:</p>
+<p><span data-tex="\boxed{\Delta E_p=GMm
+\left(\frac1{r_1}-\frac1{r_2}\right)}">\boxed{\Delta E_p=GMm
+\left(\frac1{r_1}-\frac1{r_2}\right)}</span></p>
+<p>Praca wykonana przez siłę grawitacji:</p>
+<p><span data-tex="\boxed{W_g=-\Delta E_p}">\boxed{W_g=-\Delta E_p}</span></p>
+<p>Podczas oddalania się ciała od planety siła grawitacji wykonuje pracę ujemną.</p>
+<h2>8. Ruch satelity po orbicie kołowej [F]</h2>
+<section class="gallery"><figure><img alt="Visual Physics Online" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Wtk0A35rAGh6YWHEMNZH8lJm7TRGzsCDVAF2DIS_jVZF4OQdrNPJqgGcx9Pm0sScPbLMv9S4jB3jvnrXQ5uh8PJKGvpj7EBec-RBOVA8F7IrplYvBm3VKH5MCPUJJlWb0sowgOhtJSzp55bgxaOG24UaWw-j8w1n4b7_ymYd2tAB2wLWovc-ln3nIbLy0lYh?purpose=fullsize"/><figcaption><a href="https://d-arora.github.io/VisualPhysics/mod5new/m53E.htm" rel="noopener noreferrer">Visual Physics Online</a></figcaption></figure><figure><img alt="Satellite Motion - Student Academic Success" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/TKfBXi6JLL14hCesDbkyfgBUsdddSovMuOXIzx8u66-H5U7k-f2r7IkPfyVDjNW6PuQUz5UKnUVk8XWX94lLe751oxQ7jMFtmT19SgWlcSglBpOvPstde21lls_ijdX9igB0wCoBUO0HuDmpQu-Rg0HmZ_VsNGtaPG0c_7ISyC6ptpy4Jvzk514M4pKLPI3_?purpose=fullsize"/><figcaption><a href="https://www.monash.edu/student-academic-success/physics/application-of-field-concepts/satellite-motion" rel="noopener noreferrer">Satellite Motion - Student Academic Success</a></figcaption></figure><figure><img alt="13.5: Satellite Orbits and Energy - Physics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/GtBeH9IqLlT-UaORv5vOECLehBYehb4FVoqtCFz5qzvXgPL0nZQqTEBxCHhfeb1J4FykT2yD-RVLchC-a2ln8VFcw1BAw1BrRPZlSL4aCIHN3Mjc775BZdp35dAeM2izd2E82kQQOVIoP2ySRB6YEzJir724w7gNZdzyobq12rd53UBA7iuHd0weJk7gUepl?purpose=fullsize"/><figcaption><a href="https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_%28OpenStax%29/13%3A_Gravitation/13.05%3A_Satellite_Orbits_and_Energy" rel="noopener noreferrer">13.5: Satellite Orbits and Energy - Physics LibreTexts</a></figcaption></figure><figure><img alt="5.4: Motions of Satellites and Spacecraft - Physics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/H2f-uGWi6sMPLCup3hVtpUIvDD4v1nTr2iTSMrJmmeG1S31Fp9MUY5NKEiftK2K5v6tjoErOChMXKPVlJXRY_HtuKIVPgHfr55PvcToNizQNRyMzbVdVpZfNUBvodQQloZksxzh-0FLu1RqNwPqXXJZ7nnH7oFt2Rzecw3yjVIDTGNihIcEzzg9UNfgVRfM2?purpose=fullsize"/><figcaption><a href="https://phys.libretexts.org/Courses/De_Anza_College/Astronomy_2e_Openstax_Dr._Mastrapa/05%3A_Physics_and_Gravity/5.04%3A_Motions_of_Satellites_and_Spacecraft" rel="noopener noreferrer">5.4: Motions of Satellites and Spacecraft - Physics LibreTexts</a></figcaption></figure><figure><img alt="Aerospaceweb.org | Ask Us - 
+Space Shuttle Speed in Orbit" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/lTKzVPzn4BoAZF_602Z7ziZiYQvUxm9_jai4pUE_ijfuAKqns3kIo7wRfDpUGmyYpa_9jrXF19fLfmc3OLEfiwwylAbfRUdjUo1kfwYcvUOBOvkJ5nG2HvTLbQhhDG6wOfa9oXbcFMngl9etdvxIMxN0IZLGEQ7MTrrUW3mCASs6-jx9u0ym2gflXSlS-k0d?purpose=fullsize"/><figcaption><a href="https://aerospaceweb.org/question/spacecraft/q0164.shtml" rel="noopener noreferrer">Aerospaceweb.org | Ask Us - 
+Space Shuttle Speed in Orbit</a></figcaption></figure><figure><img alt="Science Learning Hub" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/a7AZwIHsiG6GXvlaM_VpDhP_pc8TGAhRT56rC8XL7qUCmlT6iE8DyGQ0Wx-7qOLNOF18CzPa4AqjPj7U2S387pRsUhKKiYcY0iR37yXNl1A15i3VsE-5XuPBSpTs7LSReS1a25Ec_itoNTylh7R2EJsRTzlSQqgtTv9JF0Q8eLB5-aaSuN9HF7SI70DP2j2I?purpose=fullsize"/><figcaption><a href="https://www.sciencelearn.org.nz/images/261-satellite-speed-and-force-directions" rel="noopener noreferrer">Science Learning Hub</a></figcaption></figure><figure><img alt="인공위성의 운동 (속력, 주기) 및 탈출속도" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/_vQ1gsCtYWWX21E-LTJ2sh3e3ahM5UdOyUwQzXiFdq5mDid3kqihTarslXa1pg5nNTg53MWnxQ3ET5QwKagSlpbWKH5iJV9WUOuRzP9tPo1M2Q2Av8_NGX_pGsT4e4EpKMCZzZNI0ZckUOFg2Vl16V5mt4Bc7wKYIAfL4XmH8dwLdAPgE7zou94LaYs-Vyyp?purpose=fullsize"/><figcaption><a href="https://jcspirit.tistory.com/630" rel="noopener noreferrer">인공위성의 운동 (속력, 주기) 및 탈출속도</a></figcaption></figure><figure><img alt="Satellites In Orbit Worksheet From Times Tutorials" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/2bbico8_keLJwFVetJVeyEf5TN8VC02H1h2ZDzvExSmSDOylGTPAShF8oqI5fBx5jMECCdAi2EwCFRCBHTBQ5NyKA1nST6Ikcf3e8CHSvq51JLeZGVD2f1quMznQr6tE3RLwOD-7uMF3mGUk497FgKXTMQIbqf-L-MsQX66Ne8gPn-ow1Xf2mrD1zKeOy-BP?purpose=fullsize"/><figcaption><a href="https://narodnatribuna.info/lists/w/satellites-in-orbit-worksheet-from-times-tutorials/" rel="noopener noreferrer">Satellites In Orbit Worksheet From Times Tutorials</a></figcaption></figure><figure><img alt="ASTR 1210, O'CONNELL.  Study Guide 8" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/fRTpC3bmaLjpwpvPpmoRNg-fxQ9XrhzEvpLSwxYgR7vFe2zidcF85MSHcj59ofaQ_83LPcf_MYoBj_toUAkpgZxcn3uF4v8c2j5KUXqGcwFMYhGKkb0uimslQlnMRz_mHoD1KzDdQ4ZlefO2YEfDLE6GktrxqT8yEOg-JiGyjuVHQXWXk4YE6pXGAl9vNQQ2?purpose=fullsize"/><figcaption><a href="https://rwoconne.github.io/rwoclass/astr1210/guide08.html" rel="noopener noreferrer">ASTR 1210, O'CONNELL.  Study Guide 8</a></figcaption></figure></section>
+<p>Satelita pozostaje w ciągłym spadku swobodnym wokół ciała centralnego.</p>
+<p>Siła grawitacji pełni funkcję siły dośrodkowej:</p>
+<p><span data-tex="F_g=F_d">F_g=F_d</span></p>
+<p><span data-tex="\frac{GMm}{r^2}=\frac{mv^2}{r}">\frac{GMm}{r^2}=\frac{mv^2}{r}</span></p>
+<p>Po skróceniu masy satelity:</p>
+<p><span data-tex="v^2=\frac{GM}{r}">v^2=\frac{GM}{r}</span></p>
+<p><span data-tex="\boxed{v=\sqrt{\frac{GM}{r}}}">\boxed{v=\sqrt{\frac{GM}{r}}}</span></p>
+<p>Prędkość orbitalna nie zależy od masy satelity, jeżeli jego masa jest pomijalnie mała w porównaniu z masą ciała centralnego.</p>
+<p>Im większy promień orbity kołowej, tym mniejsza szybkość orbitalna.</p>
+<h2>9. Okres obiegu satelity [MF]</h2>
+<p><span data-tex="v=\frac{2\pi r}{T}">v=\frac{2\pi r}{T}</span></p>
+<p>Podstawiamy wzór na szybkość orbitalną:</p>
+<p><span data-tex="\frac{2\pi r}{T}=\sqrt{\frac{GM}{r}}">\frac{2\pi r}{T}=\sqrt{\frac{GM}{r}}</span></p>
+<p>Po przekształceniu:</p>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac{r^3}{GM}}}">\boxed{T=2\pi\sqrt{\frac{r^3}{GM}}}</span></p>
+<p>Dla satelitów orbitujących wokół tego samego ciała:</p>
+<p><span data-tex="T\propto r^{3/2}">T\propto r^{3/2}</span></p>
+<p>Dwukrotne zwiększenie promienia orbity powoduje zwiększenie okresu obiegu <span data-tex="2\sqrt2">2\sqrt2</span> razy.</p>
+<h2>10. Laboratorium mechaniki orbitalnej [MF]</h2>
+<p>Rozważamy satelitę na wysokości 400 km nad Ziemią.</p>
+<p><span data-tex="r=6{,}371\cdot10^6+4\cdot10^5">r=6{,}371\cdot10^6+4\cdot10^5</span></p>
+<p><span data-tex="r=6{,}771\cdot10^6\text{ m}">r=6{,}771\cdot10^6\text{ m}</span></p>
+<p><span data-tex="GM\approx3{,}986\cdot10^{14}\text{ m}^3/\text{s}^2">GM\approx3{,}986\cdot10^{14}\text{ m}^3/\text{s}^2</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Wpływ wysokości na ruch satelity"]],["el","svg",{"viewBox":"0 0 340 210","width":"100%"},[["el","circle",{"cx":"170","cy":"105","r":["/",["*",95,6371000],["var","plR18"]],"fill":"#2563eb","fillOpacity":".18","stroke":"#2563eb","strokeWidth":"1.5"},[]],["el","circle",{"cx":"170","cy":"105","r":"95","stroke":"currentColor","strokeDasharray":"5 3","opacity":".6","fill":"none"},[]],["el","line",{"x1":"170","y1":"105","x2":"265","y2":"105","stroke":"currentColor","strokeDasharray":"4 3"},[]],["el","circle",{"cx":"265","cy":"105","r":"5","fill":"#0d9488"},[]],["el","text",{"x":"265","y":"90","fill":"#0d9488","fontSize":"13","textAnchor":"middle"},["Satelita"]],["el","text",{"x":"217","y":"99","fill":"currentColor","fontSize":"12"},["r"]],["el","text",{"x":"170","y":"120","textAnchor":"middle","fill":"currentColor","fontSize":"11"},["Ziemia"]]]],["el","row",{},[["el","label",{},["Wysokość nad powierzchnią"]],["el","spacer",{},[]],["el","text",{},[["var","plAltitude18"]," km"]]]],["el","slider",{"min":400,"max":40000,"step":100,"value":["var","plAltitude18"],"onChange":["var","setPlAltitude18"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Szybkość orbitalna"]],["el","title",{"size":"lg"},[["call",["get",["/",["call",["get",["var","Math"],"sqrt"],["/",398600000000000.0,["var","plR18"]]],1000],"toFixed"],3]," km/s"]]]],["el","grid-item",{},[["el","caption",{},["Okres obiegu"]],["el","title",{"size":"lg"},[["call",["get",["/",["*",["*",2,["get",["var","Math"],"PI"]],["call",["get",["var","Math"],"sqrt"],["/",["**",["var","plR18"],3],398600000000000.0]]],3600],"toFixed"],3]," h"]]]],["el","grid-item",{},[["el","caption",{},["Przyspieszenie grawitacyjne"]],["el","title",{"size":"lg"},[["call",["get",["/",398600000000000.0,["**",["var","plR18"],2]],"toFixed"],3]," m/s²"]]]],["el","grid-item",{},[["el","caption",{},["Prędkość ucieczki"]],["el","title",{"size":"lg"},[["call",["get",["/",["call",["get",["var","Math"],"sqrt"],["/",["*",2,398600000000000.0],["var","plR18"]]],1000],"toFixed"],3]," km/s"]]]]]]]],"vars":[["plAltitude18",400,"setPlAltitude18"],["plR18",["+",6371000,["*",1000,["var","plAltitude18"]]]]]}' data-widget-language="pl"></figure>
+<p>Dla wysokości 400 km:</p>
+<p><span data-tex="v\approx7{,}67\text{ km/s}">v\approx7{,}67\text{ km/s}</span></p>
+<p><span data-tex="T\approx92{,}4\text{ min}">T\approx92{,}4\text{ min}</span></p>
+<p><span data-tex="g\approx8{,}69\text{ m/s}^2">g\approx8{,}69\text{ m/s}^2</span></p>
+<p>Dla satelity o masie 1000 kg siła grawitacji wynosi około 8694 N.</p>
+<p>Zwiększając wysokość orbity, obserwujemy spadek szybkości orbitalnej oraz wzrost okresu obiegu.</p>
+<h2>11. Stan nieważkości [F]</h2>
+<section class="gallery"><figure><img alt="Physics: Weightlessness in Orbit Infographic | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/fFqFl1b15zREEmZC6yAmQ_08-26nkhKHurRDJQf-IcWsDkwOxFdZoEvOhUr89wtA1zNkM2RDnVpuEEJOwlvk6zRTJHjavZyyBviQUYF53raXhjjE-ehMyqKymYOKRh6o1rS3dBBFH6saU98oqcJVhp3vfypdHcNfB1iiS_hv-fXmDMpK6Zg3d6YNDJfd7mBs?purpose=fullsize"/><figcaption><a href="https://livephysics.com/infographics/physics-weightlessness-in-orbit/" rel="noopener noreferrer">Physics: Weightlessness in Orbit Infographic | LivePhysics™</a></figcaption></figure></section>
+<p>Astronauta oraz statek kosmiczny poruszają się z niemal jednakowym przyspieszeniem grawitacyjnym.</p>
+<p>Siła nacisku na podłoże jest bliska zeru:</p>
+<p><span data-tex="N\approx0">N\approx0</span></p>
+<p>Jednak siła grawitacji nadal działa:</p>
+<p><span data-tex="F_g\neq0">F_g\neq0</span></p>
+<p>Na wysokości 400 km natężenie ziemskiego pola grawitacyjnego stanowi około 89% wartości na powierzchni.</p>
+<p>Nieważkość nie oznacza braku grawitacji.</p>
+<h2>12. Pierwsze prawo Keplera [F]</h2>
+<p>Planety poruszają się po orbitach eliptycznych, a Słońce znajduje się w jednym z ognisk każdej elipsy.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","ellipse",{"cx":"170","cy":"110","rx":"145","ry":"100","stroke":"#0d9488","strokeWidth":"2","fill":"#0d9488","fillOpacity":".04"},[]],["el","path",{"d":"M25 110 H315 M170 10 V210","stroke":"currentColor","opacity":".25","strokeDasharray":"4 3"},[]],["el","circle",{"cx":"65","cy":"110","r":"15","fill":"#d97706","opacity":".8"},[]],["el","circle",{"cx":"275","cy":"110","r":"3","fill":"currentColor"},[]],["el","circle",{"cx":"170","cy":"110","r":"3","fill":"currentColor"},[]],["el","circle",{"cx":"25","cy":"110","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"315","cy":"110","r":"5","fill":"#2563eb"},[]],["el","text",{"x":"65","y":"86","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Słońce"]],["el","text",{"x":"275","y":"99","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["Ognisko 2"]],["el","text",{"x":"25","y":"135","fontSize":"11","fill":"currentColor"},["Peryhelium"]],["el","text",{"x":"320","y":"135","fontSize":"11","fill":"currentColor","textAnchor":"end"},["Aphelium"]],["el","path",{"d":"M170 181 V190 H315 V181","stroke":"#2563eb","fill":"none"},[]],["el","text",{"x":"242","y":"205","textAnchor":"middle","fontSize":"12","fill":"#2563eb"},["Półoś wielka a"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Mimośród elipsy:</p>
+<p><span data-tex="e=\sqrt{1-\frac{b^2}{a^2}}">e=\sqrt{1-\frac{b^2}{a^2}}</span></p>
+<p>Dla związanej orbity eliptycznej:</p>
+<p><span data-tex="0\leq e&lt;1">0\leq e&lt;1</span></p>
+<p>Okrąg jest szczególnym przypadkiem elipsy o mimośrodzie równym zero.</p>
+<p>Najmniejsza i największa odległość od ciała centralnego:</p>
+<p><span data-tex="\boxed{r_p=a(1-e)}">\boxed{r_p=a(1-e)}</span></p>
+<p><span data-tex="\boxed{r_a=a(1+e)}">\boxed{r_a=a(1+e)}</span></p>
+<p><span data-tex="\boxed{a=\frac{r_p+r_a}{2}}">\boxed{a=\frac{r_p+r_a}{2}}</span></p>
+<p>W przypadku orbit wokół Ziemi mówimy o perygeum i apogeum.</p>
+<h2>13. Drugie prawo Keplera [F]</h2>
+<section class="gallery"><figure><img alt="Notes for D.1.2 Orbital motion and Kepler’s laws - IB | RevisionDojo" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/oRtEXWVZlfoRqydJaZjkPXyU3NY7iln9veyZeGns6MeQUubZudj_2XE44Zs47GNadImDxHna1bGHQu-TtHgaic4JsB8arIByjusR7b7oE763pt20WATrY4OftmooqiGGP-d0jyxMJwnpsleBnwOPbPbe8ukU_SoJ4d5Gkgunj30UJwivkV5vgb9BopEwi8_g?purpose=fullsize"/><figcaption><a href="https://www.revisiondojo.com/ib/ib-physics-new/ib-physics-new-d12-orbital-motion-and-keplers-laws/notes" rel="noopener noreferrer">Notes for D.1.2 Orbital motion and Kepler’s laws - IB | RevisionDojo</a></figcaption></figure></section>
+<p>Promień wodzący planety zakreśla jednakowe pola w jednakowych przedziałach czasu.</p>
+<p>Planeta porusza się szybciej w pobliżu Słońca i wolniej w większej odległości od niego.</p>
+<p>Wynika to z zasady zachowania momentu pędu.</p>
+<p>W najbliższym i najdalszym punkcie orbity prędkość jest prostopadła do promienia wodzącego.</p>
+<p><span data-tex="mr_pv_p=mr_av_a">mr_pv_p=mr_av_a</span></p>
+<p><span data-tex="\boxed{r_pv_p=r_av_a}">\boxed{r_pv_p=r_av_a}</span></p>
+<p>Jeżeli:</p>
+<p><span data-tex="r_a=3r_p">r_a=3r_p</span></p>
+<p>to:</p>
+<p><span data-tex="\boxed{v_p=3v_a}">\boxed{v_p=3v_a}</span></p>
+<h2>14. Trzecie prawo Keplera [MF]</h2>
+<p>Dla ciał obiegających to samo ciało centralne, których masy są pomijalnie małe:</p>
+<p><span data-tex="\boxed{\frac{T^2}{a^3}=\text{const}}">\boxed{\frac{T^2}{a^3}=\text{const}}</span></p>
+<p>Dokładna postać stałej w tym przybliżeniu:</p>
+<p><span data-tex="\boxed{\frac{T^2}{a^3}=\frac{4\pi^2}{GM}}">\boxed{\frac{T^2}{a^3}=\frac{4\pi^2}{GM}}</span></p>
+<p>Dla orbity kołowej <span data-tex="a=r">a=r</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"r","xAxisScale":"linear","xAxisLabel":"Półoś wielka orbity (AU)","series":["arr",["obj",{"dataKey":"t","label":"Okres obiegu Słońca (lata)"}]],"data":["arr",["obj",{"r":0.5,"t":0.3536}],["obj",{"r":1,"t":1}],["obj",{"r":2,"t":2.8284}],["obj",{"r":3,"t":5.1962}],["obj",{"r":4,"t":8}],["obj",{"r":5,"t":11.1803}],["obj",{"r":6,"t":14.6969}],["obj",{"r":8,"t":22.6274}],["obj",{"r":10,"t":31.6228}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Planeta porusza się po orbicie o półosi wielkiej czterokrotnie większej niż półoś orbity Ziemi.</p>
+<p><span data-tex="\frac{T_2^2}{T_Z^2}=4^3">\frac{T_2^2}{T_Z^2}=4^3</span></p>
+<p><span data-tex="\boxed{T_2=8\text{ lat}}">\boxed{T_2=8\text{ lat}}</span></p>
+<p>Jeżeli masa drugiego ciała nie jest pomijalna, stosujemy ogólniejszą zależność:</p>
+<p><span data-tex="T^2=\frac{4\pi^2a^3}{G(M+m)}">T^2=\frac{4\pi^2a^3}{G(M+m)}</span></p>
+<p>gdzie <span data-tex="a">a</span> jest półosią wielką orbity względnej obu ciał.</p>
+<h2>15. Wyznaczanie masy ciał niebieskich [MF]</h2>
+<p>Przekształcamy trzecie prawo Keplera:</p>
+<p><span data-tex="\boxed{M=\frac{4\pi^2a^3}{GT^2}}">\boxed{M=\frac{4\pi^2a^3}{GT^2}}</span></p>
+<p>Dla orbity kołowej można także wykorzystać:</p>
+<p><span data-tex="\boxed{M=\frac{rv^2}{G}}">\boxed{M=\frac{rv^2}{G}}</span></p>
+<section class="gallery"><figure><img alt="orbit - Is S2 still the fastest known star in the galaxy? - Astronomy Stack Exchange" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Q2hnaj_hNjUZphWYs_f5463o6NOAQZZEaPBghcIcrmxdbZ5tR7wGSax3touZ1nCMKw_KtwFugpTbar4nU42K21RUUe4uNn_PUY-FAb7gp_7gNNJgVwJ9fwyXqen1QNaP-T0W8VI1gcYZxvwYWeX47mu-opAd9DiIAkP9aAKAhyfhz0BbV1OqXgXIN2bXX6LQ?purpose=fullsize"/><figcaption><a href="https://astronomy.stackexchange.com/questions/43244/is-s2-still-the-fastest-known-star-in-the-galaxy" rel="noopener noreferrer">orbit - Is S2 still the fastest known star in the galaxy? - Astronomy Stack Exchange</a></figcaption></figure></section>
+<p>Obserwując ruch planet, satelitów lub gwiazd, możemy wyznaczać masy ciał centralnych.</p>
+<p>Pozwala to badać nawet obiekty, których nie obserwujemy bezpośrednio w świetle widzialnym.</p>
+<h2>16. Satelity geostacjonarne [F]</h2>
+<section class="gallery"><figure><img alt="Physics: Geostationary Orbits Infographic | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/K2pJZuQmRL7XOU-3sZ0P4WAjMvrp1-bRmyBtAGRpY9jzxT1xnG-yPbrUdSbsNBC5u12DYtLyopE0gGmWy3uoSWK7K0NjQKtQ5PY0ZOY_TsVIXO7znXU_fH9FXa1n2BqQ6aoqzz4uxVpNZQWU9OfLE5mUhA_qxwO7fZ6lcX3l6PTGDTxo1QBSxC_GaIw1WmZw?purpose=fullsize"/><figcaption><a href="https://livephysics.com/infographics/physics-geostationary-orbits/" rel="noopener noreferrer">Physics: Geostationary Orbits Infographic | LivePhysics™</a></figcaption></figure></section>
+<p>Satelita geostacjonarny pozostaje pozornie nieruchomy względem powierzchni Ziemi.</p>
+<p>Jego orbita musi być kołowa, znajdować się w płaszczyźnie równika, mieć zwrot zgodny z obrotem Ziemi oraz okres równy dobie gwiazdowej.</p>
+<p><span data-tex="T\approx86164\text{ s}">T\approx86164\text{ s}</span></p>
+<p>Z trzeciego prawa Keplera:</p>
+<p><span data-tex="r=\sqrt[3]{\frac{GMT^2}{4\pi^2}}">r=\sqrt[3]{\frac{GMT^2}{4\pi^2}}</span></p>
+<p><span data-tex="r\approx42164\text{ km}">r\approx42164\text{ km}</span></p>
+<p>Po odjęciu promienia równikowego Ziemi:</p>
+<p><span data-tex="\boxed{h\approx35786\text{ km}}">\boxed{h\approx35786\text{ km}}</span></p>
+<p>Satelity geostacjonarne wykorzystywane są między innymi w telekomunikacji oraz meteorologii.</p>
+<p>Orbita geosynchroniczna nie zawsze jest geostacjonarna.</p>
+<h2>17. Pierwsza prędkość kosmiczna [F]</h2>
+<p>Pierwsza prędkość kosmiczna oznacza szybkość potrzebną do ruchu po idealnej orbicie kołowej tuż nad powierzchnią ciała niebieskiego.</p>
+<p><span data-tex="\boxed{v_1=\sqrt{\frac{GM}{R}}=\sqrt{gR}}">\boxed{v_1=\sqrt{\frac{GM}{R}}=\sqrt{gR}}</span></p>
+<p>Dla Ziemi:</p>
+<p><span data-tex="v_1=\sqrt{9{,}81\cdot6{,}371\cdot10^6}">v_1=\sqrt{9{,}81\cdot6{,}371\cdot10^6}</span></p>
+<p><span data-tex="\boxed{v_1\approx7{,}9\text{ km/s}}">\boxed{v_1\approx7{,}9\text{ km/s}}</span></p>
+<p>Pomijamy atmosferę, przeszkody terenowe oraz obrót planety.</p>
+<h2>18. Druga prędkość kosmiczna [F]</h2>
+<p>Druga prędkość kosmiczna to minimalna szybkość początkowa umożliwiająca opuszczenie pola grawitacyjnego izolowanego ciała bez dalszego napędu.</p>
+<p>Korzystamy z zasady zachowania energii:</p>
+<p><span data-tex="\frac12mv_e^2-\frac{GMm}{R}=0">\frac12mv_e^2-\frac{GMm}{R}=0</span></p>
+<p><span data-tex="\boxed{v_e=\sqrt{\frac{2GM}{R}}}">\boxed{v_e=\sqrt{\frac{2GM}{R}}}</span></p>
+<p>Związek między pierwszą i drugą prędkością kosmiczną:</p>
+<p><span data-tex="\boxed{v_e=\sqrt2\,v_1}">\boxed{v_e=\sqrt2\,v_1}</span></p>
+<table>
+<thead>
+<tr>
+<th>Ciało niebieskie</th>
+<th>Pierwsza (km/s)</th>
+<th>Druga (km/s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Księżyc</td>
+<td>1,68</td>
+<td>2,38</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td>3,55</td>
+<td>5,03</td>
+</tr>
+<tr>
+<td>Ziemia</td>
+<td>7,91</td>
+<td>11,19</td>
+</tr>
+<tr>
+<td>Jowisz</td>
+<td>42,6</td>
+<td>60,2</td>
+</tr>
+</tbody>
+</table>
+<p>Dla Ziemi druga prędkość kosmiczna wynosi około 11,2 km/s.</p>
+<h2>19. Energia satelity na orbicie [F]</h2>
+<p>Energia kinetyczna satelity poruszającego się po orbicie kołowej:</p>
+<p><span data-tex="E_k=\frac12mv^2">E_k=\frac12mv^2</span></p>
+<p>Po podstawieniu:</p>
+<p><span data-tex="\boxed{E_k=\frac{GMm}{2r}}">\boxed{E_k=\frac{GMm}{2r}}</span></p>
+<p>Energia potencjalna:</p>
+<p><span data-tex="\boxed{E_p=-\frac{GMm}{r}}">\boxed{E_p=-\frac{GMm}{r}}</span></p>
+<p>Energia całkowita:</p>
+<p><span data-tex="\boxed{E=-\frac{GMm}{2r}}">\boxed{E=-\frac{GMm}{2r}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","path",{"d":"M15 90 H325","stroke":"currentColor","opacity":".5"},[]],["el","rect",{"x":"45","y":"35","width":"55","height":"55","fill":"#2563eb","opacity":".8"},[]],["el","rect",{"x":"143","y":"90","width":"55","height":"110","fill":"#d97706","opacity":".8"},[]],["el","rect",{"x":"240","y":"90","width":"55","height":"55","fill":"#0d9488","opacity":".8"},[]],["el","text",{"x":"72.5","y":"26","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["+1"]],["el","text",{"x":"170.5","y":"214","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["−2"]],["el","text",{"x":"267.5","y":"159","textAnchor":"middle","fontSize":"14","fill":"currentColor"},["−1"]],["el","text",{"x":"72.5","y":"110","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Kinetyczna"]],["el","text",{"x":"170.5","y":"80","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Potencjalna"]],["el","text",{"x":"267.5","y":"80","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Całkowita"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["Energie wyrażone w jednostkach GMm/(2r)."]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Dla orbity kołowej:</p>
+<p><span data-tex="E_p=-2E_k">E_p=-2E_k</span></p>
+<p><span data-tex="E=-E_k">E=-E_k</span></p>
+<p>Satelita na wyższej orbicie kołowej posiada większą energię całkowitą, mimo mniejszej szybkości i energii kinetycznej.</p>
+<p>Dla orbity eliptycznej:</p>
+<p><span data-tex="E=-\frac{GMm}{2a}">E=-\frac{GMm}{2a}</span></p>
+<h2>20. Rodzaje orbit i równanie vis-viva [F/ADV]</h2>
+<section class="gallery"><figure><img alt="PPT - Orbital Mechanics Overview PowerPoint Presentation, free download - ID:3580001" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/sGLgy0nmov9NXPSf9YrpJyJq3V_y48cLF8WHbIh6oUVfGIPlag4Qu0WoiFJtnC7v2mjLqatpY4Citf-FavhRppCxOagx8RJAjdgIfLec5_AJRBdYVrfNqDqwx1O45fmMbXntkcaq3loibsTVqXj1PeyeV3Tyq-d-iI815kb8Z4tvg1gF4b4fk0mKHfHhcwLQ?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/dane/orbital-mechanics-overview" rel="noopener noreferrer">PPT - Orbital Mechanics Overview PowerPoint Presentation, free download - ID:3580001</a></figcaption></figure></section>
+<table>
+<thead>
+<tr>
+<th>Energia całkowita</th>
+<th>Rodzaj niezdegenerowanej orbity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="E&lt;0">E&lt;0</span></td>
+<td>Orbita eliptyczna lub kołowa</td>
+</tr>
+<tr>
+<td><span data-tex="E=0">E=0</span></td>
+<td>Tor paraboliczny</td>
+</tr>
+<tr>
+<td><span data-tex="E&gt;0">E&gt;0</span></td>
+<td>Tor hiperboliczny</td>
+</tr>
+</tbody>
+</table>
+<p>Równanie vis-viva:</p>
+<p><span data-tex="\boxed{v^2=GM\left(\frac2r-\frac1a\right)}">\boxed{v^2=GM\left(\frac2r-\frac1a\right)}</span></p>
+<p>Możemy je wyprowadzić z równania energii mechanicznej:</p>
+<p><span data-tex="\frac12mv^2-\frac{GMm}{r}
+=-\frac{GMm}{2a}">\frac12mv^2-\frac{GMm}{r}
+=-\frac{GMm}{2a}</span></p>
+<p>Równanie umożliwia obliczenie szybkości ciała w różnych punktach orbity eliptycznej.</p>
+<p>Jest to wiedza uzupełniająca względem podstawowych zadań maturalnych.</p>
+<h2>21. Siły pływowe i współczesna teoria grawitacji [ADV]</h2>
+<section class="gallery"><figure><img alt="File:Tide moon gravity differential.png - Wikimedia Commons" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/LFgDv5kPn4DJ6c9-NWFKphPW8HZ8dyeyf9rvGRaxKH4TrC8Dz8U10fj9fM4NDP-hO192-FXPbj4MDBRkGcIKOwUzgvbHjNzyD37u8dYD0M3WYJ6aCPEoPfk0NpAv1Lq9V1af7RVPmqByZUcE3t-2EJlYRaKNNXLeV0tyzHYAEnP1sdajxen1HOsYZiK2dHR5?purpose=fullsize"/><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ATide_moon_gravity_differential.png" rel="noopener noreferrer">File:Tide moon gravity differential.png - Wikimedia Commons</a></figcaption></figure><figure><img alt="Do Space and Time Follow Quantum Rules? These Mind-Bending Experiments Aim to Find Out | Scientific American" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/et-wm9L3gXWpUlSeyOt8wH39oPt7fUsMbEMNkjuyboQQh9SlzArlaguqpxzCYoDt6s2bn81jYAQWV9QcBupxFK2kmJWpbweZVb1WPGri39IbmKmXb2DxrlYaut1P5bKTkvPzvyku_bPLUbrjNEJq4fAjeM45cNZUuto0h-7TT_G_N6EEbpOwZz4DH82muRlD?purpose=fullsize"/><figcaption><a href="https://www.scientificamerican.com/article/do-space-and-time-follow-quantum-rules-these-mind-bending-experiments-aim-to-find-out/" rel="noopener noreferrer">Do Space and Time Follow Quantum Rules? These Mind-Bending Experiments Aim to Find Out | Scientific American</a></figcaption></figure><figure><img alt="Skąd się biorą pływy i dlaczego są dwa na dobę?" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/WDXNpjbIejhWtSOC95gV65nYwvqg27gitPQA3Mh3MeqzzM2gpeTcpgsfm5lwuIAMeqNtjOO_0NrFlrCdGxLZHLyx-y828R3Dqz1xIAo_WhZ_vdjkuN23l5d65rlspO2JPTW2auGixrlq9GOWvMpBOG-ZnXQf4vT9NfMFb689nkvh0Pc__HBbVCKGq-TH7JeN?purpose=fullsize"/><figcaption><a href="https://fri.info.pl/skad-sie-biora-plywy/" rel="noopener noreferrer">Skąd się biorą pływy i dlaczego są dwa na dobę?</a></figcaption></figure><figure><img alt="Ask Ethan #50: Why didn’t the Universe become a black hole? | by Ethan Siegel | Starts With A Bang! | Medium" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/BkEL7mRdLaO1_e2brgESKBe8ejWiQcENaouyIXsw7hk40Rm_6_8_c9DfDAugZ2s6hH1OFb9Ap1QZsLVUOHZnhinhSL922DmqPoJj4a7Y1q-eY39zMBYGLagbRpGBt5lVB6WuJJHV8olYXbvMLVFDxFzDsXuzwkCWetQSOm1aTbe6LShZzWMumwBb4WpaoHqo?purpose=fullsize"/><figcaption><a href="https://medium.com/starts-with-a-bang/ask-ethan-50-why-didnt-the-universe-become-a-black-hole-f4da68466e21" rel="noopener noreferrer">Ask Ethan #50: Why didn’t the Universe become a black hole? | by Ethan Siegel | Starts With A Bang! | Medium</a></figcaption></figure><figure><img alt="Gezeiten - Lexikon der Physik" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/4p_DP3_hJebeGdEEiOmWdqnkhNi7JxgwRAtKxj5HICqTSfHTCiKeZFTDJn1BKAimsqLGULrQq8Vs5bwymnTxZ7PMRM13IuwJAuAeJqzwQ5IiMQLufumbZbcmZKfG9FAqAVmYQi651Hd8TiHni_A-5qt3BJFH9YwXRgIkbDe4hSXGWM4wkRSjJIizdrNjMfuO?purpose=fullsize"/><figcaption><a href="https://www.spektrum.de/lexikon/physik/gezeiten/5828" rel="noopener noreferrer">Gezeiten - Lexikon der Physik</a></figcaption></figure><figure><img alt="¿De qué está hecho el espacio-tiempo?" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7-1VvZcnOKf2MfHjgvoyXjzRTCXV_H_urB76imzVXSs76ljO7dPsG_v4e40RJvPdsZ2PfbW9t3KG3Eyfs1cLhTcKCRfNexovxKFYZi3LvvpNMQS_Z9e3UjpwOrs_XG7_FzfxwPjcav9q6kFhiOUKlX6hxWHDBBysPf82OrgJwHtjaz28ii9xFnmmV9Liuu4n?purpose=fullsize"/><figcaption><a href="https://www.abc.es/ciencia/abci-esta-hecho-espacio-tiempo-202106080119_noticia.html" rel="noopener noreferrer">¿De qué está hecho el espacio-tiempo?</a></figcaption></figure><figure><img alt="時空のゆがみ ｜ ギャラリー ｜ 国立天文台 重力波プロジェクト" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ovDhxtxwdzbM4xnry8NjPXAYM_LJJ9tYhzF5UXvknlMDCOxWjjsQTw5-mKbr_OcbwW5T687ZP0iHv7q8ZPfu0ZqwAMgP9rO6Q3lUAz2_zcWLyMWd4Nl0IEaK0eBB4PMP20kqZeRzR4Ovq6VunF0EBeAp_cCz17rOFHHc4pEhfT0JU7lmbr8JuWMRx-NwDGY5?purpose=fullsize"/><figcaption><a href="https://gwpo.nao.ac.jp/gallery/000027.html" rel="noopener noreferrer">時空のゆがみ ｜ ギャラリー ｜ 国立天文台 重力波プロジェクト</a></figcaption></figure></section>
+<p>Siły pływowe wynikają z różnic natężenia pola grawitacyjnego w różnych częściach rozciągłego ciała.</p>
+<p>Dla niewielkiej odległości radialnej <span data-tex="L">L</span>:</p>
+<p><span data-tex="\Delta g\approx\frac{2GML}{r^3}">\Delta g\approx\frac{2GML}{r^3}</span></p>
+<p>Efekty pływowe maleją w przybliżeniu odwrotnie proporcjonalnie do sześcianu odległości.</p>
+<p>Mechanika Newtona jest bardzo dobrym przybliżeniem dla wielu układów astronomicznych. Ogólna teoria względności Einsteina opisuje grawitację za pomocą geometrii czasoprzestrzeni.</p>
+<p>Efekty relatywistyczne są szczególnie istotne w pobliżu bardzo zwartych obiektów astronomicznych oraz w precyzyjnej nawigacji satelitarnej.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>What happens to gravitational force when both masses double and their separation triples?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>A planet has twice Earth's mass and twice its radius. Calculate its surface gravity relative to Earth's.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>At what altitude does Earth's gravity equal one ninth of its surface value?</td>
+</tr>
+<tr>
+<td>4</td>
+<td>An orbital radius increases fourfold. How does circular orbital speed change?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>An orbital radius increases ninefold. How does orbital period change?</td>
+</tr>
+<tr>
+<td>6</td>
+<td>A planet has an orbital period of 27 years. Find its semi-major axis in AU, assuming it orbits the Sun.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>A planet's closest distance from its star is 2 AU and its farthest distance is 6 AU. Find <span data-tex="a">a</span> and <span data-tex="e">e</span>.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>A satellite has a circular orbital speed of 5 km/s. Calculate escape velocity at the same distance.</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked solutions</h3>
+<p><strong>1.</strong> Using the inverse-square law:</p>
+<p><span data-tex="\frac{F_2}{F_1}=\frac{2\cdot2}{3^2}
+=\boxed{\frac49}">\frac{F_2}{F_1}=\frac{2\cdot2}{3^2}
+=\boxed{\frac49}</span></p>
+<p><strong>2.</strong></p>
+<p><span data-tex="\frac{g_2}{g_Z}=\frac2{2^2}
+=\boxed{\frac12}">\frac{g_2}{g_Z}=\frac2{2^2}
+=\boxed{\frac12}</span></p>
+<p><strong>3.</strong></p>
+<p><span data-tex="\left(\frac R{R+h}\right)^2=\frac19">\left(\frac R{R+h}\right)^2=\frac19</span></p>
+<p><span data-tex="R+h=3R">R+h=3R</span></p>
+<p><span data-tex="\boxed{h=2R}">\boxed{h=2R}</span></p>
+<p>Approximately 12,742 km above Earth's surface.</p>
+<p><strong>4.</strong></p>
+<p><span data-tex="\frac{v_2}{v_1}=\frac1{\sqrt4}
+=\boxed{\frac12}">\frac{v_2}{v_1}=\frac1{\sqrt4}
+=\boxed{\frac12}</span></p>
+<p><strong>5.</strong></p>
+<p><span data-tex="\frac{T_2}{T_1}=9^{3/2}
+=\boxed{27}">\frac{T_2}{T_1}=9^{3/2}
+=\boxed{27}</span></p>
+<p><strong>6.</strong> Using Earth as the reference orbit:</p>
+<p><span data-tex="a^3=27^2=729">a^3=27^2=729</span></p>
+<p><span data-tex="\boxed{a=9\text{ AU}}">\boxed{a=9\text{ AU}}</span></p>
+<p><strong>7.</strong></p>
+<p><span data-tex="a=\frac{2+6}{2}=\boxed{4\text{ AU}}">a=\frac{2+6}{2}=\boxed{4\text{ AU}}</span></p>
+<p><span data-tex="e=\frac{6-2}{6+2}=\boxed{\frac12}">e=\frac{6-2}{6+2}=\boxed{\frac12}</span></p>
+<p><strong>8.</strong></p>
+<p><span data-tex="v_e=\sqrt2\,v">v_e=\sqrt2\,v</span></p>
+<p><span data-tex="\boxed{v_e=5\sqrt2\text{ km/s}\approx7.07\text{ km/s}}">\boxed{v_e=5\sqrt2\text{ km/s}\approx7.07\text{ km/s}}</span></p>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<p>The following two questions were verified directly against the CKE Formuła 2015 physics examination dated 13 June 2024, pages 10 and 12. The instructions are paraphrased. <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">naukagryzie.pl</a></p>
+<h2>Historical task 1 — Czerwiec 2024 [F]</h2>
+<p>Zadanie 4.1 — 2 pkt.</p>
+<p>Satelita D porusza się po orbicie kołowej wokół Ziemi, wyłącznie pod wpływem grawitacji.</p>
+<p>Promień jego orbity wynosi:</p>
+<p><span data-tex="r_D=9R_Z">r_D=9R_Z</span></p>
+<p>Oblicz stosunek szybkości orbitalnej tego satelity do pierwszej prędkości kosmicznej dla Ziemi.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["el","circle",{"cx":"170","cy":"115","r":"100","stroke":"currentColor","strokeDasharray":"4 3","opacity":".5","fill":"none"},[]],["el","circle",{"cx":"170","cy":"115","r":"11.11","fill":"#2563eb","fillOpacity":".3","stroke":"#2563eb"},[]],["el","line",{"x1":"170","y1":"115","x2":"250","y2":"55","stroke":"#0d9488","strokeWidth":"2"},[]],["el","circle",{"cx":"250","cy":"55","r":"4.5","fill":"#0d9488"},[]],["el","text",{"x":"262","y":"53","fontSize":"13","fill":"currentColor"},["D"]],["el","text",{"x":"218","y":"95","fontSize":"13","fill":"#0d9488"},["9R"]],["el","text",{"x":"170","y":"145","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Ziemia"]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Complete solution</h3>
+<p>Dla satelity:</p>
+<p><span data-tex="v_D=\sqrt{\frac{GM}{9R_Z}}">v_D=\sqrt{\frac{GM}{9R_Z}}</span></p>
+<p>Pierwsza prędkość kosmiczna:</p>
+<p><span data-tex="v_1=\sqrt{\frac{GM}{R_Z}}">v_1=\sqrt{\frac{GM}{R_Z}}</span></p>
+<p>Dzielimy stronami:</p>
+<p><span data-tex="\frac{v_D}{v_1}
+=\sqrt{\frac{R_Z}{9R_Z}}">\frac{v_D}{v_1}
+=\sqrt{\frac{R_Z}{9R_Z}}</span></p>
+<p><span data-tex="\boxed{\frac{v_D}{v_1}=\frac13}">\boxed{\frac{v_D}{v_1}=\frac13}</span></p>
+<p>Practice scoring: correct orbital speed relationship (1), correct ratio (1).</p>
+<p>Source: <a rel="noopener noreferrer">CKE June 2024 paper, task 4.1</a>.</p>
+<h2>Historical task 2 — Czerwiec 2024 [F]</h2>
+<p>Zadanie 4.3 — 2 pkt.</p>
+<p>Satelita porusza się po orbicie eliptycznej wokół Ziemi. Punkt P oznacza perygeum, a punkt A apogeum.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 210","width":"100%"},[["el","ellipse",{"cx":"170","cy":"105","rx":"140","ry":"90","stroke":"#0d9488","strokeWidth":"2","fill":"#0d9488","fillOpacity":".04"},[]],["el","circle",{"cx":"277.24","cy":"105","r":"13","fill":"#2563eb","fillOpacity":".25","stroke":"#2563eb"},[]],["el","path",{"d":"M30 105 H310","stroke":"currentColor","strokeDasharray":"4 3","opacity":".5"},[]],["el","circle",{"cx":"30","cy":"105","r":"5","fill":"#0d9488"},[]],["el","circle",{"cx":"310","cy":"105","r":"5","fill":"#0d9488"},[]],["el","text",{"x":"30","y":"129","fontSize":"13","fill":"currentColor","textAnchor":"middle"},["A"]],["el","text",{"x":"310","y":"129","fontSize":"13","fill":"currentColor","textAnchor":"middle"},["P"]],["el","text",{"x":"150","y":"96","fontSize":"12","fill":"currentColor"},["rₐ"]],["el","text",{"x":"296","y":"96","fontSize":"12","fill":"currentColor"},["rₚ"]],["el","text",{"x":"277","y":"135","fontSize":"12","fill":"currentColor","textAnchor":"middle"},["Ziemia"]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["call",["get",["var","histStatements18"],"map"],["fn",["q","i"],["el","fragment",{},[["el","text",{"weight":"medium"},[["+",["var","i"],1],". ",["var","q"]]],["el","radio-group",{"direction":"row","value":["get",["var","histChoices18"],["var","i"]],"onChange":["fn",["v"],["block",["call",["var","setHistChoices18"],["fn",["old"],["call",["get",["var","old"],"map"],["fn",["a","j"],["?",["===",["var","j"],["var","i"]],["var","v"],["var","a"]]]]]],["call",["var","setHistChecked18"],false]]]},[["el","radio",{"value":"P"},["Prawda"]],["el","radio",{"value":"F"},["Fałsz"]]]],["?",["var","histChecked18"],["el","fragment",{},[["el","text",{"size":"sm","color":["?",["===",["get",["var","histChoices18"],["var","i"]],"P"],"success","danger"]},["Poprawna odpowiedź: P"]]]],null],["?",["&lt;",["var","i"],2],["el","fragment",{},[["el","divider",{},[]]]],null]]]]],["el","button",{"disabled":["call",["get",["var","histChoices18"],"some"],["fn",["a"],["===",["var","a"],""]]],"onClick":["fn",[],["call",["var","setHistChecked18"],true]]},["Check answers / Sprawdź odpowiedzi"]]]],"vars":[["histStatements18",["arr","Energia potencjalna grawitacji jest najmniejsza w perygeum.","Energia kinetyczna jest najmniejsza w apogeum.","Przyspieszenie grawitacyjne osiąga największą wartość w perygeum."]],["histChoices18",["arr","","",""],"setHistChoices18"],["histChecked18",false,"setHistChecked18"]]}' data-widget-language="en"></figure>
+<h3>Complete solution</h3>
+<p>Statement 1 — True.</p>
+<p><span data-tex="E_p=-\frac{GMm}{r}">E_p=-\frac{GMm}{r}</span></p>
+<p>The smallest distance produces the most negative potential energy.</p>
+<p>Statement 2 — True.</p>
+<p>Mechanical energy is conserved. When potential energy is greatest, kinetic energy is smallest. This occurs at apoapsis.</p>
+<p>Statement 3 — True.</p>
+<p><span data-tex="g=\frac{GM}{r^2}">g=\frac{GM}{r^2}</span></p>
+<p>Gravitational acceleration is greatest where distance is smallest.</p>
+<p><span data-tex="\boxed{\text{P, P, P}}">\boxed{\text{P, P, P}}</span></p>
+<p>Source: <a rel="noopener noreferrer">CKE June 2024 paper, task 4.3</a>. <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">naukagryzie.pl</a></p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<p>The following are original AES examination-style exercises with proposed scoring criteria.</p>
+<p>Assume:</p>
+<p><span data-tex="G=6.67\cdot10^{-11}\text{ N·m}^2/\text{kg}^2">G=6.67\cdot10^{-11}\text{ N·m}^2/\text{kg}^2</span></p>
+<p><span data-tex="M_Z=5.97\cdot10^{24}\text{ kg}">M_Z=5.97\cdot10^{24}\text{ kg}</span></p>
+<p><span data-tex="R_Z=6.37\cdot10^6\text{ m}">R_Z=6.37\cdot10^6\text{ m}</span></p>
+<h2>Zadanie 18.1 [F] — 3 pkt</h2>
+<p>Dwie masy punktowe o wartościach <span data-tex="4\cdot10^6">4\cdot10^6</span> kg oraz <span data-tex="9\cdot10^6">9\cdot10^6</span> kg znajdują się w odległości 200 m.</p>
+<p>Oblicz wartość siły grawitacji oraz odległość od mniejszej masy punktu, w którym wypadkowe natężenie pola grawitacyjnego wynosi zero.</p>
+<h2>Zadanie 18.2 [MF] — 3 pkt</h2>
+<p>Planeta posiada masę ośmiokrotnie większą od masy Ziemi oraz promień dwukrotnie większy od promienia Ziemi.</p>
+<p>Oblicz stosunek średnich gęstości obu planet, przyspieszeń grawitacyjnych na powierzchni oraz drugich prędkości kosmicznych.</p>
+<h2>Zadanie 18.3 [F] — 4 pkt</h2>
+<p>Satelita o masie 500 kg porusza się po orbicie kołowej wokół Ziemi o promieniu 8000 km.</p>
+<p>Oblicz:</p>
+<p>a) Szybkość orbitalną.</p>
+<p>b) Okres obiegu.</p>
+<p>c) Energię kinetyczną.</p>
+<p>d) Całkowitą energię mechaniczną.</p>
+<h2>Zadanie 18.4 [MF] — 3 pkt</h2>
+<p>Dwie planety obiegają tę samą gwiazdę po orbitach kołowych.</p>
+<p>Okres obiegu pierwszej planety wynosi dwa lata, a drugiej 16 lat.</p>
+<p>Oblicz stosunek promieni orbit, stosunek szybkości orbitalnych oraz stosunek przyspieszeń dośrodkowych drugiej i pierwszej planety.</p>
+<h2>Zadanie 18.5 [F] — 4 pkt</h2>
+<p>Satelita porusza się po orbicie eliptycznej.</p>
+<p>Odległość w perygeum wynosi 7000 km, a w apogeum 21000 km.</p>
+<p>Szybkość satelity w apogeum wynosi 3 km/s.</p>
+<p>Wyznacz półoś wielką orbity, mimośród, szybkość w perygeum oraz stosunek energii kinetycznych w perygeum i apogeum.</p>
+<h2>Zadanie 18.6 [MF] — 4 pkt</h2>
+<p>Satelita o pomijalnie małej masie porusza się po orbicie kołowej wokół nieznanej planety.</p>
+<p>Promień orbity wynosi <span data-tex="2\cdot10^7">2\cdot10^7</span> m, a okres obiegu 10 godzin.</p>
+<p>Wyprowadź wzór na masę planety i oblicz jej wartość.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 18.1 — 3 pkt</h2>
+<p>Gravitational force:</p>
+<p><span data-tex="F=6.67\cdot10^{-11}
+\frac{4\cdot10^6\cdot9\cdot10^6}{200^2}">F=6.67\cdot10^{-11}
+\frac{4\cdot10^6\cdot9\cdot10^6}{200^2}</span></p>
+<p><span data-tex="\boxed{F=0.06003\text{ N}}">\boxed{F=0.06003\text{ N}}</span></p>
+<p>Let <span data-tex="x">x</span> be the distance from the smaller mass.</p>
+<p><span data-tex="\frac4{x^2}=\frac9{(200-x)^2}">\frac4{x^2}=\frac9{(200-x)^2}</span></p>
+<p>Taking positive square roots:</p>
+<p><span data-tex="\frac2x=\frac3{200-x}">\frac2x=\frac3{200-x}</span></p>
+<p><span data-tex="400-2x=3x">400-2x=3x</span></p>
+<p><span data-tex="\boxed{x=80\text{ m}}">\boxed{x=80\text{ m}}</span></p>
+<p>Scoring: gravitational force (1), field equilibrium equation (1), correct distance (1).</p>
+<h2>Zadanie 18.2 — 3 pkt</h2>
+<p>Density ratio:</p>
+<p><span data-tex="\frac{\rho_2}{\rho_Z}=\frac8{2^3}
+=\boxed{1}">\frac{\rho_2}{\rho_Z}=\frac8{2^3}
+=\boxed{1}</span></p>
+<p>Surface gravity ratio:</p>
+<p><span data-tex="\frac{g_2}{g_Z}=\frac8{2^2}
+=\boxed{2}">\frac{g_2}{g_Z}=\frac8{2^2}
+=\boxed{2}</span></p>
+<p>Escape velocity ratio:</p>
+<p><span data-tex="\frac{v_{e,2}}{v_{e,Z}}
+=\sqrt{\frac82}
+=\boxed{2}">\frac{v_{e,2}}{v_{e,Z}}
+=\sqrt{\frac82}
+=\boxed{2}</span></p>
+<p>The planet has the same average density, twice the surface gravity and twice the escape velocity.</p>
+<p>Scoring: one point per correctly derived ratio.</p>
+<h2>Zadanie 18.3 — 4 pkt</h2>
+<p><span data-tex="r=8\cdot10^6\text{ m}">r=8\cdot10^6\text{ m}</span></p>
+<p>Orbital speed:</p>
+<p><span data-tex="v=\sqrt{\frac{GM_Z}{r}}">v=\sqrt{\frac{GM_Z}{r}}</span></p>
+<p><span data-tex="\boxed{v\approx7055\text{ m/s}}">\boxed{v\approx7055\text{ m/s}}</span></p>
+<p>Period:</p>
+<p><span data-tex="T=\frac{2\pi r}{v}">T=\frac{2\pi r}{v}</span></p>
+<p><span data-tex="\boxed{T\approx7124\text{ s}\approx118.7\text{ min}}">\boxed{T\approx7124\text{ s}\approx118.7\text{ min}}</span></p>
+<p>Kinetic energy:</p>
+<p><span data-tex="E_k=\frac12mv^2">E_k=\frac12mv^2</span></p>
+<p><span data-tex="\boxed{E_k\approx1.24\cdot10^{10}\text{ J}}">\boxed{E_k\approx1.24\cdot10^{10}\text{ J}}</span></p>
+<p>Total mechanical energy:</p>
+<p><span data-tex="E=-\frac{GM_Zm}{2r}">E=-\frac{GM_Zm}{2r}</span></p>
+<p><span data-tex="\boxed{E\approx-1.24\cdot10^{10}\text{ J}}">\boxed{E\approx-1.24\cdot10^{10}\text{ J}}</span></p>
+<p>Scoring: one point for each correctly calculated quantity, including units and energy sign.</p>
+<h2>Zadanie 18.4 — 3 pkt</h2>
+<p>Period ratio:</p>
+<p><span data-tex="\frac{T_2}{T_1}=\frac{16}{2}=8">\frac{T_2}{T_1}=\frac{16}{2}=8</span></p>
+<p>Kepler's third law:</p>
+<p><span data-tex="\left(\frac{r_2}{r_1}\right)^3=8^2">\left(\frac{r_2}{r_1}\right)^3=8^2</span></p>
+<p><span data-tex="\boxed{\frac{r_2}{r_1}=4}">\boxed{\frac{r_2}{r_1}=4}</span></p>
+<p>Velocity ratio:</p>
+<p><span data-tex="\frac{v_2}{v_1}=\sqrt{\frac{r_1}{r_2}}">\frac{v_2}{v_1}=\sqrt{\frac{r_1}{r_2}}</span></p>
+<p><span data-tex="\boxed{\frac{v_2}{v_1}=\frac12}">\boxed{\frac{v_2}{v_1}=\frac12}</span></p>
+<p>Acceleration ratio:</p>
+<p><span data-tex="\frac{a_2}{a_1}
+=\left(\frac{r_1}{r_2}\right)^2">\frac{a_2}{a_1}
+=\left(\frac{r_1}{r_2}\right)^2</span></p>
+<p><span data-tex="\boxed{\frac{a_2}{a_1}=\frac1{16}}">\boxed{\frac{a_2}{a_1}=\frac1{16}}</span></p>
+<p>Scoring: one point for each ratio.</p>
+<h2>Zadanie 18.5 — 4 pkt</h2>
+<p>Semi-major axis:</p>
+<p><span data-tex="a=\frac{7000+21000}{2}">a=\frac{7000+21000}{2}</span></p>
+<p><span data-tex="\boxed{a=14000\text{ km}}">\boxed{a=14000\text{ km}}</span></p>
+<p>Eccentricity:</p>
+<p><span data-tex="e=\frac{21000-7000}{21000+7000}">e=\frac{21000-7000}{21000+7000}</span></p>
+<p><span data-tex="\boxed{e=0.5}">\boxed{e=0.5}</span></p>
+<p>Angular momentum conservation:</p>
+<p><span data-tex="r_pv_p=r_av_a">r_pv_p=r_av_a</span></p>
+<p><span data-tex="v_p=\frac{21000}{7000}\cdot3">v_p=\frac{21000}{7000}\cdot3</span></p>
+<p><span data-tex="\boxed{v_p=9\text{ km/s}}">\boxed{v_p=9\text{ km/s}}</span></p>
+<p>Kinetic energy ratio:</p>
+<p><span data-tex="\frac{E_{k,p}}{E_{k,a}}
+=\frac{v_p^2}{v_a^2}">\frac{E_{k,p}}{E_{k,a}}
+=\frac{v_p^2}{v_a^2}</span></p>
+<p><span data-tex="\boxed{\frac{E_{k,p}}{E_{k,a}}=9}">\boxed{\frac{E_{k,p}}{E_{k,a}}=9}</span></p>
+<p>Scoring: semi-major axis (1), eccentricity (1), velocity (1), energy ratio (1).</p>
+<p>The given speed is rounded; the calculation uses angular momentum conservation rather than assuming exact Earth parameters.</p>
+<h2>Zadanie 18.6 — 4 pkt</h2>
+<p>Convert time:</p>
+<p><span data-tex="T=10\cdot3600=36000\text{ s}">T=10\cdot3600=36000\text{ s}</span></p>
+<p>Gravity supplies the centripetal force:</p>
+<p><span data-tex="\frac{GMm}{r^2}=\frac{mv^2}{r}">\frac{GMm}{r^2}=\frac{mv^2}{r}</span></p>
+<p>Substitute:</p>
+<p><span data-tex="v=\frac{2\pi r}{T}">v=\frac{2\pi r}{T}</span></p>
+<p><span data-tex="\frac{GM}{r^2}=\frac{4\pi^2r}{T^2}">\frac{GM}{r^2}=\frac{4\pi^2r}{T^2}</span></p>
+<p>Rearrange:</p>
+<p><span data-tex="\boxed{M=\frac{4\pi^2r^3}{GT^2}}">\boxed{M=\frac{4\pi^2r^3}{GT^2}}</span></p>
+<p>Calculate:</p>
+<p><span data-tex="M=\frac{4\pi^2(2\cdot10^7)^3}
+{6.67\cdot10^{-11}(36000)^2}">M=\frac{4\pi^2(2\cdot10^7)^3}
+{6.67\cdot10^{-11}(36000)^2}</span></p>
+<p><span data-tex="\boxed{M\approx3.65\cdot10^{24}\text{ kg}}">\boxed{M\approx3.65\cdot10^{24}\text{ kg}}</span></p>
+<p>This is approximately 61% of Earth's mass.</p>
+<p>Scoring: unit conversion (1), gravity and circular-motion equations (1), mass formula (1), numerical result with units (1).</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Orbital eccentricity laboratory</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Elliptical orbits / Orbity eliptyczne"]],["el","svg",{"viewBox":"0 0 340 240","width":"100%"},[["el","ellipse",{"cx":"170","cy":"115","rx":"145","ry":["*",145,["call",["get",["var","Math"],"sqrt"],["-",1,["**",["var","ecc18"],2]]]],"transform":"translate(0 28.75) scale(1 .75)","fill":"#0d9488","fillOpacity":".05","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","path",{"d":"M25 115 H315","stroke":"currentColor","strokeDasharray":"4 3","opacity":".4"},[]],["el","circle",{"cx":["-",170,["*",145,["var","ecc18"]]],"cy":"115","r":"11","fill":"#d97706"},[]],["el","circle",{"cx":["+",170,["*",145,["var","ecc18"]]],"cy":"115","r":"3","fill":"currentColor","opacity":".5"},[]],["el","circle",{"cx":"25","cy":"115","r":"5","fill":"#2563eb"},[]],["el","circle",{"cx":"315","cy":"115","r":"5","fill":"#2563eb"},[]],["el","text",{"x":"25","y":"138","fontSize":"13","fill":"currentColor","textAnchor":"middle"},["P"]],["el","text",{"x":"315","y":"138","fontSize":"13","fill":"currentColor","textAnchor":"middle"},["A"]],["el","text",{"x":["-",170,["*",145,["var","ecc18"]]],"y":"94","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Sun"]],["el","path",{"d":["str","M25 150 V160 H",["-",170,["*",145,["var","ecc18"]]]," V150 M",["-",170,["*",145,["var","ecc18"]]]," 150 V160 H315 V150"],"stroke":"currentColor","opacity":".6","fill":"none"},[]],["el","text",{"x":["/",["-",["+",25,170],["*",145,["var","ecc18"]]],2],"y":"177","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["rₚ"]],["el","text",{"x":["/",["-",["+",315,170],["*",145,["var","ecc18"]]],2],"y":"177","textAnchor":"middle","fontSize":"11","fill":"currentColor"},["rₐ"]]]],["el","row",{},[["el","label",{},["Eccentricity / Mimośród"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","ecc18"],"toFixed"],2]]]]],["el","slider",{"min":0,"max":0.9,"step":0.05,"value":["var","ecc18"],"onChange":["var","setEcc18"]},[]],["el","row",{},[["el","label",{},["Semi-major axis / Półoś wielka"]],["el","spacer",{},[]],["el","text",{},[["var","major18"]," AU"]]]],["el","slider",{"min":0.5,"max":10,"step":0.5,"value":["var","major18"],"onChange":["var","setMajor18"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Perihelion / Peryhelium"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","major18"],["-",1,["var","ecc18"]]],"toFixed"],2]," AU"]]]],["el","grid-item",{},[["el","caption",{},["Aphelion / Aphelium"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","major18"],["+",1,["var","ecc18"]]],"toFixed"],2]," AU"]]]],["el","grid-item",{},[["el","caption",{},["Orbital period / Okres obiegu"]],["el","title",{"size":"lg"},[["call",["get",["**",["var","major18"],1.5],"toFixed"],2]," yr"]]]],["el","grid-item",{},[["el","caption",{},["Maximum/minimum speed ratio"]],["el","title",{"size":"lg"},[["call",["get",["/",["+",1,["var","ecc18"]],["-",1,["var","ecc18"]]],"toFixed"],2],"×"]]]]]],["el","caption",{},["Schematic orbital geometry. The diagram is vertically compressed to fit the viewing area. Period calculations assume a negligible-mass body orbiting the Sun."]]]],"vars":[["ecc18",0.5,"setEcc18"],["major18",2,"setMajor18"]]}' data-widget-language="en"></figure>
+<p>Inputs: eccentricity <span data-tex="e">e</span>, dimensionless; semi-major axis <span data-tex="a">a</span>, in astronomical units.</p>
+<p>For the initial values <span data-tex="a=2">a=2</span> AU and <span data-tex="e=0.5">e=0.5</span>:</p>
+<p><span data-tex="r_p=2(1-0.5)=1\text{ AU}">r_p=2(1-0.5)=1\text{ AU}</span></p>
+<p><span data-tex="r_a=2(1+0.5)=3\text{ AU}">r_a=2(1+0.5)=3\text{ AU}</span></p>
+<p><span data-tex="T=\sqrt{2^3}\approx2.83\text{ years}">T=\sqrt{2^3}\approx2.83\text{ years}</span></p>
+<p><span data-tex="\frac{v_p}{v_a}=\frac{3}{1}=3">\frac{v_p}{v_a}=\frac{3}{1}=3</span></p>
+<p>Experiment: increase eccentricity while keeping the semi-major axis constant.</p>
+<p>The maximum and minimum speeds change, but the orbital period remains unchanged.</p>
+<p>Zwiększając mimośród przy stałej półosi wielkiej, zmieniamy skrajne szybkości orbitalne, lecz okres obiegu pozostaje taki sam.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Universal gravitation</td>
+<td><span data-tex="F=GMm/r^2">F=GMm/r^2</span></td>
+</tr>
+<tr>
+<td>Gravitational field</td>
+<td><span data-tex="g=GM/r^2">g=GM/r^2</span></td>
+</tr>
+<tr>
+<td>Surface gravity</td>
+<td><span data-tex="g=GM/R^2">g=GM/R^2</span></td>
+</tr>
+<tr>
+<td>Gravity at altitude</td>
+<td><span data-tex="g=GM/(R+h)^2">g=GM/(R+h)^2</span></td>
+</tr>
+<tr>
+<td>Gravity and average density</td>
+<td><span data-tex="g=\frac43\pi G\rho R">g=\frac43\pi G\rho R</span></td>
+</tr>
+<tr>
+<td>Potential energy</td>
+<td><span data-tex="E_p=-GMm/r">E_p=-GMm/r</span></td>
+</tr>
+<tr>
+<td>Gravitational work</td>
+<td><span data-tex="W_g=-\Delta E_p">W_g=-\Delta E_p</span></td>
+</tr>
+<tr>
+<td>Circular orbital speed</td>
+<td><span data-tex="v=\sqrt{GM/r}">v=\sqrt{GM/r}</span></td>
+</tr>
+<tr>
+<td>Orbital period</td>
+<td><span data-tex="T=2\pi\sqrt{r^3/(GM)}">T=2\pi\sqrt{r^3/(GM)}</span></td>
+</tr>
+<tr>
+<td>Kepler's third law</td>
+<td><span data-tex="T^2/a^3=4\pi^2/(GM)">T^2/a^3=4\pi^2/(GM)</span></td>
+</tr>
+<tr>
+<td>Central mass estimation</td>
+<td><span data-tex="M=4\pi^2a^3/(GT^2)">M=4\pi^2a^3/(GT^2)</span></td>
+</tr>
+<tr>
+<td>First cosmic velocity</td>
+<td><span data-tex="v_1=\sqrt{GM/R}">v_1=\sqrt{GM/R}</span></td>
+</tr>
+<tr>
+<td>Escape velocity</td>
+<td><span data-tex="v_e=\sqrt{2GM/R}">v_e=\sqrt{2GM/R}</span></td>
+</tr>
+<tr>
+<td>Circular orbital energy</td>
+<td><span data-tex="E=-GMm/(2r)">E=-GMm/(2r)</span></td>
+</tr>
+<tr>
+<td>Elliptical orbital energy</td>
+<td><span data-tex="E=-GMm/(2a)">E=-GMm/(2a)</span></td>
+</tr>
+<tr>
+<td>Angular momentum conservation</td>
+<td><span data-tex="r_pv_p=r_av_a">r_pv_p=r_av_a</span></td>
+</tr>
+<tr>
+<td>Periapsis</td>
+<td><span data-tex="r_p=a(1-e)">r_p=a(1-e)</span></td>
+</tr>
+<tr>
+<td>Apoapsis</td>
+<td><span data-tex="r_a=a(1+e)">r_a=a(1+e)</span></td>
+</tr>
+<tr>
+<td>Vis-viva equation</td>
+<td><span data-tex="v^2=GM(2/r-1/a)">v^2=GM(2/r-1/a)</span></td>
+</tr>
+</tbody>
+</table>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gravitation</td>
+<td>Grawitacja</td>
+</tr>
+<tr>
+<td>Gravitational constant</td>
+<td>Stała grawitacji</td>
+</tr>
+<tr>
+<td>Gravitational field</td>
+<td>Pole grawitacyjne</td>
+</tr>
+<tr>
+<td>Field strength</td>
+<td>Natężenie pola</td>
+</tr>
+<tr>
+<td>Central field</td>
+<td>Pole centralne</td>
+</tr>
+<tr>
+<td>Uniform field</td>
+<td>Pole jednorodne</td>
+</tr>
+<tr>
+<td>Gravitational potential energy</td>
+<td>Energia potencjalna grawitacji</td>
+</tr>
+<tr>
+<td>Weightlessness</td>
+<td>Nieważkość</td>
+</tr>
+<tr>
+<td>Orbital velocity</td>
+<td>Prędkość orbitalna</td>
+</tr>
+<tr>
+<td>Orbital period</td>
+<td>Okres obiegu</td>
+</tr>
+<tr>
+<td>Escape velocity</td>
+<td>Prędkość ucieczki</td>
+</tr>
+<tr>
+<td>First cosmic velocity</td>
+<td>Pierwsza prędkość kosmiczna</td>
+</tr>
+<tr>
+<td>Second cosmic velocity</td>
+<td>Druga prędkość kosmiczna</td>
+</tr>
+<tr>
+<td>Elliptical orbit</td>
+<td>Orbita eliptyczna</td>
+</tr>
+<tr>
+<td>Semi-major axis</td>
+<td>Półoś wielka</td>
+</tr>
+<tr>
+<td>Eccentricity</td>
+<td>Mimośród</td>
+</tr>
+<tr>
+<td>Focus</td>
+<td>Ognisko</td>
+</tr>
+<tr>
+<td>Perihelion</td>
+<td>Peryhelium</td>
+</tr>
+<tr>
+<td>Aphelion</td>
+<td>Aphelium</td>
+</tr>
+<tr>
+<td>Perigee</td>
+<td>Perygeum</td>
+</tr>
+<tr>
+<td>Apogee</td>
+<td>Apogeum</td>
+</tr>
+<tr>
+<td>Geostationary satellite</td>
+<td>Satelita geostacjonarny</td>
+</tr>
+<tr>
+<td>Sidereal day</td>
+<td>Doba gwiazdowa</td>
+</tr>
+<tr>
+<td>Tidal force</td>
+<td>Siła pływowa</td>
+</tr>
+<tr>
+<td>Spacetime</td>
+<td>Czasoprzestrzeń</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<p>The principal gravitation requirements of the Formuła 2015 curriculum are covered below. <a href="https://fizyka.dlamaturzysty.info/s/5037/81395-wymagania-egzaminacyjne-formula-2015.htm?utm_source=chatgpt.com" rel="noopener noreferrer">fizyka.dlamaturzysty.info</a></p>
+<table>
+<thead>
+<tr>
+<th>Examination requirement</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Universal gravitation</td>
+<td>1–2</td>
+</tr>
+<tr>
+<td>Central and uniform gravitational fields</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Calculating gravitational field strength</td>
+<td>3–6</td>
+</tr>
+<tr>
+<td>Deriving planetary surface gravity</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Gravitational potential energy and work</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Circular orbital motion</td>
+<td>8–10</td>
+</tr>
+<tr>
+<td>First and second cosmic velocities</td>
+<td>17–18</td>
+</tr>
+<tr>
+<td>Satellite orbital periods</td>
+<td>9–10</td>
+</tr>
+<tr>
+<td>Kepler's laws</td>
+<td>12–14</td>
+</tr>
+<tr>
+<td>Determining astronomical masses</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Mechanical energy in gravitational fields</td>
+<td>19</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:3},[[&quot;el&quot;,&quot;row&quot;,{&quot;align&quot;:&quot;center&quot;},[[&quot;el&quot;,&quot;title&quot;,{},[&quot;Lesson 18 mastery&quot;]],[&quot;el&quot;,&quot;spacer&quot;,{},[]],[&quot;el&quot;,&quot;title&quot;,{&quot;size&quot;:&quot;xl&quot;},[[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;round&quot;],[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered18&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills18&quot;],&quot;length&quot;]]],&quot;%&quot;]]]],[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:7,&quot;background&quot;:&quot;surface-tertiary&quot;,&quot;radius&quot;:&quot;full&quot;,&quot;clip&quot;:true},[[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:7,&quot;background&quot;:&quot;#0d9488&quot;,&quot;width&quot;:[&quot;str&quot;,[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered18&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills18&quot;],&quot;length&quot;]],&quot;%&quot;]},[]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills18&quot;],&quot;map&quot;],[&quot;fn&quot;,[&quot;skill&quot;,&quot;i&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;checkbox&quot;,{&quot;checked&quot;:[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered18&quot;],&quot;includes&quot;],[&quot;var&quot;,&quot;i&quot;]],&quot;onChange&quot;:[&quot;fn&quot;,[&quot;v&quot;],[&quot;call&quot;,[&quot;var&quot;,&quot;setMastered18&quot;],[&quot;fn&quot;,[&quot;old&quot;],[&quot;?&quot;,[&quot;var&quot;,&quot;v&quot;],[&quot;arr&quot;,[&quot;spread&quot;,[&quot;var&quot;,&quot;old&quot;]],[&quot;var&quot;,&quot;i&quot;]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;old&quot;],&quot;filter&quot;],[&quot;fn&quot;,[&quot;n&quot;],[&quot;!==&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;i&quot;]]]]]]]]},[[&quot;var&quot;,&quot;skill&quot;]]]]]]],[&quot;el&quot;,&quot;caption&quot;,{},[[&quot;get&quot;,[&quot;var&quot;,&quot;mastered18&quot;],&quot;length&quot;],&quot; of &quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills18&quot;],&quot;length&quot;],&quot; competencies independently mastered.&quot;]]]],&quot;vars&quot;:[[&quot;skills18&quot;,[&quot;arr&quot;,&quot;Newton's law of gravitation&quot;,&quot;Inverse-square relationships&quot;,&quot;Central and uniform fields&quot;,&quot;Planetary gravity and density&quot;,&quot;Gravitational field superposition&quot;,&quot;Potential energy and gravitational work&quot;,&quot;Circular orbital speed&quot;,&quot;Orbital periods&quot;,&quot;Weightlessness&quot;,&quot;Kepler's three laws&quot;,&quot;Astronomical mass estimation&quot;,&quot;Geostationary satellites&quot;,&quot;First and second cosmic velocities&quot;,&quot;Orbital energy&quot;,&quot;Integrated conservation-law problems&quot;]],[&quot;mastered18&quot;,[&quot;arr&quot;],&quot;setMastered18&quot;]]}" data-widget-language="en"></figure>
+<p>The historical examination questions were verified against the original CKE paper hosted by a third party. The detailed solutions and practice scoring criteria are independently constructed; the official marking scheme was not separately checked. Tidal forces, general relativity and the vis-viva equation are supplementary extensions.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["18/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],18],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["54.55% of the planned lessons delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Lessons</th>
+<th>Domain</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–10</td>
+<td>Mathematical foundations</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>11–13</td>
+<td>Classical mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>14–16</td>
+<td>Geometry</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Rotational dynamics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Gravitation and orbital mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>19–33</td>
+<td>Remaining curriculum</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<p>Completion refers to lesson delivery, not independently demonstrated examination mastery.</p>
+<h1>Next lesson — Lesson 19/33</h1>
+<p><strong>Fluid mechanics — Hydrostatics and hydrodynamics (Mechanika płynów)</strong></p>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;grid&quot;,{&quot;columns&quot;:2,&quot;gap&quot;:2},[[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;MerviveSlot&quot;,{&quot;slot&quot;:&quot;0&quot;},[]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Hydrostatic pressure&quot;]]]],[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;MerviveSlot&quot;,{&quot;slot&quot;:&quot;1&quot;},[]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Archimedes' principle&quot;]]]],[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;MerviveSlot&quot;,{&quot;slot&quot;:&quot;2&quot;},[]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Fluid dynamics&quot;]]]],[&quot;el&quot;,&quot;grid-item&quot;,{},[[&quot;el&quot;,&quot;MerviveSlot&quot;,{&quot;slot&quot;:&quot;3&quot;},[]],[&quot;el&quot;,&quot;caption&quot;,{},[&quot;Cardiovascular biomechanics&quot;]]]]]],&quot;vars&quot;:[]}" data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="🌊 Understanding Hydrostatic Pressure in Liquids — King of the Curve" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/74Unh1OwEnDZy7NjoABxv0mrZT9nIQmP2UKIyLKWtUbUpnppwhk5thI-UYebn5D6FsjlP7DVvwNFRbmgw5ujdg03EMHaH6RTRH60O0yhmDSZTHxsRJSxFlmT8pdzjsIp97seRg50PzTFvCH8Px6SaXiZVLroJJ6V6TqObKV1zSLGEyFmZozw6nDcqrNpJfhR?purpose=fullsize"/><figcaption><a href="https://kingofthecurve.org/blog/diagram-hydrostatic-pressure-liquids" rel="noopener noreferrer">🌊 Understanding Hydrostatic Pressure in Liquids — King of the Curve</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="Archimedes' Principle: Why Ships Float But Rocks Sink" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/EV_zJeAy0nqRONLiE_R4AhLWs2L9lVZoPVbbf8Q-TSE4dnebMb7nNiydhibiWZQ2W5ntNT2a4NPpyFHZaR3WKL0SPyv9sbj_AwYeD3woyg6i1-7fDIUcuJXgHfMfJ2dDJqfUs1vlORlPfoKkaR-hd25i8CFEYlmdZFs31cp1hB5vf4YFC3_xY8zguUX5A8PX?purpose=fullsize"/><figcaption><a href="https://thecuriousmind.amunizbrea.com/p/archimedes-principle" rel="noopener noreferrer">Archimedes' Principle: Why Ships Float But Rocks Sink</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="شرح جهاز فنتوري" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/SIsEzZ6On0tq1SMcarAO5Vzpiy7F78eXAH8jDsPwJ26vGBhCbEvkY0cjcOfXDm0N2zVByQ4vYAIUBpCRz0vUUjmCIiI1BRRbYEuNaskuiCrVd6rgC92umbz_0JEly1ICYldzCgW26P4jKfJsgzq1aBGC932b20yvY41JuReHFmDoZsKrXEx2xDP-dU9kJMTQ?purpose=fullsize"/><figcaption><a href="https://feeziaa.com/e/%D8%B4%D8%B1%D8%AD-%D8%AC%D9%87%D8%A7%D8%B2-%D9%81%D9%86%D8%AA%D9%88%D8%B1%D9%8A" rel="noopener noreferrer">شرح جهاز فنتوري</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="What Can Calcium Buildup in Heart Cause? | Just-Health.net" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/v5J45Eva4AU9mdGy6xeSbOt9TRy09r53gpEJ6M4RYk8V1PKrMfoQY4I17O_yhz6kEbK1VtYU96VD_Jj1VigRZLo9SR2K1IA4Cm_1XQtobqb_q5EMxlrhZrVyntrWz84CzIfZlnna3XXGktj11wnZjQDFiaQijRMZHRoF3GZ6VtjXXlYHzoAuQCldEOicxg4D?purpose=fullsize"/><figcaption><a href="https://www.just-health.net/calcium-buildup-in-heart.html" rel="noopener noreferrer">What Can Calcium Buildup in Heart Cause? | Just-Health.net</a></figcaption></figure></section></div></figure>
+<p>We will study density, pressure, Pascal's principle, hydraulic systems, hydrostatic equilibrium, buoyancy, fluid continuity, Bernoulli's equation, viscosity and applications to blood circulation.</p>
+<p><span data-tex="p=\frac FS">p=\frac FS</span></p>
+<p><span data-tex="p=p_0+\rho gh">p=p_0+\rho gh</span></p>
+<p><span data-tex="F_b=\rho gV">F_b=\rho gV</span></p>
+<p><span data-tex="A_1v_1=A_2v_2">A_1v_1=A_2v_2</span></p>
+<p><span data-tex="p+\frac12\rho v^2+\rho gh=\text{constant}">p+\frac12\rho v^2+\rho gh=\text{constant}</span></p>

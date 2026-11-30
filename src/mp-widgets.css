@@ -1,0 +1,23 @@
+.mp-widget {container-type:inline-size;display:block;margin:1.2rem auto;max-width:42rem;min-width:0;color:inherit;}
+.mp-widget .mp-card, .mp-widget .mp-box {display:grid;gap:.45rem;min-width:0;}
+.mp-widget .mp-card {padding:clamp(.65rem,2cqw,1.1rem);border:1px solid var(--line,#50605b);border-radius:.7rem;}
+.mp-widget .mp-title {display:block;font-weight:650;}
+.mp-widget .mp-caption {display:block;font-size:.88em;line-height:1.4;}
+.mp-widget .mp-row,.mp-widget .mp-choice {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.mp-widget .mp-row {align-items:baseline;}
+.mp-widget .mp-row .mp-spacer {flex:1;}
+.mp-widget .mp-grid {display:grid;grid-template-columns:repeat(var(--mp-cols,2),minmax(0,1fr));gap:.6rem;}
+.mp-widget .mp-grid-item,.mp-widget .mp-table-cell {min-width:0;overflow-wrap:anywhere;}
+.mp-widget svg {display:block;width:100%;max-width:31rem;max-height:21rem;height:auto;margin:.2rem auto;overflow:hidden;}
+.mp-widget input[type=range] {display:block;min-width:0;width:100%;accent-color:var(--accent,#238b78);}
+.mp-widget button,.mp-widget select {font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line,#66746b);border-radius:.3rem;padding:.24rem .5rem;max-width:100%;}
+.mp-widget label:has(input) {display:inline-flex;align-items:baseline;gap:.4rem;}
+.mp-widget .mp-choice label {padding-inline-end:.4rem;}
+.mp-widget .mp-table {display:table;width:100%;font-size:.92em;}
+.mp-widget .mp-table-row {display:table-row;}
+.mp-widget .mp-table-cell {display:table-cell;padding:.25rem .4rem;border-bottom:1px solid var(--line,#50605b);}
+.mp-widget .mp-math {max-width:100%;overflow:auto;}
+.mp-widget details {font-size:.87em;}
+.mp-widget details summary {cursor:pointer;}
+.mp-widget:has(.gallery) {max-width:100%;}
+@container (max-width:25rem) {.mp-widget .mp-grid {grid-template-columns:1fr;}.mp-widget svg {max-height:15rem;}}

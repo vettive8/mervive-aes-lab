@@ -1,0 +1,1213 @@
+<h1>AES — Lesson 20/33: Sequences and series</h1>
+<p>Ciągi liczbowe i szeregi — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 120–180 minutes.</p>
+<p>[M] — Mathematics<br/>
+[F] — Physics<br/>
+[MF] — Both examinations<br/>
+[BC] — Biology and chemistry connections<br/>
+[ADV] — Supplementary knowledge</p>
+<p>A sequence describes how quantities change in discrete steps. A series describes what happens when we add those quantities together.</p>
+<p>These mathematical structures are fundamental to compound growth, radioactive decay, numerical simulations, population dynamics, finance and computational algorithms.</p>
+<h1>Part I — English</h1>
+<h2>1. What is a sequence? [M]</h2>
+<p>A sequence is a function whose arguments are consecutive natural numbers.</p>
+<p><span data-tex="a:\mathbb N_+\to\mathbb R">a:\mathbb N_+\to\mathbb R</span></p>
+<p>We usually write:</p>
+<p><span data-tex="a_1,a_2,a_3,\ldots,a_n,\ldots">a_1,a_2,a_3,\ldots,a_n,\ldots</span></p>
+<p>For example:</p>
+<p><span data-tex="a_n=2n+1">a_n=2n+1</span></p>
+<p>The first five terms are:</p>
+<p><span data-tex="3,\ 5,\ 7,\ 9,\ 11">3,\ 5,\ 7,\ 9,\ 11</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","xAxisLabel":"Term number n","series":["arr",["obj",{"dataKey":"a","label":"aₙ = 2n + 1"}]],"data":["arr",["obj",{"n":1,"a":3}],["obj",{"n":2,"a":5}],["obj",{"n":3,"a":7}],["obj",{"n":4,"a":9}],["obj",{"n":5,"a":11}],["obj",{"n":6,"a":13}],["obj",{"n":7,"a":15}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Unlike functions defined over continuous intervals, sequences have discrete arguments. Their graphs consist of separate points.</p>
+<h2>2. Explicit and recursive formulas [M]</h2>
+<p>An explicit formula allows us to calculate any term directly.</p>
+<p><span data-tex="a_n=3n-2">a_n=3n-2</span></p>
+<p>A recursive formula defines terms using preceding terms and initial conditions.</p>
+<p><span data-tex="a_1=1">a_1=1</span></p>
+<p><span data-tex="a_{n+1}=a_n+3">a_{n+1}=a_n+3</span></p>
+<p>Both descriptions produce the same sequence:</p>
+<p><span data-tex="1,\ 4,\ 7,\ 10,\ 13,\ldots">1,\ 4,\ 7,\ 10,\ 13,\ldots</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 115","width":"100%"},[["call",["get",["arr",1,4,7,10,13],"map"],["fn",["n","i"],["el","fragment",{},[["el","rect",{"x":["+",10,["*",["var","i"],67]],"y":"35","width":"52","height":"45","rx":"5","fill":"#0d9488","fillOpacity":".08","stroke":"#0d9488"},[]],["el","text",{"x":["+",36,["*",["var","i"],67]],"y":"63","textAnchor":"middle","fontSize":"18","fill":"currentColor"},[["var","n"]]],["el","text",{"x":["+",36,["*",["var","i"],67]],"y":"99","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["a",["+",["var","i"],1]]],["?",["&lt;",["var","i"],4],["el","fragment",{},[["el","path",{"d":["str","M",["+",36,["*",["var","i"],67]]," 35 V22 H",["+",103,["*",["var","i"],67]]," V35"],"stroke":"#64748b","fill":"none"},[]],["el","text",{"x":["+",69.5,["*",["var","i"],67]],"y":"15","fontSize":"11","fill":"currentColor","textAnchor":"middle"},["+3"]]]],null]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Recursion is especially important in computer science, where the state of a system can be calculated from its previous state.</p>
+<h2>3. Monotonicity of sequences [M]</h2>
+<p>A sequence is:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Condition for every <span data-tex="n">n</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strictly increasing</td>
+<td><span data-tex="a_{n+1}&gt;a_n">a_{n+1}&gt;a_n</span></td>
+</tr>
+<tr>
+<td>Strictly decreasing</td>
+<td><span data-tex="a_{n+1}&lt;a_n">a_{n+1}&lt;a_n</span></td>
+</tr>
+<tr>
+<td>Nondecreasing</td>
+<td><span data-tex="a_{n+1}\geq a_n">a_{n+1}\geq a_n</span></td>
+</tr>
+<tr>
+<td>Nonincreasing</td>
+<td><span data-tex="a_{n+1}\leq a_n">a_{n+1}\leq a_n</span></td>
+</tr>
+<tr>
+<td>Constant</td>
+<td><span data-tex="a_{n+1}=a_n">a_{n+1}=a_n</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"Increasing: n²"}]],"data":["arr",["obj",{"n":1,"a":1}],["obj",{"n":2,"a":4}],["obj",{"n":3,"a":9}],["obj",{"n":4,"a":16}],["obj",{"n":5,"a":25}]]}]},[]]]],["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"Decreasing: 1/n"}]],"data":["arr",["obj",{"n":1,"a":1}],["obj",{"n":2,"a":0.5}],["obj",{"n":3,"a":0.3333}],["obj",{"n":4,"a":0.25}],["obj",{"n":5,"a":0.2}]]}]},[]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Worked example</h3>
+<p>Determine the monotonicity of:</p>
+<p><span data-tex="a_n=n^2-5n">a_n=n^2-5n</span></p>
+<p>Calculate the difference:</p>
+<p><span data-tex="a_{n+1}-a_n
+=(n+1)^2-5(n+1)-(n^2-5n)">a_{n+1}-a_n
+=(n+1)^2-5(n+1)-(n^2-5n)</span></p>
+<p><span data-tex="=2n-4">=2n-4</span></p>
+<p>The difference is negative for <span data-tex="n=1">n=1</span>, zero for <span data-tex="n=2">n=2</span>, and positive for <span data-tex="n\geq3">n\geq3</span>.</p>
+<p>Consequently, the sequence is not monotonic over its entire domain. It eventually becomes strictly increasing.</p>
+<h2>4. Arithmetic sequences [M]</h2>
+<p>An arithmetic sequence has a constant difference <span data-tex="d">d</span> between consecutive terms.</p>
+<p><span data-tex="\boxed{a_{n+1}=a_n+d}">\boxed{a_{n+1}=a_n+d}</span></p>
+<p>Its explicit formula is:</p>
+<p><span data-tex="\boxed{a_n=a_1+(n-1)d}">\boxed{a_n=a_1+(n-1)d}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Sequence laboratory / Laboratorium ciągów"]],["el","segmented-control",{"value":["var","seqType20"],"onChange":["var","setSeqType20"],"options":["arr",["obj",{"label":"Arithmetic","value":"arith"}],["obj",{"label":"Geometric","value":"geom"}]]},[]],["el","math",{"block":true,"value":["?",["===",["var","seqType20"],"arith"],["str","a_n=",["var","seqA20"],"+(n-1)","\\","cdot(",["var","seqD20"],")"],["str","a_n=",["var","seqA20"],"\\","cdot(",["var","seqQ20"],")^{n-1}"]]},[]],["el","svg",{"viewBox":"0 0 340 215","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":5}],["fn",["_","i"],["+",["var","seqMin20"],["/",["*",["-",["var","seqMax20"],["var","seqMin20"]],["var","i"]],4]]]],"map"],["fn",["y"],["el","fragment",{},[["el","line",{"x1":"38","x2":"315","y1":["-",180,["/",["*",155,["-",["var","y"],["var","seqMin20"]]],["-",["var","seqMax20"],["var","seqMin20"]]]],"y2":["-",180,["/",["*",155,["-",["var","y"],["var","seqMin20"]]],["-",["var","seqMax20"],["var","seqMin20"]]]],"stroke":"currentColor","opacity":".12"},[]],["el","text",{"x":"32","y":["-",184,["/",["*",155,["-",["var","y"],["var","seqMin20"]]],["-",["var","seqMax20"],["var","seqMin20"]]]],"textAnchor":"end","fontSize":"9","fill":"currentColor"},[["call",["var","Number"],["call",["get",["var","y"],"toFixed"],1]]]]]]]],["el","path",{"d":"M38 15 V180 H315","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["var","seqVals20"],"map"],["fn",["y","i"],["el","fragment",{},[["el","circle",{"cx":["+",50,["*",36,["var","i"]]],"cy":["-",180,["/",["*",155,["-",["var","y"],["var","seqMin20"]]],["-",["var","seqMax20"],["var","seqMin20"]]]],"r":"5","fill":"#0d9488"},[]],["el","text",{"x":["+",50,["*",36,["var","i"]]],"y":"198","fontSize":"11","fill":"currentColor","textAnchor":"middle"},[["+",["var","i"],1]]]]]]],["el","text",{"x":"315","y":"212","fontSize":"11","fill":"currentColor","textAnchor":"end"},["n"]]]],["el","row",{},[["el","label",{},["First term / Pierwszy wyraz"]],["el","spacer",{},[]],["el","text",{},[["var","seqA20"]]]]],["el","slider",{"min":["-",5],"max":10,"step":1,"value":["var","seqA20"],"onChange":["var","setSeqA20"]},[]],["?",["===",["var","seqType20"],"arith"],["el","fragment",{},[["el","row",{},[["el","label",{},["Common difference / Różnica"]],["el","spacer",{},[]],["el","text",{},[["var","seqD20"]]]]],["el","slider",{"min":["-",5],"max":5,"step":1,"value":["var","seqD20"],"onChange":["var","setSeqD20"]},[]]]],["el","fragment",{},[["el","row",{},[["el","label",{},["Common ratio / Iloraz"]],["el","spacer",{},[]],["el","text",{},[["var","seqQ20"]]]]],["el","slider",{"min":["-",2],"max":2,"step":0.25,"value":["var","seqQ20"],"onChange":["var","setSeqQ20"]},[]]]]],["el","row",{},[["el","caption",{},["Eighth term / Ósmy wyraz"]],["el","spacer",{},[]],["el","title",{"size":"lg"},[["call",["var","Number"],["call",["get",["get",["var","seqVals20"],7],"toFixed"],4]]]]]],["el","row",{},[["el","caption",{},["Sum of eight terms / Suma ośmiu wyrazów"]],["el","spacer",{},[]],["el","title",{"size":"lg"},[["call",["var","Number"],["call",["get",["call",["get",["var","seqVals20"],"reduce"],["fn",["a","b"],["+",["var","a"],["var","b"]]],0],"toFixed"],4]]]]]]]],"vars":[["seqA20",3,"setSeqA20"],["seqD20",2,"setSeqD20"],["seqQ20",1.5,"setSeqQ20"],["seqType20","arith","setSeqType20"],["seqVals20",["call",["get",["var","Array"],"from"],["obj",{"length":8}],["fn",["_","i"],["?",["===",["var","seqType20"],"arith"],["+",["var","seqA20"],["*",["var","i"],["var","seqD20"]]],["*",["var","seqA20"],["**",["var","seqQ20"],["var","i"]]]]]]],["seqMin20",["call",["get",["var","Math"],"min"],0,["spread",["var","seqVals20"]]]],["seqMax20",["call",["get",["var","Math"],"max"],1,["spread",["var","seqVals20"]]]]]}' data-widget-language="en"></figure>
+<p>Initial inputs: <span data-tex="a_1=3">a_1=3</span>, <span data-tex="d=2">d=2</span>, <span data-tex="n=8">n=8</span>.</p>
+<p><span data-tex="a_8=3+7\cdot2=17">a_8=3+7\cdot2=17</span></p>
+<p>The sum of the eight terms is 80.</p>
+<h3>Finding a sequence from two terms</h3>
+<p>Given:</p>
+<p><span data-tex="a_4=11,\qquad a_{10}=29">a_4=11,\qquad a_{10}=29</span></p>
+<p>Since six steps separate these terms:</p>
+<p><span data-tex="a_{10}-a_4=6d">a_{10}-a_4=6d</span></p>
+<p><span data-tex="18=6d">18=6d</span></p>
+<p><span data-tex="d=3">d=3</span></p>
+<p>Therefore:</p>
+<p><span data-tex="a_1=11-3\cdot3=2">a_1=11-3\cdot3=2</span></p>
+<p><span data-tex="\boxed{a_n=3n-1}">\boxed{a_n=3n-1}</span></p>
+<h2>5. Sum of an arithmetic sequence [M]</h2>
+<p>Consider:</p>
+<p><span data-tex="S_n=a_1+a_2+\ldots+a_n">S_n=a_1+a_2+\ldots+a_n</span></p>
+<p>Write the terms in reverse order and add corresponding pairs:</p>
+<p><span data-tex="2S_n=(a_1+a_n)+\ldots+(a_1+a_n)">2S_n=(a_1+a_n)+\ldots+(a_1+a_n)</span></p>
+<p>There are <span data-tex="n">n</span> identical pairs.</p>
+<p><span data-tex="\boxed{S_n=\frac{n(a_1+a_n)}2}">\boxed{S_n=\frac{n(a_1+a_n)}2}</span></p>
+<p>Equivalently:</p>
+<p><span data-tex="\boxed{S_n=\frac n2[2a_1+(n-1)d]}">\boxed{S_n=\frac n2[2a_1+(n-1)d]}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":6}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",23,["*",["var","i"],50]],"y":["-",140,["*",["+",["var","i"],1],16]],"width":"44","height":["*",["+",["var","i"],1],16],"fill":"#0d9488","fillOpacity":".65"},[]],["el","rect",{"x":["+",23,["*",["var","i"],50]],"y":"28","width":"44","height":["*",["-",6,["var","i"]],16],"fill":"#2563eb","fillOpacity":".35"},[]],["el","text",{"x":["+",45,["*",["var","i"],50]],"y":"157","fontSize":"11","fill":"currentColor","textAnchor":"middle"},[["+",["var","i"],1]]]]]]],["el","text",{"x":"170","y":"16","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Every paired column has height 7"]],["el","path",{"d":"M15 140 H325","stroke":"currentColor","opacity":".5"},[]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>This diagram represents:</p>
+<p><span data-tex="1+2+3+4+5+6=21">1+2+3+4+5+6=21</span></p>
+<p>Combining the sequence with its reverse produces six columns of height 7.</p>
+<h3>Example: sum of the first 100 natural numbers</h3>
+<p><span data-tex="S_{100}=\frac{100(1+100)}2">S_{100}=\frac{100(1+100)}2</span></p>
+<p><span data-tex="\boxed{S_{100}=5050}">\boxed{S_{100}=5050}</span></p>
+<h2>6. Geometric sequences [MF]</h2>
+<p>A geometric sequence has a constant multiplier <span data-tex="q">q</span>, called the common ratio.</p>
+<p><span data-tex="\boxed{a_{n+1}=qa_n}">\boxed{a_{n+1}=qa_n}</span></p>
+<p><span data-tex="\boxed{a_n=a_1q^{n-1}}">\boxed{a_n=a_1q^{n-1}}</span></p>
+<p>For <span data-tex="a_1=2">a_1=2</span> and <span data-tex="q=3">q=3</span>:</p>
+<p><span data-tex="2,\ 6,\ 18,\ 54,\ 162,\ldots">2,\ 6,\ 18,\ 54,\ 162,\ldots</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","xAxisLabel":"Term number","series":["arr",["obj",{"dataKey":"a","label":"Arithmetic: 2 + 2(n−1)"}],["obj",{"dataKey":"b","label":"Geometric: 2 · 2ⁿ⁻¹"}]],"data":["arr",["obj",{"n":1,"a":2,"b":2}],["obj",{"n":2,"a":4,"b":4}],["obj",{"n":3,"a":6,"b":8}],["obj",{"n":4,"a":8,"b":16}],["obj",{"n":5,"a":10,"b":32}],["obj",{"n":6,"a":12,"b":64}],["obj",{"n":7,"a":14,"b":128}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Arithmetic growth adds a constant quantity. Geometric growth multiplies by a constant factor.</p>
+<h3>Worked example</h3>
+<p>Given:</p>
+<p><span data-tex="a_2=6,\qquad a_5=162">a_2=6,\qquad a_5=162</span></p>
+<p><span data-tex="\frac{a_5}{a_2}=q^3">\frac{a_5}{a_2}=q^3</span></p>
+<p><span data-tex="q^3=27">q^3=27</span></p>
+<p><span data-tex="q=3">q=3</span></p>
+<p><span data-tex="a_1=\frac63=2">a_1=\frac63=2</span></p>
+<p>Thus:</p>
+<p><span data-tex="\boxed{a_n=2\cdot3^{n-1}}">\boxed{a_n=2\cdot3^{n-1}}</span></p>
+<h2>7. Behaviour of geometric sequences [M]</h2>
+<p>For <span data-tex="a_1&gt;0">a_1&gt;0</span>:</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["call",["get",["arr",["obj",{"q":1.5,"t":"Exponential growth"}],["obj",{"q":0.5,"t":"Decay towards zero"}],["obj",{"q":["-",0.5],"t":"Alternating convergence"}],["obj",{"q":["-",1.5],"t":"Alternating divergence"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 125","width":"100%"},[["el","path",{"d":"M15 62 H155 M15 5 V120","stroke":"currentColor","opacity":".4"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":7}],["fn",["_","i"],["**",["get",["var","p"],"q"],["var","i"]]]],"map"],["fn",["v","i"],["el","fragment",{},[["el","circle",{"cx":["+",25,["*",20,["var","i"]]],"cy":["-",62,["*",["var","v"],["?",["&gt;",["call",["get",["var","Math"],"abs"],["get",["var","p"],"q"]],1],4.7,48]]],"r":"3.5","fill":"#0d9488"},[]]]]]]]],["el","math",{"block":true,"value":["str","q=",["get",["var","p"],"q"]]},[]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Common ratio</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="q&gt;1">q&gt;1</span></td>
+<td>Increasing, unbounded</td>
+</tr>
+<tr>
+<td><span data-tex="q=1">q=1</span></td>
+<td>Constant</td>
+</tr>
+<tr>
+<td><span data-tex="0&lt;q&lt;1">0&lt;q&lt;1</span></td>
+<td>Decreasing towards zero</td>
+</tr>
+<tr>
+<td><span data-tex="q=0">q=0</span></td>
+<td>Zero after the first term</td>
+</tr>
+<tr>
+<td><span data-tex="-1&lt;q&lt;0">-1&lt;q&lt;0</span></td>
+<td>Alternates, converges to zero</td>
+</tr>
+<tr>
+<td><span data-tex="q=-1">q=-1</span></td>
+<td>Alternates with constant magnitude</td>
+</tr>
+<tr>
+<td><span data-tex="q&lt;-1">q&lt;-1</span></td>
+<td>Alternates with increasing magnitude</td>
+</tr>
+</tbody>
+</table>
+<p>For a negative first term, the directions of the increasing and decreasing cases are reversed.</p>
+<h2>8. Sum of a finite geometric sequence [M]</h2>
+<p>Write:</p>
+<p><span data-tex="S_n=a_1+a_1q+\ldots+a_1q^{n-1}">S_n=a_1+a_1q+\ldots+a_1q^{n-1}</span></p>
+<p>Multiply by <span data-tex="q">q</span>:</p>
+<p><span data-tex="qS_n=a_1q+a_1q^2+\ldots+a_1q^n">qS_n=a_1q+a_1q^2+\ldots+a_1q^n</span></p>
+<p>Subtract:</p>
+<p><span data-tex="S_n-qS_n=a_1-a_1q^n">S_n-qS_n=a_1-a_1q^n</span></p>
+<p>Therefore, for <span data-tex="q\neq1">q\neq1</span>:</p>
+<p><span data-tex="\boxed{S_n=a_1\frac{1-q^n}{1-q}}">\boxed{S_n=a_1\frac{1-q^n}{1-q}}</span></p>
+<p>For <span data-tex="q=1">q=1</span>:</p>
+<p><span data-tex="\boxed{S_n=na_1}">\boxed{S_n=na_1}</span></p>
+<p>Example:</p>
+<p><span data-tex="2+6+18+54+162">2+6+18+54+162</span></p>
+<p><span data-tex="S_5=2\frac{1-3^5}{1-3}">S_5=2\frac{1-3^5}{1-3}</span></p>
+<p><span data-tex="\boxed{S_5=242}">\boxed{S_5=242}</span></p>
+<h2>9. Arithmetic and geometric means [M]</h2>
+<p>Three consecutive arithmetic terms satisfy:</p>
+<p><span data-tex="\boxed{2b=a+c}">\boxed{2b=a+c}</span></p>
+<p>Three consecutive geometric terms satisfy:</p>
+<p><span data-tex="\boxed{b^2=ac}">\boxed{b^2=ac}</span></p>
+<p>For positive numbers <span data-tex="a,c">a,c</span>:</p>
+<p><span data-tex="A=\frac{a+c}{2}">A=\frac{a+c}{2}</span></p>
+<p><span data-tex="G=\sqrt{ac}">G=\sqrt{ac}</span></p>
+<p>The arithmetic–geometric mean inequality states:</p>
+<p><span data-tex="\boxed{\frac{a+c}{2}\geq\sqrt{ac}}">\boxed{\frac{a+c}{2}\geq\sqrt{ac}}</span></p>
+<p>Proof:</p>
+<p><span data-tex="(\sqrt a-\sqrt c)^2\geq0">(\sqrt a-\sqrt c)^2\geq0</span></p>
+<p><span data-tex="a+c-2\sqrt{ac}\geq0">a+c-2\sqrt{ac}\geq0</span></p>
+<p>Equality holds exactly when <span data-tex="a=c">a=c</span>.</p>
+<p>This inequality is useful in proofs and optimization.</p>
+<p>When working with geometric sequences containing zeros, <span data-tex="b^2=ac">b^2=ac</span> alone may not be sufficient. Verify that a common multiplier exists.</p>
+<h2>10. Limits and convergence [M]</h2>
+<p>A sequence converges to <span data-tex="L">L</span> if its terms eventually become arbitrarily close to <span data-tex="L">L</span>.</p>
+<p><span data-tex="\lim_{n\to\infty}a_n=L">\lim_{n\to\infty}a_n=L</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"aₙ = 2 + 4/n"}],["obj",{"dataKey":"l","label":"Limit = 2"}]],"data":["arr",["obj",{"n":1,"a":6,"l":2}],["obj",{"n":2,"a":4,"l":2}],["obj",{"n":3,"a":3.3333,"l":2}],["obj",{"n":4,"a":3,"l":2}],["obj",{"n":5,"a":2.8,"l":2}],["obj",{"n":6,"a":2.6667,"l":2}],["obj",{"n":7,"a":2.5714,"l":2}],["obj",{"n":8,"a":2.5,"l":2}],["obj",{"n":9,"a":2.4444,"l":2}],["obj",{"n":10,"a":2.4,"l":2}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>Important limits:</p>
+<p><span data-tex="\lim_{n\to\infty}\frac1n=0">\lim_{n\to\infty}\frac1n=0</span></p>
+<p><span data-tex="\lim_{n\to\infty}q^n=0
+\qquad (|q|&lt;1)">\lim_{n\to\infty}q^n=0
+\qquad (|q|&lt;1)</span></p>
+<h3>Rational expressions</h3>
+<p>Calculate:</p>
+<p><span data-tex="\lim_{n\to\infty}\frac{3n^2+2n-1}{2n^2+5}">\lim_{n\to\infty}\frac{3n^2+2n-1}{2n^2+5}</span></p>
+<p>Divide numerator and denominator by the highest power, <span data-tex="n^2">n^2</span>:</p>
+<p><span data-tex="=\lim_{n\to\infty}
+\frac{3+\frac2n-\frac1{n^2}}
+{2+\frac5{n^2}}">=\lim_{n\to\infty}
+\frac{3+\frac2n-\frac1{n^2}}
+{2+\frac5{n^2}}</span></p>
+<p>Consequently:</p>
+<p><span data-tex="\boxed{\frac32}">\boxed{\frac32}</span></p>
+<p>Formal limit calculations will continue in Lesson 21.</p>
+<h2>11. Infinite geometric series [M]</h2>
+<p>A series is the sum of the terms of a sequence.</p>
+<p>Consider:</p>
+<p><span data-tex="1+\frac12+\frac14+\frac18+\ldots">1+\frac12+\frac14+\frac18+\ldots</span></p>
+<p>The partial sums are:</p>
+<p><span data-tex="1,\ 1.5,\ 1.75,\ 1.875,\ldots">1,\ 1.5,\ 1.75,\ 1.875,\ldots</span></p>
+<p>They approach 2.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Infinite geometric series"]],["el","math",{"block":true,"value":["str","S_n=","\\","sum_{k=0}^{",["-",["var","seriesN20"],1],"}(",["var","seriesQ20"],")^k"]},[]],["el","svg",{"viewBox":"0 0 340 155","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","seriesN20"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",20,["*",300,["-",1,["**",["var","seriesQ20"],["var","i"]]]]],"y":"40","width":["*",["*",300,["-",1,["var","seriesQ20"]]],["**",["var","seriesQ20"],["var","i"]]],"height":"65","fill":["?",["===",["%",["var","i"],2],0],"#0d9488","#2563eb"],"fillOpacity":0.85,"stroke":"#ffffff","strokeWidth":".6"},[]]]]]],["el","rect",{"x":"20","y":"40","width":"300","height":"65","stroke":"currentColor","fill":"none"},[]],["el","text",{"x":"20","y":"128","fontSize":"12","fill":"currentColor"},["0"]],["el","text",{"x":"320","y":"128","fontSize":"12","textAnchor":"end","fill":"currentColor"},[["call",["get",["/",1,["-",1,["var","seriesQ20"]]],"toFixed"],3]]],["el","text",{"x":"170","y":"23","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["Total width = infinite sum"]]]],["el","row",{},[["el","label",{},["Number of terms n"]],["el","spacer",{},[]],["el","text",{},[["var","seriesN20"]]]]],["el","slider",{"min":1,"max":20,"step":1,"value":["var","seriesN20"],"onChange":["var","setSeriesN20"]},[]],["el","row",{},[["el","label",{},["Common ratio q"]],["el","spacer",{},[]],["el","text",{},[["var","seriesQ20"]]]]],["el","slider",{"min":0.1,"max":0.9,"step":0.1,"value":["var","seriesQ20"],"onChange":["var","setSeriesQ20"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Partial sum"]],["el","title",{"size":"lg"},[["call",["get",["var","seriesSum20"],"toFixed"],6]]]]],["el","grid-item",{},[["el","caption",{},["Infinite sum"]],["el","title",{"size":"lg"},[["call",["get",["/",1,["-",1,["var","seriesQ20"]]],"toFixed"],6]]]]],["el","grid-item",{},[["el","caption",{},["Remaining difference"]],["el","title",{"size":"lg"},[["call",["get",["/",["**",["var","seriesQ20"],["var","seriesN20"]],["-",1,["var","seriesQ20"]]],"toFixed"],6]]]]]]]]],"vars":[["seriesN20",5,"setSeriesN20"],["seriesQ20",0.5,"setSeriesQ20"],["seriesSum20",["/",["-",1,["**",["var","seriesQ20"],["var","seriesN20"]]],["-",1,["var","seriesQ20"]]]]]}' data-widget-language="en"></figure>
+<p>For a nonzero first term, an infinite geometric series converges exactly when:</p>
+<p><span data-tex="|q|&lt;1">|q|&lt;1</span></p>
+<p>Since <span data-tex="q^n\to0">q^n\to0</span>:</p>
+<p><span data-tex="\boxed{S_\infty=\frac{a_1}{1-q}}">\boxed{S_\infty=\frac{a_1}{1-q}}</span></p>
+<p>Initial laboratory example: <span data-tex="a_1=1,\ q=1/2,\ n=5">a_1=1,\ q=1/2,\ n=5</span>.</p>
+<p><span data-tex="S_5=1.9375">S_5=1.9375</span></p>
+<p><span data-tex="S_\infty=2">S_\infty=2</span></p>
+<p>The remaining difference is <span data-tex="0.0625">0.0625</span>.</p>
+<p>A convergent sequence does not necessarily have a convergent series. For example, the terms of the harmonic series <span data-tex="1/n">1/n</span> approach zero, but their infinite sum diverges.</p>
+<h2>12. Infinite series with negative ratios [M]</h2>
+<p>Consider:</p>
+<p><span data-tex="8-4+2-1+\frac12-\ldots">8-4+2-1+\frac12-\ldots</span></p>
+<p>Here:</p>
+<p><span data-tex="a_1=8,\qquad q=-\frac12">a_1=8,\qquad q=-\frac12</span></p>
+<p>Because <span data-tex="|q|&lt;1">|q|&lt;1</span>:</p>
+<p><span data-tex="S_\infty=\frac8{1-(-1/2)}">S_\infty=\frac8{1-(-1/2)}</span></p>
+<p><span data-tex="\boxed{S_\infty=\frac{16}{3}}">\boxed{S_\infty=\frac{16}{3}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"s","label":"Partial sum"}],["obj",{"dataKey":"l","label":"Limit"}]],"data":["arr",["obj",{"n":1,"s":8,"l":5.3333}],["obj",{"n":2,"s":4,"l":5.3333}],["obj",{"n":3,"s":6,"l":5.3333}],["obj",{"n":4,"s":5,"l":5.3333}],["obj",{"n":5,"s":5.5,"l":5.3333}],["obj",{"n":6,"s":5.25,"l":5.3333}],["obj",{"n":7,"s":5.375,"l":5.3333}],["obj",{"n":8,"s":5.3125,"l":5.3333}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>The partial sums alternate above and below the limiting value.</p>
+<h2>13. Recurring decimals [M]</h2>
+<p>A repeating decimal can be expressed as an infinite geometric series.</p>
+<p><span data-tex="0.272727\ldots
+=\frac{27}{100}+\frac{27}{10000}+\ldots">0.272727\ldots
+=\frac{27}{100}+\frac{27}{10000}+\ldots</span></p>
+<p>The first term is <span data-tex="27/100">27/100</span>, and the ratio is <span data-tex="1/100">1/100</span>.</p>
+<p><span data-tex="S=\frac{27/100}{1-1/100}">S=\frac{27/100}{1-1/100}</span></p>
+<p><span data-tex="\boxed{0.\overline{27}=\frac3{11}}">\boxed{0.\overline{27}=\frac3{11}}</span></p>
+<p>Similarly:</p>
+<p><span data-tex="0.999\ldots=\frac{0.9}{1-0.1}=1">0.999\ldots=\frac{0.9}{1-0.1}=1</span></p>
+<p>These are exact equalities, not approximations.</p>
+<h2>14. Mathematical induction [M/ADV]</h2>
+<p>Mathematical induction proves statements for all natural numbers by establishing two steps.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 145","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":7}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",18,["*",["var","i"],47]],"y":"25","width":"20","height":"85","rx":"2","transform":["str","rotate(",["?",["===",["var","i"],0],32,["?",["===",["var","i"],1],17,0]]," ",["+",28,["*",["var","i"],47]]," 110)"],"fill":["?",["===",["var","i"],0],"#2563eb","#0d9488"],"fillOpacity":".5","stroke":"currentColor","strokeWidth":".8"},[]],["el","text",{"x":["+",28,["*",["var","i"],47]],"y":"130","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["+",["var","i"],1]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Base case: prove the statement for the initial value.</p>
+<p>Inductive step: assume the statement holds for <span data-tex="n=k">n=k</span>, then prove it for <span data-tex="n=k+1">n=k+1</span>.</p>
+<h3>Proof of the sum of odd numbers</h3>
+<p>Prove:</p>
+<p><span data-tex="1+3+5+\ldots+(2n-1)=n^2">1+3+5+\ldots+(2n-1)=n^2</span></p>
+<p>Base case:</p>
+<p><span data-tex="1=1^2">1=1^2</span></p>
+<p>Assume:</p>
+<p><span data-tex="1+3+\ldots+(2k-1)=k^2">1+3+\ldots+(2k-1)=k^2</span></p>
+<p>Add the next odd number:</p>
+<p><span data-tex="k^2+(2k+1)">k^2+(2k+1)</span></p>
+<p><span data-tex="=k^2+2k+1=(k+1)^2">=k^2+2k+1=(k+1)^2</span></p>
+<p>Therefore, by induction, the identity holds for every positive integer <span data-tex="n">n</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 180","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":5}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":5}],["fn",["_","j"],["var","j"]]],"map"],["fn",["j"],["el","fragment",{},[["el","rect",{"x":["+",87,["*",["var","j"],30]],"y":["+",10,["*",["var","i"],30]],"width":"28","height":"28","rx":"2","fill":["get",["arr","#64748b","#2563eb","#0d9488","#d97706","#a78bfa"],["call",["get",["var","Math"],"max"],["var","i"],["var","j"]]],"fillOpacity":".7"},[]]]]]]]]]],["el","text",{"x":"161","y":"177","textAnchor":"middle","fontSize":"13","fill":"currentColor"},["1 + 3 + 5 + 7 + 9 = 25 = 5²"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The successive odd numbers construct increasingly large squares.</p>
+<h2>15. Compound growth and investments [M]</h2>
+<p>If capital grows by a fixed rate <span data-tex="r">r</span> during each period:</p>
+<p><span data-tex="\boxed{K_n=K_0(1+r)^n}">\boxed{K_n=K_0(1+r)^n}</span></p>
+<p>For an initial 10,000 PLN and a hypothetical annual growth rate of 8%:</p>
+<p><span data-tex="K_{10}=10000(1.08)^{10}">K_{10}=10000(1.08)^{10}</span></p>
+<p><span data-tex="K_{10}\approx21589.25\text{ PLN}">K_{10}\approx21589.25\text{ PLN}</span></p>
+<p>If an additional fixed amount <span data-tex="C">C</span> is invested at the end of each period:</p>
+<p><span data-tex="K_n=K_0q^n+C(1+q+\ldots+q^{n-1})">K_n=K_0q^n+C(1+q+\ldots+q^{n-1})</span></p>
+<p>For <span data-tex="q=1+r\neq1">q=1+r\neq1</span>:</p>
+<p><span data-tex="\boxed{K_n=K_0q^n+C\frac{q^n-1}{q-1}}">\boxed{K_n=K_0q^n+C\frac{q^n-1}{q-1}}</span></p>
+<p>This combines exponential growth with a finite geometric series. Real investment returns are variable and subject to risk, fees, taxes and inflation.</p>
+<h2>16. Radioactive decay and population growth [MF/BC]</h2>
+<p>Radioactive decay observed at intervals of one half-life forms a geometric sequence.</p>
+<p><span data-tex="N_n=N_0\left(\frac12\right)^n">N_n=N_0\left(\frac12\right)^n</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"n","xAxisLabel":"Elapsed half-lives","series":["arr",["obj",{"dataKey":"a","label":"Remaining radioactive nuclei (%)"}]],"data":["arr",["obj",{"n":"0","a":100}],["obj",{"n":"1","a":50}],["obj",{"n":"2","a":25}],["obj",{"n":"3","a":12.5}],["obj",{"n":"4","a":6.25}],["obj",{"n":"5","a":3.125}],["obj",{"n":"6","a":1.5625}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>The expected number of radioactive nuclei decreases by a factor of two after each half-life.</p>
+<p>Conversely, an ideal population that doubles each generation satisfies:</p>
+<p><span data-tex="N_n=N_0\,2^n">N_n=N_0\,2^n</span></p>
+<p>Real populations eventually encounter constraints involving nutrients, space, competition and other factors. Unlimited exponential growth is an idealization.</p>
+<h2>17. Bouncing balls and geometric series [MF]</h2>
+<p>A ball is dropped from height <span data-tex="H">H</span>. After each impact, its rebound height is a fixed fraction <span data-tex="q">q</span> of the preceding maximum height, where <span data-tex="0&lt;q&lt;1">0&lt;q&lt;1</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["el","path",{"d":"M15 140 H325","stroke":"currentColor","opacity":".6","strokeWidth":"2"},[]],["el","path",{"d":"M25 25 Q55 25 65 140 Q95 10 125 140 Q146 55 170 140 Q186 85 202 140 Q213 105 225 140 Q234 116 242 140 Q249 125 256 140","stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M25 25 H9 V140 H25","stroke":"#2563eb","fill":"none"},[]],["el","text",{"x":"4","y":"78","fill":"#2563eb","fontSize":"11"},["H"]],["el","text",{"x":"95","y":"68","fontSize":"12","fill":"currentColor","textAnchor":"middle"},["qH"]],["el","text",{"x":"147","y":"91","fontSize":"12","fill":"currentColor","textAnchor":"middle"},["q²H"]],["el","text",{"x":"187","y":"115","fontSize":"11","fill":"currentColor"},["q³H"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Total vertical distance:</p>
+<p><span data-tex="D=H+2Hq+2Hq^2+\ldots">D=H+2Hq+2Hq^2+\ldots</span></p>
+<p>The initial fall occurs once, while every rebound height is traversed twice.</p>
+<p><span data-tex="D=H+\frac{2Hq}{1-q}">D=H+\frac{2Hq}{1-q}</span></p>
+<p><span data-tex="\boxed{D=H\frac{1+q}{1-q}}">\boxed{D=H\frac{1+q}{1-q}}</span></p>
+<p>For <span data-tex="H=10">H=10</span> m and <span data-tex="q=0.6">q=0.6</span>:</p>
+<p><span data-tex="D=10\frac{1.6}{0.4}">D=10\frac{1.6}{0.4}</span></p>
+<p><span data-tex="\boxed{D=40\text{ m}}">\boxed{D=40\text{ m}}</span></p>
+<p>An ideal infinite number of increasingly small bounces can correspond to a finite total distance.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 20/33: Ciągi liczbowe i szeregi</h1>
+<p>Ciągi opisują zmiany wielkości w kolejnych dyskretnych krokach, natomiast szeregi opisują sumowanie wyrazów tych ciągów.</p>
+<p>Znajdują zastosowanie w matematyce, fizyce, informatyce, finansach oraz modelowaniu procesów biologicznych.</p>
+<h2>1. Definicja ciągu [M]</h2>
+<p>Ciąg liczbowy jest funkcją określoną na kolejnych liczbach naturalnych.</p>
+<p><span data-tex="a:\mathbb N_+\to\mathbb R">a:\mathbb N_+\to\mathbb R</span></p>
+<p>Kolejne wyrazy zapisujemy jako:</p>
+<p><span data-tex="a_1,a_2,a_3,\ldots,a_n,\ldots">a_1,a_2,a_3,\ldots,a_n,\ldots</span></p>
+<p>Przykład:</p>
+<p><span data-tex="a_n=2n+1">a_n=2n+1</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","xAxisLabel":"Numer wyrazu n","series":["arr",["obj",{"dataKey":"a","label":"aₙ = 2n + 1"}]],"data":["arr",["obj",{"n":1,"a":3}],["obj",{"n":2,"a":5}],["obj",{"n":3,"a":7}],["obj",{"n":4,"a":9}],["obj",{"n":5,"a":11}],["obj",{"n":6,"a":13}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Pierwsze wyrazy wynoszą:</p>
+<p><span data-tex="3,\ 5,\ 7,\ 9,\ 11,\ 13">3,\ 5,\ 7,\ 9,\ 11,\ 13</span></p>
+<p>Wykres ciągu składa się z oddzielnych punktów, ponieważ jego argumenty są dyskretne.</p>
+<h2>2. Wzór ogólny i rekurencyjny [M]</h2>
+<p>Wzór ogólny pozwala bezpośrednio obliczyć dowolny wyraz:</p>
+<p><span data-tex="a_n=3n-2">a_n=3n-2</span></p>
+<p>Wzór rekurencyjny określa następny wyraz na podstawie wcześniejszych wyrazów:</p>
+<p><span data-tex="a_1=1">a_1=1</span></p>
+<p><span data-tex="a_{n+1}=a_n+3">a_{n+1}=a_n+3</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 110","width":"100%"},[["call",["get",["arr",1,4,7,10,13],"map"],["fn",["n","i"],["el","fragment",{},[["el","rect",{"x":["+",10,["*",["var","i"],67]],"y":"35","width":"52","height":"45","rx":"5","fill":"#0d9488","fillOpacity":".08","stroke":"#0d9488"},[]],["el","text",{"x":["+",36,["*",["var","i"],67]],"y":"63","textAnchor":"middle","fontSize":"18","fill":"currentColor"},[["var","n"]]],["el","text",{"x":["+",36,["*",["var","i"],67]],"y":"99","textAnchor":"middle","fontSize":"12","fill":"currentColor"},["a",["+",["var","i"],1]]],["?",["&lt;",["var","i"],4],["el","fragment",{},[["el","path",{"d":["str","M",["+",36,["*",["var","i"],67]]," 35 V22 H",["+",103,["*",["var","i"],67]]," V35"],"stroke":"#64748b","fill":"none"},[]],["el","text",{"x":["+",69.5,["*",["var","i"],67]],"y":"15","fontSize":"11","fill":"currentColor","textAnchor":"middle"},["+3"]]]],null]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Oba wzory opisują ten sam ciąg.</p>
+<p>Rekurencja jest szczególnie istotna w informatyce, algorytmach oraz symulacjach matematycznych.</p>
+<h2>3. Monotoniczność ciągów [M]</h2>
+<table>
+<thead>
+<tr>
+<th>Rodzaj ciągu</th>
+<th>Warunek dla każdego <span data-tex="n">n</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rosnący</td>
+<td><span data-tex="a_{n+1}&gt;a_n">a_{n+1}&gt;a_n</span></td>
+</tr>
+<tr>
+<td>Malejący</td>
+<td><span data-tex="a_{n+1}&lt;a_n">a_{n+1}&lt;a_n</span></td>
+</tr>
+<tr>
+<td>Niemalejący</td>
+<td><span data-tex="a_{n+1}\geq a_n">a_{n+1}\geq a_n</span></td>
+</tr>
+<tr>
+<td>Nierosnący</td>
+<td><span data-tex="a_{n+1}\leq a_n">a_{n+1}\leq a_n</span></td>
+</tr>
+<tr>
+<td>Stały</td>
+<td><span data-tex="a_{n+1}=a_n">a_{n+1}=a_n</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"Rosnący: n²"}]],"data":["arr",["obj",{"n":1,"a":1}],["obj",{"n":2,"a":4}],["obj",{"n":3,"a":9}],["obj",{"n":4,"a":16}],["obj",{"n":5,"a":25}]]}]},[]]]],["el","grid-item",{},[["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"Malejący: 1/n"}]],"data":["arr",["obj",{"n":1,"a":1}],["obj",{"n":2,"a":0.5}],["obj",{"n":3,"a":0.3333}],["obj",{"n":4,"a":0.25}],["obj",{"n":5,"a":0.2}]]}]},[]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<h3>Przykład</h3>
+<p><span data-tex="a_n=n^2-5n">a_n=n^2-5n</span></p>
+<p>Badamy znak różnicy kolejnych wyrazów:</p>
+<p><span data-tex="a_{n+1}-a_n=2n-4">a_{n+1}-a_n=2n-4</span></p>
+<p>Dla <span data-tex="n=1">n=1</span> różnica jest ujemna, dla <span data-tex="n=2">n=2</span> wynosi zero, natomiast dla <span data-tex="n\geq3">n\geq3</span> jest dodatnia.</p>
+<p>Ciąg nie jest monotoniczny w całej dziedzinie. Od trzeciego wyrazu jest rosnący.</p>
+<h2>4. Ciąg arytmetyczny [M]</h2>
+<p>Ciąg arytmetyczny posiada stałą różnicę między kolejnymi wyrazami.</p>
+<p>Różnicę oznaczamy najczęściej przez <span data-tex="r">r</span>, a w angielskiej notacji przez <span data-tex="d">d</span>.</p>
+<p><span data-tex="\boxed{a_{n+1}=a_n+r}">\boxed{a_{n+1}=a_n+r}</span></p>
+<p><span data-tex="\boxed{a_n=a_1+(n-1)r}">\boxed{a_n=a_1+(n-1)r}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interaktywny ciąg arytmetyczny"]],["el","math",{"block":true,"value":["str","a_n=",["var","seqA20"],"+(n-1)","\\","cdot(",["var","seqD20"],")"]},[]],["el","row",{},[["el","label",{},["Pierwszy wyraz"]],["el","spacer",{},[]],["el","text",{},[["var","seqA20"]]]]],["el","slider",{"min":["-",5],"max":10,"step":1,"value":["var","seqA20"],"onChange":["var","setSeqA20"]},[]],["el","row",{},[["el","label",{},["Różnica ciągu"]],["el","spacer",{},[]],["el","text",{},[["var","seqD20"]]]]],["el","slider",{"min":["-",5],"max":5,"step":1,"value":["var","seqD20"],"onChange":["var","setSeqD20"]},[]],["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":8}],["fn",["_","i"],["+",["var","seqA20"],["*",["var","i"],["var","seqD20"]]]]],"map"],["fn",["y","i"],["el","fragment",{},[["el","circle",{"cx":["+",35,["*",39,["var","i"]]],"cy":["-",85,["*",["var","y"],1.7]],"r":"5","fill":"#0d9488"},[]],["el","text",{"x":["+",35,["*",39,["var","i"]]],"y":"160","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["+",["var","i"],1]]],["el","text",{"x":["+",35,["*",39,["var","i"]]],"y":["-",73,["*",["var","y"],1.7]],"fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["var","y"]]]]]]],["el","path",{"d":"M20 85 H325","stroke":"currentColor","opacity":".3"},[]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Ósmy wyraz"]],["el","title",{"size":"lg"},[["+",["var","seqA20"],["*",7,["var","seqD20"]]]]]]],["el","grid-item",{},[["el","caption",{},["Suma ośmiu wyrazów"]],["el","title",{"size":"lg"},[["*",4,["+",["*",2,["var","seqA20"]],["*",7,["var","seqD20"]]]]]]]]]]]],"vars":[["seqA20",3,"setSeqA20"],["seqD20",2,"setSeqD20"]]}' data-widget-language="pl"></figure>
+<h3>Przykład</h3>
+<p>Dane:</p>
+<p><span data-tex="a_4=11,\qquad a_{10}=29">a_4=11,\qquad a_{10}=29</span></p>
+<p><span data-tex="a_{10}-a_4=6r">a_{10}-a_4=6r</span></p>
+<p><span data-tex="r=3">r=3</span></p>
+<p><span data-tex="a_1=11-3\cdot3=2">a_1=11-3\cdot3=2</span></p>
+<p>Wzór ogólny:</p>
+<p><span data-tex="\boxed{a_n=3n-1}">\boxed{a_n=3n-1}</span></p>
+<h2>5. Suma wyrazów ciągu arytmetycznego [M]</h2>
+<p><span data-tex="\boxed{S_n=\frac{n(a_1+a_n)}2}">\boxed{S_n=\frac{n(a_1+a_n)}2}</span></p>
+<p>Równoważnie:</p>
+<p><span data-tex="\boxed{S_n=\frac n2[2a_1+(n-1)r]}">\boxed{S_n=\frac n2[2a_1+(n-1)r]}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":6}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",23,["*",["var","i"],50]],"y":["-",140,["*",["+",["var","i"],1],16]],"width":"44","height":["*",["+",["var","i"],1],16],"fill":"#0d9488","fillOpacity":".65"},[]],["el","rect",{"x":["+",23,["*",["var","i"],50]],"y":"28","width":"44","height":["*",["-",6,["var","i"]],16],"fill":"#2563eb","fillOpacity":".35"},[]],["el","text",{"x":["+",45,["*",["var","i"],50]],"y":"157","fontSize":"11","fill":"currentColor","textAnchor":"middle"},[["+",["var","i"],1]]]]]]],["el","text",{"x":"170","y":"16","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["Każda połączona kolumna ma wysokość 7"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Zapisując ciąg w dwóch przeciwnych kolejnościach i dodając odpowiadające sobie wyrazy, otrzymujemy <span data-tex="n">n</span> sum równych <span data-tex="a_1+a_n">a_1+a_n</span>.</p>
+<p>Stąd:</p>
+<p><span data-tex="2S_n=n(a_1+a_n)">2S_n=n(a_1+a_n)</span></p>
+<p>Przykładowo suma pierwszych stu dodatnich liczb naturalnych wynosi:</p>
+<p><span data-tex="S_{100}=\frac{100(1+100)}2
+=\boxed{5050}">S_{100}=\frac{100(1+100)}2
+=\boxed{5050}</span></p>
+<h2>6. Ciąg geometryczny [MF]</h2>
+<p>Każdy kolejny wyraz ciągu geometrycznego powstaje przez pomnożenie poprzedniego przez stałą liczbę <span data-tex="q">q</span>.</p>
+<p><span data-tex="\boxed{a_{n+1}=qa_n}">\boxed{a_{n+1}=qa_n}</span></p>
+<p><span data-tex="\boxed{a_n=a_1q^{n-1}}">\boxed{a_n=a_1q^{n-1}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"Ciąg arytmetyczny"}],["obj",{"dataKey":"b","label":"Ciąg geometryczny"}]],"data":["arr",["obj",{"n":1,"a":2,"b":2}],["obj",{"n":2,"a":4,"b":4}],["obj",{"n":3,"a":6,"b":8}],["obj",{"n":4,"a":8,"b":16}],["obj",{"n":5,"a":10,"b":32}],["obj",{"n":6,"a":12,"b":64}],["obj",{"n":7,"a":14,"b":128}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Ciąg arytmetyczny opisuje zmianę addytywną, a geometryczny zmianę multiplikatywną.</p>
+<p>Przykład:</p>
+<p><span data-tex="a_2=6,\qquad a_5=162">a_2=6,\qquad a_5=162</span></p>
+<p><span data-tex="q^3=\frac{162}{6}=27">q^3=\frac{162}{6}=27</span></p>
+<p><span data-tex="q=3,\qquad a_1=2">q=3,\qquad a_1=2</span></p>
+<p><span data-tex="\boxed{a_n=2\cdot3^{n-1}}">\boxed{a_n=2\cdot3^{n-1}}</span></p>
+<h2>7. Własności ciągów geometrycznych [M]</h2>
+<p>Dla dodatniego pierwszego wyrazu:</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["call",["get",["arr",["obj",{"q":1.5,"t":"Rosnący"}],["obj",{"q":0.5,"t":"Malejący do zera"}],["obj",{"q":["-",0.5],"t":"Naprzemienny zbieżny"}],["obj",{"q":["-",1.5],"t":"Naprzemienny rozbieżny"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 160 125","width":"100%"},[["el","path",{"d":"M15 62 H155 M15 5 V120","stroke":"currentColor","opacity":".4"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":7}],["fn",["_","i"],["**",["get",["var","p"],"q"],["var","i"]]]],"map"],["fn",["v","i"],["el","fragment",{},[["el","circle",{"cx":["+",25,["*",20,["var","i"]]],"cy":["-",62,["*",["var","v"],["?",["&gt;",["call",["get",["var","Math"],"abs"],["get",["var","p"],"q"]],1],4.7,48]]],"r":"3.5","fill":"#0d9488"},[]]]]]]]],["el","math",{"block":true,"value":["str","q=",["get",["var","p"],"q"]]},[]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"t"]]]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th>Iloraz</th>
+<th>Własności</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="q&gt;1">q&gt;1</span></td>
+<td>Rosnący</td>
+</tr>
+<tr>
+<td><span data-tex="q=1">q=1</span></td>
+<td>Stały</td>
+</tr>
+<tr>
+<td><span data-tex="0&lt;q&lt;1">0&lt;q&lt;1</span></td>
+<td>Malejący do zera</td>
+</tr>
+<tr>
+<td><span data-tex="q=0">q=0</span></td>
+<td>Wszystkie wyrazy poza pierwszym są zerami</td>
+</tr>
+<tr>
+<td><span data-tex="-1&lt;q&lt;0">-1&lt;q&lt;0</span></td>
+<td>Naprzemienny, zbieżny do zera</td>
+</tr>
+<tr>
+<td><span data-tex="q=-1">q=-1</span></td>
+<td>Naprzemienny, niezbieżny</td>
+</tr>
+<tr>
+<td><span data-tex="q&lt;-1">q&lt;-1</span></td>
+<td>Naprzemienny, nieograniczony</td>
+</tr>
+</tbody>
+</table>
+<p>Dla ujemnego pierwszego wyrazu odpowiednie własności monotoniczności ulegają odwróceniu.</p>
+<h2>8. Suma skończonego ciągu geometrycznego [M]</h2>
+<p><span data-tex="S_n=a_1+a_1q+\ldots+a_1q^{n-1}">S_n=a_1+a_1q+\ldots+a_1q^{n-1}</span></p>
+<p>Mnożymy przez <span data-tex="q">q</span>, a następnie odejmujemy równania stronami:</p>
+<p><span data-tex="S_n-qS_n=a_1-a_1q^n">S_n-qS_n=a_1-a_1q^n</span></p>
+<p>Dla <span data-tex="q\neq1">q\neq1</span>:</p>
+<p><span data-tex="\boxed{S_n=a_1\frac{1-q^n}{1-q}}">\boxed{S_n=a_1\frac{1-q^n}{1-q}}</span></p>
+<p>Dla <span data-tex="q=1">q=1</span>:</p>
+<p><span data-tex="S_n=na_1">S_n=na_1</span></p>
+<p>Przykład:</p>
+<p><span data-tex="2+6+18+54+162">2+6+18+54+162</span></p>
+<p><span data-tex="S_5=2\frac{1-3^5}{1-3}
+=\boxed{242}">S_5=2\frac{1-3^5}{1-3}
+=\boxed{242}</span></p>
+<h2>9. Średnia arytmetyczna i geometryczna [M]</h2>
+<p>Dla trzech kolejnych wyrazów ciągu arytmetycznego:</p>
+<p><span data-tex="\boxed{2b=a+c}">\boxed{2b=a+c}</span></p>
+<p>Dla trzech kolejnych wyrazów ciągu geometrycznego:</p>
+<p><span data-tex="\boxed{b^2=ac}">\boxed{b^2=ac}</span></p>
+<p>Dla dodatnich liczb:</p>
+<p><span data-tex="\boxed{\frac{a+c}{2}\geq\sqrt{ac}}">\boxed{\frac{a+c}{2}\geq\sqrt{ac}}</span></p>
+<p>Dowód:</p>
+<p><span data-tex="(\sqrt a-\sqrt c)^2\geq0">(\sqrt a-\sqrt c)^2\geq0</span></p>
+<p><span data-tex="a+c\geq2\sqrt{ac}">a+c\geq2\sqrt{ac}</span></p>
+<p>Równość zachodzi wtedy i tylko wtedy, gdy <span data-tex="a=c">a=c</span>.</p>
+<p>W przypadku występowania zer należy dodatkowo sprawdzić istnienie wspólnego ilorazu ciągu geometrycznego.</p>
+<h2>10. Granice ciągów [M]</h2>
+<p>Ciąg jest zbieżny do liczby <span data-tex="L">L</span>, jeżeli jego wyrazy mogą znaleźć się dowolnie blisko tej liczby i od pewnego miejsca pozostają w jej dowolnie małym otoczeniu.</p>
+<p><span data-tex="\lim_{n\to\infty}a_n=L">\lim_{n\to\infty}a_n=L</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"a","label":"aₙ = 2 + 4/n"}],["obj",{"dataKey":"l","label":"Granica = 2"}]],"data":["arr",["obj",{"n":1,"a":6,"l":2}],["obj",{"n":2,"a":4,"l":2}],["obj",{"n":3,"a":3.3333,"l":2}],["obj",{"n":4,"a":3,"l":2}],["obj",{"n":5,"a":2.8,"l":2}],["obj",{"n":6,"a":2.6667,"l":2}],["obj",{"n":7,"a":2.5714,"l":2}],["obj",{"n":8,"a":2.5,"l":2}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Podstawowe granice:</p>
+<p><span data-tex="\lim_{n\to\infty}\frac1n=0">\lim_{n\to\infty}\frac1n=0</span></p>
+<p><span data-tex="\lim_{n\to\infty}q^n=0,\qquad |q|&lt;1">\lim_{n\to\infty}q^n=0,\qquad |q|&lt;1</span></p>
+<p>Przykład:</p>
+<p><span data-tex="\lim_{n\to\infty}\frac{3n^2+2n-1}{2n^2+5}">\lim_{n\to\infty}\frac{3n^2+2n-1}{2n^2+5}</span></p>
+<p>Dzielimy licznik oraz mianownik przez <span data-tex="n^2">n^2</span>:</p>
+<p><span data-tex="\lim_{n\to\infty}
+\frac{3+\frac2n-\frac1{n^2}}
+{2+\frac5{n^2}}
+=\boxed{\frac32}">\lim_{n\to\infty}
+\frac{3+\frac2n-\frac1{n^2}}
+{2+\frac5{n^2}}
+=\boxed{\frac32}</span></p>
+<h2>11. Nieskończony szereg geometryczny [M]</h2>
+<p>Rozważmy sumę:</p>
+<p><span data-tex="1+\frac12+\frac14+\frac18+\ldots">1+\frac12+\frac14+\frac18+\ldots</span></p>
+<p>Jej sumy częściowe wynoszą:</p>
+<p><span data-tex="1,\ 1{,}5,\ 1{,}75,\ 1{,}875,\ldots">1,\ 1{,}5,\ 1{,}75,\ 1{,}875,\ldots</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 125","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":6}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","rect",{"x":["+",20,["*",300,["-",1,["**",0.5,["var","i"]]]]],"y":"25","width":["*",150,["**",0.5,["var","i"]]],"height":"65","fill":["?",["===",["%",["var","i"],2],0],"#0d9488","#2563eb"],"stroke":"#ffffff","strokeWidth":".8"},[]]]]]],["el","rect",{"x":"20","y":"25","width":"300","height":"65","fill":"none","stroke":"currentColor"},[]],["el","text",{"x":"95","y":"61","fill":"white","textAnchor":"middle","fontSize":"16"},["1"]],["el","text",{"x":"207.5","y":"61","fill":"white","textAnchor":"middle","fontSize":"14"},["½"]],["el","text",{"x":"263.75","y":"61","fill":"white","textAnchor":"middle","fontSize":"11"},["¼"]],["el","text",{"x":"20","y":"109","fontSize":"12","fill":"currentColor"},["0"]],["el","text",{"x":"320","y":"109","fontSize":"12","textAnchor":"end","fill":"currentColor"},["2"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Dla niezerowego pierwszego wyrazu warunkiem zbieżności szeregu geometrycznego jest:</p>
+<p><span data-tex="|q|&lt;1">|q|&lt;1</span></p>
+<p>Ponieważ <span data-tex="q^n\to0">q^n\to0</span>, otrzymujemy:</p>
+<p><span data-tex="\boxed{S_\infty=\frac{a_1}{1-q}}">\boxed{S_\infty=\frac{a_1}{1-q}}</span></p>
+<p>W naszym przykładzie:</p>
+<p><span data-tex="S_\infty=\frac1{1-\frac12}
+=\boxed{2}">S_\infty=\frac1{1-\frac12}
+=\boxed{2}</span></p>
+<p>Należy rozróżniać zbieżność ciągu od zbieżności szeregu. Zbieżność wyrazów do zera jest warunkiem koniecznym, lecz niewystarczającym do istnienia skończonej sumy szeregu.</p>
+<h2>12. Szereg geometryczny o ujemnym ilorazie [M]</h2>
+<p><span data-tex="8-4+2-1+\frac12-\ldots">8-4+2-1+\frac12-\ldots</span></p>
+<p><span data-tex="a_1=8,\qquad q=-\frac12">a_1=8,\qquad q=-\frac12</span></p>
+<p>Ponieważ wartość bezwzględna ilorazu jest mniejsza od jedności:</p>
+<p><span data-tex="S_\infty=\frac8{1+\frac12}">S_\infty=\frac8{1+\frac12}</span></p>
+<p><span data-tex="\boxed{S_\infty=\frac{16}{3}}">\boxed{S_\infty=\frac{16}{3}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"scatter","xKey":"n","series":["arr",["obj",{"dataKey":"s","label":"Suma częściowa"}],["obj",{"dataKey":"l","label":"Granica"}]],"data":["arr",["obj",{"n":1,"s":8,"l":5.3333}],["obj",{"n":2,"s":4,"l":5.3333}],["obj",{"n":3,"s":6,"l":5.3333}],["obj",{"n":4,"s":5,"l":5.3333}],["obj",{"n":5,"s":5.5,"l":5.3333}],["obj",{"n":6,"s":5.25,"l":5.3333}],["obj",{"n":7,"s":5.375,"l":5.3333}],["obj",{"n":8,"s":5.3125,"l":5.3333}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Sumy częściowe znajdują się naprzemiennie powyżej i poniżej granicy.</p>
+<h2>13. Ułamki dziesiętne okresowe [M]</h2>
+<p><span data-tex="0{,}272727\ldots
+=\frac{27}{100}+\frac{27}{10000}+\ldots">0{,}272727\ldots
+=\frac{27}{100}+\frac{27}{10000}+\ldots</span></p>
+<p><span data-tex="a_1=\frac{27}{100},\qquad q=\frac1{100}">a_1=\frac{27}{100},\qquad q=\frac1{100}</span></p>
+<p><span data-tex="S=\frac{27/100}{1-1/100}">S=\frac{27/100}{1-1/100}</span></p>
+<p><span data-tex="\boxed{0{,}\overline{27}=\frac3{11}}">\boxed{0{,}\overline{27}=\frac3{11}}</span></p>
+<p>Analogicznie:</p>
+<p><span data-tex="0{,}999\ldots=\frac{0{,}9}{1-0{,}1}=1">0{,}999\ldots=\frac{0{,}9}{1-0{,}1}=1</span></p>
+<p>Są to dokładne równości.</p>
+<h2>14. Indukcja matematyczna [M/ADV]</h2>
+<p>Dowód indukcyjny składa się z dwóch etapów: sprawdzenia przypadku początkowego oraz wykazania, że prawdziwość twierdzenia dla <span data-tex="n=k">n=k</span> pociąga za sobą jego prawdziwość dla <span data-tex="n=k+1">n=k+1</span>.</p>
+<p>Udowodnijmy:</p>
+<p><span data-tex="1+3+\ldots+(2n-1)=n^2">1+3+\ldots+(2n-1)=n^2</span></p>
+<p>Dla <span data-tex="n=1">n=1</span>:</p>
+<p><span data-tex="1=1^2">1=1^2</span></p>
+<p>Zakładamy prawdziwość dla <span data-tex="n=k">n=k</span>:</p>
+<p><span data-tex="1+3+\ldots+(2k-1)=k^2">1+3+\ldots+(2k-1)=k^2</span></p>
+<p>Dodajemy następny wyraz:</p>
+<p><span data-tex="k^2+(2k+1)=(k+1)^2">k^2+(2k+1)=(k+1)^2</span></p>
+<p>Zatem wzór jest prawdziwy dla każdej dodatniej liczby naturalnej.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 180","width":"100%"},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":5}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":5}],["fn",["_","j"],["var","j"]]],"map"],["fn",["j"],["el","fragment",{},[["el","rect",{"x":["+",87,["*",["var","j"],30]],"y":["+",10,["*",["var","i"],30]],"width":"28","height":"28","rx":"2","fill":["get",["arr","#64748b","#2563eb","#0d9488","#d97706","#a78bfa"],["call",["get",["var","Math"],"max"],["var","i"],["var","j"]]],"fillOpacity":".7"},[]]]]]]]]]],["el","text",{"x":"161","y":"177","textAnchor":"middle","fontSize":"13","fill":"currentColor"},["1 + 3 + 5 + 7 + 9 = 5²"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Kolejne liczby nieparzyste tworzą kolejne warstwy coraz większego kwadratu.</p>
+<h2>15. Procent składany [M]</h2>
+<p>Kapitał rosnący o stały procent w każdym okresie opisujemy wzorem:</p>
+<p><span data-tex="\boxed{K_n=K_0(1+r)^n}">\boxed{K_n=K_0(1+r)^n}</span></p>
+<p>Dla kapitału 10 000 zł i hipotetycznej rocznej stopy wzrostu 8%:</p>
+<p><span data-tex="K_{10}=10000\cdot1{,}08^{10}">K_{10}=10000\cdot1{,}08^{10}</span></p>
+<p><span data-tex="K_{10}\approx21589{,}25\text{ zł}">K_{10}\approx21589{,}25\text{ zł}</span></p>
+<p>Jeżeli dodatkowo na koniec każdego okresu wpłacamy kwotę <span data-tex="C">C</span>, to dla <span data-tex="q=1+r\neq1">q=1+r\neq1</span>:</p>
+<p><span data-tex="\boxed{K_n=K_0q^n+C\frac{q^n-1}{q-1}}">\boxed{K_n=K_0q^n+C\frac{q^n-1}{q-1}}</span></p>
+<p>Wzór zakłada stałą stopę wzrostu i nie uwzględnia podatków, opłat ani inflacji.</p>
+<h2>16. Rozpad promieniotwórczy i wzrost populacji [MF/BC]</h2>
+<p>Liczba jąder promieniotwórczych po kolejnych okresach połowicznego rozpadu tworzy ciąg geometryczny:</p>
+<p><span data-tex="N_n=N_0\left(\frac12\right)^n">N_n=N_0\left(\frac12\right)^n</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"bar","xKey":"n","xAxisLabel":"Liczba okresów połowicznego rozpadu","series":["arr",["obj",{"dataKey":"a","label":"Pozostałe jądra (%)"}]],"data":["arr",["obj",{"n":"0","a":100}],["obj",{"n":"1","a":50}],["obj",{"n":"2","a":25}],["obj",{"n":"3","a":12.5}],["obj",{"n":"4","a":6.25}],["obj",{"n":"5","a":3.125}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Populacja podwajająca się w każdym pokoleniu spełnia natomiast zależność:</p>
+<p><span data-tex="N_n=N_0\,2^n">N_n=N_0\,2^n</span></p>
+<p>W rzeczywistych układach biologicznych wzrost ograniczany jest przez dostępność zasobów oraz inne czynniki środowiskowe.</p>
+<h2>17. Odbijająca się piłka [MF]</h2>
+<p>Piłka zostaje upuszczona z wysokości <span data-tex="H">H</span>. Po każdym odbiciu osiąga wysokość równą części <span data-tex="q">q</span> poprzedniej wysokości, gdzie <span data-tex="0&lt;q&lt;1">0&lt;q&lt;1</span>.</p>
+<section class="gallery"><figure><img alt="Section 7-6: Geometric Series | StudyHippo.com" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7jdl50ZKOxETD5WdNcarXGWWCtvRQM_Not89SPh-XKKwpQFBUwZ-b14sXLW0Ml1TnREyL95s0nvG80RCShncDKTbLldjUlQMwRHFuycUClRm3mS1X-DCty9vPUevqAmXncualG5fPIiBoeqEXGIfKdSctMD2sANOBTMTIPR1pd1ALQj5AUaLvOHaxaeQg4NL?purpose=fullsize"/><figcaption><a href="https://studyhippo.com/section-7-6-geometric-series/" rel="noopener noreferrer">Section 7-6: Geometric Series | StudyHippo.com</a></figcaption></figure></section>
+<p>Całkowita droga w pionie:</p>
+<p><span data-tex="D=H+2Hq+2Hq^2+\ldots">D=H+2Hq+2Hq^2+\ldots</span></p>
+<p>Pierwszą wysokość piłka pokonuje tylko raz. Każdą kolejną pokonuje dwukrotnie — w górę i w dół.</p>
+<p><span data-tex="D=H+\frac{2Hq}{1-q}">D=H+\frac{2Hq}{1-q}</span></p>
+<p><span data-tex="\boxed{D=H\frac{1+q}{1-q}}">\boxed{D=H\frac{1+q}{1-q}}</span></p>
+<p>Dla <span data-tex="H=10">H=10</span> m oraz <span data-tex="q=0{,}6">q=0{,}6</span>:</p>
+<p><span data-tex="D=10\frac{1{,}6}{0{,}4}
+=\boxed{40\text{ m}}">D=10\frac{1{,}6}{0{,}4}
+=\boxed{40\text{ m}}</span></p>
+<p>Nieskończonej liczbie coraz mniejszych odbić może w idealnym modelu odpowiadać skończona całkowita droga.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Find the tenth term of <span data-tex="a_n=3n^2-2n">a_n=3n^2-2n</span>.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Find <span data-tex="a_{20}">a_{20}</span> when <span data-tex="a_1=5,\ d=3">a_1=5,\ d=3</span>.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Calculate <span data-tex="1+2+\ldots+200">1+2+\ldots+200</span>.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Find the eighth term of a geometric sequence with <span data-tex="a_1=3,\ q=2">a_1=3,\ q=2</span>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Calculate <span data-tex="3+6+12+24+48">3+6+12+24+48</span>.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Calculate <span data-tex="12+4+\frac43+\ldots">12+4+\frac43+\ldots</span>.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Convert <span data-tex="0.\overline{36}">0.\overline{36}</span> into a fraction.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Calculate the limit of <span data-tex="(5n^2+3)/(2n^2+n)">(5n^2+3)/(2n^2+n)</span>.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Determine whether <span data-tex="a_n=(-0.8)^n">a_n=(-0.8)^n</span> converges.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Determine the remaining fraction after six half-lives.</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked solutions / Rozwiązania</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Calculation</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span data-tex="3(10)^2-2(10)">3(10)^2-2(10)</span></td>
+<td>280</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span data-tex="5+19\cdot3">5+19\cdot3</span></td>
+<td>62</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span data-tex="200\cdot201/2">200\cdot201/2</span></td>
+<td>20,100</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="3\cdot2^7">3\cdot2^7</span></td>
+<td>384</td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="3(2^5-1)/(2-1)">3(2^5-1)/(2-1)</span></td>
+<td>93</td>
+</tr>
+<tr>
+<td>6</td>
+<td><span data-tex="12/(1-1/3)">12/(1-1/3)</span></td>
+<td>18</td>
+</tr>
+<tr>
+<td>7</td>
+<td><span data-tex="36/99">36/99</span></td>
+<td><span data-tex="4/11">4/11</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Divide by <span data-tex="n^2">n^2</span></td>
+<td><span data-tex="5/2">5/2</span></td>
+</tr>
+<tr>
+<td>9</td>
+<td><span data-tex="|-0.8|&lt;1">|-0.8|&lt;1</span></td>
+<td>Converges to 0</td>
+</tr>
+<tr>
+<td>10</td>
+<td><span data-tex="(1/2)^6">(1/2)^6</span></td>
+<td><span data-tex="1/64">1/64</span></td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<h2>Historical task 1 — May 2024 [M]</h2>
+<p>Formuła 2015, zadanie 11 — 4 pkt.</p>
+<p>Rosnący ciąg geometryczny <span data-tex="(x,y,z)">(x,y,z)</span> ma sumę wyrazów równą 105. Jego wyrazy są jednocześnie pierwszym, drugim oraz szóstym wyrazem pewnego ciągu arytmetycznego.</p>
+<p>Wyznacz <span data-tex="x,y,z">x,y,z</span>. <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-maj-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a> <a href="https://maturatest.pl/arkusze-cke/matematyka/2024-maj-f2015-rozszerzony?utm_source=chatgpt.com" rel="noopener noreferrer">maturatest.pl</a></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 130","width":"100%"},[["call",["get",["arr","x","y","a₃","a₄","a₅","z"],"map"],["fn",["t","i"],["el","fragment",{},[["el","rect",{"x":["+",10,["*",["var","i"],55]],"y":"35","width":"45","height":"45","rx":"4","fill":"#0d9488","fillOpacity":["?",["||",["||",["===",["var","i"],0],["===",["var","i"],1]],["===",["var","i"],5]],0.18,0.03],"stroke":["?",["||",["||",["===",["var","i"],0],["===",["var","i"],1]],["===",["var","i"],5]],"#0d9488","#94a3b8"]},[]],["el","text",{"x":["+",32.5,["*",["var","i"],55]],"y":"63","textAnchor":"middle","fontSize":"15","fill":"currentColor"},[["var","t"]]],["el","text",{"x":["+",32.5,["*",["var","i"],55]],"y":"99","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["+",["var","i"],1]]]]]]],["el","text",{"x":"170","y":"20","fontSize":"12","fill":"currentColor","textAnchor":"middle"},["Arithmetic sequence / Ciąg arytmetyczny"]],["el","text",{"x":"170","y":"122","fontSize":"12","fill":"#0d9488","textAnchor":"middle"},["x, y, z — geometric sequence"]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Complete solution</h3>
+<p>Let <span data-tex="r">r</span> denote the common difference.</p>
+<p><span data-tex="y=x+r">y=x+r</span></p>
+<p><span data-tex="z=x+5r">z=x+5r</span></p>
+<p>Since the geometric sequence is strictly increasing, <span data-tex="r&gt;0">r&gt;0</span>.</p>
+<p>Using the geometric sequence identity:</p>
+<p><span data-tex="y^2=xz">y^2=xz</span></p>
+<p><span data-tex="(x+r)^2=x(x+5r)">(x+r)^2=x(x+5r)</span></p>
+<p>Expand:</p>
+<p><span data-tex="x^2+2xr+r^2=x^2+5xr">x^2+2xr+r^2=x^2+5xr</span></p>
+<p><span data-tex="r^2=3xr">r^2=3xr</span></p>
+<p>Since <span data-tex="r&gt;0">r&gt;0</span>, divide by <span data-tex="r">r</span>:</p>
+<p><span data-tex="r=3x">r=3x</span></p>
+<p>Thus:</p>
+<p><span data-tex="y=4x,\qquad z=16x">y=4x,\qquad z=16x</span></p>
+<p>Use the sum condition:</p>
+<p><span data-tex="x+4x+16x=105">x+4x+16x=105</span></p>
+<p><span data-tex="21x=105">21x=105</span></p>
+<p><span data-tex="\boxed{x=5,\quad y=20,\quad z=80}">\boxed{x=5,\quad y=20,\quad z=80}</span></p>
+<p>Verification:</p>
+<p><span data-tex="q=4,\qquad r=15">q=4,\qquad r=15</span></p>
+<p>Practice scoring: arithmetic sequence relationships (1), geometric condition (1), solving the system (1), correct values and justification of nonzero difference (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2024-maj-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">May 2024 — Formuła 2015, task 11</a>.</p>
+<h2>Historical task 2 — June 2023 [M]</h2>
+<p>Formuła 2015, zadanie 9 — 4 pkt.</p>
+<p>Dany jest szereg:</p>
+<p><span data-tex="2x-\frac{6x}{x-1}
++\frac{18x}{(x-1)^2}
+-\frac{54x}{(x-1)^3}+\ldots">2x-\frac{6x}{x-1}
++\frac{18x}{(x-1)^2}
+-\frac{54x}{(x-1)^3}+\ldots</span></p>
+<p>Wyznacz <span data-tex="x\neq0,1">x\neq0,1</span>, dla którego szereg jest zbieżny, a jego suma wynosi <span data-tex="15/2">15/2</span>. <a href="https://matematykamatura.edu.pl/arkusze/matura-2023-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution</h3>
+<p>First term:</p>
+<p><span data-tex="a_1=2x">a_1=2x</span></p>
+<p>Common ratio:</p>
+<p><span data-tex="q=-\frac3{x-1}">q=-\frac3{x-1}</span></p>
+<p>The convergence condition is:</p>
+<p><span data-tex="\left|-\frac3{x-1}\right|&lt;1">\left|-\frac3{x-1}\right|&lt;1</span></p>
+<p><span data-tex="|x-1|&gt;3">|x-1|&gt;3</span></p>
+<p><span data-tex="x\in(-\infty,-2)\cup(4,\infty)">x\in(-\infty,-2)\cup(4,\infty)</span></p>
+<p>Use the infinite sum formula:</p>
+<p><span data-tex="\frac{2x}{1+\frac3{x-1}}=\frac{15}{2}">\frac{2x}{1+\frac3{x-1}}=\frac{15}{2}</span></p>
+<p>Simplify:</p>
+<p><span data-tex="\frac{2x(x-1)}{x+2}=\frac{15}{2}">\frac{2x(x-1)}{x+2}=\frac{15}{2}</span></p>
+<p><span data-tex="4x(x-1)=15(x+2)">4x(x-1)=15(x+2)</span></p>
+<p><span data-tex="4x^2-19x-30=0">4x^2-19x-30=0</span></p>
+<p>Discriminant:</p>
+<p><span data-tex="\Delta=19^2+480=841=29^2">\Delta=19^2+480=841=29^2</span></p>
+<p><span data-tex="x=\frac{19\pm29}{8}">x=\frac{19\pm29}{8}</span></p>
+<p>Potential solutions:</p>
+<p><span data-tex="x=6\quad\text{or}\quad x=-\frac54">x=6\quad\text{or}\quad x=-\frac54</span></p>
+<p>Only <span data-tex="x=6">x=6</span> satisfies the convergence condition.</p>
+<p><span data-tex="\boxed{x=6}">\boxed{x=6}</span></p>
+<p>Practice scoring: ratio (1), convergence condition (1), quadratic equation and roots (1), admissible final solution (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2023-czerwiec-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">June 2023 — Formuła 2015, task 9</a>.</p>
+<h2>Historical task 3 — May 2025 [M]</h2>
+<p>Formuła 2015, zadanie 10 — 4 pkt.</p>
+<p>Zbieżny ciąg geometryczny spełnia warunki:</p>
+<p><span data-tex="a_1+a_3=20">a_1+a_3=20</span></p>
+<p><span data-tex="a_1^2+a_3^2=328">a_1^2+a_3^2=328</span></p>
+<p>Oblicz sumę wszystkich wyrazów, uwzględniając wszystkie przypadki. <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-maj-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">matematykamatura.edu.pl</a></p>
+<h3>Complete solution</h3>
+<p>Square the first equation:</p>
+<p><span data-tex="400=a_1^2+2a_1a_3+a_3^2">400=a_1^2+2a_1a_3+a_3^2</span></p>
+<p><span data-tex="400=328+2a_1a_3">400=328+2a_1a_3</span></p>
+<p><span data-tex="a_1a_3=36">a_1a_3=36</span></p>
+<p>The numbers are roots of:</p>
+<p><span data-tex="t^2-20t+36=0">t^2-20t+36=0</span></p>
+<p><span data-tex="(t-2)(t-18)=0">(t-2)(t-18)=0</span></p>
+<p>Therefore, the first and third terms are 2 and 18 in some order.</p>
+<p>Since:</p>
+<p><span data-tex="q^2=\frac{a_3}{a_1}">q^2=\frac{a_3}{a_1}</span></p>
+<p>For convergence, the admissible arrangement is:</p>
+<p><span data-tex="a_1=18,\qquad a_3=2">a_1=18,\qquad a_3=2</span></p>
+<p><span data-tex="q^2=\frac19">q^2=\frac19</span></p>
+<p>There are two possible ratios:</p>
+<p><span data-tex="q=\frac13\quad\text{or}\quad q=-\frac13">q=\frac13\quad\text{or}\quad q=-\frac13</span></p>
+<p>Case 1:</p>
+<p><span data-tex="S=\frac{18}{1-\frac13}
+=\boxed{27}">S=\frac{18}{1-\frac13}
+=\boxed{27}</span></p>
+<p>Case 2:</p>
+<p><span data-tex="S=\frac{18}{1+\frac13}
+=\boxed{\frac{27}{2}}">S=\frac{18}{1+\frac13}
+=\boxed{\frac{27}{2}}</span></p>
+<p>Practice scoring: product of the terms (1), determining the terms (1), both admissible ratios (1), both sums (1).</p>
+<p>Source: <a href="https://matematykamatura.edu.pl/arkusze/matura-2025-maj-rozszerzony-formula-2015-cke/?utm_source=chatgpt.com" rel="noopener noreferrer">May 2025 — Formuła 2015, task 10</a>.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<p>These are original AES exercises.</p>
+<h3>Zadanie 20.1 [M] — 3 pkt</h3>
+<p>Dany jest ciąg arytmetyczny:</p>
+<p><span data-tex="a_5=17,\qquad a_{12}=45">a_5=17,\qquad a_{12}=45</span></p>
+<p>Wyznacz pierwszy wyraz, różnicę oraz sumę pierwszych 30 wyrazów.</p>
+<h3>Zadanie 20.2 [M] — 4 pkt</h3>
+<p>Ciąg geometryczny o dodatnich wyrazach spełnia warunki:</p>
+<p><span data-tex="a_3=12,\qquad a_6=96">a_3=12,\qquad a_6=96</span></p>
+<p>Wyznacz pierwszy wyraz, iloraz, wzór ogólny oraz sumę pierwszych ośmiu wyrazów.</p>
+<h3>Zadanie 20.3 [M] — 4 pkt</h3>
+<p>Rozwiąż równanie:</p>
+<p><span data-tex="x+\frac{x}{x-1}+\frac{x}{(x-1)^2}+\ldots=8">x+\frac{x}{x-1}+\frac{x}{(x-1)^2}+\ldots=8</span></p>
+<p>Uwzględnij warunek zbieżności szeregu i przyjmij <span data-tex="x\neq0,1">x\neq0,1</span>.</p>
+<h3>Zadanie 20.4 [MF] — 3 pkt</h3>
+<p>Aktywność próbki promieniotwórczej wynosi początkowo 6400 Bq. Okres połowicznego rozpadu wynosi cztery godziny.</p>
+<p>Oblicz aktywność po 20 godzinach, po 32 godzinach oraz czas, po którym aktywność zmniejszy się do 100 Bq.</p>
+<h3>Zadanie 20.5 [MF] — 4 pkt</h3>
+<p>Piłkę upuszczono z wysokości 12 m. Po każdym odbiciu osiąga ona <span data-tex="2/3">2/3</span> poprzedniej wysokości.</p>
+<p>Wyznacz wysokość po trzecim odbiciu, drogę przebytą do pierwszego uderzenia o podłoże, całkowitą drogę w granicy nieskończenie wielu odbić oraz stosunek energii potencjalnych w dwóch kolejnych najwyższych punktach.</p>
+<h3>Zadanie 20.6 [M/ADV] — 3 pkt</h3>
+<p>Udowodnij indukcyjnie:</p>
+<p><span data-tex="\sum_{k=1}^n k^2
+=\frac{n(n+1)(2n+1)}6">\sum_{k=1}^n k^2
+=\frac{n(n+1)(2n+1)}6</span></p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 20.1</h2>
+<p><span data-tex="a_{12}-a_5=7r">a_{12}-a_5=7r</span></p>
+<p><span data-tex="28=7r">28=7r</span></p>
+<p><span data-tex="\boxed{r=4}">\boxed{r=4}</span></p>
+<p><span data-tex="a_1=17-4\cdot4=\boxed{1}">a_1=17-4\cdot4=\boxed{1}</span></p>
+<p><span data-tex="S_{30}=\frac{30}{2}(2+29\cdot4)">S_{30}=\frac{30}{2}(2+29\cdot4)</span></p>
+<p><span data-tex="\boxed{S_{30}=1770}">\boxed{S_{30}=1770}</span></p>
+<p>Scoring: difference (1), first term (1), sum (1).</p>
+<h2>Zadanie 20.2</h2>
+<p><span data-tex="q^3=\frac{96}{12}=8">q^3=\frac{96}{12}=8</span></p>
+<p><span data-tex="\boxed{q=2}">\boxed{q=2}</span></p>
+<p><span data-tex="a_1=\frac{12}{2^2}=\boxed{3}">a_1=\frac{12}{2^2}=\boxed{3}</span></p>
+<p><span data-tex="\boxed{a_n=3\cdot2^{n-1}}">\boxed{a_n=3\cdot2^{n-1}}</span></p>
+<p><span data-tex="S_8=3\frac{2^8-1}{2-1}">S_8=3\frac{2^8-1}{2-1}</span></p>
+<p><span data-tex="\boxed{S_8=765}">\boxed{S_8=765}</span></p>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<h2>Zadanie 20.3</h2>
+<p><span data-tex="q=\frac1{x-1}">q=\frac1{x-1}</span></p>
+<p>Convergence:</p>
+<p><span data-tex="\left|\frac1{x-1}\right|&lt;1">\left|\frac1{x-1}\right|&lt;1</span></p>
+<p><span data-tex="x\in(-\infty,0)\cup(2,\infty)">x\in(-\infty,0)\cup(2,\infty)</span></p>
+<p>Apply the sum formula:</p>
+<p><span data-tex="\frac{x}{1-\frac1{x-1}}=8">\frac{x}{1-\frac1{x-1}}=8</span></p>
+<p><span data-tex="\frac{x(x-1)}{x-2}=8">\frac{x(x-1)}{x-2}=8</span></p>
+<p><span data-tex="x^2-9x+16=0">x^2-9x+16=0</span></p>
+<p><span data-tex="\Delta=81-64=17">\Delta=81-64=17</span></p>
+<p><span data-tex="\boxed{x=\frac{9-\sqrt{17}}2
+\quad\text{or}\quad
+x=\frac{9+\sqrt{17}}2}">\boxed{x=\frac{9-\sqrt{17}}2
+\quad\text{or}\quad
+x=\frac{9+\sqrt{17}}2}</span></p>
+<p>Both roots are greater than 2 and satisfy the convergence condition.</p>
+<p>Scoring: ratio (1), convergence domain (1), equation (1), both verified solutions (1).</p>
+<h2>Zadanie 20.4</h2>
+<p>Radioactive activity:</p>
+<p><span data-tex="A(t)=6400\left(\frac12\right)^{t/4}">A(t)=6400\left(\frac12\right)^{t/4}</span></p>
+<p>After 20 hours:</p>
+<p><span data-tex="A(20)=\frac{6400}{32}
+=\boxed{200\text{ Bq}}">A(20)=\frac{6400}{32}
+=\boxed{200\text{ Bq}}</span></p>
+<p>After 32 hours:</p>
+<p><span data-tex="A(32)=\frac{6400}{256}
+=\boxed{25\text{ Bq}}">A(32)=\frac{6400}{256}
+=\boxed{25\text{ Bq}}</span></p>
+<p>To reach 100 Bq:</p>
+<p><span data-tex="\frac{6400}{100}=64=2^6">\frac{6400}{100}=64=2^6</span></p>
+<p>Six half-lives must pass.</p>
+<p><span data-tex="\boxed{t=24\text{ h}}">\boxed{t=24\text{ h}}</span></p>
+<p>Scoring: one point per correct result.</p>
+<h2>Zadanie 20.5</h2>
+<p>Third rebound:</p>
+<p><span data-tex="H_3=12\left(\frac23\right)^3">H_3=12\left(\frac23\right)^3</span></p>
+<p><span data-tex="\boxed{H_3=\frac{32}{9}\text{ m}}">\boxed{H_3=\frac{32}{9}\text{ m}}</span></p>
+<p>First fall:</p>
+<p><span data-tex="\boxed{s_1=12\text{ m}}">\boxed{s_1=12\text{ m}}</span></p>
+<p>Total distance:</p>
+<p><span data-tex="D=12\frac{1+\frac23}{1-\frac23}">D=12\frac{1+\frac23}{1-\frac23}</span></p>
+<p><span data-tex="\boxed{D=60\text{ m}}">\boxed{D=60\text{ m}}</span></p>
+<p>Since <span data-tex="E_p=mgh">E_p=mgh</span>, taking the ground as the zero level:</p>
+<p><span data-tex="\boxed{\frac{E_{p,n+1}}{E_{p,n}}=\frac23}">\boxed{\frac{E_{p,n+1}}{E_{p,n}}=\frac23}</span></p>
+<p>Scoring: one point per result.</p>
+<h2>Zadanie 20.6</h2>
+<p>Base case:</p>
+<p><span data-tex="1^2=\frac{1\cdot2\cdot3}{6}=1">1^2=\frac{1\cdot2\cdot3}{6}=1</span></p>
+<p>Inductive assumption:</p>
+<p><span data-tex="\sum_{k=1}^n k^2
+=\frac{n(n+1)(2n+1)}6">\sum_{k=1}^n k^2
+=\frac{n(n+1)(2n+1)}6</span></p>
+<p>Add the next term:</p>
+<p><span data-tex="\sum_{k=1}^{n+1}k^2
+=\frac{n(n+1)(2n+1)}6+(n+1)^2">\sum_{k=1}^{n+1}k^2
+=\frac{n(n+1)(2n+1)}6+(n+1)^2</span></p>
+<p>Factorize:</p>
+<p><span data-tex="=\frac{(n+1)[n(2n+1)+6(n+1)]}{6}">=\frac{(n+1)[n(2n+1)+6(n+1)]}{6}</span></p>
+<p><span data-tex="=\frac{(n+1)(2n^2+7n+6)}6">=\frac{(n+1)(2n^2+7n+6)}6</span></p>
+<p><span data-tex="=\frac{(n+1)(n+2)(2n+3)}6">=\frac{(n+1)(n+2)(2n+3)}6</span></p>
+<p>This is exactly the required formula for <span data-tex="n+1">n+1</span>. Hence the identity holds for all positive integers.</p>
+<p>Scoring: base case (1), inductive assumption and addition (1), correct factorization and conclusion (1).</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Repeated exposure and elimination [MF/BC/ADV]</h2>
+<p>Consider a simplified pharmacokinetic model in which a fixed quantity of a substance enters a system at regular intervals while a constant fraction of the existing quantity remains between additions.</p>
+<p>This mathematical structure can describe idealized drug accumulation, environmental pollutants and other systems involving repeated inputs and elimination.</p>
+<p><span data-tex="A_1=D">A_1=D</span></p>
+<p><span data-tex="A_{n+1}=qA_n+D">A_{n+1}=qA_n+D</span></p>
+<p>Expanding:</p>
+<p><span data-tex="A_n=D(1+q+q^2+\ldots+q^{n-1})">A_n=D(1+q+q^2+\ldots+q^{n-1})</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{A_n=D\frac{1-q^n}{1-q}}">\boxed{A_n=D\frac{1-q^n}{1-q}}</span></p>
+<p>At equilibrium, for <span data-tex="0\leq q&lt;1">0\leq q&lt;1</span>:</p>
+<p><span data-tex="\boxed{A_\infty=\frac D{1-q}}">\boxed{A_\infty=\frac D{1-q}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Repeated input and elimination"]],["el","svg",{"viewBox":"0 0 340 235","width":"100%"},[["call",["get",["arr",0,0.25,0.5,0.75,1],"map"],["fn",["f"],["el","fragment",{},[["el","line",{"x1":"42","x2":"320","y1":["-",195,["*",["var","f"],165]],"y2":["-",195,["*",["var","f"],165]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"36","y":["-",199,["*",["var","f"],165]],"fontSize":"9","textAnchor":"end","fill":"currentColor"},[["call",["get",["*",["var","steady20"],["var","f"]],"toFixed"],0]]]]]]],["el","path",{"d":"M42 20 V195 H320","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":"M42 30 H320","stroke":"#d97706","strokeDasharray":"5 3","strokeWidth":"1.5"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","events20"]}],["fn",["_","i"],["block",["let","a",["/",["*",["var","dose20"],["-",1,["**",["var","remain20"],["+",["var","i"],1]]]],["-",1,["var","remain20"]]]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":21}],["fn",["_","j"],["str",["?",["&amp;&amp;",["===",["var","i"],0],["===",["var","j"],0]],"M","L"],["+",42,["/",["*",278,["+",["var","i"],["/",["var","j"],20]]],["var","events20"]]],",",["-",195,["/",["*",["*",165,["var","a"]],["**",2,["/",["/",["*",["-",["var","interval20"]],["var","j"]],20],["var","half20"]]]],["var","steady20"]]]]]],"join"]," "]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":["var","events20"]}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","circle",{"cx":["+",42,["/",["*",278,["var","i"]],["var","events20"]]],"cy":["-",195,["*",165,["-",1,["**",["var","remain20"],["+",["var","i"],1]]]]],"r":"3.2","fill":"#2563eb"},[]]]]]],["el","text",{"x":"42","y":"13","fontSize":"11","fill":"currentColor"},["Quantity (mg)"]],["el","text",{"x":"320","y":"225","fontSize":"11","textAnchor":"end","fill":"currentColor"},[["*",["var","events20"],["var","interval20"]]," h"]],["el","text",{"x":"42","y":"211","fontSize":"11","fill":"currentColor"},["0 h"]]]],["el","row",{},[["el","label",{},["Quantity added per event"]],["el","spacer",{},[]],["el","text",{},[["var","dose20"]," mg"]]]],["el","slider",{"min":25,"max":200,"step":25,"value":["var","dose20"],"onChange":["var","setDose20"]},[]],["el","row",{},[["el","label",{},["Elimination half-life"]],["el","spacer",{},[]],["el","text",{},[["var","half20"]," h"]]]],["el","slider",{"min":2,"max":20,"step":1,"value":["var","half20"],"onChange":["var","setHalf20"]},[]],["el","row",{},[["el","label",{},["Interval between additions"]],["el","spacer",{},[]],["el","text",{},[["var","interval20"]," h"]]]],["el","slider",{"min":2,"max":24,"step":1,"value":["var","interval20"],"onChange":["var","setInterval20"]},[]],["el","row",{},[["el","label",{},["Number of additions"]],["el","spacer",{},[]],["el","text",{},[["var","events20"]]]]],["el","slider",{"min":1,"max":20,"step":1,"value":["var","events20"],"onChange":["var","setEvents20"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Remaining fraction per interval"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["var","remain20"]],"toFixed"],2],"%"]]]],["el","grid-item",{},[["el","caption",{},["Quantity after final addition"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","steady20"],["-",1,["**",["var","remain20"],["var","events20"]]]],"toFixed"],2]," mg"]]]],["el","grid-item",{},[["el","caption",{},["Limiting peak quantity"]],["el","title",{"size":"lg"},[["call",["get",["var","steady20"],"toFixed"],2]," mg"]]]],["el","grid-item",{},[["el","caption",{},["Limiting trough quantity"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","steady20"],["var","remain20"]],"toFixed"],2]," mg"]]]]]],["el","caption",{},["Hypothetical one-compartment model with instantaneous inputs and first-order elimination. Not a medication dosing calculator."]]]],"vars":[["dose20",100,"setDose20"],["half20",5,"setHalf20"],["interval20",8,"setInterval20"],["events20",10,"setEvents20"],["remain20",["**",2,["/",["-",["var","interval20"]],["var","half20"]]]],["steady20",["/",["var","dose20"],["-",1,["var","remain20"]]]]]}' data-widget-language="en"></figure>
+<h3>Mathematical analysis</h3>
+<p>The fraction remaining after time interval <span data-tex="\Delta t">\Delta t</span> is:</p>
+<p><span data-tex="q=2^{-\Delta t/T_{1/2}}">q=2^{-\Delta t/T_{1/2}}</span></p>
+<p>For inputs of 100 mg, a half-life of 5 hours and an interval of 8 hours:</p>
+<p><span data-tex="q=2^{-8/5}\approx0.3299">q=2^{-8/5}\approx0.3299</span></p>
+<p>Approximately 32.99% of the preceding quantity remains before the next addition.</p>
+<p>The limiting peak quantity is:</p>
+<p><span data-tex="A_\infty=\frac{100}{1-0.3299}">A_\infty=\frac{100}{1-0.3299}</span></p>
+<p><span data-tex="\boxed{A_\infty\approx149.2\text{ mg}}">\boxed{A_\infty\approx149.2\text{ mg}}</span></p>
+<p>This demonstrates how infinite geometric series emerge from repeated physical and biological processes.</p>
+<h3>Polski</h3>
+<p>Jeżeli w regularnych odstępach czasu dostarczamy do układu stałą ilość substancji <span data-tex="D">D</span>, a pomiędzy kolejnymi dostarczeniami pozostaje ułamek <span data-tex="q">q</span> wcześniejszej ilości, otrzymujemy zależność:</p>
+<p><span data-tex="A_{n+1}=qA_n+D">A_{n+1}=qA_n+D</span></p>
+<p>Po wielokrotnym podstawieniu:</p>
+<p><span data-tex="A_n=D\frac{1-q^n}{1-q}">A_n=D\frac{1-q^n}{1-q}</span></p>
+<p>Dla <span data-tex="|q|&lt;1">|q|&lt;1</span>:</p>
+<p><span data-tex="A_\infty=\frac D{1-q}">A_\infty=\frac D{1-q}</span></p>
+<p>Model ten pokazuje zjawisko kumulacji oraz osiągania stanu stacjonarnego. Rzeczywista farmakokinetyka może wymagać uwzględnienia wchłaniania, dystrybucji, nieliniowego metabolizmu i różnic osobniczych.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arithmetic sequence</td>
+<td><span data-tex="a_n=a_1+(n-1)r">a_n=a_1+(n-1)r</span></td>
+</tr>
+<tr>
+<td>Arithmetic difference</td>
+<td><span data-tex="r=a_{n+1}-a_n">r=a_{n+1}-a_n</span></td>
+</tr>
+<tr>
+<td>Arithmetic sum</td>
+<td><span data-tex="S_n=n(a_1+a_n)/2">S_n=n(a_1+a_n)/2</span></td>
+</tr>
+<tr>
+<td>Arithmetic middle term</td>
+<td><span data-tex="2b=a+c">2b=a+c</span></td>
+</tr>
+<tr>
+<td>Geometric sequence</td>
+<td><span data-tex="a_n=a_1q^{n-1}">a_n=a_1q^{n-1}</span></td>
+</tr>
+<tr>
+<td>Common ratio</td>
+<td><span data-tex="q=a_{n+1}/a_n">q=a_{n+1}/a_n</span>, if <span data-tex="a_n\neq0">a_n\neq0</span></td>
+</tr>
+<tr>
+<td>Finite geometric sum</td>
+<td><span data-tex="S_n=a_1(1-q^n)/(1-q)">S_n=a_1(1-q^n)/(1-q)</span></td>
+</tr>
+<tr>
+<td>Geometric middle term</td>
+<td><span data-tex="b^2=ac">b^2=ac</span></td>
+</tr>
+<tr>
+<td>Infinite geometric sum</td>
+<td><span data-tex="S_\infty=a_1/(1-q)">S_\infty=a_1/(1-q)</span></td>
+</tr>
+<tr>
+<td>Convergence of nonzero geometric series</td>
+<td><span data-tex="|q|&lt;1">|q|&lt;1</span></td>
+</tr>
+<tr>
+<td>Sum of natural numbers</td>
+<td><span data-tex="n(n+1)/2">n(n+1)/2</span></td>
+</tr>
+<tr>
+<td>Sum of odd numbers</td>
+<td><span data-tex="n^2">n^2</span></td>
+</tr>
+<tr>
+<td>Sum of squares</td>
+<td><span data-tex="n(n+1)(2n+1)/6">n(n+1)(2n+1)/6</span></td>
+</tr>
+<tr>
+<td>Compound growth</td>
+<td><span data-tex="K_n=K_0(1+r)^n">K_n=K_0(1+r)^n</span></td>
+</tr>
+<tr>
+<td>Radioactive decay</td>
+<td><span data-tex="N_n=N_0\,2^{-n}">N_n=N_0\,2^{-n}</span>, <span data-tex="n">n</span> half-lives</td>
+</tr>
+<tr>
+<td>Repeated input accumulation</td>
+<td><span data-tex="A_\infty=D/(1-q)">A_\infty=D/(1-q)</span></td>
+</tr>
+</tbody>
+</table>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sequence</td>
+<td>Ciąg</td>
+</tr>
+<tr>
+<td>Term</td>
+<td>Wyraz ciągu</td>
+</tr>
+<tr>
+<td>Index</td>
+<td>Numer wyrazu</td>
+</tr>
+<tr>
+<td>Explicit formula</td>
+<td>Wzór ogólny</td>
+</tr>
+<tr>
+<td>Recursive formula</td>
+<td>Wzór rekurencyjny</td>
+</tr>
+<tr>
+<td>Arithmetic sequence</td>
+<td>Ciąg arytmetyczny</td>
+</tr>
+<tr>
+<td>Common difference</td>
+<td>Różnica ciągu</td>
+</tr>
+<tr>
+<td>Geometric sequence</td>
+<td>Ciąg geometryczny</td>
+</tr>
+<tr>
+<td>Common ratio</td>
+<td>Iloraz ciągu</td>
+</tr>
+<tr>
+<td>Increasing sequence</td>
+<td>Ciąg rosnący</td>
+</tr>
+<tr>
+<td>Decreasing sequence</td>
+<td>Ciąg malejący</td>
+</tr>
+<tr>
+<td>Alternating sequence</td>
+<td>Ciąg naprzemienny</td>
+</tr>
+<tr>
+<td>Bounded sequence</td>
+<td>Ciąg ograniczony</td>
+</tr>
+<tr>
+<td>Limit</td>
+<td>Granica</td>
+</tr>
+<tr>
+<td>Convergence</td>
+<td>Zbieżność</td>
+</tr>
+<tr>
+<td>Divergence</td>
+<td>Rozbieżność</td>
+</tr>
+<tr>
+<td>Series</td>
+<td>Szereg</td>
+</tr>
+<tr>
+<td>Partial sum</td>
+<td>Suma częściowa</td>
+</tr>
+<tr>
+<td>Infinite geometric series</td>
+<td>Nieskończony szereg geometryczny</td>
+</tr>
+<tr>
+<td>Mathematical induction</td>
+<td>Indukcja matematyczna</td>
+</tr>
+<tr>
+<td>Inductive assumption</td>
+<td>Założenie indukcyjne</td>
+</tr>
+<tr>
+<td>Compound interest</td>
+<td>Procent składany</td>
+</tr>
+<tr>
+<td>Steady state</td>
+<td>Stan stacjonarny</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<table>
+<thead>
+<tr>
+<th>Competency</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explicit and recursive sequence descriptions</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Calculating sequence terms</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Monotonicity</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Arithmetic sequences and sums</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Geometric sequences and sums</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Combined arithmetic and geometric problems</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Infinite geometric series</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Convergence conditions</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Sequence limits</td>
+<td>Continued in Lesson 21</td>
+</tr>
+<tr>
+<td>Mathematical induction</td>
+<td>Supplementary proof technique</td>
+</tr>
+<tr>
+<td>Biological accumulation models</td>
+<td>Supplementary</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Lesson 20 mastery"]],["el","spacer",{},[]],["el","title",{"size":"xl"},[["call",["get",["var","Math"],"round"],["/",["*",100,["get",["var","mastered20"],"length"]],["get",["var","skills20"],"length"]]],"%"]]]],["el","box",{"height":7,"background":"surface-tertiary","radius":"full","clip":true},[["el","box",{"height":7,"background":"#0d9488","width":["str",["/",["*",100,["get",["var","mastered20"],"length"]],["get",["var","skills20"],"length"]],"%"]},[]]]],["call",["get",["var","skills20"],"map"],["fn",["skill","i"],["el","fragment",{},[["el","checkbox",{"checked":["call",["get",["var","mastered20"],"includes"],["var","i"]],"onChange":["fn",["v"],["call",["var","setMastered20"],["fn",["old"],["?",["var","v"],["arr",["spread",["var","old"]],["var","i"]],["call",["get",["var","old"],"filter"],["fn",["n"],["!==",["var","n"],["var","i"]]]]]]]]},[["var","skill"]]]]]]],["el","caption",{},[["get",["var","mastered20"],"length"]," of ",["get",["var","skills20"],"length"]," competencies independently mastered."]]]],"vars":[["skills20",["arr","Explicit and recursive formulas","Monotonicity","Arithmetic sequences","Arithmetic sums","Geometric sequences","Geometric sums","Combined sequence problems","Arithmetic–geometric mean inequality","Sequence convergence","Infinite geometric series","Parameter-dependent series","Repeating decimals","Mathematical induction","Compound growth","Radioactive decay and physical modelling"]],["mastered20",["arr"],"setMastered20"]]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Examination practice score"]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Points"]],["el","title",{"size":"2xl"},[["var","points20"],"/33"]]]],["el","grid-item",{},[["el","caption",{},["Accuracy"]],["el","title",{"size":"2xl"},[["call",["get",["/",["*",100,["var","points20"]],33],"toFixed"],1],"%"]]]]]],["call",["get",["var","exam20"],"map"],["fn",["e","i"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"flex":1},[["el","text",{"size":"sm"},[["get",["var","e"],0]]]]],["el","select",{"size":"sm","block":false,"value":["get",["var","scores20"],["var","i"]],"options":["call",["get",["var","Array"],"from"],["obj",{"length":["+",["get",["var","e"],1],1]}],["fn",["_","n"],["obj",{"label":["str",["var","n"],"/",["get",["var","e"],1]],"value":["call",["var","String"],["var","n"]]}]]],"onChange":["fn",["v"],["call",["var","setScores20"],["fn",["old"],["call",["get",["var","old"],"map"],["fn",["n","j"],["?",["===",["var","i"],["var","j"]],["var","v"],["var","n"]]]]]]]},[]]]]]]]],["el","button",{"variant":"outline","onClick":["fn",[],["call",["var","setScores20"],["call",["get",["call",["var","Array"],9],"fill"],"0"]]]},["Reset scores"]]]],"vars":[["exam20",["arr",["arr","May 2024",4],["arr","June 2023",4],["arr","May 2025",4],["arr","AES 20.1",3],["arr","AES 20.2",4],["arr","AES 20.3",4],["arr","AES 20.4",3],["arr","AES 20.5",4],["arr","AES 20.6",3]]],["scores20",["call",["get",["call",["var","Array"],9],"fill"],"0"],"setScores20"],["points20",["call",["get",["var","scores20"],"reduce"],["fn",["a","b"],["+",["var","a"],["call",["var","Number"],["var","b"]]]],0]]]}' data-widget-language="en"></figure>
+<p>The three historical mathematics tasks were verified against published reproductions of Formuła 2015 papers. Their wording is adapted, and their worked solutions and scoring breakdowns are independently constructed rather than official CKE marking criteria. Physics exercises are original. The diagrams are instructional, and the requirement priorities are an educational mapping rather than an exhaustive official curriculum audit.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["20/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],20],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["60.61% of the planned lessons delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Lessons</th>
+<th>Domain</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–10</td>
+<td>Mathematical foundations</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>11–13</td>
+<td>Classical mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>14–16</td>
+<td>Geometry</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Rotational dynamics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Gravitation</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Fluid mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Sequences and series</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>21–33</td>
+<td>Remaining curriculum</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<h1>Next lesson — Lesson 21/33</h1>
+<p><strong>Limits, derivatives and optimization — Granice, pochodne i optymalizacja [MF]</strong></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":2},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","caption",{},["Derivatives and instantaneous change"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","caption",{},["Extrema and monotonicity"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"2"},[]],["el","caption",{},["Geometric optimization"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"3"},[]],["el","caption",{},["Calculus in physics"]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="12.5: Derivatives - Mathematics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/5CVCODGNR8RkV2f5UkWnBVEYRirfM2WronT9G8XmrwQ82snCfLdi6mTn_d40cP_w5wD372qk82Bh9DVyNX1qjtI3fMf_MzCrrtyw2Te2QBQKSPUlBxy9gXOr0c0-0ifu50oVHmkEaLUr5H49-QcJGHhgkecOdZ6vucnMBM4EGwaV5vNiF1uJTRGN5ScE2xkE?purpose=fullsize"/><figcaption><a href="https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_2e_%28OpenStax%29/12%3A_Introduction_to_Calculus/12.05%3A_Derivatives" rel="noopener noreferrer">12.5: Derivatives - Mathematics LibreTexts</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="IB DP Maths: AI HL复习笔记5.2.5 Further Applications of Differentiation-翰林国际教育" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/e1YZW9txSGPvkzHkm9gA8SvLQVaJY6AMWfJ8AVqMWLr-LqH6GJaJkSgpHdJM1jRk1H3zWNDSUuEK_IF1rfn7ua5-pInd7GhfnOHApv85vPYSu5H_MP6xbTx6M2pqJlf7vnQkbfjLBCRkoEGuf7ExRuLRFhRLK8ciE3Wp5kdM-PkRfT-mvKzVYNsocKjWXNUN?purpose=fullsize"/><figcaption><a href="https://www.hanlin.com/archives/667346" rel="noopener noreferrer">IB DP Maths: AI HL复习笔记5.2.5 Further Applications of Differentiation-翰林国际教育</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="Solved Task 6A rectangular sheet of metal having dimensions | Chegg.com" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/AZyXk7DBk___j8lqGSG_WTMOdEixo3fP2OD5FoL_qt7FiO8ZDpbZ5wJc56jCTNa5WTYQtp0151HmkEzWJTvtVLAUiRkn0tyPSCThwGhca5ET0u7nMf0r4JbUsKI5mPTHSxwGuw86mP9PSqPHMuPMh3ruTjzs44rypvOZ7EoVh3cpEVPtlLPW1mq7fVhEZyU9?purpose=fullsize"/><figcaption><a href="https://www.chegg.com/homework-help/questions-and-answers/task-6-rectangular-sheet-metal-dimensions-20cm-12cm-squares-removed-four-corners-sides-ben-q181624851" rel="noopener noreferrer">Solved Task 6A rectangular sheet of metal having dimensions | Chegg.com</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="PPT - If you missed the first lecture PowerPoint Presentation, free download - ID:810196" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/2vEXqig6CE4gJs1H4pEw8Ue_fvyhu8kTVoAENBYMhDN7sV5x4JS2BN0m_BqgBs4ZZySFGw_U68pnX-BizESLpcKI_1YTEGhgBhxcEb41NiaE-9AouAZTKeNEOQ8-IRbJaD7V7krygstjsX1PpJ-07_ZG7T48kRcEYGupSmdAUDbbXYDUUcqjcZZf4yOJ6OdJ?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/kyne/chapters-1-2" rel="noopener noreferrer">PPT - If you missed the first lecture PowerPoint Presentation, free download - ID:810196</a></figcaption></figure></section></div></figure>
+<p>We will study limits of functions, continuity, derivatives from first principles, differentiation rules, tangent equations, stationary points, extrema, monotonicity and advanced optimization.</p>
+<p><span data-tex="f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h">f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h</span></p>
+<p><span data-tex="v(t)=x'(t)">v(t)=x'(t)</span></p>
+<p><span data-tex="a(t)=x''(t)">a(t)=x''(t)</span></p>
+<p>Calculus will substantially expand our ability to model, analyze and optimize dynamic systems.</p>

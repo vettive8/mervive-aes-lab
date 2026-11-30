@@ -1,0 +1,1256 @@
+<h1>AES — Lesson 23/33: Oscillations and harmonic motion</h1>
+<p>Drgania i ruch harmoniczny — Matura rozszerzona, Formuła 2015.</p>
+<p>Estimated learning time: 120–180 minutes.</p>
+<p>[M] — Mathematics<br/>
+[F] — Physics<br/>
+[MF] — Both examinations<br/>
+[BC] — Biology and chemistry connections<br/>
+[ADV] — Supplementary knowledge</p>
+<p>Oscillations occur throughout nature, from vibrating molecules and pendulums to electrical circuits, sound, mechanical structures and biological rhythms.</p>
+<p>This lesson combines Newton's laws, trigonometry, derivatives, differential equations and conservation of energy.</p>
+<h1>Part I — English</h1>
+<h2>1. Periodic motion and oscillations [MF]</h2>
+<p>Periodic motion repeats after a fixed interval of time. Oscillatory motion involves repeated movement around an equilibrium position.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","caption",{},["Mass attached to a spring"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","caption",{},["Mathematical pendulum"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"2"},[]],["el","caption",{},["Vibrating tuning fork"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"3"},[]],["el","caption",{},["Molecular vibration"]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="PPT - PHY131H1S - Class 24 PowerPoint Presentation, free download - ID:2022291" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/t6L-MLa1GBwI5a7_Xa7i-FqaW0A8s1XsLCc9L1LiwyJ_3unlD_GutKXo9W5osqsDBOeDf-zGnk8LJ80toxTSnPVtoY6jFmf3SW21ABvNi6wn6T95sLGakfO7bI-VFwcgCOWeFigaFIOYbMlj8JHfJROwm7J4ZfK8zOVKvIbXrMd7dwkM9kRTe_gPL6mhLLLL?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/avalon/phy131h1s-class-24-powerpoint-ppt-presentation" rel="noopener noreferrer">PPT - PHY131H1S - Class 24 PowerPoint Presentation, free download - ID:2022291</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="Periodic And Oscillatory Motions: Definition and Examples" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7msQ-C2qXgfPV-xh7DYlGqZjo-UOMRk4AW4z6oq5Ktjt5EhWvmgApDk0whVAi1DjhMQDButJ6-BdAiQ73O-h7DMk_tslknLgwoDDhxvDIktENP_P6PWvqIaVDOqmwav7gKVJSk22GGQywQD0Uyi8MJFNuFXmBhS0_Rd5MUPfVwXRrpbK-rWFKYkDdqK2HIhr?purpose=fullsize"/><figcaption><a href="https://www.careers360.com/physics/periodic-and-oscillatory-motions-topic-pge" rel="noopener noreferrer">Periodic And Oscillatory Motions: Definition and Examples</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="Tuning Fork Vibrations And Sound Waves by Science Photo Library" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/JltoUpBGw5DEbL-HjVJdN5fZfF2Cau3sf2Cfh6Hx3GqrolPZlAKmAZFezFatjwUYYA_nfqntU1q31SYxDBddDvKDP9vaMeea5YWMXWj5EHaFCmcrcyJcZHCs4Xe88ab_28irakpgWYzsBu_hKG_5WirewtJdpz3bwlUy2kceE6aSgTXvKDi-GujIpZPLh5wW?purpose=fullsize"/><figcaption><a href="https://sciencephotogallery.com/featured/tuning-fork-vibrations-and-sound-waves-science-photo-library.html" rel="noopener noreferrer">Tuning Fork Vibrations And Sound Waves by Science Photo Library</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="PPT - Chemistry 2 PowerPoint Presentation, free download - ID:3158071" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/DoeQzzJUchCcugkPKoL_YuQxGwKKcHolhyzqOZBzTWp9SrerGbTJxEqmbkoRKbU6o5SoQHMIUiB8zJbJ1U_2Jx2jhU2eLst8QKde6uXw7pjNSY301fBKCq6cGY50aWMz33t6BRi9-ouDo7LJqPY7Yxao_bcz530M7E1aqeGofF6XdOJdlQ32EbBHGWP0gCOs?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/fell/chemistry-2" rel="noopener noreferrer">PPT - Chemistry 2 PowerPoint Presentation, free download - ID:3158071</a></figcaption></figure></section></div></figure>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Displacement from equilibrium</td>
+<td><span data-tex="x">x</span></td>
+<td>m</td>
+</tr>
+<tr>
+<td>Amplitude</td>
+<td><span data-tex="A">A</span></td>
+<td>m</td>
+</tr>
+<tr>
+<td>Period</td>
+<td><span data-tex="T">T</span></td>
+<td>s</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td><span data-tex="f">f</span></td>
+<td>Hz</td>
+</tr>
+<tr>
+<td>Angular frequency</td>
+<td><span data-tex="\omega">\omega</span></td>
+<td>rad/s</td>
+</tr>
+<tr>
+<td>Initial phase</td>
+<td><span data-tex="\varphi">\varphi</span></td>
+<td>rad</td>
+</tr>
+</tbody>
+</table>
+<p>The fundamental relationships are:</p>
+<p><span data-tex="\boxed{f=\frac1T}">\boxed{f=\frac1T}</span></p>
+<p><span data-tex="\boxed{\omega=2\pi f=\frac{2\pi}{T}}">\boxed{\omega=2\pi f=\frac{2\pi}{T}}</span></p>
+<p>A system completing 30 oscillations in 10 seconds has:</p>
+<p><span data-tex="f=\frac{30}{10}=3\text{ Hz}">f=\frac{30}{10}=3\text{ Hz}</span></p>
+<p><span data-tex="T=\frac13\text{ s}">T=\frac13\text{ s}</span></p>
+<p><span data-tex="\omega=6\pi\text{ rad/s}">\omega=6\pi\text{ rad/s}</span></p>
+<h2>2. Hooke's law and restoring forces [F]</h2>
+<p>Within its linear elastic range, an ideal spring produces a restoring force proportional to displacement from its natural length.</p>
+<p><span data-tex="\boxed{F=-kx}">\boxed{F=-kx}</span></p>
+<p>Where <span data-tex="k">k</span> is the spring constant, measured in N/m.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M25 95 H320 M170 10 V180","stroke":"currentColor","opacity":".45"},[]],["el","path",{"d":"M65 20 L275 170","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"170","cy":"95","r":"4","fill":"currentColor"},[]],["el","path",{"d":"M240 95 V145 H170","stroke":"#2563eb","strokeDasharray":"4 3","fill":"none"},[]],["el","text",{"x":"179","y":"13","fontSize":"12","fill":"currentColor"},["F (N)"]],["el","text",{"x":"320","y":"111","fontSize":"12","fill":"currentColor","textAnchor":"end"},["x (m)"]],["el","text",{"x":"240","y":"87","fontSize":"12","textAnchor":"middle","fill":"#2563eb"},["x"]],["el","text",{"x":"162","y":"149","fontSize":"12","textAnchor":"end","fill":"#2563eb"},["−kx"]],["el","text",{"x":"65","y":"65","fontSize":"14","fill":"#0d9488"},["F = −kx"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The negative sign indicates that the force points towards equilibrium.</p>
+<p>If <span data-tex="k=200\text{ N/m}">k=200\text{ N/m}</span> and <span data-tex="x=0.05\text{ m}">x=0.05\text{ m}</span>:</p>
+<p><span data-tex="F=-200\cdot0.05">F=-200\cdot0.05</span></p>
+<p><span data-tex="\boxed{F=-10\text{ N}}">\boxed{F=-10\text{ N}}</span></p>
+<p>The force is opposite to the positive displacement.</p>
+<h2>3. Simple harmonic motion [MF]</h2>
+<p>Simple harmonic motion (SHM) occurs when the net force is proportional to displacement from equilibrium and oppositely directed.</p>
+<p>Newton's second law gives:</p>
+<p><span data-tex="ma=-kx">ma=-kx</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{a=-\frac{k}{m}x}">\boxed{a=-\frac{k}{m}x}</span></p>
+<p>Define:</p>
+<p><span data-tex="\boxed{\omega^2=\frac km}">\boxed{\omega^2=\frac km}</span></p>
+<p>Then:</p>
+<p><span data-tex="\boxed{a=-\omega^2x}">\boxed{a=-\omega^2x}</span></p>
+<p>This equation defines ideal simple harmonic motion.</p>
+<p>Using the calculus introduced in Lesson 21:</p>
+<p><span data-tex="\frac{d^2x}{dt^2}+\omega^2x=0">\frac{d^2x}{dt^2}+\omega^2x=0</span></p>
+<p>A general solution is:</p>
+<p><span data-tex="\boxed{x(t)=A\cos(\omega t+\varphi)}">\boxed{x(t)=A\cos(\omega t+\varphi)}</span></p>
+<p>The acceleration of this function automatically satisfies the defining equation.</p>
+<p>This is our first detailed example of a differential equation governing a physical system.</p>
+<h2>4. Displacement, velocity and acceleration [MF]</h2>
+<p>Differentiate the displacement:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p><span data-tex="\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}">\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}</span></p>
+<p>Differentiate again:</p>
+<p><span data-tex="\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}">\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}</span></p>
+<p>Hence:</p>
+<p><span data-tex="\boxed{v_{\max}=A\omega}">\boxed{v_{\max}=A\omega}</span></p>
+<p><span data-tex="\boxed{a_{\max}=A\omega^2}">\boxed{a_{\max}=A\omega^2}</span></p>
+<p>Here the maximum quantities denote magnitudes.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 310","width":"100%"},[["call",["get",["arr",["obj",{"y":62,"c":"#0d9488","t":"Displacement x/A","fn":["fn",["p"],["call",["get",["var","Math"],"cos"],["var","p"]]]}],["obj",{"y":155,"c":"#2563eb","t":"Velocity v/(Aω)","fn":["fn",["p"],["-",["call",["get",["var","Math"],"sin"],["var","p"]]]]}],["obj",{"y":248,"c":"#d97706","t":"Acceleration a/(Aω²)","fn":["fn",["p"],["-",["call",["get",["var","Math"],"cos"],["var","p"]]]]}]],"map"],["fn",["g"],["el","fragment",{},[["el","path",{"d":["str","M40 ",["get",["var","g"],"y"]," H320"],"stroke":"currentColor","opacity":".3"},[]],["call",["get",["arr",0,0.25,0.5,0.75,1],"map"],["fn",["q"],["el","fragment",{},[["el","path",{"d":["str","M",["+",40,["*",280,["var","q"]]]," ",["-",["get",["var","g"],"y"],34]," V",["+",["get",["var","g"],"y"],34]],"stroke":"currentColor","opacity":".1"},[]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["str",["?",["===",["var","i"],0],"M","L"],["+",40,["/",["*",280,["var","i"]],200]],",",["-",["get",["var","g"],"y"],["*",32,["call",["get",["var","g"],"fn"],["/",["*",["*",2,["get",["var","Math"],"PI"]],["var","i"]],200]]]]]]],"join"]," "],"fill":"none","stroke":["get",["var","g"],"c"],"strokeWidth":"2.5"},[]],["el","text",{"x":"40","y":["-",["get",["var","g"],"y"],40],"fontSize":"12","fill":["get",["var","g"],"c"]},[["get",["var","g"],"t"]]],["el","text",{"x":"31","y":["-",["get",["var","g"],"y"],28],"fontSize":"10","textAnchor":"end","fill":"currentColor"},["1"]],["el","text",{"x":"31","y":["+",["get",["var","g"],"y"],35],"fontSize":"10","textAnchor":"end","fill":"currentColor"},["−1"]]]]]],["call",["get",["arr","0","T/4","T/2","3T/4","T"],"map"],["fn",["t","i"],["el","fragment",{},[["el","text",{"x":["+",40,["*",70,["var","i"]]],"y":"300","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","t"]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The graphs show normalized values for an oscillator starting at maximum positive displacement.</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Speed</th>
+<th>Acceleration magnitude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="x=A">x=A</span></td>
+<td>Zero</td>
+<td>Maximum</td>
+</tr>
+<tr>
+<td><span data-tex="x=0">x=0</span></td>
+<td>Maximum</td>
+<td>Zero</td>
+</tr>
+<tr>
+<td><span data-tex="x=-A">x=-A</span></td>
+<td>Zero</td>
+<td>Maximum</td>
+</tr>
+</tbody>
+</table>
+<p>At equilibrium, the oscillator moves fastest. At either extreme, it momentarily stops, but its acceleration is greatest.</p>
+<h2>5. Harmonic motion and circular motion [MF]</h2>
+<p>Simple harmonic motion can be represented as the projection of uniform circular motion onto a diameter.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","circle",{"cx":"105","cy":"105","r":"75","fill":"#0d9488","fillOpacity":".04","stroke":"currentColor","opacity":".6"},[]],["el","path",{"d":"M15 105 H195 M105 15 V195","stroke":"currentColor","opacity":".3"},[]],["el","line",{"x1":"105","y1":"105","x2":["+",105,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y2":["-",105,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":["+",105,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"cy":["-",105,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"r":"5","fill":"#0d9488"},[]],["el","path",{"d":["str","M",["+",105,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]," ",["-",105,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]," V205"],"stroke":"#2563eb","strokeDasharray":"4 3"},[]],["el","path",{"d":"M30 205 H180","stroke":"currentColor","strokeWidth":"2"},[]],["el","circle",{"cx":["+",105,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"cy":"205","r":"6","fill":"#2563eb"},[]],["el","text",{"x":"125","y":"97","fontSize":"12","fill":"#0d9488"},["θ"]],["el","text",{"x":"193","y":"205","fontSize":"12","fill":"#2563eb"},["x = A cos θ"]],["el","text",{"x":"205","y":"48","fontSize":"13","fill":"currentColor"},["θ = ",["var","phase23"],"°"]],["el","text",{"x":"205","y":"68","fontSize":"12","fill":"currentColor"},["x/A = ",["call",["get",["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]],"toFixed"],3]]]]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{},[["el","label",{},["Phase angle"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="en"></figure>
+<p>The circular motion itself occurs in two dimensions, but its horizontal projection follows:</p>
+<p><span data-tex="x=A\cos\theta">x=A\cos\theta</span></p>
+<p>Since:</p>
+<p><span data-tex="\theta=\omega t+\varphi">\theta=\omega t+\varphi</span></p>
+<p>we recover:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p>This is the geometric connection between Lesson 9 (trigonometry), Lesson 17 (circular motion) and today's material.</p>
+<h2>6. The mass–spring oscillator [F]</h2>
+<p>For a mass <span data-tex="m">m</span> connected to an ideal massless spring of stiffness <span data-tex="k">k</span>:</p>
+<p><span data-tex="\omega=\sqrt{\frac km}">\omega=\sqrt{\frac km}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac mk}}">\boxed{T=2\pi\sqrt{\frac mk}}</span></p>
+<p><span data-tex="\boxed{f=\frac1{2\pi}\sqrt{\frac km}}">\boxed{f=\frac1{2\pi}\sqrt{\frac km}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Interactive spring oscillator"]],["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["el","path",{"d":"M20 20 V125","stroke":"currentColor","strokeWidth":"5"},[]],["el","path",{"d":"M20 125 H325","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":37}],["fn",["_","i"],["str",["?",["===",["var","i"],0],"M","L"],["+",20,["/",["*",["var","i"],["+",155,["*",["var","pos23"],350]]],36]],",",["?",["||",["===",["var","i"],0],["===",["var","i"],36]],85,["?",["===",["%",["var","i"],2],0],66,104]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.3","fill":"none"},[]],["el","rect",{"x":["+",175,["*",["var","pos23"],350]],"y":"45","width":"45","height":"80","rx":"4","fill":"#64748b","fillOpacity":".2","stroke":"currentColor"},[]],["el","line",{"x1":"197.5","y1":"20","x2":"197.5","y2":"150","stroke":"#2563eb","strokeDasharray":"4 3","opacity":".7"},[]],["el","text",{"x":"197.5","y":"165","textAnchor":"middle","fontSize":"11","fill":"#2563eb"},["Equilibrium"]],["el","text",{"x":["+",197.5,["*",["var","pos23"],350]],"y":"90","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["m"]]]],["el","row",{},[["el","label",{},["Mass"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","mass23"],"toFixed"],1]," kg"]]]],["el","slider",{"min":0.5,"max":5,"step":0.5,"value":["var","mass23"],"onChange":["var","setMass23"]},[]],["el","row",{},[["el","label",{},["Spring constant"]],["el","spacer",{},[]],["el","text",{},[["var","spring23"]," N/m"]]]],["el","slider",{"min":25,"max":300,"step":25,"value":["var","spring23"],"onChange":["var","setSpring23"]},[]],["el","row",{},[["el","label",{},["Amplitude"]],["el","spacer",{},[]],["el","text",{},[["var","amp23"]," cm"]]]],["el","slider",{"min":2,"max":20,"step":1,"value":["var","amp23"],"onChange":["var","setAmp23"]},[]],["el","row",{},[["el","label",{},["Phase"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Period"]],["el","title",{"size":"lg"},[["call",["get",["/",["*",2,["get",["var","Math"],"PI"]],["var","omega23"]],"toFixed"],3]," s"]]]],["el","grid-item",{},[["el","caption",{},["Frequency"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","omega23"],["*",2,["get",["var","Math"],"PI"]]],"toFixed"],3]," Hz"]]]],["el","grid-item",{},[["el","caption",{},["Displacement"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","pos23"],100],"toFixed"],2]," cm"]]]],["el","grid-item",{},[["el","caption",{},["Velocity"]],["el","title",{"size":"lg"},[["call",["get",["var","vel23"],"toFixed"],3]," m/s"]]]],["el","grid-item",{},[["el","caption",{},["Acceleration"]],["el","title",{"size":"lg"},[["call",["get",["*",["**",["-",["var","omega23"]],2],["var","pos23"]],"toFixed"],3]," m/s²"]]]],["el","grid-item",{},[["el","caption",{},["Total energy"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",0.5,["var","spring23"]],["**",["/",["var","amp23"],100],2]],"toFixed"],3]," J"]]]]]]]],"vars":[["mass23",1,"setMass23"],["spring23",100,"setSpring23"],["amp23",10,"setAmp23"],["phase23",45,"setPhase23"],["omega23",["call",["get",["var","Math"],"sqrt"],["/",["var","spring23"],["var","mass23"]]]],["pos23",["*",["/",["var","amp23"],100],["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],["vel23",["*",["*",["/",["-",["var","amp23"]],100],["var","omega23"]],["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]}' data-widget-language="en"></figure>
+<p>For the initial parameters <span data-tex="m=1">m=1</span> kg, <span data-tex="k=100">k=100</span> N/m and <span data-tex="A=0.10">A=0.10</span> m:</p>
+<p><span data-tex="\omega=10\text{ rad/s}">\omega=10\text{ rad/s}</span></p>
+<p><span data-tex="T=\frac{2\pi}{10}\approx0.628\text{ s}">T=\frac{2\pi}{10}\approx0.628\text{ s}</span></p>
+<p><span data-tex="v_{\max}=0.10\cdot10=1\text{ m/s}">v_{\max}=0.10\cdot10=1\text{ m/s}</span></p>
+<p>Important scaling relationships:</p>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mass doubles</td>
+<td>Increases by <span data-tex="\sqrt2">\sqrt2</span></td>
+</tr>
+<tr>
+<td>Mass quadruples</td>
+<td>Doubles</td>
+</tr>
+<tr>
+<td>Spring stiffness quadruples</td>
+<td>Halves</td>
+</tr>
+<tr>
+<td>Amplitude doubles</td>
+<td>Unchanged in ideal SHM</td>
+</tr>
+</tbody>
+</table>
+<p>Amplitude independence is a consequence of the linear restoring force. It does not generally hold for nonlinear oscillators.</p>
+<h2>7. Vertical spring oscillators [F]</h2>
+<p>When a mass hangs vertically from a spring, gravity changes the position of equilibrium.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 245","width":"100%"},[["el","path",{"d":"M25 15 H315","stroke":"currentColor","strokeWidth":"5","opacity":".5"},[]],["call",["get",["arr",["obj",{"x":60,"l":66,"t":"Natural length"}],["obj",{"x":170,"l":115,"t":"Equilibrium"}],["obj",{"x":280,"l":158,"t":"Displaced"}]],"map"],["fn",["p","i"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":25}],["fn",["_","j"],["str",["?",["===",["var","j"],0],"M","L"],["+",["get",["var","p"],"x"],["?",["||",["===",["var","j"],0],["===",["var","j"],24]],0,["?",["===",["%",["var","j"],2],0],["-",14],14]]],",",["+",20,["/",["*",["var","j"],["get",["var","p"],"l"]],24]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["?",["&gt;",["var","i"],0],["el","fragment",{},[["el","rect",{"x":["-",["get",["var","p"],"x"],22],"y":["+",20,["get",["var","p"],"l"]],"width":"44","height":"32","rx":"3","fill":"#64748b","fillOpacity":".25","stroke":"currentColor"},[]]]],null],["el","text",{"x":["get",["var","p"],"x"],"y":"230","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["get",["var","p"],"t"]]]]]]],["el","path",{"d":"M35 86 H310 M145 135 H310","stroke":"#2563eb","strokeDasharray":"4 3","opacity":".6"},[]],["el","path",{"d":"M110 86 H118 V135 H110","stroke":"#d97706","fill":"none"},[]],["el","text",{"x":"105","y":"115","fontSize":"12","textAnchor":"end","fill":"#d97706"},["Δl₀"]],["el","path",{"d":"M315 135 H323 V178 H315","stroke":"#d97706","fill":"none"},[]],["el","text",{"x":"330","y":"161","fontSize":"12","fill":"#d97706"},["x"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>At equilibrium, the spring force balances the gravitational force:</p>
+<p><span data-tex="k\Delta l_0=mg">k\Delta l_0=mg</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{\Delta l_0=\frac{mg}{k}}">\boxed{\Delta l_0=\frac{mg}{k}}</span></p>
+<p>Now measure displacement <span data-tex="x">x</span> downwards from the new equilibrium position.</p>
+<p>The resultant force becomes:</p>
+<p><span data-tex="F=mg-k(\Delta l_0+x)">F=mg-k(\Delta l_0+x)</span></p>
+<p>Since <span data-tex="mg=k\Delta l_0">mg=k\Delta l_0</span>:</p>
+<p><span data-tex="\boxed{F=-kx}">\boxed{F=-kx}</span></p>
+<p>Consequently:</p>
+<p><span data-tex="T=2\pi\sqrt{\frac mk}">T=2\pi\sqrt{\frac mk}</span></p>
+<p>Gravity changes the equilibrium position but does not change the period of an ideal spring oscillator.</p>
+<h3>Worked example</h3>
+<p>A 0.5 kg mass hangs from a spring with stiffness 100 N/m. Take <span data-tex="g=10\text{ m/s}^2">g=10\text{ m/s}^2</span>.</p>
+<p>Equilibrium extension:</p>
+<p><span data-tex="\Delta l_0=\frac{0.5\cdot10}{100}
+=0.05\text{ m}">\Delta l_0=\frac{0.5\cdot10}{100}
+=0.05\text{ m}</span></p>
+<p>Period:</p>
+<p><span data-tex="T=2\pi\sqrt{\frac{0.5}{100}}">T=2\pi\sqrt{\frac{0.5}{100}}</span></p>
+<p><span data-tex="\boxed{T\approx0.444\text{ s}}">\boxed{T\approx0.444\text{ s}}</span></p>
+<h2>8. Springs connected in series and parallel [F]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","title",{},["Series connection"]],["el","math",{"block":true,"value":"\\frac1{k_{\\mathrm{eq}}}=\\frac1{k_1}+\\frac1{k_2}"},[]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","title",{},["Parallel connection"]],["el","math",{"block":true,"value":"k_{\\mathrm{eq}}=k_1+k_2"},[]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Linear Simple Harmonic Oscillator - Study Material for IIT JEE (Main and Advanced), NEET (AIPMT) | askIITians" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/iKAwQorAqg0Qh0BcgResApOpYMMBLThiQkrBVQ4O1_B7FRVYNA8woSt9rixwhQq5rx9NXfr18BjQXFfB9rFIS5P_s9VlCQUY_su2Xk4h94XfssRjDhwd3tUJm0phAhpyiBSGvShXZnP9f5OooK7-hWXPLPIfSMOZmQr-UPJTCy0tyTauvQTFFiE4n_h-e49C?purpose=fullsize"/><figcaption><a href="https://www.askiitians.com/iit-study-material/iit-jee-physics/oscillation/linear-simple-harmonic-oscillator/" rel="noopener noreferrer">Linear Simple Harmonic Oscillator - Study Material for IIT JEE (Main and Advanced), NEET (AIPMT) | askIITians</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="What is the spring constant in parallel connection class 11 physics CBSE" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/PhANge2VC40aAd7MsS2dHT8ZFLFSJt7fC3zcu9p3Ub1ruIVjuBYeXRDfvplKjqOpEP_48ZhIre--rBjOZUYJ8v5AqVFZ_Py7vOk_vsFXFSk9-2fdLoBHp7g_yhlukjCyJcjVPF-6ykx0IYRUDJ9m8j225nyrRH4H-fNbN-lmYVe-RDzB2dDiYWU_hosrVjzg?purpose=fullsize"/><figcaption><a href="https://www.vedantu.com/question-answer/spring-constant-in-parallel-connection-class-11-physics-cbse-60af2a7a937ac3339f1e3e78" rel="noopener noreferrer">What is the spring constant in parallel connection class 11 physics CBSE</a></figcaption></figure></section></div></figure>
+<p>For two identical springs of stiffness <span data-tex="k">k</span>:</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>Effective stiffness</th>
+<th>Oscillation period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single spring</td>
+<td><span data-tex="k">k</span></td>
+<td><span data-tex="T_0">T_0</span></td>
+</tr>
+<tr>
+<td>Series</td>
+<td><span data-tex="k/2">k/2</span></td>
+<td><span data-tex="\sqrt2T_0">\sqrt2T_0</span></td>
+</tr>
+<tr>
+<td>Parallel</td>
+<td><span data-tex="2k">2k</span></td>
+<td><span data-tex="T_0/\sqrt2">T_0/\sqrt2</span></td>
+</tr>
+</tbody>
+</table>
+<p>In series, both springs experience the same force and their extensions add. In parallel, their extensions are equal and their forces add.</p>
+<h2>9. Energy conservation in harmonic motion [F]</h2>
+<p>The elastic potential energy of an ideal spring is:</p>
+<p><span data-tex="\boxed{E_p=\frac12kx^2}">\boxed{E_p=\frac12kx^2}</span></p>
+<p>Kinetic energy:</p>
+<p><span data-tex="\boxed{E_k=\frac12mv^2}">\boxed{E_k=\frac12mv^2}</span></p>
+<p>For an ideal oscillator without dissipative forces, total mechanical energy measured relative to equilibrium remains constant:</p>
+<p><span data-tex="\boxed{E=E_k+E_p=\frac12kA^2}">\boxed{E=E_k+E_p=\frac12kA^2}</span></p>
+<p>Using <span data-tex="k=m\omega^2">k=m\omega^2</span>:</p>
+<p><span data-tex="\frac12mv^2+\frac12kx^2=\frac12kA^2">\frac12mv^2+\frac12kx^2=\frac12kA^2</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{v^2=\omega^2(A^2-x^2)}">\boxed{v^2=\omega^2(A^2-x^2)}</span></p>
+<p>This determines speed from displacement without needing to calculate the elapsed time.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Energy exchange during oscillation"]],["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["el","path",{"d":"M30 135 H310 M170 15 V135","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","u",["+",["-",1],["/",["*",2,["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",130,["var","u"]]],",",["-",135,["*",["*",105,["var","u"]],["var","u"]]]]]]],"join"]," "],"stroke":"#2563eb","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","u",["+",["-",1],["/",["*",2,["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",130,["var","u"]]],",",["-",135,["*",105,["-",1,["*",["var","u"],["var","u"]]]]]]]]],"join"]," "],"stroke":"#d97706","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M40 30 H300","stroke":"#0d9488","strokeWidth":"2","strokeDasharray":"5 3"},[]],["el","line",{"x1":["+",170,["*",130,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"x2":["+",170,["*",130,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y1":"15","y2":"135","stroke":"currentColor","strokeDasharray":"3 3","opacity":".5"},[]],["el","text",{"x":"40","y":"151","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["−A"]],["el","text",{"x":"170","y":"151","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["0"]],["el","text",{"x":"300","y":"151","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["+A"]],["el","text",{"x":"28","y":"30","textAnchor":"end","fontSize":"11","fill":"currentColor"},["E"]],["el","text",{"x":"40","y":"15","fontSize":"11","fill":"#0d9488"},["Total energy"]]]],["el","row",{},[["el","label",{},["Phase angle"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","row",{"height":30,"radius":"sm","clip":true,"gap":0},[["el","box",{"width":["str",["*",100,["**",["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]],2]],"%"],"background":"#2563eb"},[]],["el","box",{"flex":1,"background":"#d97706"},[]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{"color":"#2563eb"},["Potential energy"]],["el","title",{"size":"xl"},[["call",["get",["*",["*",0.5,["var","spring23"]],["**",["var","pos23"],2]],"toFixed"],3]," J"]]]],["el","grid-item",{},[["el","caption",{"color":"#d97706"},["Kinetic energy"]],["el","title",{"size":"xl"},[["call",["get",["*",["*",0.5,["var","mass23"]],["**",["var","vel23"],2]],"toFixed"],3]," J"]]]]]],["el","caption",{},["Total mechanical energy: ",["call",["get",["*",["*",0.5,["var","spring23"]],["**",["/",["var","amp23"],100],2]],"toFixed"],3]," J."]]]],"vars":[["mass23",1,"setMass23"],["spring23",100,"setSpring23"],["amp23",10,"setAmp23"],["phase23",45,"setPhase23"],["omega23",["call",["get",["var","Math"],"sqrt"],["/",["var","spring23"],["var","mass23"]]]],["pos23",["*",["/",["var","amp23"],100],["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],["vel23",["*",["*",["/",["-",["var","amp23"]],100],["var","omega23"]],["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]}' data-widget-language="en"></figure>
+<p>At the extreme positions:</p>
+<p><span data-tex="E_p=E,\qquad E_k=0">E_p=E,\qquad E_k=0</span></p>
+<p>At equilibrium:</p>
+<p><span data-tex="E_k=E,\qquad E_p=0">E_k=E,\qquad E_p=0</span></p>
+<p>When:</p>
+<p><span data-tex="x=\pm\frac A{\sqrt2}">x=\pm\frac A{\sqrt2}</span></p>
+<p>both forms of energy are equal.</p>
+<p>For a vertical spring oscillator, the effective potential energy includes both gravitational and elastic contributions.</p>
+<h2>10. The mathematical pendulum [F]</h2>
+<p>An ideal mathematical pendulum consists of a point mass suspended from a massless, inextensible string.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 250","width":"100%"},[["el","defs",{},[["el","marker",{"id":"pendForce23","markerWidth":"7","markerHeight":"7","refX":"6","refY":"3","orient":"auto"},[["el","path",{"d":"M0 0 L6 3 L0 6 Z","fill":"#d97706"},[]]]]]],["el","path",{"d":"M100 15 H240","stroke":"currentColor","strokeWidth":"5"},[]],["el","circle",{"cx":"170","cy":"25","r":"4","fill":"currentColor"},[]],["el","path",{"d":"M170 25 V195","stroke":"currentColor","strokeDasharray":"5 3","opacity":".5"},[]],["el","path",{"d":"M85 172.22 A170 170 0 0 0 255 172.22","stroke":"#2563eb","strokeDasharray":"5 3","fill":"none"},[]],["el","path",{"d":"M170 25 L255 172.22","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"255","cy":"172.22","r":"12","fill":"#64748b","stroke":"currentColor"},[]],["el","path",{"d":"M170 65 A40 40 0 0 0 190 59.64","stroke":"#d97706","strokeWidth":"2","fill":"none"},[]],["el","text",{"x":"189","y":"79","fontSize":"14","fill":"#d97706"},["θ"]],["el","text",{"x":"223","y":"91","fontSize":"14","fill":"#0d9488"},["l"]],["el","line",{"x1":"255","y1":"172.22","x2":"255","y2":"237","stroke":"#d97706","strokeWidth":"2.5","markerEnd":"url(#pendForce23)"},[]],["el","line",{"x1":"255","y1":"172.22","x2":"210","y2":"198.2","stroke":"#2563eb","strokeWidth":"2.5"},[]],["el","text",{"x":"268","y":"228","fontSize":"13","fill":"#d97706"},["mg"]],["el","text",{"x":"177","y":"214","fontSize":"12","fill":"#2563eb"},["mg sin θ"]],["el","text",{"x":"165","y":"237","fontSize":"11","fill":"currentColor","textAnchor":"end"},["Equilibrium"]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>The tangential component of gravity is:</p>
+<p><span data-tex="F_t=-mg\sin\theta">F_t=-mg\sin\theta</span></p>
+<p>For small angles in radians:</p>
+<p><span data-tex="\sin\theta\approx\theta">\sin\theta\approx\theta</span></p>
+<p>Since the arc displacement is <span data-tex="x=l\theta">x=l\theta</span>:</p>
+<p><span data-tex="F_t\approx-\frac{mg}{l}x">F_t\approx-\frac{mg}{l}x</span></p>
+<p>Comparing with Hooke's law:</p>
+<p><span data-tex="\omega^2=\frac gl">\omega^2=\frac gl</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac lg}}">\boxed{T=2\pi\sqrt{\frac lg}}</span></p>
+<p>The period depends on pendulum length and gravitational acceleration, but not on the mass of the pendulum.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Mathematical pendulum laboratory"]],["el","svg",{"viewBox":"0 0 340 245","width":"100%"},[["el","path",{"d":"M90 15 H250","stroke":"currentColor","strokeWidth":"5","opacity":".5"},[]],["el","circle",{"cx":"170","cy":"25","r":"4","fill":"currentColor"},[]],["el","path",{"d":["str","M170 25 V",["+",25,["*",50,["var","length23"]]]],"stroke":"currentColor","strokeDasharray":"4 3","opacity":".4"},[]],["el","path",{"d":["str","M170 25 L",["+",170,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"sin"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]]," ",["+",25,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"cos"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]]],"stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":["+",170,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"sin"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]],"cy":["+",25,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"cos"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]],"r":"11","fill":"#0d9488"},[]],["el","text",{"x":"20","y":"232","fontSize":"12","fill":"currentColor"},["Length = ",["call",["get",["var","length23"],"toFixed"],1]," m"]]]],["el","row",{},[["el","label",{},["Pendulum length"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","length23"],"toFixed"],1]," m"]]]],["el","slider",{"min":0.2,"max":4,"step":0.1,"value":["var","length23"],"onChange":["var","setLength23"]},[]],["el","label",{},["Gravitational acceleration"]],["el","radio-group",{"direction":"row","value":["var","gravity23"],"onChange":["var","setGravity23"]},[["el","radio",{"value":"9.81"},["Earth"]],["el","radio",{"value":"1.62"},["Moon"]],["el","radio",{"value":"3.71"},["Mars"]]]],["el","row",{},[["el","label",{},["Oscillation phase"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Period"]],["el","title",{"size":"xl"},[["call",["get",["*",["*",2,["get",["var","Math"],"PI"]],["call",["get",["var","Math"],"sqrt"],["/",["var","length23"],["call",["var","Number"],["var","gravity23"]]]]],"toFixed"],3]," s"]]]],["el","grid-item",{},[["el","caption",{},["Frequency"]],["el","title",{"size":"xl"},[["call",["get",["/",["call",["get",["var","Math"],"sqrt"],["/",["call",["var","Number"],["var","gravity23"]],["var","length23"]]],["*",2,["get",["var","Math"],"PI"]]],"toFixed"],3]," Hz"]]]]]],["el","caption",{},["Small-angle approximation; angular amplitude approximately 10.3°."]]]],"vars":[["phase23",45,"setPhase23"],["length23",1,"setLength23"],["gravity23","9.81","setGravity23"]]}' data-widget-language="en"></figure>
+<p>A one-metre pendulum on Earth has:</p>
+<p><span data-tex="T=2\pi\sqrt{\frac1{9.81}}
+\approx2.006\text{ s}">T=2\pi\sqrt{\frac1{9.81}}
+\approx2.006\text{ s}</span></p>
+<p>On the Moon, the same pendulum has a period of approximately 4.94 s.</p>
+<p>The small-angle approximation becomes less accurate at larger amplitudes.</p>
+<h2>11. Measuring gravitational acceleration [MF]</h2>
+<p>Rearrange the pendulum equation:</p>
+<p><span data-tex="T^2=\frac{4\pi^2}{g}l">T^2=\frac{4\pi^2}{g}l</span></p>
+<p>This is a linear relationship between <span data-tex="T^2">T^2</span> and <span data-tex="l">l</span>.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Pendulum length (m)","series":["arr",["obj",{"dataKey":"t","label":"Period squared (s²)"}]],"data":["arr",["obj",{"l":0,"t":0}],["obj",{"l":0.25,"t":1.006}],["obj",{"l":0.5,"t":2.012}],["obj",{"l":0.75,"t":3.018}],["obj",{"l":1,"t":4.024}],["obj",{"l":1.25,"t":5.03}],["obj",{"l":1.5,"t":6.036}]]}]},[]],"vars":[]}' data-widget-language="en"></figure>
+<p>If the fitted line has slope <span data-tex="b">b</span>:</p>
+<p><span data-tex="b=\frac{4\pi^2}{g}">b=\frac{4\pi^2}{g}</span></p>
+<p>Therefore:</p>
+<p><span data-tex="\boxed{g=\frac{4\pi^2}{b}}">\boxed{g=\frac{4\pi^2}{b}}</span></p>
+<p>An equivalent single-measurement formula is:</p>
+<p><span data-tex="\boxed{g=\frac{4\pi^2l}{T^2}}">\boxed{g=\frac{4\pi^2l}{T^2}}</span></p>
+<p>This illustrates a valuable scientific method: transform a nonlinear relationship into a linear one and estimate physical constants from the slope.</p>
+<h2>12. Damped oscillations [F/ADV]</h2>
+<p>Real oscillators gradually lose mechanical energy through friction, air resistance or internal dissipation.</p>
+<p>For a linear damping model:</p>
+<p><span data-tex="m\ddot x+b\dot x+kx=0">m\ddot x+b\dot x+kx=0</span></p>
+<p>Where <span data-tex="b">b</span> is the damping coefficient in kg/s.</p>
+<p>For underdamped motion:</p>
+<p><span data-tex="x(t)=A_0e^{-\beta t}\cos(\omega_dt+\varphi)">x(t)=A_0e^{-\beta t}\cos(\omega_dt+\varphi)</span></p>
+<p><span data-tex="\beta=\frac b{2m}">\beta=\frac b{2m}</span></p>
+<p><span data-tex="\omega_d=\sqrt{\omega_0^2-\beta^2}">\omega_d=\sqrt{\omega_0^2-\beta^2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Damped oscillation laboratory"]],["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M25 95 H320 M25 10 V175","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",["-",1],1],"map"],["fn",["s"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","t",["/",["*",8,["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","i"]],200]],",",["-",95,["*",["*",["var","s"],70],["call",["get",["var","Math"],"exp"],["*",["-",["var","damping23"]],["var","t"]]]]]]]]],"join"]," "],"stroke":"#d97706","strokeDasharray":"4 3","fill":"none"},[]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":401}],["fn",["_","i"],["block",["let","t",["/",["*",8,["var","i"]],400]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","i"]],400]],",",["-",95,["*",["*",70,["call",["get",["var","Math"],"exp"],["*",["-",["var","damping23"]],["var","t"]]]],["call",["get",["var","Math"],"cos"],["*",["call",["get",["var","Math"],"sqrt"],["-",["*",4,["**",["get",["var","Math"],"PI"],2]],["**",["var","damping23"],2]]],["var","t"]]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["el","text",{"x":"25","y":"185","fontSize":"11","fill":"currentColor"},["0"]],["el","text",{"x":"320","y":"185","textAnchor":"end","fontSize":"11","fill":"currentColor"},["8 s"]],["el","text",{"x":"36","y":"13","fontSize":"11","fill":"#d97706"},["Amplitude envelope"]]]],["el","row",{},[["el","label",{},["Damping rate β"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","damping23"],"toFixed"],2]," s⁻¹"]]]],["el","slider",{"min":0,"max":0.8,"step":0.05,"value":["var","damping23"],"onChange":["var","setDamping23"]},[]],["el","caption",{},["Remaining amplitude after 8 seconds"]],["el","title",{"size":"2xl"},[["call",["get",["*",100,["call",["get",["var","Math"],"exp"],["*",["-",8],["var","damping23"]]]],"toFixed"],2],"%"]]]],"vars":[["damping23",0.15,"setDamping23"]]}' data-widget-language="en"></figure>
+<p>The amplitude envelope decreases exponentially:</p>
+<p><span data-tex="A(t)=A_0e^{-\beta t}">A(t)=A_0e^{-\beta t}</span></p>
+<p>Three regimes exist:</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":3,"gap":2},[["call",["get",["arr",["obj",{"kind":0,"name":"Underdamped"}],["obj",{"kind":1,"name":"Critically damped"}],["obj",{"kind":2,"name":"Overdamped"}]],"map"],["fn",["p"],["el","fragment",{},[["el","grid-item",{},[["el","svg",{"viewBox":"0 0 110 100","width":"100%"},[["el","path",{"d":"M8 62 H105 M8 5 V95","stroke":"currentColor","opacity":".3"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","t",["/",["*",6,["var","i"]],100]],["let","y",["?",["===",["get",["var","p"],"kind"],0],["*",["call",["get",["var","Math"],"exp"],["*",["-",0.4],["var","t"]]],["call",["get",["var","Math"],"cos"],["*",4,["var","t"]]]],["?",["===",["get",["var","p"],"kind"],1],["*",["+",1,["*",2,["var","t"]]],["call",["get",["var","Math"],"exp"],["*",["-",2],["var","t"]]]],["/",["-",["*",4,["call",["get",["var","Math"],"exp"],["*",["-",0.5],["var","t"]]]],["call",["get",["var","Math"],"exp"],["*",["-",2],["var","t"]]]],3]]]],["str",["?",["===",["var","i"],0],"M","L"],["+",8,["/",["*",97,["var","i"]],100]],",",["-",62,["*",48,["var","y"]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]]]],["el","caption",{"textAlign":"center"},[["get",["var","p"],"name"]]]]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Critical damping is especially useful in systems designed to return to equilibrium quickly without repeated oscillation.</p>
+<h2>13. Forced oscillations and resonance [F]</h2>
+<p>An external periodic force can sustain oscillations:</p>
+<p><span data-tex="F(t)=F_0\cos(\Omega t)">F(t)=F_0\cos(\Omega t)</span></p>
+<p>Here <span data-tex="\Omega">\Omega</span> is the angular frequency of the driving force.</p>
+<p>When the driving frequency is near the system's natural frequency, the steady-state amplitude can become large. This phenomenon is called resonance.</p>
+<p>For a linear damped oscillator, the steady-state amplitude is:</p>
+<p><span data-tex="A(\Omega)=
+\frac{F_0}{\sqrt{(k-m\Omega^2)^2+(b\Omega)^2}}">A(\Omega)=
+\frac{F_0}{\sqrt{(k-m\Omega^2)^2+(b\Omega)^2}}</span></p>
+<p>The detailed equation is supplementary; the physical phenomenon is examination-relevant.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Resonance frequency response"]],["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["call",["get",["arr",0,2,4,6,8,10],"map"],["fn",["n"],["el","fragment",{},[["el","line",{"x1":"35","x2":"320","y1":["-",195,["*",17,["var","n"]]],"y2":["-",195,["*",17,["var","n"]]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"28","y":["-",199,["*",17,["var","n"]]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["var","n"]]]]]]],["el","path",{"d":"M35 20 V195 H320","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":301}],["fn",["_","i"],["block",["let","r",["/",["*",2.5,["var","i"]],300]],["str",["?",["===",["var","i"],0],"M","L"],["+",35,["/",["*",285,["var","i"]],300]],",",["-",195,["/",17,["call",["get",["var","Math"],"sqrt"],["+",["**",["-",1,["*",["var","r"],["var","r"]]],2],["**",["*",["*",2,["var","resD23"]],["var","r"]],2]]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M149 20 V195","stroke":"#d97706","strokeDasharray":"4 3","opacity":".7"},[]],["el","circle",{"cx":["+",35,["*",114,["var","freq23"]]],"cy":["-",195,["/",17,["call",["get",["var","Math"],"sqrt"],["+",["**",["-",1,["**",["var","freq23"],2]],2],["**",["*",["*",2,["var","resD23"]],["var","freq23"]],2]]]]],"r":"5","fill":"#2563eb"},[]],["call",["get",["arr",0,0.5,1,1.5,2,2.5],"map"],["fn",["r"],["el","fragment",{},[["el","text",{"x":["+",35,["*",114,["var","r"]]],"y":"210","fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["var","r"]]]]]]],["el","text",{"x":"35","y":"13","fontSize":"11","fill":"currentColor"},["Amplitude ratio"]],["el","text",{"x":"320","y":"226","fontSize":"11","textAnchor":"end","fill":"currentColor"},["Ω/ω₀"]]]],["el","row",{},[["el","label",{},["Driving frequency / natural frequency"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","freq23"],"toFixed"],2]]]]],["el","slider",{"min":0,"max":2.5,"step":0.05,"value":["var","freq23"],"onChange":["var","setFreq23"]},[]],["el","row",{},[["el","label",{},["Damping ratio ζ"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","resD23"],"toFixed"],2]]]]],["el","slider",{"min":0.05,"max":0.8,"step":0.05,"value":["var","resD23"],"onChange":["var","setResD23"]},[]],["el","caption",{},["Steady-state amplitude relative to static displacement F₀/k"]],["el","title",{"size":"2xl"},[["call",["get",["/",1,["call",["get",["var","Math"],"sqrt"],["+",["**",["-",1,["**",["var","freq23"],2]],2],["**",["*",["*",2,["var","resD23"]],["var","freq23"]],2]]]],"toFixed"],2],"×"]]]],"vars":[["freq23",1,"setFreq23"],["resD23",0.15,"setResD23"]]}' data-widget-language="en"></figure>
+<p>Increasing damping reduces the resonance peak. In a lightly damped system, the peak occurs close to the natural frequency, though not necessarily exactly at it.</p>
+<section class="gallery"><figure><img alt="Science: Waves and Sound Worksheet PDF | Grade 9-12 | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/D6MpLNuYoU_XXedYQJwGDY_IPNxvuMGHG44AHPTwJOi6UgkQQP7n1OJCW5h3O7TLRbRgdp8fu-BOfTCxbLeqRb8Uclqlz0pkFeE9Q5APb9HNSIENwHQTU70Y4rIB5PJ0jCpwpvc9pcMNqftAD8baAqPzPm-MMn5OTR6kiWbKu9HsctZ4YQGSA2wVzZGDHiX_?purpose=fullsize"/><figcaption><a href="https://livephysics.com/worksheets/science-waves-and-sound/" rel="noopener noreferrer">Science: Waves and Sound Worksheet PDF | Grade 9-12 | LivePhysics™</a></figcaption></figure><figure><img alt="File:Taipei 101 Tuned Mass Damper 2010.jpg - Wikimedia Commons" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Ubh8vgNwQebEYGGvr25lBFzf3f-kQPN0mIYbACW7o1T_jdxADEuvoeR8V5lBXLt3soUVThwWqztulOJFvUmlvZJDbHLwTqbv11tvJK21sXE5qEDKi3yEk040zUC3lEmlBkWpPytfCbeebC1WCaFJ-LAqsR8ldfEKIo6x7KtO1RseKZXzQvkIxAG1oDUJAAfb?purpose=fullsize"/><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ATaipei_101_Tuned_Mass_Damper_2010.jpg" rel="noopener noreferrer">File:Taipei 101 Tuned Mass Damper 2010.jpg - Wikimedia Commons</a></figcaption></figure><figure><img alt="GPCT Gerencia, Proyectos, Construcción, Tecnología: diciembre 2018" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/jNeHcJaQpjP5PSYl9WPjB_vljiED3ZUQ-oKG0lmgAdBv7PT8DbOObqqGZ-NDROX_6CFJcEmCLNp2E9xbogd7Ro_fcuD_JM9GpuqtE30IdkP_IjLBBY7P4058txqgyw2-6OhyZoyloVZhrVCk3oak7VrutARuvcNb-sGZHcdHg-Yfm0KZADl8KDPyfMD0B39R?purpose=fullsize"/><figcaption><a href="https://gerencia-construccion.blogspot.com/2018/12/" rel="noopener noreferrer">GPCT Gerencia, Proyectos, Construcción, Tecnología: diciembre 2018</a></figcaption></figure><figure><img alt="A child on a swing. (a) A restoring force is timed with the velocity to... | Download Scientific Diagram" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/x4LYX63NxR3J3Sng9pj24KsM0uAWswTImGlnS9oCmAmJpMFtHxfknmMNhbIr51XIdycVsp7OZHrSkpp6Tqv7CXS-TvzOtKXmPp9KBn-GTLNTIXCvwLfCuP6ARE2jnmHvi52gPBSpozh6KZTb6YOcF-LTeWG-dk7lVyA1cnABZ0mI06pqyiEKhGEDuI6z2ZOT?purpose=fullsize"/><figcaption><a href="https://www.researchgate.net/figure/A-child-on-a-swing-a-A-restoring-force-is-timed-with-the-velocity-to-sustain-the_fig1_342894284" rel="noopener noreferrer">A child on a swing. (a) A restoring force is timed with the velocity to... | Download Scientific Diagram</a></figcaption></figure><figure><img alt="Skyscrapers And You - The WAVE Chinrest- Finding Comfort For Your Playing" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/bwCFvKnEpyqGwDAsEGEJSxg2R0P85Wv47nLfInq4g493OLeprqpvoYwnBsQsLFAUuaL0d9qOxLX_yWYpaQGvmSsDO3hPtAvGcAuYoW6dXAdqLIv3dGflkuBxhkXQA34dmd7uflLBKyf1GvtWeCwQK9lVl5JjMUpoQi1s7S8rJlB-47lxeu6Kqu3JxyO-5rfi?purpose=fullsize"/><figcaption><a href="https://www.wavechinrest.com/violin-body-movement.html" rel="noopener noreferrer">Skyscrapers And You - The WAVE Chinrest- Finding Comfort For Your Playing</a></figcaption></figure><figure><img alt="Oscillation and Resonance of Mechanical Systems – HSC Physics
+– Science Ready" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/yH__069TZrZEsAYORh_eMkZ0BKV1OdCRXuMv4-FgFMfOc32_5GbhaaDhd1eV0nOhGi1Vgp8fEYWiU7MKfj1BnmcvGjrDWZUjGDvfbyufGuIykpT8OaRyKl30ioCzM2yFjyBqWt5GHI9vmL-aREqXsOlls8vqW4XaTLVsANm8AIUajEaF049_lOeGtOoKVB2x?purpose=fullsize"/><figcaption><a href="https://scienceready.com.au/pages/resonance-in-mechanical-systems" rel="noopener noreferrer">Oscillation and Resonance of Mechanical Systems – HSC Physics
+– Science Ready</a></figcaption></figure><figure><img alt="當地震來臨時，你家房屋的搖晃有多劇烈？ | 國家實驗研究院" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/xvhnXCPTNfp9hYxqkFzIOwb7H9SgDtOKqWd-oXJFJ8692nsoyKfEHodQlUaoaIZGKpNcfpUJ-QLwQYu59fPFNSNg_0LYPUdabsLCcna3OsS5U8sq52B5bmmKd-LKyzXjbmBJksxljiyv9bkKNK9jnke14P7ZnNPwROnjSnuGyBtRf5ZjPjGC2z0dmqTMHtqU?purpose=fullsize"/><figcaption><a href="https://www.niar.org.tw/xcscience/cont?sid=0J101385064270721566&amp;xsmsid=0I148638629329404252" rel="noopener noreferrer">當地震來臨時，你家房屋的搖晃有多劇烈？ | 國家實驗研究院</a></figcaption></figure></section>
+<p>Resonance is useful in musical instruments and frequency-selective devices, but can also produce undesirable structural vibrations.</p>
+<h2>14. Oscillations in biology, chemistry and engineering [BC/ADV]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"align":"start"},[["el","MerviveSlot",{"slot":"0"},[]],["el","box",{"flex":1},[["el","title",{},["Molecular vibrations"]]," Near stable equilibrium, molecular bonds can often be approximated as harmonic oscillators. This helps explain infrared absorption spectroscopy. "]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Exploring the Steps of Infrared (IR) Spectral Analysis: Pre-Processing, (Classical) Data Modelling, and Deep Learning" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Llh72uECX2gBJXF59rC_Fj1pJgZ7_OXIkhSbhU8lcR45Kkjg7fQ6KTHoMWiFjldy_jDKiO-OG56by0otvqt9ChL3OaHFNALiOU4wO3RrXZO09EG0Fm6VIahmNOlhpdZr90itF2FrpUI33y1if0nwXiIS9jyIp3jewECN01WkcBlRskUIscWT9rH72_Mjh5Rv?purpose=fullsize"/><figcaption><a href="https://www.mdpi.com/1420-3049/28/19/6886" rel="noopener noreferrer">Exploring the Steps of Infrared (IR) Spectral Analysis: Pre-Processing, (Classical) Data Modelling, and Deep Learning</a></figcaption></figure></section></div></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","divider",{},[]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"align":"start"},[["el","MerviveSlot",{"slot":"0"},[]],["el","box",{"flex":1},[["el","title",{},["Biological signals"]]," Heartbeat, respiration and neural rhythms contain periodic components. These are not generally simple harmonic oscillators. "]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Checking your browser - reCAPTCHA" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/pzXQEt2Aw-HuIqJy_e2F_nrVGzuzGuxfboiNv32UhD2e0_BlhdtyZ7Sbga6qOaMPgfyLJ6BX-YA9AHE_A3V3qMZvzX5bRM9znriI1Neu6oMRBuyYSkElk2UMs-qNf24pxWNm8NvC_JqCx3p0HhcpbwjGJvz4mC_SA5mf864mMzbt2oYZQmSX-2bbk-x_3HcV?purpose=fullsize"/><figcaption><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9412312/" rel="noopener noreferrer">Checking your browser - reCAPTCHA</a></figcaption></figure></section></div></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","divider",{},[]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"align":"start"},[["el","MerviveSlot",{"slot":"0"},[]],["el","box",{"flex":1},[["el","title",{},["Engineering sensors"]]," Accelerometers and other mechanical sensors can use small suspended masses whose displacements respond to external forces. "]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Medição de choque e vibração com acelerômetros | Dewesoft" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/QCQpJFvIHXm2FnXxg-mh76AN3v9LFWymGUUOQczhLXyfeownrd3iuRiXXdIOvdguzp6BJXfc_Zb9ksAb5OMaT0kOG43Ap_rVrabwsOXwSRlbsLQiBBHvTlARS8s7IZeGwv-QWHylmWCwpKw8G3Gf9BRyUvfKipI_m2qsxezuDB5HGVAW3_sUombalIz0nnWq?purpose=fullsize"/><figcaption><a href="https://dewesoft.com/pt/blog/medir-choque-vibrao-com-acelermetros" rel="noopener noreferrer">Medição de choque e vibração com acelerômetros | Dewesoft</a></figcaption></figure></section></div></figure>
+<p>The harmonic oscillator is powerful because many smooth potential energy functions can be approximated near a stable minimum by a quadratic function:</p>
+<p><span data-tex="U(x)\approx U(0)+\frac12kx^2">U(x)\approx U(0)+\frac12kx^2</span></p>
+<p>Its derivative produces a linear restoring force:</p>
+<p><span data-tex="F=-\frac{dU}{dx}\approx-kx">F=-\frac{dU}{dx}\approx-kx</span></p>
+<p>This is why the same equations emerge across many apparently unrelated scientific disciplines.</p>
+<hr/>
+<h1>Part II — Polish</h1>
+<h1>Lekcja 23/33: Drgania i ruch harmoniczny</h1>
+<p>Ruch drgający występuje w układach mechanicznych, elektrycznych, cząsteczkowych oraz biologicznych. W tej lekcji łączymy zasady dynamiki Newtona, trygonometrię, pochodne i zasadę zachowania energii.</p>
+<h2>1. Ruch okresowy i ruch drgający [MF]</h2>
+<section class="gallery"><figure><img alt="15.1 Ruch harmoniczny - Fizyka dla szkół wyższych. Tom 1 | OpenStax" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/tdr8vp9IDqSLBTbAoVKKrwQa76a9HgAYB20nymDJtzGVZMpaY8Hj87zZpybxHhEt7UI6HYunv5pi5teM8QHg7RF2opdZ-G_v9EB2mMw448AFzVuKPKVEiU05aoHPsHkrPhEx5r9uY_I2df7YtkYS941tk2VRDO87o7cQ0BU6DIVJYDkY18T26dM5nPAAaxoF?purpose=fullsize"/><figcaption><a href="https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/15-1-ruch-harmoniczny" rel="noopener noreferrer">15.1 Ruch harmoniczny - Fizyka dla szkół wyższych. Tom 1 | OpenStax</a></figcaption></figure><figure><img alt="Periodic And Oscillatory Motions: Definition and Examples" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/7msQ-C2qXgfPV-xh7DYlGqZjo-UOMRk4AW4z6oq5Ktjt5EhWvmgApDk0whVAi1DjhMQDButJ6-BdAiQ73O-h7DMk_tslknLgwoDDhxvDIktENP_P6PWvqIaVDOqmwav7gKVJSk22GGQywQD0Uyi8MJFNuFXmBhS0_Rd5MUPfVwXRrpbK-rWFKYkDdqK2HIhr?purpose=fullsize"/><figcaption><a href="https://www.careers360.com/physics/periodic-and-oscillatory-motions-topic-pge" rel="noopener noreferrer">Periodic And Oscillatory Motions: Definition and Examples</a></figcaption></figure><figure><img alt="InfraRed IR Spectroscopy or Vibrational spectroscopy Applied Chemistry" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ph4ga-QIgQvfgGpStbasCObwgl4PgXn_iN4lEj9Apfv8DBnYES3mapVBPEK4QhkmXsFBRdGZ6P4bDwgINmzHp24b0jKD75SLih9SFzw1ettbaACy2GzTmZmYP6GjzRHDU3z1dTHl9_u1S25z_9aWD06QMf4kZdCcRY3July_hQ1hsDSWjB8iaqnE_0_1mpyx?purpose=fullsize"/><figcaption><a href="https://slidetodoc.com/infrared-ir-spectroscopy-or-vibrational-spectroscopy-applied-chemistry-3/" rel="noopener noreferrer">InfraRed IR Spectroscopy or Vibrational spectroscopy Applied Chemistry</a></figcaption></figure><figure><img alt="17.3: Applications of Second-Order Differential Equations - Mathematics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/zqI10xyJ24vGQ0A3iXmKw8koBn6EYBB4Ljnfy8g2fp1ZmP0CMsH_ARVhxWOdPrkrj1xHm0Qc4IUgvuuBTmKWoCEU5PBcO1YdwzYZGHGZa0ZdpTk4CmDbIho8QIPM52R4UfYbwkUErBzhqDbUBsYC33gF_oP4azZqiRie6ldKkjP_Q1JEN1_gmyhU0WE-RwDL?purpose=fullsize"/><figcaption><a href="https://math.libretexts.org/Bookshelves/Calculus/Book%3A_Calculus_%28OpenStax%29/17%3A_Second-Order_Differential_Equations/17.3%3A_Applications_of_Second-Order_Differential_Equations" rel="noopener noreferrer">17.3: Applications of Second-Order Differential Equations - Mathematics LibreTexts</a></figcaption></figure><figure><img alt="Calculadora de Péndulo Simple en Línea - Calcular Período y Longitud" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/JtVos6Na6o8SMgfzNI_65THDcz3wKcHqNVhFGq-w51VPpgd0MZ-eMch9Lm0_TJs4laarF6ilPs7z2KPYda5GCwfyGidMljKfU2UyiomKmf2s2RuhOLsrkZwc9WHgQcAO_WFYgp_eYPDIB0NSdWrsog6uH_F4cwr0cG0Z0XQPjaMcG2PnFY0IHflxWkdtjH7q?purpose=fullsize"/><figcaption><a href="https://calcmate.org/es/physics/simple-pendulum" rel="noopener noreferrer">Calculadora de Péndulo Simple en Línea - Calcular Período y Longitud</a></figcaption></figure><figure><img alt="PPT - Chapter 12 Mass Spectrometry and Infrared Spectroscopy PowerPoint Presentation - ID:818039" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/4dh6B07fzMXzG9ZPgIxKJAJrz0pJnUZok9wDHKhL6e0Hg2sI23afkc5j38q3gDUsGPM4_jweTkSNnc5-Cpf56LL833DJzvrMHRCU_Hacypna37ke4q8v05tsO0LEQtuFlmuRnN0JkRqB9VNqXsBvkkk9MPL1AiduKEQ5YCfxJwLlGYYL4GAg5NowQf8EdHSt?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/gizi/chapter-12-mass-spectrometry-and-infrared-spectroscopy" rel="noopener noreferrer">PPT - Chapter 12 Mass Spectrometry and Infrared Spectroscopy PowerPoint Presentation - ID:818039</a></figcaption></figure><figure><img alt="Damped Harmonic Motion – Introductory Physics for the Health and Life Sciences I" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/whBbB7D9fq0Jue1KMbYXJoFrDZvCH8DjtpCFQlTp9tyAK_RWVEGgzfZLAaxuJphp3uQ5DbPxk6qwKv10uyfliqd3pPw_HDiOlI-_A84Kf_EMNHndLOrnLEx2DaoOhiCPMV2S2eSpZO061iDlo98LmgFAo14FKG3FPf6gAWtHsLwJkss4NZ6WUswbOIck-jTv?purpose=fullsize"/><figcaption><a href="https://openbooks.lib.msu.edu/collegephysics1/chapter/damped-harmonic-motion-2/" rel="noopener noreferrer">Damped Harmonic Motion – Introductory Physics for the Health and Life Sciences I</a></figcaption></figure><figure><img alt="Working with Taylor Series · Calculus" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/AQD945JRu8OftMe-U6G0aTQjkLZjtkUrge6Qd8X2kaGJfg5EdmH-4yw_bdssCf6IoKbU2SdQ--nzKJyWgAFME4epawc02a30aLexUcNzgWxc3i1Q0yShWtkwJG04z0LUI-SLQa_qzny9omxCJ7O62Q45I_7S3NQ_2aNQZZ4LJWT59JEnEozr4ifg6c7OYdbD?purpose=fullsize"/><figcaption><a href="https://philschatz.com/calculus-book/contents/m53769.html" rel="noopener noreferrer">Working with Taylor Series · Calculus</a></figcaption></figure><figure><img alt="Vibrational spectroscopy.pptx" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/DQqd3sp2qBK12RRTH9Z3cLUfosXSb7Phnf1S-zG1N4vGI1QYdgVdlFhyDh_lfK2--NDwqfLKqj6FXGREQ6WNYhMJAQdhnEd3mX14PXgRiP8lWVE-FW9CoS_uQn7xveTCmZEfNacGOFzJTS-QWm8I-19QVlC3I1gdk1mvkQDuelyqh-KmqhDp2dqPu3nJTI3Q?purpose=fullsize"/><figcaption><a href="https://www.slideshare.net/slideshow/vibrational-spectroscopypptx/253986175" rel="noopener noreferrer">Vibrational spectroscopy.pptx</a></figcaption></figure><figure><img alt="quantum chemistry - What is the relationship between anharmonic vibrational corrections (VPT2) and NIR absorbance spectra? - Chemistry Stack Exchange" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/VQ_fyHGAfuVapX_kwHFBO3MyRO4wLcPoemtp6Q4usOEqWeYQc-nriKyL956yu2t8ehU91aFN5Cx0TBZHsKFVUaDF9q0OOd-VJXQCQwwaCe4nkGZ-aPXhvwWBfsICbSZuls44o0rnxn6ExGOyJCJ0XKZao4_VHIaquslMOxte32d-472GDmXEfGO03H4aNDYI?purpose=fullsize"/><figcaption><a href="https://chemistry.stackexchange.com/questions/187743/what-is-the-relationship-between-anharmonic-vibrational-corrections-vpt2-and-n" rel="noopener noreferrer">quantum chemistry - What is the relationship between anharmonic vibrational corrections (VPT2) and NIR absorbance spectra? - Chemistry Stack Exchange</a></figcaption></figure></section>
+<p>Ruch okresowy powtarza się w jednakowych odstępach czasu. Ruch drgający polega na powtarzających się zmianach położenia wokół położenia równowagi.</p>
+<table>
+<thead>
+<tr>
+<th>Wielkość</th>
+<th>Symbol</th>
+<th>Jednostka</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wychylenie</td>
+<td><span data-tex="x">x</span></td>
+<td>m</td>
+</tr>
+<tr>
+<td>Amplituda</td>
+<td><span data-tex="A">A</span></td>
+<td>m</td>
+</tr>
+<tr>
+<td>Okres</td>
+<td><span data-tex="T">T</span></td>
+<td>s</td>
+</tr>
+<tr>
+<td>Częstotliwość</td>
+<td><span data-tex="f">f</span></td>
+<td>Hz</td>
+</tr>
+<tr>
+<td>Częstość kołowa</td>
+<td><span data-tex="\omega">\omega</span></td>
+<td>rad/s</td>
+</tr>
+<tr>
+<td>Faza początkowa</td>
+<td><span data-tex="\varphi">\varphi</span></td>
+<td>rad</td>
+</tr>
+</tbody>
+</table>
+<p><span data-tex="\boxed{f=\frac1T}">\boxed{f=\frac1T}</span></p>
+<p><span data-tex="\boxed{\omega=2\pi f=\frac{2\pi}{T}}">\boxed{\omega=2\pi f=\frac{2\pi}{T}}</span></p>
+<p>Jeżeli ciało wykonuje 30 drgań w ciągu 10 sekund:</p>
+<p><span data-tex="f=3\text{ Hz},\quad T=\frac13\text{ s}">f=3\text{ Hz},\quad T=\frac13\text{ s}</span></p>
+<p><span data-tex="\omega=6\pi\text{ rad/s}">\omega=6\pi\text{ rad/s}</span></p>
+<h2>2. Prawo Hooke'a i siła sprężystości [F]</h2>
+<p>W zakresie odkształceń liniowych siła sprężystości jest proporcjonalna do odkształcenia sprężyny.</p>
+<p><span data-tex="\boxed{F=-kx}">\boxed{F=-kx}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M25 95 H320 M170 10 V180","stroke":"currentColor","opacity":".45"},[]],["el","path",{"d":"M65 20 L275 170","stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":"170","cy":"95","r":"4","fill":"currentColor"},[]],["el","path",{"d":"M240 95 V145 H170","stroke":"#2563eb","strokeDasharray":"4 3","fill":"none"},[]],["el","text",{"x":"179","y":"13","fontSize":"12","fill":"currentColor"},["F (N)"]],["el","text",{"x":"320","y":"111","fontSize":"12","fill":"currentColor","textAnchor":"end"},["x (m)"]],["el","text",{"x":"240","y":"87","fontSize":"12","textAnchor":"middle","fill":"#2563eb"},["x"]],["el","text",{"x":"162","y":"149","fontSize":"12","textAnchor":"end","fill":"#2563eb"},["−kx"]],["el","text",{"x":"65","y":"65","fontSize":"14","fill":"#0d9488"},["F = −kx"]]]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Współczynnik sprężystości <span data-tex="k">k</span> wyrażamy w N/m.</p>
+<p>Znak minus oznacza, że siła jest skierowana przeciwnie do wychylenia względem naturalnej długości sprężyny.</p>
+<p>Dla <span data-tex="k=200\text{ N/m}">k=200\text{ N/m}</span> oraz <span data-tex="x=0{,}05\text{ m}">x=0{,}05\text{ m}</span>:</p>
+<p><span data-tex="F=-200\cdot0{,}05">F=-200\cdot0{,}05</span></p>
+<p><span data-tex="\boxed{F=-10\text{ N}}">\boxed{F=-10\text{ N}}</span></p>
+<h2>3. Ruch harmoniczny prosty [MF]</h2>
+<p>Ruch harmoniczny zachodzi wtedy, gdy siła wypadkowa jest proporcjonalna do wychylenia z położenia równowagi i ma przeciwny zwrot.</p>
+<p>Z drugiej zasady dynamiki:</p>
+<p><span data-tex="ma=-kx">ma=-kx</span></p>
+<p><span data-tex="a=-\frac kmx">a=-\frac kmx</span></p>
+<p>Wprowadzamy częstość kołową:</p>
+<p><span data-tex="\omega=\sqrt{\frac km}">\omega=\sqrt{\frac km}</span></p>
+<p>Otrzymujemy:</p>
+<p><span data-tex="\boxed{a=-\omega^2x}">\boxed{a=-\omega^2x}</span></p>
+<p>Równanie różniczkowe ruchu:</p>
+<p><span data-tex="\frac{d^2x}{dt^2}+\omega^2x=0">\frac{d^2x}{dt^2}+\omega^2x=0</span></p>
+<p>Jego rozwiązanie:</p>
+<p><span data-tex="\boxed{x(t)=A\cos(\omega t+\varphi)}">\boxed{x(t)=A\cos(\omega t+\varphi)}</span></p>
+<h2>4. Wychylenie, prędkość i przyspieszenie [MF]</h2>
+<p>Wykorzystując pochodne z lekcji 21:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p><span data-tex="\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}">\boxed{v(t)=-A\omega\sin(\omega t+\varphi)}</span></p>
+<p><span data-tex="\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}">\boxed{a(t)=-A\omega^2\cos(\omega t+\varphi)}</span></p>
+<p>Maksymalne wartości szybkości i wartości przyspieszenia:</p>
+<p><span data-tex="\boxed{v_{\max}=A\omega}">\boxed{v_{\max}=A\omega}</span></p>
+<p><span data-tex="\boxed{a_{\max}=A\omega^2}">\boxed{a_{\max}=A\omega^2}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 310","width":"100%"},[["call",["get",["arr",["obj",{"y":62,"c":"#0d9488","t":"Wychylenie x/A","fn":["fn",["p"],["call",["get",["var","Math"],"cos"],["var","p"]]]}],["obj",{"y":155,"c":"#2563eb","t":"Prędkość v/(Aω)","fn":["fn",["p"],["-",["call",["get",["var","Math"],"sin"],["var","p"]]]]}],["obj",{"y":248,"c":"#d97706","t":"Przyspieszenie a/(Aω²)","fn":["fn",["p"],["-",["call",["get",["var","Math"],"cos"],["var","p"]]]]}]],"map"],["fn",["g"],["el","fragment",{},[["el","path",{"d":["str","M40 ",["get",["var","g"],"y"]," H320"],"stroke":"currentColor","opacity":".3"},[]],["call",["get",["arr",0,0.25,0.5,0.75,1],"map"],["fn",["q"],["el","fragment",{},[["el","path",{"d":["str","M",["+",40,["*",280,["var","q"]]]," ",["-",["get",["var","g"],"y"],34]," V",["+",["get",["var","g"],"y"],34]],"stroke":"currentColor","opacity":".1"},[]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["str",["?",["===",["var","i"],0],"M","L"],["+",40,["/",["*",280,["var","i"]],200]],",",["-",["get",["var","g"],"y"],["*",32,["call",["get",["var","g"],"fn"],["/",["*",["*",2,["get",["var","Math"],"PI"]],["var","i"]],200]]]]]]],"join"]," "],"fill":"none","stroke":["get",["var","g"],"c"],"strokeWidth":"2.5"},[]],["el","text",{"x":"40","y":["-",["get",["var","g"],"y"],40],"fontSize":"12","fill":["get",["var","g"],"c"]},[["get",["var","g"],"t"]]],["el","text",{"x":"31","y":["-",["get",["var","g"],"y"],28],"fontSize":"10","textAnchor":"end","fill":"currentColor"},["1"]],["el","text",{"x":"31","y":["+",["get",["var","g"],"y"],35],"fontSize":"10","textAnchor":"end","fill":"currentColor"},["−1"]]]]]],["call",["get",["arr","0","T/4","T/2","3T/4","T"],"map"],["fn",["t","i"],["el","fragment",{},[["el","text",{"x":["+",40,["*",70,["var","i"]]],"y":"300","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","t"]]]]]]]]],"vars":[]}' data-widget-language="pl"></figure>
+<table>
+<thead>
+<tr>
+<th>Położenie</th>
+<th>Szybkość</th>
+<th>Wartość przyspieszenia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-tex="x=A">x=A</span></td>
+<td>Zerowa</td>
+<td>Maksymalna</td>
+</tr>
+<tr>
+<td><span data-tex="x=0">x=0</span></td>
+<td>Maksymalna</td>
+<td>Zerowa</td>
+</tr>
+<tr>
+<td><span data-tex="x=-A">x=-A</span></td>
+<td>Zerowa</td>
+<td>Maksymalna</td>
+</tr>
+</tbody>
+</table>
+<p>W położeniach skrajnych ciało chwilowo się zatrzymuje, ale działa na nie maksymalna siła wypadkowa.</p>
+<p>W położeniu równowagi siła wypadkowa wynosi zero, lecz ciało posiada maksymalną szybkość.</p>
+<h2>5. Ruch harmoniczny jako rzut ruchu po okręgu [MF]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 220","width":"100%"},[["el","circle",{"cx":"110","cy":"100","r":"75","fill":"#0d9488","fillOpacity":".05","stroke":"currentColor","opacity":".7"},[]],["el","path",{"d":"M20 100 H200 M110 10 V190","stroke":"currentColor","opacity":".3"},[]],["el","line",{"x1":"110","y1":"100","x2":["+",110,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y2":["-",100,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":["+",110,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"cy":["-",100,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"r":"5","fill":"#0d9488"},[]],["el","line",{"x1":["+",110,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"x2":["+",110,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y1":["-",100,["*",75,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y2":"205","stroke":"#2563eb","strokeDasharray":"4 3"},[]],["el","path",{"d":"M35 205 H185","stroke":"currentColor","strokeWidth":"2"},[]],["el","circle",{"cx":["+",110,["*",75,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"cy":"205","r":"6","fill":"#2563eb"},[]],["el","text",{"x":"215","y":"70","fontSize":"13","fill":"currentColor"},["Faza: ",["var","phase23"],"°"]],["el","text",{"x":"215","y":"90","fontSize":"12","fill":"currentColor"},["x/A = ",["call",["get",["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]],"toFixed"],3]]],["el","text",{"x":"205","y":"208","fontSize":"12","fill":"#2563eb"},["Rzut na oś x"]]]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="pl"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{},[["el","label",{},["Kąt fazowy"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="pl"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],"vars":[["phase23",45,"setPhase23"]]}' data-widget-language="pl"></figure>
+<p>Rzut położenia punktu poruszającego się jednostajnie po okręgu na jego średnicę opisuje ruch harmoniczny.</p>
+<p><span data-tex="x=A\cos\theta">x=A\cos\theta</span></p>
+<p>Ponieważ:</p>
+<p><span data-tex="\theta=\omega t+\varphi">\theta=\omega t+\varphi</span></p>
+<p>otrzymujemy:</p>
+<p><span data-tex="x(t)=A\cos(\omega t+\varphi)">x(t)=A\cos(\omega t+\varphi)</span></p>
+<p>Jest to geometryczne połączenie trygonometrii, ruchu po okręgu oraz drgań.</p>
+<h2>6. Wahadło sprężynowe [F]</h2>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac mk}}">\boxed{T=2\pi\sqrt{\frac mk}}</span></p>
+<p><span data-tex="\boxed{f=\frac1{2\pi}\sqrt{\frac km}}">\boxed{f=\frac1{2\pi}\sqrt{\frac km}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Symulator wahadła sprężynowego"]],["el","svg",{"viewBox":"0 0 340 165","width":"100%"},[["el","path",{"d":"M20 20 V125","stroke":"currentColor","strokeWidth":"5"},[]],["el","path",{"d":"M20 125 H325","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":37}],["fn",["_","i"],["str",["?",["===",["var","i"],0],"M","L"],["+",20,["/",["*",["var","i"],["+",155,["*",["var","pos23"],350]]],36]],",",["?",["||",["===",["var","i"],0],["===",["var","i"],36]],85,["?",["===",["%",["var","i"],2],0],66,104]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.3","fill":"none"},[]],["el","rect",{"x":["+",175,["*",["var","pos23"],350]],"y":"45","width":"45","height":"80","rx":"4","fill":"#64748b","fillOpacity":".2","stroke":"currentColor"},[]],["el","line",{"x1":"197.5","y1":"20","x2":"197.5","y2":"145","stroke":"#2563eb","strokeDasharray":"4 3","opacity":".7"},[]],["el","text",{"x":"197.5","y":"158","textAnchor":"middle","fontSize":"11","fill":"#2563eb"},["Położenie równowagi"]]]],["el","row",{},[["el","label",{},["Masa"]],["el","spacer",{},[]],["el","text",{},[["var","mass23"]," kg"]]]],["el","slider",{"min":0.5,"max":5,"step":0.5,"value":["var","mass23"],"onChange":["var","setMass23"]},[]],["el","row",{},[["el","label",{},["Współczynnik sprężystości"]],["el","spacer",{},[]],["el","text",{},[["var","spring23"]," N/m"]]]],["el","slider",{"min":25,"max":300,"step":25,"value":["var","spring23"],"onChange":["var","setSpring23"]},[]],["el","row",{},[["el","label",{},["Amplituda"]],["el","spacer",{},[]],["el","text",{},[["var","amp23"]," cm"]]]],["el","slider",{"min":2,"max":20,"step":1,"value":["var","amp23"],"onChange":["var","setAmp23"]},[]],["el","row",{},[["el","label",{},["Faza"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Okres"]],["el","title",{"size":"lg"},[["call",["get",["/",["*",2,["get",["var","Math"],"PI"]],["var","omega23"]],"toFixed"],3]," s"]]]],["el","grid-item",{},[["el","caption",{},["Częstotliwość"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","omega23"],["*",2,["get",["var","Math"],"PI"]]],"toFixed"],3]," Hz"]]]],["el","grid-item",{},[["el","caption",{},["Wychylenie"]],["el","title",{"size":"lg"},[["call",["get",["*",100,["var","pos23"]],"toFixed"],2]," cm"]]]],["el","grid-item",{},[["el","caption",{},["Prędkość"]],["el","title",{"size":"lg"},[["call",["get",["var","vel23"],"toFixed"],3]," m/s"]]]],["el","grid-item",{},[["el","caption",{},["Przyspieszenie"]],["el","title",{"size":"lg"},[["call",["get",["*",["-",["**",["var","omega23"],2]],["var","pos23"]],"toFixed"],3]," m/s²"]]]],["el","grid-item",{},[["el","caption",{},["Energia całkowita"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",0.5,["var","spring23"]],["**",["/",["var","amp23"],100],2]],"toFixed"],3]," J"]]]]]]]],"vars":[["mass23",1,"setMass23"],["spring23",100,"setSpring23"],["amp23",10,"setAmp23"],["phase23",45,"setPhase23"],["omega23",["call",["get",["var","Math"],"sqrt"],["/",["var","spring23"],["var","mass23"]]]],["pos23",["*",["/",["var","amp23"],100],["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],["vel23",["*",["*",["/",["-",["var","amp23"]],100],["var","omega23"]],["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]}' data-widget-language="pl"></figure>
+<p>Dla <span data-tex="m=1\text{ kg}">m=1\text{ kg}</span>, <span data-tex="k=100\text{ N/m}">k=100\text{ N/m}</span> oraz <span data-tex="A=0{,}1\text{ m}">A=0{,}1\text{ m}</span>:</p>
+<p><span data-tex="\omega=10\text{ rad/s}">\omega=10\text{ rad/s}</span></p>
+<p><span data-tex="T\approx0{,}628\text{ s}">T\approx0{,}628\text{ s}</span></p>
+<p><span data-tex="v_{\max}=1\text{ m/s}">v_{\max}=1\text{ m/s}</span></p>
+<table>
+<thead>
+<tr>
+<th>Zmiana</th>
+<th>Okres</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Masa wzrasta dwukrotnie</td>
+<td>Wzrasta <span data-tex="\sqrt2">\sqrt2</span> razy</td>
+</tr>
+<tr>
+<td>Masa wzrasta czterokrotnie</td>
+<td>Wzrasta dwukrotnie</td>
+</tr>
+<tr>
+<td>Współczynnik sprężystości wzrasta czterokrotnie</td>
+<td>Maleje dwukrotnie</td>
+</tr>
+<tr>
+<td>Amplituda wzrasta dwukrotnie</td>
+<td>Nie zmienia się</td>
+</tr>
+</tbody>
+</table>
+<h2>7. Pionowe wahadło sprężynowe [F]</h2>
+<section class="gallery"><figure><img alt="17.3: Applications of Second-Order Differential Equations - Mathematics LibreTexts" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/zqI10xyJ24vGQ0A3iXmKw8koBn6EYBB4Ljnfy8g2fp1ZmP0CMsH_ARVhxWOdPrkrj1xHm0Qc4IUgvuuBTmKWoCEU5PBcO1YdwzYZGHGZa0ZdpTk4CmDbIho8QIPM52R4UfYbwkUErBzhqDbUBsYC33gF_oP4azZqiRie6ldKkjP_Q1JEN1_gmyhU0WE-RwDL?purpose=fullsize"/><figcaption><a href="https://math.libretexts.org/Bookshelves/Calculus/Book%3A_Calculus_%28OpenStax%29/17%3A_Second-Order_Differential_Equations/17.3%3A_Applications_of_Second-Order_Differential_Equations" rel="noopener noreferrer">17.3: Applications of Second-Order Differential Equations - Mathematics LibreTexts</a></figcaption></figure></section>
+<p>W położeniu równowagi siła sprężystości równoważy siłę ciężkości.</p>
+<p><span data-tex="k\Delta l_0=mg">k\Delta l_0=mg</span></p>
+<p><span data-tex="\boxed{\Delta l_0=\frac{mg}{k}}">\boxed{\Delta l_0=\frac{mg}{k}}</span></p>
+<p>Mierzymy wychylenie <span data-tex="x">x</span> od nowego położenia równowagi, przyjmując dodatni zwrot osi w dół.</p>
+<p><span data-tex="F=mg-k(\Delta l_0+x)">F=mg-k(\Delta l_0+x)</span></p>
+<p>Po podstawieniu warunku równowagi:</p>
+<p><span data-tex="F=-kx">F=-kx</span></p>
+<p>Grawitacja zmienia położenie równowagi, ale nie zmienia okresu drgań idealnego wahadła sprężynowego.</p>
+<p>Dla masy 0,5 kg, sprężyny o sztywności 100 N/m oraz <span data-tex="g=10\text{ m/s}^2">g=10\text{ m/s}^2</span>:</p>
+<p><span data-tex="\Delta l_0=0{,}05\text{ m}">\Delta l_0=0{,}05\text{ m}</span></p>
+<p><span data-tex="T\approx0{,}444\text{ s}">T\approx0{,}444\text{ s}</span></p>
+<h2>8. Szeregowe i równoległe połączenie sprężyn [F]</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","title",{},["Połączenie szeregowe"]],["el","math",{"block":true,"value":"\\frac1{k_z}=\\frac1{k_1}+\\frac1{k_2}"},[]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","title",{},["Połączenie równoległe"]],["el","math",{"block":true,"value":"k_z=k_1+k_2"},[]]]]]],"vars":[]}' data-widget-language="pl"><div data-mp-slot="0"><section class="gallery"><figure><img alt="Properties of Solids and Liquids Class 11 Physics for NEET" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/m-HmCABA9xk17s2iFr6SnKNulXcettghZwPxvWy_foPHHsktcr3ZNhWPfhkHrY0W9xg0-csE2jxAHCE-tz4IV3KNxNuGQqo_vvBs9sxvs-RB1GFG1e94TkQdImA-Ocynm-XAFBE0flKJiUvMiDDWdv37LhgiXmtzanKskAo_DM7nNALhhALHUtRmfsBFhER4?purpose=fullsize"/><figcaption><a href="https://www.vedantu.com/neet/properties-of-solids-and-liquids" rel="noopener noreferrer">Properties of Solids and Liquids Class 11 Physics for NEET</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="Mass Spring Damper system.pptx" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ICuk4Sp7-BCjo1xMkQFW2anowUKRPVTPOVDGNrhUsr_xNkc16rvJkKsVaesPh08YT-wjXgLnthPTk-i6mxdpEuLhiH54UE_9172XrbBNhbDFshp9lLP_T057tAJXFKUUVrtmX7mIXZMCnisiEtIT2Sk6B2D3q3IF_rPU16USsdrcaiUEJ4Vra-1TUtXMJJwk?purpose=fullsize"/><figcaption><a href="https://www.slideshare.net/slideshow/mass-spring-damper-systempptx/253928388" rel="noopener noreferrer">Mass Spring Damper system.pptx</a></figcaption></figure></section></div></figure>
+<p>Dla dwóch identycznych sprężyn połączonych szeregowo:</p>
+<p><span data-tex="k_z=\frac k2,\quad T=\sqrt2T_0">k_z=\frac k2,\quad T=\sqrt2T_0</span></p>
+<p>Dla połączenia równoległego:</p>
+<p><span data-tex="k_z=2k,\quad T=\frac{T_0}{\sqrt2}">k_z=2k,\quad T=\frac{T_0}{\sqrt2}</span></p>
+<p>W połączeniu szeregowym sumują się wydłużenia. W równoległym sumują się siły.</p>
+<h2>9. Energia w ruchu harmonicznym [F]</h2>
+<p>Energia potencjalna sprężystości:</p>
+<p><span data-tex="E_p=\frac12kx^2">E_p=\frac12kx^2</span></p>
+<p>Energia kinetyczna:</p>
+<p><span data-tex="E_k=\frac12mv^2">E_k=\frac12mv^2</span></p>
+<p>Całkowita energia idealnego oscylatora:</p>
+<p><span data-tex="\boxed{E=\frac12kA^2}">\boxed{E=\frac12kA^2}</span></p>
+<p>Z zasady zachowania energii:</p>
+<p><span data-tex="\frac12mv^2+\frac12kx^2=\frac12kA^2">\frac12mv^2+\frac12kx^2=\frac12kA^2</span></p>
+<p><span data-tex="\boxed{v^2=\omega^2(A^2-x^2)}">\boxed{v^2=\omega^2(A^2-x^2)}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Przemiany energii podczas drgań"]],["el","svg",{"viewBox":"0 0 340 175","width":"100%"},[["el","path",{"d":"M30 135 H310 M170 15 V135","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","u",["+",["-",1],["/",["*",2,["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",130,["var","u"]]],",",["-",135,["*",["*",105,["var","u"]],["var","u"]]]]]]],"join"]," "],"stroke":"#2563eb","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":101}],["fn",["_","i"],["block",["let","u",["+",["-",1],["/",["*",2,["var","i"]],100]]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",130,["var","u"]]],",",["-",135,["*",105,["-",1,["*",["var","u"],["var","u"]]]]]]]]],"join"]," "],"stroke":"#d97706","strokeWidth":"2.5","fill":"none"},[]],["el","path",{"d":"M40 30 H300","stroke":"#0d9488","strokeWidth":"2","strokeDasharray":"5 3"},[]],["el","line",{"x1":["+",170,["*",130,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"x2":["+",170,["*",130,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"y1":"15","y2":"135","stroke":"currentColor","strokeDasharray":"3 3","opacity":".5"},[]],["el","text",{"x":"40","y":"152","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["−A"]],["el","text",{"x":"170","y":"152","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["0"]],["el","text",{"x":"300","y":"152","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["+A"]]]],["el","row",{},[["el","label",{},["Kąt fazowy"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","row",{"height":25,"gap":0,"clip":true,"radius":"sm"},[["el","box",{"width":["str",["*",100,["**",["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]],2]],"%"],"background":"#2563eb"},[]],["el","box",{"flex":1,"background":"#d97706"},[]]]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{"color":"#2563eb"},["Energia potencjalna"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",0.5,["var","spring23"]],["**",["var","pos23"],2]],"toFixed"],3]," J"]]]],["el","grid-item",{},[["el","caption",{"color":"#d97706"},["Energia kinetyczna"]],["el","title",{"size":"lg"},[["call",["get",["*",["*",0.5,["var","mass23"]],["**",["var","vel23"],2]],"toFixed"],3]," J"]]]]]],["el","caption",{},["Energia całkowita: ",["call",["get",["*",["*",0.5,["var","spring23"]],["**",["/",["var","amp23"],100],2]],"toFixed"],3]," J."]]]],"vars":[["mass23",1,"setMass23"],["spring23",100,"setSpring23"],["amp23",10,"setAmp23"],["phase23",45,"setPhase23"],["omega23",["call",["get",["var","Math"],"sqrt"],["/",["var","spring23"],["var","mass23"]]]],["pos23",["*",["/",["var","amp23"],100],["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],["vel23",["*",["*",["/",["-",["var","amp23"]],100],["var","omega23"]],["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]}' data-widget-language="pl"></figure>
+<p>W położeniach skrajnych energia kinetyczna wynosi zero.</p>
+<p>W położeniu równowagi energia kinetyczna osiąga maksimum.</p>
+<p>Energie potencjalna i kinetyczna są równe dla:</p>
+<p><span data-tex="\boxed{x=\pm\frac A{\sqrt2}}">\boxed{x=\pm\frac A{\sqrt2}}</span></p>
+<p>W przypadku pionowego wahadła sprężynowego należy uwzględnić zarówno energię sprężystości, jak i energię potencjalną grawitacji.</p>
+<h2>10. Wahadło matematyczne [F]</h2>
+<p>Wahadło matematyczne jest idealizacją ciała punktowego zawieszonego na nieważkiej i nierozciągliwej nici.</p>
+<section class="gallery"><figure><img alt="과학기술정보통신부 블로그 : 네이버 블로그" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/I_IqFyrXL5720LeQBg6mKeTvRssD7q4WRG-rO4K57PznuV2WHGBS3v8MZeqFi8KzuJy3SQTnkkZQi7ZVZ9DCVuIb6gjzI5RMiZIlJ5e36dBtnZc0IibmI-HprnTofhrb23kBoAGDwjxoAp9LPirxAl0KGOh_kQx-T5BGxMXdiIv1kEi-JFBZVu7bRR_5xNxn?purpose=fullsize"/><figcaption><a href="https://blog.naver.com/with_msip/222088880174" rel="noopener noreferrer">과학기술정보통신부 블로그 : 네이버 블로그</a></figcaption></figure></section>
+<p>Styczna składowa siły ciężkości:</p>
+<p><span data-tex="F_t=-mg\sin\theta">F_t=-mg\sin\theta</span></p>
+<p>Dla małych kątów wyrażonych w radianach:</p>
+<p><span data-tex="\sin\theta\approx\theta">\sin\theta\approx\theta</span></p>
+<p>Ponieważ <span data-tex="x=l\theta">x=l\theta</span>:</p>
+<p><span data-tex="F_t\approx-\frac{mg}{l}x">F_t\approx-\frac{mg}{l}x</span></p>
+<p>Otrzymujemy:</p>
+<p><span data-tex="\omega=\sqrt{\frac gl}">\omega=\sqrt{\frac gl}</span></p>
+<p><span data-tex="\boxed{T=2\pi\sqrt{\frac lg}}">\boxed{T=2\pi\sqrt{\frac lg}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Wahadło na różnych planetach"]],["el","svg",{"viewBox":"0 0 340 245","width":"100%"},[["el","path",{"d":"M90 15 H250","stroke":"currentColor","strokeWidth":"5","opacity":".5"},[]],["el","circle",{"cx":"170","cy":"25","r":"4","fill":"currentColor"},[]],["el","path",{"d":["str","M170 25 V",["+",25,["*",50,["var","length23"]]]],"stroke":"currentColor","strokeDasharray":"4 3","opacity":".4"},[]],["el","path",{"d":["str","M170 25 L",["+",170,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"sin"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]]," ",["+",25,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"cos"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]]],"stroke":"#0d9488","strokeWidth":"2.5"},[]],["el","circle",{"cx":["+",170,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"sin"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]],"cy":["+",25,["*",["*",50,["var","length23"]],["call",["get",["var","Math"],"cos"],["*",0.18,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]],"r":"11","fill":"#0d9488"},[]]]],["el","row",{},[["el","label",{},["Długość wahadła"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","length23"],"toFixed"],1]," m"]]]],["el","slider",{"min":0.2,"max":4,"step":0.1,"value":["var","length23"],"onChange":["var","setLength23"]},[]],["el","radio-group",{"direction":"row","value":["var","gravity23"],"onChange":["var","setGravity23"]},[["el","radio",{"value":"9.81"},["Ziemia"]],["el","radio",{"value":"1.62"},["Księżyc"]],["el","radio",{"value":"3.71"},["Mars"]]]],["el","row",{},[["el","label",{},["Faza drgań"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Okres"]],["el","title",{"size":"xl"},[["call",["get",["*",["*",2,["get",["var","Math"],"PI"]],["call",["get",["var","Math"],"sqrt"],["/",["var","length23"],["call",["var","Number"],["var","gravity23"]]]]],"toFixed"],3]," s"]]]],["el","grid-item",{},[["el","caption",{},["Częstotliwość"]],["el","title",{"size":"xl"},[["call",["get",["/",["call",["get",["var","Math"],"sqrt"],["/",["call",["var","Number"],["var","gravity23"]],["var","length23"]]],["*",2,["get",["var","Math"],"PI"]]],"toFixed"],3]," Hz"]]]]]]]],"vars":[["phase23",45,"setPhase23"],["length23",1,"setLength23"],["gravity23","9.81","setGravity23"]]}' data-widget-language="pl"></figure>
+<p>Dla wahadła o długości 1 m okres drgań na Ziemi wynosi około 2,006 s, natomiast na Księżycu około 4,94 s.</p>
+<p>Okres w przybliżeniu małych wychyleń nie zależy od masy ani amplitudy.</p>
+<h2>11. Doświadczalne wyznaczanie przyspieszenia ziemskiego [MF]</h2>
+<p>Podnosimy wzór na okres do kwadratu:</p>
+<p><span data-tex="T^2=\frac{4\pi^2}{g}l">T^2=\frac{4\pi^2}{g}l</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","Chart",{"content":["obj",{"chartType":"line","xKey":"l","xAxisScale":"linear","xAxisLabel":"Długość wahadła (m)","series":["arr",["obj",{"dataKey":"t","label":"Kwadrat okresu (s²)"}]],"data":["arr",["obj",{"l":0,"t":0}],["obj",{"l":0.25,"t":1.006}],["obj",{"l":0.5,"t":2.012}],["obj",{"l":0.75,"t":3.018}],["obj",{"l":1,"t":4.024}],["obj",{"l":1.25,"t":5.03}],["obj",{"l":1.5,"t":6.036}]]}]},[]],"vars":[]}' data-widget-language="pl"></figure>
+<p>Zależność <span data-tex="T^2(l)">T^2(l)</span> jest liniowa.</p>
+<p>Jeżeli współczynnik kierunkowy prostej wynosi <span data-tex="b">b</span>:</p>
+<p><span data-tex="b=\frac{4\pi^2}{g}">b=\frac{4\pi^2}{g}</span></p>
+<p><span data-tex="\boxed{g=\frac{4\pi^2}{b}}">\boxed{g=\frac{4\pi^2}{b}}</span></p>
+<p>Możemy również wykorzystać pojedynczy pomiar:</p>
+<p><span data-tex="\boxed{g=\frac{4\pi^2l}{T^2}}">\boxed{g=\frac{4\pi^2l}{T^2}}</span></p>
+<p>Pomiar czasu wielu pełnych drgań pozwala zmniejszyć względny wpływ niepewności pomiaru czasu.</p>
+<h2>12. Drgania tłumione [F/ADV]</h2>
+<p>W rzeczywistych układach energia mechaniczna maleje na skutek działania sił oporu.</p>
+<p>Dla liniowego modelu tłumienia:</p>
+<p><span data-tex="m\ddot x+b\dot x+kx=0">m\ddot x+b\dot x+kx=0</span></p>
+<p>W przypadku słabego tłumienia:</p>
+<p><span data-tex="x(t)=A_0e^{-\beta t}\cos(\omega_dt+\varphi)">x(t)=A_0e^{-\beta t}\cos(\omega_dt+\varphi)</span></p>
+<p><span data-tex="\beta=\frac b{2m}">\beta=\frac b{2m}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Drgania gasnące"]],["el","svg",{"viewBox":"0 0 340 190","width":"100%"},[["el","path",{"d":"M25 95 H320 M25 10 V175","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",["-",1],1],"map"],["fn",["s"],["el","fragment",{},[["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":201}],["fn",["_","i"],["block",["let","t",["/",["*",8,["var","i"]],200]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","i"]],200]],",",["-",95,["*",["*",["var","s"],70],["call",["get",["var","Math"],"exp"],["*",["-",["var","damping23"]],["var","t"]]]]]]]]],"join"]," "],"stroke":"#d97706","strokeDasharray":"4 3","fill":"none"},[]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":401}],["fn",["_","i"],["block",["let","t",["/",["*",8,["var","i"]],400]],["str",["?",["===",["var","i"],0],"M","L"],["+",25,["/",["*",295,["var","i"]],400]],",",["-",95,["*",["*",70,["call",["get",["var","Math"],"exp"],["*",["-",["var","damping23"]],["var","t"]]]],["call",["get",["var","Math"],"cos"],["*",["call",["get",["var","Math"],"sqrt"],["-",["*",4,["**",["get",["var","Math"],"PI"],2]],["**",["var","damping23"],2]]],["var","t"]]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["el","text",{"x":"25","y":"185","fontSize":"11","fill":"currentColor"},["0"]],["el","text",{"x":"320","y":"185","textAnchor":"end","fontSize":"11","fill":"currentColor"},["8 s"]]]],["el","row",{},[["el","label",{},["Współczynnik zaniku β"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","damping23"],"toFixed"],2]," s⁻¹"]]]],["el","slider",{"min":0,"max":0.8,"step":0.05,"value":["var","damping23"],"onChange":["var","setDamping23"]},[]],["el","caption",{},["Amplituda po 8 sekundach względem początkowej"]],["el","title",{"size":"2xl"},[["call",["get",["*",100,["call",["get",["var","Math"],"exp"],["*",["-",8],["var","damping23"]]]],"toFixed"],2],"%"]]]],"vars":[["damping23",0.15,"setDamping23"]]}' data-widget-language="pl"></figure>
+<p>Amplituda maleje wykładniczo:</p>
+<p><span data-tex="A(t)=A_0e^{-\beta t}">A(t)=A_0e^{-\beta t}</span></p>
+<p>Rozróżniamy tłumienie podkrytyczne, krytyczne i nadkrytyczne. Przy tłumieniu krytycznym układ powraca do równowagi bez powtarzających się oscylacji.</p>
+<p>Szczegółowe równania różniczkowe drgań tłumionych stanowią materiał uzupełniający.</p>
+<h2>13. Drgania wymuszone i rezonans [F]</h2>
+<p>Zewnętrzna siła okresowa może podtrzymywać drgania układu.</p>
+<p><span data-tex="F(t)=F_0\cos(\Omega t)">F(t)=F_0\cos(\Omega t)</span></p>
+<p>Rezonans polega na znacznym wzroście amplitudy drgań wymuszonych, gdy częstotliwość wymuszenia znajduje się w pobliżu częstotliwości własnej układu.</p>
+<section class="gallery"><figure><img alt="AQA A Level Physics复习笔记6.3.3 Resonance-翰林国际教育" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/HwIeO6n1lUNSvt27ebm8YQey56O7N1YlqTCjDfFF2tnzPb8xZBL1lE6dsPUBto8GCvl9q1x0SqRIKW5oAIV-t8FgrmQUAvczeYdhqki1ZTJRUVI1aWOhDgmcfTgPrH9g2u5l86k8vRMB4A68EQd-SUDW344ovgGmh81zh2gChluEViMAJxB1aG96PwGg2S1q?purpose=fullsize"/><figcaption><a href="https://www.hanlin.com/archives/642134" rel="noopener noreferrer">AQA A Level Physics复习笔记6.3.3 Resonance-翰林国际教育</a></figcaption></figure><figure><img alt="Science: Waves and Sound Worksheet PDF | Grade 9-12 | LivePhysics™" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/D6MpLNuYoU_XXedYQJwGDY_IPNxvuMGHG44AHPTwJOi6UgkQQP7n1OJCW5h3O7TLRbRgdp8fu-BOfTCxbLeqRb8Uclqlz0pkFeE9Q5APb9HNSIENwHQTU70Y4rIB5PJ0jCpwpvc9pcMNqftAD8baAqPzPm-MMn5OTR6kiWbKu9HsctZ4YQGSA2wVzZGDHiX_?purpose=fullsize"/><figcaption><a href="https://livephysics.com/worksheets/science-waves-and-sound/" rel="noopener noreferrer">Science: Waves and Sound Worksheet PDF | Grade 9-12 | LivePhysics™</a></figcaption></figure><figure><img alt="Hochhäuser: Wie sie dem Wind trotzen | wissen.de" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/MMwQxrrIHh679-AhVUdUfs-uHSHnQnLMEWKuPmSqUZXdw-bpiWp2UR8aXCu_8vlcVggQd7qDi5VmhOlOterCZChxrJ1KD0IXn6csRPkV4N2fR24AEYAJavHqBnx7I9AoCVRVEuGxBi5Gr5olmjvHAc8QRLChwp04HT_mONofTBO_M8U-tcXEeNUfhXd5-jW9?purpose=fullsize"/><figcaption><a href="https://www.wissen.de/hochhaeuser-wie-sie-dem-wind-trotzen" rel="noopener noreferrer">Hochhäuser: Wie sie dem Wind trotzen | wissen.de</a></figcaption></figure><figure><img alt="Measuring Vibration with Accelerometers" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/K4S98JG5xW3TncJH-5kVwhFzBRIXW3odElkm0hAVpm30GM0KoXvCJtTOE43GqByzZKvmcoGARHnOT4sDNCdrFHaTZIxTNs-pCWxYvfkZj9KYfqGqrBGsW5p2pPuIFBudmOLQE3DvaGU7Q8RhpG6m1Sa-e4lm3Q0jpRF4iSfv0jKsUGIl2CDifzqxppC42jag?purpose=fullsize"/><figcaption><a href="https://www.modalshop.com/calibration/learn/accelerometers/ideal-vs-real-world-measurements" rel="noopener noreferrer">Measuring Vibration with Accelerometers</a></figcaption></figure><figure><img alt="A child on a swing. (a) A restoring force is timed with the velocity to... | Download Scientific Diagram" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/x4LYX63NxR3J3Sng9pj24KsM0uAWswTImGlnS9oCmAmJpMFtHxfknmMNhbIr51XIdycVsp7OZHrSkpp6Tqv7CXS-TvzOtKXmPp9KBn-GTLNTIXCvwLfCuP6ARE2jnmHvi52gPBSpozh6KZTb6YOcF-LTeWG-dk7lVyA1cnABZ0mI06pqyiEKhGEDuI6z2ZOT?purpose=fullsize"/><figcaption><a href="https://www.researchgate.net/figure/A-child-on-a-swing-a-A-restoring-force-is-timed-with-the-velocity-to-sustain-the_fig1_342894284" rel="noopener noreferrer">A child on a swing. (a) A restoring force is timed with the velocity to... | Download Scientific Diagram</a></figcaption></figure><figure><img alt="Tuned Mass Damper – Components, Working and Applications – theconstructor.org" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/zMh_RvY42pwcCwLmasZ44eceGqXdsmKs3-M6DirUYeUGK-jKr8vaZZijubTsy2UWqkmDF5z_h_-IyHcROy5e5E-cVcbouNK7o0VopWcNrIxrBZFBFuUfnLv43GOLr1NYckoyw9iN4nhtVE6KW2gq7GAOc5ymiaWGqcyBhnydSnUPWa0qKlxS2gfrMLEPSyOR?purpose=fullsize"/><figcaption><a href="https://theconstructor.org/structural-engg/tuned-mass-damper/1198/" rel="noopener noreferrer">Tuned Mass Damper – Components, Working and Applications – theconstructor.org</a></figcaption></figure><figure><img alt="當地震來臨時，你家房屋的搖晃有多劇烈？ | 國家實驗研究院" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/xvhnXCPTNfp9hYxqkFzIOwb7H9SgDtOKqWd-oXJFJ8692nsoyKfEHodQlUaoaIZGKpNcfpUJ-QLwQYu59fPFNSNg_0LYPUdabsLCcna3OsS5U8sq52B5bmmKd-LKyzXjbmBJksxljiyv9bkKNK9jnke14P7ZnNPwROnjSnuGyBtRf5ZjPjGC2z0dmqTMHtqU?purpose=fullsize"/><figcaption><a href="https://www.niar.org.tw/xcscience/cont?sid=0J101385064270721566&amp;xsmsid=0I148638629329404252" rel="noopener noreferrer">當地震來臨時，你家房屋的搖晃有多劇烈？ | 國家實驗研究院</a></figcaption></figure><figure><img alt="8.5.1 Forced Oscillation – xmPhysics" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/2Yfdgsm1dUm0yJsb55g-kpvpedzJyBhYYzJRodz4hOIfA7C_zbeN-2y7xK6CR0iLpsJnqrOGdtyx0ctxDYPnsJedWrIpJ7umRs-wMjfjMtdIx_-a-SoozK1zW8NGjUBJmbeM2YCB4blB6XfzjuZSmscFU1vDOTKEhl8ye_lGB7PW-1-uZL4MeCJvb6CzCVHl?purpose=fullsize"/><figcaption><a href="https://xmphysics.com/2023/01/11/8-5-1-forced-oscillation/" rel="noopener noreferrer">8.5.1 Forced Oscillation – xmPhysics</a></figcaption></figure></section>
+<p>Dla liniowego oscylatora tłumionego amplituda drgań ustalonych wynosi:</p>
+<p><span data-tex="A(\Omega)=
+\frac{F_0}{\sqrt{(k-m\Omega^2)^2+(b\Omega)^2}}">A(\Omega)=
+\frac{F_0}{\sqrt{(k-m\Omega^2)^2+(b\Omega)^2}}</span></p>
+<p>Większe tłumienie zmniejsza maksimum rezonansowe.</p>
+<p>Rezonans znajduje zastosowanie w instrumentach muzycznych, urządzeniach elektronicznych i czujnikach. Może również powodować niepożądane drgania konstrukcji.</p>
+<h2>14. Zastosowania w biologii, chemii i inżynierii [BC/ADV]</h2>
+<section class="gallery"><figure><img alt="IB Chemistry SL &amp; HL: 11.3 - IR Spectroscopy" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/h0N7smTmVcKLEz1njnNfpYVQnhaNQdFLzRfpMjnKvmbXl1_BKQq8zkbDwI5hgIh0ZPyv3JSPD6VOxSmMMqomDyj-0rVuk9N4RGTKpM-BtAoyK1eMFZwR7iFesglK4PzKok3jJUbvnxbuFocfc33_eVRmBAKOBlM339xoyFQpgJbhz85zmOBzjdZ2FOQFxAub?purpose=fullsize"/><figcaption><a href="https://youreducationplus.com/mod/page/view.php?id=5537" rel="noopener noreferrer">IB Chemistry SL &amp; HL: 11.3 - IR Spectroscopy</a></figcaption></figure><figure><img alt="Hình dạng và cơ chế hình thành các sóng trên điện tâm đồ | Vinmec" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/D83H4vCU9DqQNQJ0L5NpXcu8QLMSj1NstRBxtK3h8Vhx3_Vh_QG2kVkdjRflLHxzOya1e2fKxYx8PqhUTgI87s_jbgoUuDnUDwePVMC5T_sk8WN6lGwYhbS-Fpp5lBS8ZKRV7qfyNC0kcwaRL0dmPTKa73vbSSR1C63ExwOYTWsazzmHCHOVf30sOkKw5poL?purpose=fullsize"/><figcaption><a href="https://www.vinmec.com/vie/bai-viet/hinh-dang-va-co-che-hinh-thanh-cac-song-tren-dien-tam-do-vi" rel="noopener noreferrer">Hình dạng và cơ chế hình thành các sóng trên điện tâm đồ | Vinmec</a></figcaption></figure><figure><img alt="Pinnaxis" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/Ci3t1LkGT8TPHLxwjloEf2fyMfQt_gkrMNiG8kQbkM6mn8UZIJMQiyvzxkOGuL2ajh6hHfcqDPc-IVZnXDwmYt6m4mw-FqeLZySEHLSQ7dzpcieMM-hb9hiO_ZOI1y3mTqpnklZFlf5AmPUl27R32Nurqou2bkzxHut_R2rH9VEAaTLwOGW_2CLPkfEFD6k0?purpose=fullsize"/><figcaption><a href="https://www.pinnaxis.com/?k=a-vibrating-beam-mems-accelerometer-for-gravity-and-seismic-ee-xqqZMGiQ" rel="noopener noreferrer">Pinnaxis</a></figcaption></figure><figure><img alt="Medição de choque e vibração com acelerômetros | Dewesoft" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/QCQpJFvIHXm2FnXxg-mh76AN3v9LFWymGUUOQczhLXyfeownrd3iuRiXXdIOvdguzp6BJXfc_Zb9ksAb5OMaT0kOG43Ap_rVrabwsOXwSRlbsLQiBBHvTlARS8s7IZeGwv-QWHylmWCwpKw8G3Gf9BRyUvfKipI_m2qsxezuDB5HGVAW3_sUombalIz0nnWq?purpose=fullsize"/><figcaption><a href="https://dewesoft.com/pt/blog/medir-choque-vibrao-com-acelermetros" rel="noopener noreferrer">Medição de choque e vibração com acelerômetros | Dewesoft</a></figcaption></figure><figure><img alt="PULSE DEFICIT: DEFINITION AND CAUSES Flashcards | Quizlet" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/ko7BSGeZytjri5SijMOySz9x7VbqroO-OaVVVBEoUPRR6zdxy5DDWxiqCXPOo7ZeDIVdPao1zul-9qrpFpsER9YyXKLNclfKJnwVSNEqd8TpVYlgwp_LXgIRwbROa0Fn0JDO6-bGI6oUc5kuSUCDvR6Q_M5zgjXpWVND-P7rgCQ3W1he-QA4btxXEWxqOvpj?purpose=fullsize"/><figcaption><a href="https://quizlet.com/617972906/pulse-deficit-definition-and-causes-flash-cards/" rel="noopener noreferrer">PULSE DEFICIT: DEFINITION AND CAUSES Flashcards | Quizlet</a></figcaption></figure><figure><img alt="PPT - The Electromagnetic Spectrum PowerPoint Presentation, free download - ID:5847168" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/j2tFa97nEUNN1cHB6iBtLYHQKWPnHM3gDzfOt1TFCKQIHglkF0nUV05PxvCuXoPkj-gdIclBXygXGHDwXISzFgXbsMAcPJp_kCajHa_ngUaiMGsdU9WYHhzPl0jSEryad2SeUiNYxeEAjhsTfcT4DKgeZjI2bPRj73I2x8GD6GQnaqUkGEAimy-RR-U57sdR?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/sokanon-brown/the-electromagnetic-spectrum" rel="noopener noreferrer">PPT - The Electromagnetic Spectrum PowerPoint Presentation, free download - ID:5847168</a></figcaption></figure><figure><img alt="Sensors and transducers for vibration measurement | Vibrations of Mechanical Systems Class Notes" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/iEIvkNL9cuTpa4M1AE7vPeLgbeqMTd01F85_18zl8eGtvPpFtUOv1bWvA92JxN7-dVrvjSu8aGnMDbNK00cj48htiwKNIbJhpP2oPHuOWIUGV8L3sZimzMZY33-xzGoFP9by6GrSaQnez4SgAQM_TL7HUR5PrWW-MJ0V3BCICdyLOkxrqqVPmE3aLypuO_gK?purpose=fullsize"/><figcaption><a href="https://fiveable.me/vibrations-of-mechanical-systems/unit-11/sensors-transducers-vibration-measurement/study-guide/OF7RcLCH4UtFUQpn" rel="noopener noreferrer">Sensors and transducers for vibration measurement | Vibrations of Mechanical Systems Class Notes</a></figcaption></figure></section>
+<p>Drgania cząsteczek można w pobliżu położenia równowagi przybliżać modelem oscylatora harmonicznego. Jest to istotne w spektroskopii w podczerwieni.</p>
+<p>Sygnały biologiczne, takie jak aktywność serca, oddychanie czy rytmy neuronalne, posiadają składowe okresowe, choć zazwyczaj nie są prostymi ruchami harmonicznymi.</p>
+<p>W pobliżu stabilnego minimum energii potencjalnej często możemy zastosować przybliżenie:</p>
+<p><span data-tex="U(x)\approx U(0)+\frac12kx^2">U(x)\approx U(0)+\frac12kx^2</span></p>
+<p>Stąd:</p>
+<p><span data-tex="F=-\frac{dU}{dx}\approx-kx">F=-\frac{dU}{dx}\approx-kx</span></p>
+<p>Wyjaśnia to powszechność modelu oscylatora harmonicznego w naukach przyrodniczych.</p>
+<hr/>
+<h1>Part III — Active recall and cumulative revision</h1>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>An oscillator completes 120 cycles in one minute. Find its frequency and period.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Find angular frequency for a period of 0.5 s.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Find the restoring force for <span data-tex="k=150">k=150</span> N/m and <span data-tex="x=4">x=4</span> cm.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Find the period of a 2 kg mass attached to a 200 N/m spring.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Find maximum speed for <span data-tex="A=0.05">A=0.05</span> m and <span data-tex="\omega=20">\omega=20</span> rad/s.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Find maximum acceleration using the previous values.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Find total energy for <span data-tex="k=400">k=400</span> N/m and <span data-tex="A=0.1">A=0.1</span> m.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>How does the pendulum period change if its length quadruples?</td>
+</tr>
+<tr>
+<td>9</td>
+<td>How does oscillator energy change when its amplitude triples?</td>
+</tr>
+<tr>
+<td>10</td>
+<td>What fraction of total energy is kinetic when <span data-tex="x=A/2">x=A/2</span>?</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked solutions / Rozwiązania</h3>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Calculation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span data-tex="f=120/60,\ T=1/f">f=120/60,\ T=1/f</span></td>
+<td>2 Hz; 0.5 s</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span data-tex="2\pi/0.5">2\pi/0.5</span></td>
+<td><span data-tex="4\pi">4\pi</span> rad/s</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span data-tex="-150\cdot0.04">-150\cdot0.04</span></td>
+<td>−6 N</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span data-tex="2\pi\sqrt{2/200}">2\pi\sqrt{2/200}</span></td>
+<td><span data-tex="0.2\pi">0.2\pi</span> s</td>
+</tr>
+<tr>
+<td>5</td>
+<td><span data-tex="0.05\cdot20">0.05\cdot20</span></td>
+<td>1 m/s</td>
+</tr>
+<tr>
+<td>6</td>
+<td><span data-tex="0.05\cdot20^2">0.05\cdot20^2</span></td>
+<td>20 m/s²</td>
+</tr>
+<tr>
+<td>7</td>
+<td><span data-tex="400\cdot0.1^2/2">400\cdot0.1^2/2</span></td>
+<td>2 J</td>
+</tr>
+<tr>
+<td>8</td>
+<td><span data-tex="\sqrt4">\sqrt4</span></td>
+<td>Doubles</td>
+</tr>
+<tr>
+<td>9</td>
+<td><span data-tex="3^2">3^2</span></td>
+<td>Ninefold increase</td>
+</tr>
+<tr>
+<td>10</td>
+<td><span data-tex="1-(1/2)^2">1-(1/2)^2</span></td>
+<td>75%</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h1>Part IV — Verified historical Matura questions</h1>
+<p>The following three subquestions have been checked directly against the original CKE Formuła 2015 examination PDFs from May and June 2024.</p>
+<h2>Historical task 1 — May 2024 [F]</h2>
+<p>Zadanie 3.1 — 2 pkt.</p>
+<p>A mass of 100 g suspended vertically from a spring undergoes harmonic motion. Its velocity graph is reconstructed below from the original examination. <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/maj-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">naukagryzie.pl</a></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 230","width":"100%"},[["el","path",{"d":"M35 115 H320 M35 15 V210","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",["-",0.8],["-",0.4],0,0.4,0.8],"map"],["fn",["v"],["el","fragment",{},[["el","line",{"x1":"35","x2":"320","y1":["-",115,["*",110,["var","v"]]],"y2":["-",115,["*",110,["var","v"]]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"28","y":["-",119,["*",110,["var","v"]]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["var","v"]]]]]]],["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":7}],["fn",["_","i"],["/",["var","i"],10]]],"map"],["fn",["t"],["el","fragment",{},[["el","line",{"x1":["+",35,["*",420,["var","t"]]],"x2":["+",35,["*",420,["var","t"]]],"y1":"15","y2":"210","stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":["+",35,["*",420,["var","t"]]],"y":"225","fontSize":"10","textAnchor":"middle","fill":"currentColor"},[["call",["get",["var","t"],"toFixed"],1]]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":301}],["fn",["_","i"],["block",["let","t",["/",["*",0.65,["var","i"]],300]],["str",["?",["===",["var","i"],0],"M","L"],["+",35,["*",420,["var","t"]]],",",["-",115,["*",66,["call",["get",["var","Math"],"sin"],["*",["*",5,["get",["var","Math"],"PI"]],["var","t"]]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","text",{"x":"35","y":"12","fontSize":"11","fill":"currentColor"},["v (m/s)"]],["el","text",{"x":"325","y":"109","fontSize":"11","fill":"currentColor"},["t (s)"]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["call",["get",["var","qhist23"],"map"],["fn",["q","i"],["el","fragment",{},[["el","text",{"weight":"medium"},[["+",["var","i"],1],". ",["var","q"]]],["el","radio-group",{"direction":"row","value":["get",["var","anshist23"],["var","i"]],"onChange":["fn",["v"],["block",["call",["var","setAnshist23"],["fn",["old"],["call",["get",["var","old"],"map"],["fn",["a","j"],["?",["===",["var","i"],["var","j"]],["var","v"],["var","a"]]]]]],["call",["var","setCheckhist23"],false]]]},[["el","radio",{"value":"P"},["Prawda"]],["el","radio",{"value":"F"},["Fałsz"]]]],["?",["var","checkhist23"],["el","fragment",{},[["el","text",{"size":"sm","color":["?",["===",["get",["var","anshist23"],["var","i"]],["get",["arr","F","P","P"],["var","i"]]],"success","danger"]},["Poprawna odpowiedź: ",["get",["arr","F","P","P"],["var","i"]]]]]],null],["?",["&lt;",["var","i"],2],["el","fragment",{},[["el","divider",{},[]]]],null]]]]],["el","button",{"disabled":["call",["get",["var","anshist23"],"some"],["fn",["v"],["!",["var","v"]]]],"onClick":["fn",[],["call",["var","setCheckhist23"],true]]},["Check answers / Sprawdź odpowiedzi"]]]],"vars":[["qhist23",["arr","W chwili t = 0,2 s siła wypadkowa wynosi zero.","Energie kinetyczne w chwilach t = 0,1 s oraz t = 0,3 s są jednakowe.","Wartość przyspieszenia przy t = 0,4 s przekracza jego wartość przy t = 0,5 s."]],["anshist23",["arr","","",""],"setAnshist23"],["checkhist23",false,"setCheckhist23"]]}' data-widget-language="en"></figure>
+<h3>Complete solution</h3>
+<p>Statement 1: False.</p>
+<p>At <span data-tex="t=0.2">t=0.2</span> s, velocity is zero but its rate of change is nonzero. The mass is at an extreme position, so the resultant force has maximum magnitude.</p>
+<p>Statement 2: True.</p>
+<p><span data-tex="v(0.1)=0.6\text{ m/s}">v(0.1)=0.6\text{ m/s}</span></p>
+<p><span data-tex="v(0.3)=-0.6\text{ m/s}">v(0.3)=-0.6\text{ m/s}</span></p>
+<p>Kinetic energy depends on the square of velocity:</p>
+<p><span data-tex="E_k=\frac12mv^2">E_k=\frac12mv^2</span></p>
+<p>Both energies are equal to 0.018 J.</p>
+<p>Statement 3: True.</p>
+<p>At 0.4 s, the velocity graph crosses zero with maximum slope. At 0.5 s, it reaches a maximum, where its slope is zero.</p>
+<p><span data-tex="\boxed{\text{F, P, P}}">\boxed{\text{F, P, P}}</span></p>
+<p>Source: <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/maj-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">23 May 2024 — CKE examination, page 9</a>.</p>
+<h2>Historical tasks 2–3 — June 2024 [F]</h2>
+<p>Zadania 3.1–3.2 — 4 pkt.</p>
+<p>A body of mass <span data-tex="m=0.10">m=0.10</span> kg performs harmonic motion. Its acceleration is shown in the following graph. <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">naukagryzie.pl</a></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 225","width":"100%"},[["el","path",{"d":"M40 110 H325 M40 15 V200","stroke":"currentColor","opacity":".5","fill":"none"},[]],["call",["get",["arr",["-",0.3],["-",0.2],["-",0.1],0,0.1,0.2,0.3],"map"],["fn",["a"],["el","fragment",{},[["el","line",{"x1":"40","x2":"325","y1":["-",110,["*",280,["var","a"]]],"y2":["-",110,["*",280,["var","a"]]],"stroke":"currentColor","opacity":".1"},[]],["el","text",{"x":"32","y":["-",114,["*",280,["var","a"]]],"fontSize":"10","textAnchor":"end","fill":"currentColor"},[["call",["get",["var","a"],"toFixed"],1]]]]]]],["call",["get",["arr",0,1,2,3,4,5,6],"map"],["fn",["t"],["el","fragment",{},[["el","line",{"x1":["+",40,["*",43,["var","t"]]],"x2":["+",40,["*",43,["var","t"]]],"y1":"15","y2":"200","stroke":"currentColor","opacity":".09"},[]],["el","text",{"x":["+",40,["*",43,["var","t"]]],"y":"217","fontSize":"11","textAnchor":"middle","fill":"currentColor"},[["var","t"]]]]]]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":301}],["fn",["_","i"],["block",["let","t",["/",["*",6.4,["var","i"]],300]],["str",["?",["===",["var","i"],0],"M","L"],["+",40,["*",43,["var","t"]]],",",["-",110,["*",70,["call",["get",["var","Math"],"cos"],["/",["*",["*",2,["get",["var","Math"],"PI"]],["var","t"]],3.2]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2.5","fill":"none"},[]],["el","text",{"x":"40","y":"12","fontSize":"11","fill":"currentColor"},["a (m/s²)"]],["el","text",{"x":"325","y":"103","fontSize":"11","fill":"currentColor"},["t (s)"]]]],"vars":[]}' data-widget-language="en"></figure>
+<h3>Zadanie 3.1 — 2 pkt</h3>
+<p>Evaluate the changes between <span data-tex="t=2.4">t=2.4</span> s and <span data-tex="t=3.2">t=3.2</span> s.</p>
+<table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>P/F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Szybkość ciała wzrasta.</td>
+<td>?</td>
+</tr>
+<tr>
+<td>Odległość od położenia równowagi maleje.</td>
+<td>?</td>
+</tr>
+<tr>
+<td>Wartość siły wypadkowej wzrasta.</td>
+<td>?</td>
+</tr>
+</tbody>
+</table>
+<h3>Solution</h3>
+<p>At <span data-tex="t=2.4">t=2.4</span> s:</p>
+<p><span data-tex="a=0">a=0</span></p>
+<p>The body passes through equilibrium at maximum speed.</p>
+<p>At <span data-tex="t=3.2">t=3.2</span> s:</p>
+<p><span data-tex="a=a_{\max}">a=a_{\max}</span></p>
+<p>The body reaches its extreme position and its speed becomes zero.</p>
+<p>Throughout the specified interval, speed decreases, distance from equilibrium increases, and the magnitude of the resultant force increases.</p>
+<p><span data-tex="\boxed{\text{F, F, P}}">\boxed{\text{F, F, P}}</span></p>
+<h3>Zadanie 3.2 — 2 pkt</h3>
+<p>Calculate the maximum resultant force and oscillation frequency.</p>
+<p>From the graph:</p>
+<p><span data-tex="a_{\max}=0.25\text{ m/s}^2">a_{\max}=0.25\text{ m/s}^2</span></p>
+<p><span data-tex="T=3.2\text{ s}">T=3.2\text{ s}</span></p>
+<p>Newton's second law:</p>
+<p><span data-tex="F_{\max}=ma_{\max}">F_{\max}=ma_{\max}</span></p>
+<p><span data-tex="\boxed{F_{\max}=0.025\text{ N}}">\boxed{F_{\max}=0.025\text{ N}}</span></p>
+<p>Frequency:</p>
+<p><span data-tex="f=\frac1{3.2}">f=\frac1{3.2}</span></p>
+<p><span data-tex="\boxed{f=0.3125\text{ Hz}}">\boxed{f=0.3125\text{ Hz}}</span></p>
+<p>Source: <a href="https://naukagryzie.pl/arkusze/matura-rozszerzona/fizyka/czerwiec-2024-formula-2015-cke/arkusz.pdf?download=true&amp;utm_source=chatgpt.com" rel="noopener noreferrer">13 June 2024 — CKE examination, page 8</a>.</p>
+<p>These tasks demonstrate that interpreting relationships between displacement, velocity, acceleration and energy is just as important as memorizing formulas.</p>
+<hr/>
+<h1>Part V — Original integrated examination problems</h1>
+<p>The following are original AES exercises.</p>
+<h2>Zadanie 23.1 [F] — 3 pkt</h2>
+<p>Ciało o masie 0,4 kg przymocowano do sprężyny o współczynniku sprężystości 160 N/m. Amplituda drgań wynosi 5 cm.</p>
+<p>Oblicz częstość kołową, okres oraz maksymalną szybkość.</p>
+<h2>Zadanie 23.2 [MF] — 4 pkt</h2>
+<p>Ruch harmoniczny opisuje równanie:</p>
+<p><span data-tex="x(t)=0.08\cos\left(5\pi t+\frac\pi3\right)">x(t)=0.08\cos\left(5\pi t+\frac\pi3\right)</span></p>
+<p>Wyznacz funkcje prędkości i przyspieszenia, okres drgań oraz wychylenie początkowe.</p>
+<h2>Zadanie 23.3 [F] — 4 pkt</h2>
+<p>Oscylator o masie 0,5 kg, współczynniku sprężystości 200 N/m oraz amplitudzie 10 cm znajduje się w położeniu o wychyleniu 6 cm.</p>
+<p>Oblicz całkowitą energię mechaniczną, energię potencjalną, energię kinetyczną oraz szybkość.</p>
+<h2>Zadanie 23.4 [MF] — 3 pkt</h2>
+<p>Wahadło matematyczne o długości 0,9 m wykonuje 20 pełnych drgań w ciągu 38 sekund.</p>
+<p>Oblicz okres, doświadczalną wartość przyspieszenia grawitacyjnego oraz względną różnicę względem wartości 9,81 m/s².</p>
+<h2>Zadanie 23.5 [F] — 4 pkt</h2>
+<p>Dwie sprężyny o współczynnikach 100 N/m i 300 N/m połączono najpierw szeregowo, a następnie równolegle. Do każdego układu przymocowano masę 0,75 kg.</p>
+<p>Oblicz zastępcze współczynniki sprężystości oraz okresy drgań dla obu układów.</p>
+<h2>Zadanie 23.6 [MF/ADV] — 3 pkt</h2>
+<p>Amplituda drgań tłumionych zmienia się zgodnie z równaniem:</p>
+<p><span data-tex="A(t)=12e^{-0.2t}\text{ cm}">A(t)=12e^{-0.2t}\text{ cm}</span></p>
+<p>Oblicz amplitudę po 5 sekundach, czas zmniejszenia amplitudy do połowy oraz stosunek amplitudy po 10 sekundach do amplitudy początkowej.</p>
+<hr/>
+<h1>Part VI — Worked solutions and scoring criteria</h1>
+<h2>Zadanie 23.1 — 3 pkt</h2>
+<p><span data-tex="m=0.4\text{ kg},\quad k=160\text{ N/m}">m=0.4\text{ kg},\quad k=160\text{ N/m}</span></p>
+<p><span data-tex="A=0.05\text{ m}">A=0.05\text{ m}</span></p>
+<p>Angular frequency:</p>
+<p><span data-tex="\omega=\sqrt{\frac{160}{0.4}}">\omega=\sqrt{\frac{160}{0.4}}</span></p>
+<p><span data-tex="\boxed{\omega=20\text{ rad/s}}">\boxed{\omega=20\text{ rad/s}}</span></p>
+<p>Period:</p>
+<p><span data-tex="T=\frac{2\pi}{20}">T=\frac{2\pi}{20}</span></p>
+<p><span data-tex="\boxed{T=\frac\pi{10}\text{ s}\approx0.314\text{ s}}">\boxed{T=\frac\pi{10}\text{ s}\approx0.314\text{ s}}</span></p>
+<p>Maximum speed:</p>
+<p><span data-tex="v_{\max}=A\omega">v_{\max}=A\omega</span></p>
+<p><span data-tex="\boxed{v_{\max}=1\text{ m/s}}">\boxed{v_{\max}=1\text{ m/s}}</span></p>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<h2>Zadanie 23.2 — 4 pkt</h2>
+<p>Displacement:</p>
+<p><span data-tex="x(t)=0.08\cos\left(5\pi t+\frac\pi3\right)">x(t)=0.08\cos\left(5\pi t+\frac\pi3\right)</span></p>
+<p>Differentiate:</p>
+<p><span data-tex="\boxed{v(t)=-0.4\pi\sin\left(5\pi t+\frac\pi3\right)}">\boxed{v(t)=-0.4\pi\sin\left(5\pi t+\frac\pi3\right)}</span></p>
+<p>Differentiate again:</p>
+<p><span data-tex="\boxed{a(t)=-2\pi^2\cos\left(5\pi t+\frac\pi3\right)}">\boxed{a(t)=-2\pi^2\cos\left(5\pi t+\frac\pi3\right)}</span></p>
+<p>Period:</p>
+<p><span data-tex="T=\frac{2\pi}{5\pi}">T=\frac{2\pi}{5\pi}</span></p>
+<p><span data-tex="\boxed{T=0.4\text{ s}}">\boxed{T=0.4\text{ s}}</span></p>
+<p>Initial displacement:</p>
+<p><span data-tex="x(0)=0.08\cos\frac\pi3">x(0)=0.08\cos\frac\pi3</span></p>
+<p><span data-tex="\boxed{x(0)=0.04\text{ m}}">\boxed{x(0)=0.04\text{ m}}</span></p>
+<p>Scoring: velocity (1), acceleration (1), period (1), initial displacement (1).</p>
+<h2>Zadanie 23.3 — 4 pkt</h2>
+<p>Total mechanical energy:</p>
+<p><span data-tex="E=\frac12kA^2">E=\frac12kA^2</span></p>
+<p><span data-tex="E=\frac12\cdot200\cdot0.1^2">E=\frac12\cdot200\cdot0.1^2</span></p>
+<p><span data-tex="\boxed{E=1\text{ J}}">\boxed{E=1\text{ J}}</span></p>
+<p>Potential energy:</p>
+<p><span data-tex="E_p=\frac12\cdot200\cdot0.06^2">E_p=\frac12\cdot200\cdot0.06^2</span></p>
+<p><span data-tex="\boxed{E_p=0.36\text{ J}}">\boxed{E_p=0.36\text{ J}}</span></p>
+<p>Kinetic energy:</p>
+<p><span data-tex="E_k=E-E_p">E_k=E-E_p</span></p>
+<p><span data-tex="\boxed{E_k=0.64\text{ J}}">\boxed{E_k=0.64\text{ J}}</span></p>
+<p>Speed:</p>
+<p><span data-tex="v=\sqrt{\frac{2E_k}{m}}">v=\sqrt{\frac{2E_k}{m}}</span></p>
+<p><span data-tex="v=\sqrt{\frac{1.28}{0.5}}">v=\sqrt{\frac{1.28}{0.5}}</span></p>
+<p><span data-tex="\boxed{v=1.6\text{ m/s}}">\boxed{v=1.6\text{ m/s}}</span></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","row",{"align":"center","gap":3},[["el","box",{"flex":1,"gap":1},[["el","row",{},[["el","caption",{},["Potential energy"]],["el","spacer",{},[]],["el","text",{},["36%"]]]],["el","box",{"height":18,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"width":"36%","height":18,"background":"#2563eb"},[]]]]]],["el","box",{"flex":1,"gap":1},[["el","row",{},[["el","caption",{},["Kinetic energy"]],["el","spacer",{},[]],["el","text",{},["64%"]]]],["el","box",{"height":18,"background":"surface-tertiary","radius":"sm","clip":true},[["el","box",{"width":"64%","height":18,"background":"#d97706"},[]]]]]]]],"vars":[]}' data-widget-language="en"></figure>
+<p>Scoring: one point per correctly calculated quantity.</p>
+<h2>Zadanie 23.4 — 3 pkt</h2>
+<p>Period:</p>
+<p><span data-tex="T=\frac{38}{20}">T=\frac{38}{20}</span></p>
+<p><span data-tex="\boxed{T=1.9\text{ s}}">\boxed{T=1.9\text{ s}}</span></p>
+<p>Gravitational acceleration:</p>
+<p><span data-tex="g=\frac{4\pi^2l}{T^2}">g=\frac{4\pi^2l}{T^2}</span></p>
+<p><span data-tex="g=\frac{4\pi^2\cdot0.9}{1.9^2}">g=\frac{4\pi^2\cdot0.9}{1.9^2}</span></p>
+<p><span data-tex="\boxed{g\approx9.842\text{ m/s}^2}">\boxed{g\approx9.842\text{ m/s}^2}</span></p>
+<p>Relative difference:</p>
+<p><span data-tex="\delta=\frac{|9.842-9.81|}{9.81}\cdot100\%">\delta=\frac{|9.842-9.81|}{9.81}\cdot100\%</span></p>
+<p><span data-tex="\boxed{\delta\approx0.33\%}">\boxed{\delta\approx0.33\%}</span></p>
+<p>Scoring: period (1), gravitational acceleration (1), relative difference (1).</p>
+<p>This difference measures deviation from the reference value. It is not, by itself, the measurement uncertainty.</p>
+<h2>Zadanie 23.5 — 4 pkt</h2>
+<p>Series connection:</p>
+<p><span data-tex="\frac1{k_s}=\frac1{100}+\frac1{300}">\frac1{k_s}=\frac1{100}+\frac1{300}</span></p>
+<p><span data-tex="\boxed{k_s=75\text{ N/m}}">\boxed{k_s=75\text{ N/m}}</span></p>
+<p><span data-tex="T_s=2\pi\sqrt{\frac{0.75}{75}}">T_s=2\pi\sqrt{\frac{0.75}{75}}</span></p>
+<p><span data-tex="\boxed{T_s=\frac\pi5\text{ s}\approx0.628\text{ s}}">\boxed{T_s=\frac\pi5\text{ s}\approx0.628\text{ s}}</span></p>
+<p>Parallel connection:</p>
+<p><span data-tex="k_p=100+300">k_p=100+300</span></p>
+<p><span data-tex="\boxed{k_p=400\text{ N/m}}">\boxed{k_p=400\text{ N/m}}</span></p>
+<p><span data-tex="T_p=2\pi\sqrt{\frac{0.75}{400}}">T_p=2\pi\sqrt{\frac{0.75}{400}}</span></p>
+<p><span data-tex="\boxed{T_p\approx0.272\text{ s}}">\boxed{T_p\approx0.272\text{ s}}</span></p>
+<p>Scoring: one point per correctly calculated stiffness or period.</p>
+<h2>Zadanie 23.6 — 3 pkt</h2>
+<p>After five seconds:</p>
+<p><span data-tex="A(5)=12e^{-1}">A(5)=12e^{-1}</span></p>
+<p><span data-tex="\boxed{A(5)\approx4.415\text{ cm}}">\boxed{A(5)\approx4.415\text{ cm}}</span></p>
+<p>Amplitude half-life:</p>
+<p><span data-tex="6=12e^{-0.2t}">6=12e^{-0.2t}</span></p>
+<p><span data-tex="e^{-0.2t}=\frac12">e^{-0.2t}=\frac12</span></p>
+<p><span data-tex="-0.2t=-\ln2">-0.2t=-\ln2</span></p>
+<p><span data-tex="\boxed{t=5\ln2\approx3.466\text{ s}}">\boxed{t=5\ln2\approx3.466\text{ s}}</span></p>
+<p>Remaining fraction after ten seconds:</p>
+<p><span data-tex="\frac{A(10)}{A_0}=e^{-2}">\frac{A(10)}{A_0}=e^{-2}</span></p>
+<p><span data-tex="\boxed{\frac{A(10)}{A_0}\approx13.53\%}">\boxed{\frac{A(10)}{A_0}\approx13.53\%}</span></p>
+<p>Scoring: one point per correct result.</p>
+<p>This is the same mathematical exponential-decay structure encountered in radioactive decay and elimination models in Lesson 20.</p>
+<hr/>
+<h1>Part VII — Interactive interdisciplinary laboratory</h1>
+<h2>Laboratory 1 — Oscillator phase space [MF/ADV]</h2>
+<p>Instead of plotting displacement or velocity against time, we can plot velocity against displacement.</p>
+<p>From energy conservation:</p>
+<p><span data-tex="v^2=\omega^2(A^2-x^2)">v^2=\omega^2(A^2-x^2)</span></p>
+<p>Rearrange:</p>
+<p><span data-tex="\boxed{\frac{x^2}{A^2}+
+\frac{v^2}{A^2\omega^2}=1}">\boxed{\frac{x^2}{A^2}+
+\frac{v^2}{A^2\omega^2}=1}</span></p>
+<p>This is the equation of an ellipse.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Phase space / Przestrzeń fazowa"]],["el","svg",{"viewBox":"0 0 340 260","width":"100%"},[["el","path",{"d":"M25 125 H315 M170 15 V235","stroke":"currentColor","opacity":".5","fill":"none"},[]],["el","ellipse",{"cx":"170","cy":"125","rx":"115","ry":"85","stroke":"#0d9488","strokeWidth":"2.5","fill":"#0d9488","fillOpacity":".05"},[]],["el","path",{"d":["str","M170 125 H",["+",170,["*",115,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]," V",["+",125,["*",85,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]],"stroke":"#2563eb","strokeDasharray":"4 3","fill":"none"},[]],["el","circle",{"cx":["+",170,["*",115,["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"cy":["+",125,["*",85,["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],"r":"6","fill":"#2563eb"},[]],["el","text",{"x":"55","y":"144","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["−A"]],["el","text",{"x":"285","y":"144","fontSize":"12","textAnchor":"middle","fill":"currentColor"},["A"]],["el","text",{"x":"177","y":"40","fontSize":"12","fill":"currentColor"},["Aω"]],["el","text",{"x":"177","y":"224","fontSize":"12","fill":"currentColor"},["−Aω"]],["el","text",{"x":"312","y":"117","fontSize":"13","fill":"currentColor"},["x"]],["el","text",{"x":"180","y":"15","fontSize":"13","fill":"currentColor"},["v"]],["el","text",{"x":"170","y":"253","fontSize":"11","textAnchor":"middle","fill":"currentColor"},["One closed trajectory = one complete oscillation"]]]],["el","row",{},[["el","label",{},["Phase / Faza"]],["el","spacer",{},[]],["el","text",{},[["var","phase23"],"°"]]]],["el","slider",{"min":0,"max":360,"step":5,"value":["var","phase23"],"onChange":["var","setPhase23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Displacement"]],["el","title",{"size":"lg"},[["call",["get",["*",["var","pos23"],100],"toFixed"],3]," cm"]]]],["el","grid-item",{},[["el","caption",{},["Velocity"]],["el","title",{"size":"lg"},[["call",["get",["var","vel23"],"toFixed"],3]," m/s"]]]]]],["el","caption",{},["Normalized axis scales. Mass, spring constant and amplitude follow the spring laboratory settings."]]]],"vars":[["mass23",1,"setMass23"],["spring23",100,"setSpring23"],["amp23",10,"setAmp23"],["phase23",45,"setPhase23"],["omega23",["call",["get",["var","Math"],"sqrt"],["/",["var","spring23"],["var","mass23"]]]],["pos23",["*",["/",["var","amp23"],100],["call",["get",["var","Math"],"cos"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]],["vel23",["*",["*",["/",["-",["var","amp23"]],100],["var","omega23"]],["call",["get",["var","Math"],"sin"],["/",["*",["var","phase23"],["get",["var","Math"],"PI"]],180]]]]]}' data-widget-language="en"></figure>
+<p>Inputs: <span data-tex="m=1">m=1</span> kg, <span data-tex="k=100">k=100</span> N/m, <span data-tex="A=0.1">A=0.1</span> m, <span data-tex="\theta=45^\circ">\theta=45^\circ</span>.</p>
+<p>Worked output:</p>
+<p><span data-tex="\omega=10\text{ rad/s}">\omega=10\text{ rad/s}</span></p>
+<p><span data-tex="x=0.1\cos45^\circ
+=\frac{\sqrt2}{20}\text{ m}">x=0.1\cos45^\circ
+=\frac{\sqrt2}{20}\text{ m}</span></p>
+<p><span data-tex="v=-0.1\cdot10\sin45^\circ
+=-\frac{\sqrt2}{2}\text{ m/s}">v=-0.1\cdot10\sin45^\circ
+=-\frac{\sqrt2}{2}\text{ m/s}</span></p>
+<p><span data-tex="a=-\omega^2x=-5\sqrt2\text{ m/s}^2">a=-\omega^2x=-5\sqrt2\text{ m/s}^2</span></p>
+<p><span data-tex="E_p=0.25\text{ J},\qquad E_k=0.25\text{ J}">E_p=0.25\text{ J},\qquad E_k=0.25\text{ J}</span></p>
+<p>Phase space is a fundamental tool for studying dynamical systems. An ideal oscillator follows a closed trajectory. A damped oscillator follows an inward spiral towards equilibrium.</p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","svg",{"viewBox":"0 0 340 180","width":"100%"},[["el","path",{"d":"M35 90 H305 M170 5 V175","stroke":"currentColor","opacity":".4"},[]],["el","path",{"d":["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":601}],["fn",["_","i"],["block",["let","t",["/",["*",["*",8,["get",["var","Math"],"PI"]],["var","i"]],600]],["str",["?",["===",["var","i"],0],"M","L"],["+",170,["*",["*",120,["call",["get",["var","Math"],"exp"],["*",["-",0.1],["var","t"]]]],["call",["get",["var","Math"],"cos"],["var","t"]]]],",",["+",90,["*",["*",75,["call",["get",["var","Math"],"exp"],["*",["-",0.1],["var","t"]]]],["call",["get",["var","Math"],"sin"],["var","t"]]]]]]]],"join"]," "],"stroke":"#0d9488","strokeWidth":"2","fill":"none"},[]],["el","circle",{"cx":"170","cy":"90","r":"4","fill":"#2563eb"},[]],["el","text",{"x":"310","y":"84","fontSize":"12","fill":"currentColor"},["x"]],["el","text",{"x":"180","y":"12","fontSize":"12","fill":"currentColor"},["v"]]]],"vars":[]}' data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","caption",{},["Schematic phase-space trajectory of a damped oscillator."]],"vars":[]}' data-widget-language="en"></figure>
+<p>Położenie oraz prędkość określają stan oscylatora. W przypadku drgań tłumionych trajektoria w przestrzeni fazowej zbliża się spiralnie do punktu równowagi.</p>
+<h2>Laboratory 2 — Virtual gravitational measurement</h2>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Determine gravitational acceleration"]],["el","row",{},[["el","label",{},["Pendulum length / Długość"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","expL23"],"toFixed"],2]," m"]]]],["el","slider",{"min":0.5,"max":2,"step":0.05,"value":["var","expL23"],"onChange":["var","setExpL23"]},[]],["el","row",{},[["el","label",{},["Number of oscillations / Liczba drgań"]],["el","spacer",{},[]],["el","text",{},[["var","expN23"]]]]],["el","slider",{"min":10,"max":30,"step":1,"value":["var","expN23"],"onChange":["var","setExpN23"]},[]],["el","row",{},[["el","label",{},["Measured time / Czas pomiaru"]],["el","spacer",{},[]],["el","text",{},[["call",["get",["var","expTime23"],"toFixed"],1]," s"]]]],["el","slider",{"min":10,"max":100,"step":0.1,"value":["var","expTime23"],"onChange":["var","setExpTime23"]},[]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Measured period"]],["el","title",{"size":"lg"},[["call",["get",["/",["var","expTime23"],["var","expN23"]],"toFixed"],3]," s"]]]],["el","grid-item",{},[["el","caption",{},["Estimated gravity"]],["el","title",{"size":"lg"},[["call",["get",["/",["*",["*",4,["**",["get",["var","Math"],"PI"],2]],["var","expL23"]],["**",["/",["var","expTime23"],["var","expN23"]],2]],"toFixed"],3]," m/s²"]]]]]],["el","caption",{},["Difference from Earth reference: ",["call",["get",["/",["*",100,["call",["get",["var","Math"],"abs"],["-",["/",["*",["*",4,["**",["get",["var","Math"],"PI"],2]],["var","expL23"]],["**",["/",["var","expTime23"],["var","expN23"]],2]],9.81]]],9.81],"toFixed"],3],"%."]]]],"vars":[["expL23",1,"setExpL23"],["expN23",20,"setExpN23"],["expTime23",40.1,"setExpTime23"]]}' data-widget-language="en"></figure>
+<p>For the initial inputs:</p>
+<p><span data-tex="l=1\text{ m},\quad N=20,\quad t=40.1\text{ s}">l=1\text{ m},\quad N=20,\quad t=40.1\text{ s}</span></p>
+<p><span data-tex="T=\frac{40.1}{20}=2.005\text{ s}">T=\frac{40.1}{20}=2.005\text{ s}</span></p>
+<p><span data-tex="g=\frac{4\pi^2\cdot1}{2.005^2}">g=\frac{4\pi^2\cdot1}{2.005^2}</span></p>
+<p><span data-tex="\boxed{g\approx9.8204\text{ m/s}^2}">\boxed{g\approx9.8204\text{ m/s}^2}</span></p>
+<p>Experiment: increase the measured time by 0.2 s without changing the other parameters. Observe the resulting change in estimated gravity.</p>
+<p>For small independent measurement uncertainties, a conservative first-order uncertainty estimate is:</p>
+<p><span data-tex="\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T}{T}">\frac{\Delta g}{g}\approx
+\frac{\Delta l}{l}+2\frac{\Delta T}{T}</span></p>
+<p>This illustrates how measurement errors propagate through nonlinear equations.</p>
+<hr/>
+<h1>Part VIII — Essential formula sheet</h1>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frequency</td>
+<td><span data-tex="f=1/T">f=1/T</span></td>
+</tr>
+<tr>
+<td>Angular frequency</td>
+<td><span data-tex="\omega=2\pi f">\omega=2\pi f</span></td>
+</tr>
+<tr>
+<td>Hooke's law</td>
+<td><span data-tex="F=-kx">F=-kx</span></td>
+</tr>
+<tr>
+<td>Harmonic displacement</td>
+<td><span data-tex="x=A\cos(\omega t+\varphi)">x=A\cos(\omega t+\varphi)</span></td>
+</tr>
+<tr>
+<td>Velocity</td>
+<td><span data-tex="v=-A\omega\sin(\omega t+\varphi)">v=-A\omega\sin(\omega t+\varphi)</span></td>
+</tr>
+<tr>
+<td>Acceleration</td>
+<td><span data-tex="a=-\omega^2x">a=-\omega^2x</span></td>
+</tr>
+<tr>
+<td>Maximum speed</td>
+<td><span data-tex="v_{\max}=A\omega">v_{\max}=A\omega</span></td>
+</tr>
+<tr>
+<td>Maximum acceleration</td>
+<td><span data-tex="a_{\max}=A\omega^2">a_{\max}=A\omega^2</span></td>
+</tr>
+<tr>
+<td>Spring angular frequency</td>
+<td><span data-tex="\omega=\sqrt{k/m}">\omega=\sqrt{k/m}</span></td>
+</tr>
+<tr>
+<td>Spring period</td>
+<td><span data-tex="T=2\pi\sqrt{m/k}">T=2\pi\sqrt{m/k}</span></td>
+</tr>
+<tr>
+<td>Vertical equilibrium extension</td>
+<td><span data-tex="\Delta l_0=mg/k">\Delta l_0=mg/k</span></td>
+</tr>
+<tr>
+<td>Series springs</td>
+<td><span data-tex="1/k_z=1/k_1+1/k_2">1/k_z=1/k_1+1/k_2</span></td>
+</tr>
+<tr>
+<td>Parallel springs</td>
+<td><span data-tex="k_z=k_1+k_2">k_z=k_1+k_2</span></td>
+</tr>
+<tr>
+<td>Elastic potential energy</td>
+<td><span data-tex="E_p=kx^2/2">E_p=kx^2/2</span></td>
+</tr>
+<tr>
+<td>Total mechanical energy</td>
+<td><span data-tex="E=kA^2/2">E=kA^2/2</span></td>
+</tr>
+<tr>
+<td>Speed at displacement <span data-tex="x">x</span></td>
+<td><span data-tex="|v|=\omega\sqrt{A^2-x^2}">|v|=\omega\sqrt{A^2-x^2}</span></td>
+</tr>
+<tr>
+<td>Mathematical pendulum</td>
+<td><span data-tex="T=2\pi\sqrt{l/g}">T=2\pi\sqrt{l/g}</span></td>
+</tr>
+<tr>
+<td>Experimental gravity</td>
+<td><span data-tex="g=4\pi^2l/T^2">g=4\pi^2l/T^2</span></td>
+</tr>
+<tr>
+<td>Damped amplitude [ADV]</td>
+<td><span data-tex="A(t)=A_0e^{-\beta t}">A(t)=A_0e^{-\beta t}</span></td>
+</tr>
+</tbody>
+</table>
+<h1>Part IX — English–Polish terminology</h1>
+<figure translate="no"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>Polski</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oscillation</td>
+<td>Drganie</td>
+</tr>
+<tr>
+<td>Oscillatory motion</td>
+<td>Ruch drgający</td>
+</tr>
+<tr>
+<td>Periodic motion</td>
+<td>Ruch okresowy</td>
+</tr>
+<tr>
+<td>Simple harmonic motion</td>
+<td>Ruch harmoniczny prosty</td>
+</tr>
+<tr>
+<td>Equilibrium position</td>
+<td>Położenie równowagi</td>
+</tr>
+<tr>
+<td>Displacement</td>
+<td>Wychylenie</td>
+</tr>
+<tr>
+<td>Amplitude</td>
+<td>Amplituda</td>
+</tr>
+<tr>
+<td>Period</td>
+<td>Okres</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>Częstotliwość</td>
+</tr>
+<tr>
+<td>Angular frequency</td>
+<td>Częstość kołowa</td>
+</tr>
+<tr>
+<td>Initial phase</td>
+<td>Faza początkowa</td>
+</tr>
+<tr>
+<td>Restoring force</td>
+<td>Siła przywracająca równowagę</td>
+</tr>
+<tr>
+<td>Spring constant</td>
+<td>Współczynnik sprężystości</td>
+</tr>
+<tr>
+<td>Spring oscillator</td>
+<td>Wahadło sprężynowe</td>
+</tr>
+<tr>
+<td>Mathematical pendulum</td>
+<td>Wahadło matematyczne</td>
+</tr>
+<tr>
+<td>Extreme position</td>
+<td>Położenie skrajne</td>
+</tr>
+<tr>
+<td>Small-angle approximation</td>
+<td>Przybliżenie małych kątów</td>
+</tr>
+<tr>
+<td>Damped oscillations</td>
+<td>Drgania tłumione</td>
+</tr>
+<tr>
+<td>Forced oscillations</td>
+<td>Drgania wymuszone</td>
+</tr>
+<tr>
+<td>Natural frequency</td>
+<td>Częstotliwość własna</td>
+</tr>
+<tr>
+<td>Resonance</td>
+<td>Rezonans</td>
+</tr>
+<tr>
+<td>Critical damping</td>
+<td>Tłumienie krytyczne</td>
+</tr>
+<tr>
+<td>Phase space</td>
+<td>Przestrzeń fazowa</td>
+</tr>
+<tr>
+<td>Differential equation</td>
+<td>Równanie różniczkowe</td>
+</tr>
+</tbody>
+</table></figure>
+<h1>Part X — Examination requirement audit</h1>
+<table>
+<thead>
+<tr>
+<th>Competency</th>
+<th>Section</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Period, frequency and amplitude</td>
+<td>1</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Restoring force and Hooke's law</td>
+<td>2–3</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Harmonic motion equations</td>
+<td>3–4</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Interpreting oscillation graphs</td>
+<td>4</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Connection with circular motion</td>
+<td>5</td>
+<td>Foundation</td>
+</tr>
+<tr>
+<td>Spring oscillators</td>
+<td>6–8</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Energy conservation in oscillations</td>
+<td>9</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Mathematical pendulum</td>
+<td>10</td>
+<td>Core</td>
+</tr>
+<tr>
+<td>Experimental determination of gravity</td>
+<td>11, VII</td>
+<td>Experimental skills</td>
+</tr>
+<tr>
+<td>Damping and resonance</td>
+<td>12–13</td>
+<td>Core qualitative knowledge</td>
+</tr>
+<tr>
+<td>Differential equations and phase space</td>
+<td>14, VII</td>
+<td>Supplementary</td>
+</tr>
+</tbody>
+</table>
+<figure class="mp-widget" data-mp-widget="{&quot;tree&quot;:[&quot;el&quot;,&quot;card&quot;,{&quot;gap&quot;:3},[[&quot;el&quot;,&quot;row&quot;,{&quot;align&quot;:&quot;center&quot;},[[&quot;el&quot;,&quot;title&quot;,{},[&quot;Lesson 23 mastery&quot;]],[&quot;el&quot;,&quot;spacer&quot;,{},[]],[&quot;el&quot;,&quot;title&quot;,{&quot;size&quot;:&quot;xl&quot;},[[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;Math&quot;],&quot;round&quot;],[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered23&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills23&quot;],&quot;length&quot;]]],&quot;%&quot;]]]],[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:7,&quot;background&quot;:&quot;surface-tertiary&quot;,&quot;radius&quot;:&quot;full&quot;,&quot;clip&quot;:true},[[&quot;el&quot;,&quot;box&quot;,{&quot;height&quot;:7,&quot;background&quot;:&quot;#0d9488&quot;,&quot;width&quot;:[&quot;str&quot;,[&quot;/&quot;,[&quot;*&quot;,100,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered23&quot;],&quot;length&quot;]],[&quot;get&quot;,[&quot;var&quot;,&quot;skills23&quot;],&quot;length&quot;]],&quot;%&quot;]},[]]]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills23&quot;],&quot;map&quot;],[&quot;fn&quot;,[&quot;skill&quot;,&quot;i&quot;],[&quot;el&quot;,&quot;fragment&quot;,{},[[&quot;el&quot;,&quot;checkbox&quot;,{&quot;checked&quot;:[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;mastered23&quot;],&quot;includes&quot;],[&quot;var&quot;,&quot;i&quot;]],&quot;onChange&quot;:[&quot;fn&quot;,[&quot;v&quot;],[&quot;call&quot;,[&quot;var&quot;,&quot;setMastered23&quot;],[&quot;fn&quot;,[&quot;old&quot;],[&quot;?&quot;,[&quot;var&quot;,&quot;v&quot;],[&quot;arr&quot;,[&quot;spread&quot;,[&quot;var&quot;,&quot;old&quot;]],[&quot;var&quot;,&quot;i&quot;]],[&quot;call&quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;old&quot;],&quot;filter&quot;],[&quot;fn&quot;,[&quot;n&quot;],[&quot;!==&quot;,[&quot;var&quot;,&quot;n&quot;],[&quot;var&quot;,&quot;i&quot;]]]]]]]]},[[&quot;var&quot;,&quot;skill&quot;]]]]]]],[&quot;el&quot;,&quot;caption&quot;,{},[[&quot;get&quot;,[&quot;var&quot;,&quot;mastered23&quot;],&quot;length&quot;],&quot; of &quot;,[&quot;get&quot;,[&quot;var&quot;,&quot;skills23&quot;],&quot;length&quot;],&quot; competencies independently mastered.&quot;]]]],&quot;vars&quot;:[[&quot;skills23&quot;,[&quot;arr&quot;,&quot;Period and frequency&quot;,&quot;Angular frequency and phase&quot;,&quot;Hooke's law&quot;,&quot;Harmonic motion equations&quot;,&quot;Displacement, velocity and acceleration graphs&quot;,&quot;Spring oscillator period&quot;,&quot;Vertical spring equilibrium&quot;,&quot;Connected springs&quot;,&quot;Conservation of mechanical energy&quot;,&quot;Mathematical pendulum&quot;,&quot;Experimental gravity measurement&quot;,&quot;Damped oscillations&quot;,&quot;Forced oscillations&quot;,&quot;Resonance&quot;,&quot;Integrated examination problems&quot;]],[&quot;mastered23&quot;,[&quot;arr&quot;],&quot;setMastered23&quot;]]}" data-widget-language="en"></figure>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","card",{"gap":3},[["el","title",{},["Examination practice score"]],["el","grid",{"columns":2},[["el","grid-item",{},[["el","caption",{},["Total points"]],["el","title",{"size":"2xl"},[["var","total23"],"/27"]]]],["el","grid-item",{},[["el","caption",{},["Accuracy"]],["el","title",{"size":"2xl"},[["call",["get",["/",["*",100,["var","total23"]],27],"toFixed"],1],"%"]]]]]],["el","box",{"height":7,"background":"surface-tertiary","radius":"full","clip":true},[["el","box",{"height":7,"background":"#0d9488","width":["str",["/",["*",100,["var","total23"]],27],"%"]},[]]]],["call",["get",["var","exam23"],"map"],["fn",["e","i"],["el","fragment",{},[["el","row",{"align":"center"},[["el","box",{"flex":1},[["el","text",{"size":"sm"},[["get",["var","e"],0]]]]],["el","select",{"size":"sm","block":false,"value":["get",["var","scores23"],["var","i"]],"options":["call",["get",["var","Array"],"from"],["obj",{"length":["+",["get",["var","e"],1],1]}],["fn",["_","n"],["obj",{"label":["str",["var","n"],"/",["get",["var","e"],1]],"value":["call",["var","String"],["var","n"]]}]]],"onChange":["fn",["v"],["call",["var","setScores23"],["fn",["old"],["call",["get",["var","old"],"map"],["fn",["n","j"],["?",["===",["var","i"],["var","j"]],["var","v"],["var","n"]]]]]]]},[]]]]]]]],["el","button",{"variant":"outline","onClick":["fn",[],["call",["var","setScores23"],["call",["get",["call",["var","Array"],9],"fill"],"0"]]]},["Reset scores"]]]],"vars":[["exam23",["arr",["arr","May 2024 — 3.1",2],["arr","June 2024 — 3.1",2],["arr","June 2024 — 3.2",2],["arr","AES 23.1",3],["arr","AES 23.2",4],["arr","AES 23.3",4],["arr","AES 23.4",3],["arr","AES 23.5",4],["arr","AES 23.6",3]]],["scores23",["call",["get",["call",["var","Array"],9],"fill"],"0"],"setScores23"],["total23",["call",["get",["var","scores23"],"reduce"],["fn",["a","b"],["+",["var","a"],["call",["var","Number"],["var","b"]]]],0]]]}' data-widget-language="en"></figure>
+<p>Verification notes: the historical tasks were checked against the original examination PDFs and their graphs. Wording and graphs were independently reconstructed. Official CKE marking schemes were not separately verified. The requirement audit is an instructional mapping, not exhaustive official certification. The advanced damping equations and phase-space analysis extend beyond the core examination material. Interactive laboratories use idealized models; if the English spring simulator's acceleration field fails to render, use the Polish version or <span data-tex="a=-\omega^2x">a=-\omega^2x</span>.</p>
+<hr/>
+<h1>AES — Curriculum progress</h1>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","box",{"gap":3},[["el","row",{"align":"center"},[["el","title",{},["Mathematics ","&amp;"," Physics"]],["el","spacer",{},[]],["el","title",{"size":"2xl"},["23/33"]]]],["el","row",{"gap":1},[["call",["get",["call",["get",["var","Array"],"from"],["obj",{"length":33}],["fn",["_","i"],["var","i"]]],"map"],["fn",["i"],["el","fragment",{},[["el","box",{"flex":1,"height":12,"radius":"sm","background":["?",["&lt;",["var","i"],23],"#0d9488","surface-tertiary"]},[]]]]]]]],["el","caption",{},["69.70% of the planned lessons delivered."]]]],"vars":[]}' data-widget-language="en"></figure>
+<table>
+<thead>
+<tr>
+<th>Lessons</th>
+<th>Domain</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–10</td>
+<td>Mathematical foundations</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>11–13</td>
+<td>Classical mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>14–16</td>
+<td>Geometry</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Rotational dynamics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Gravitation</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Fluid mechanics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Sequences and series</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Limits, derivatives and optimization</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Thermodynamics</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Oscillations and harmonic motion</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>24–33</td>
+<td>Remaining curriculum</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<h1>Next lesson — Lesson 24/33</h1>
+<p><strong>Mechanical waves, acoustics and interference — Fale mechaniczne, akustyka i interferencja [MF]</strong></p>
+<figure class="mp-widget" data-mp-widget='{"tree":["el","grid",{"columns":2,"gap":3},[["el","grid-item",{},[["el","MerviveSlot",{"slot":"0"},[]],["el","caption",{},["Wave propagation"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"1"},[]],["el","caption",{},["Interference"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"2"},[]],["el","caption",{},["Standing waves and harmonics"]]]],["el","grid-item",{},[["el","MerviveSlot",{"slot":"3"},[]],["el","caption",{},["Doppler effect"]]]]]],"vars":[]}' data-widget-language="en"><div data-mp-slot="0"><section class="gallery"><figure><img alt="1: Longitudinal and transverse waves.  | Download Scientific Diagram" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/gBToctNhRByx6DNSnjx-7Mb7WWipSgns5DIXa1X-zmp6lzhgHa7Wr3VM3m4od5mdNFZUp_fRZP12-tEEWsqQxiaId7B6ZphOmfP6TpRe5_Rebt6ICjezQx1f-BGZao7a--BbZNfCOYD8W2gimBOhcvQl-vwz_YwmTFcfSUtqEOeOaYQRoIkj2MlqeQcMBVGo?purpose=fullsize"/><figcaption><a href="https://www.researchgate.net/figure/Longitudinal-and-transverse-waves_fig2_291997600" rel="noopener noreferrer">1: Longitudinal and transverse waves.  | Download Scientific Diagram</a></figcaption></figure></section></div><div data-mp-slot="1"><section class="gallery"><figure><img alt="PPT - Physical Optics PowerPoint Presentation, free download - ID:4446197" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/6Vw5mooR2SPMmhgnpdSivI8fzpQVkM5mmF2SaTM4d9mGjMTbBElcA4dwuKFmvlBSC9-i-JEXUc2IhH5dap6W1os6nJhtTUEsrjyhN10epUgwzTR9aDndtoSJmfrF-xb0ezDnlAZB8IYo4kaq8N-lmnZI7TNLunW_FeyiP3MBSYbA3jorKsQwgtY_Q6nH4LvI?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/mika/physical-optics" rel="noopener noreferrer">PPT - Physical Optics PowerPoint Presentation, free download - ID:4446197</a></figcaption></figure></section></div><div data-mp-slot="2"><section class="gallery"><figure><img alt="PPT - Waves on a string PowerPoint Presentation, free download - ID:6912128" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/NqM49r81Apaubf3dowJthr3zzOkEKv9A1A7BCGU833GvqthSfuuWDmK1M-Ot6oS7wWgc0r6HmCQOOawYTksivKRxMdxjnc1o1C7782oC0HerhJnX0HEcuBa16MgRoAAj1x_RBlVhJ1JUihLWsailCyUg3VJJZURle9aHgTktp3La7J13_6yXmdPaJOfoQUfS?purpose=fullsize"/><figcaption><a href="https://www.slideserve.com/elton-sheppard/waves-on-a-string" rel="noopener noreferrer">PPT - Waves on a string PowerPoint Presentation, free download - ID:6912128</a></figcaption></figure></section></div><div data-mp-slot="3"><section class="gallery"><figure><img alt="For Science! The Doppler Effect – 910News.com" loading="lazy" referrerpolicy="no-referrer" src="https://images.openai.com/static-rsc-4/97dtJmRNShdJm4mlvZPsQMLomcrQJ4Qy5ABShpbuvWAfR_uVoIzEpo-MZgFy8mdHg50E1N3p8wNGVpjkIcvvjaYRPGZtd9YQtLq5-oE5kYg-p1D1ypkqp4oaWl48RxCMCSX_pQMhPMuqN4jT2kDep5_gXMZBWwcGxZFV6hXJh3wuKq0WDsk74Q76q1jKEEgq?purpose=fullsize"/><figcaption><a href="https://www.9and10news.com/2025/01/13/for-science-the-doppler-effect/" rel="noopener noreferrer">For Science! The Doppler Effect – 910News.com</a></figcaption></figure></section></div></figure>
+<p>We will study wave propagation, wavelength, frequency, phase differences, reflection, refraction, diffraction, interference, standing waves, sound intensity, decibels and the Doppler effect.</p>
+<p><span data-tex="v=\lambda f">v=\lambda f</span></p>
+<p><span data-tex="y(x,t)=A\sin(kx-\omega t+\varphi)">y(x,t)=A\sin(kx-\omega t+\varphi)</span></p>
+<p><span data-tex="\Delta\varphi=\frac{2\pi\Delta x}{\lambda}">\Delta\varphi=\frac{2\pi\Delta x}{\lambda}</span></p>
+<p><span data-tex="f_n=\frac{nv}{2L}">f_n=\frac{nv}{2L}</span></p>
+<p>Oscillations describe periodic motion at a particular location. Waves describe how disturbances and energy propagate through space.</p>
