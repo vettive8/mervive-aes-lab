@@ -15,7 +15,7 @@ def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
 matura_path = 'matura-2015/'
-matura_labels = ('Matura rozszerzona · Formuła 2015', 'Extended Matura · Formuła 2015')
+matura_labels = ('Matura rozszerzona · Formuła 2015', 'Extended Exam · Formula 2015')
 matura_card = card(matura_path, *matura_labels)
 cell_path = 'biology-chemistry/cell/'
 cell_card = card(cell_path, 'Żywa komórka · model interaktywny', 'The Living Cell · interactive model')
@@ -48,7 +48,7 @@ def page(path,title,content,math=False):
 <button class="prev" aria-label="Poprzednie zdjęcie / Previous image">←</button><button class="next" aria-label="Następne zdjęcie / Next image">→</button>
 <div class="credit"><output aria-live="polite"></output><a target="_blank" rel="noopener noreferrer"></a></div></dialog>
 <script src="/aes/reader.js"></script></body></html>""",'utf8')
-page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the extended Matura. Start with the four-subject curriculum.')+'</p>'+matura_card+directories)
+page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the Extended Exam. Start with the four-subject curriculum.')+'</p>'+matura_card+directories)
 page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('utf8'), math=True)
 for path,pl,en in tracks:
     rows=track_rows[path]
