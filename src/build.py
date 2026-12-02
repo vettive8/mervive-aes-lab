@@ -105,13 +105,18 @@ for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')
 print('Built',len(ROWS),'prompt-and-response pages across the AES directory.')
 
-cell_index = OUT / cell_path / 'index.html'
-cell_index.parent.mkdir(parents=True, exist_ok=True)
 cell_template = (ROOT / 'src/living-cell.html').read_text('utf8')
 cell_html = (cell_template
     .replace('/* AES preferences styles */', preferences_css)
     .replace('/* AES preferences script */', preferences_js)
     .replace('<!-- AES preferences controls -->', PREFERENCES_MARKUP))
-cell_index.write_text(cell_html, 'utf8')
-shutil.copyfile(ROOT / 'src' / 'living-cell-share.jpg', cell_index.with_name('share.jpg'))
-shutil.copyfile(ROOT / 'src' / 'living-cell-atlas.webp', cell_index.with_name('atlas.webp'))
+canonical_url = f'https://mervive.com{href(cell_path)}'
+for route in (cell_path, 'cell/'):
+    page_url = f'https://mervive.com{href(route)}'
+    output = OUT / route
+    output.mkdir(parents=True, exist_ok=True)
+    # Social metadata points to this share URL. Both copies keep the original canonical link.
+    html = cell_html.replace(f'content="{canonical_url}', f'content="{page_url}')
+    (output / 'index.html').write_text(html, 'utf8')
+    shutil.copyfile(ROOT / 'src/living-cell-share.jpg', output / 'share.jpg')
+    shutil.copyfile(ROOT / 'src/living-cell-atlas.webp', output / 'atlas.webp')
