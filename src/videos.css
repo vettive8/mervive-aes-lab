@@ -1,0 +1,28 @@
+.video-list {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+}
+.video-entry, .video-preview {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: clamp(14px, 3vw, 24px);
+  border-radius: 12px;
+}
+.video-entry h2 { margin: 0 0 .65rem; font-size: 1.22rem; }
+.video-entry video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #101413; }
+.video-entry iframe { max-width: 100%; }
+.video-entry a { display: inline-block; margin-top: .75rem; }
+.video-preview { margin-top: 1.5rem; }
+.video-preview label { display: block; font-weight: 650; margin-bottom: .65rem; }
+.video-input { display: flex; flex-wrap: wrap; gap: .5rem; }
+.video-input input { min-width: 0; flex: 1 1 14rem; }
+.video-input :is(input, button), .video-entry button {
+  font: inherit; padding: .5rem .75rem; border: 1px solid var(--line);
+  border-radius: 6px; background: var(--paper); color: var(--fg);
+}
+.video-input button, .video-entry button { cursor: pointer; background: var(--active); }
+.video-help, #video-status { color: var(--muted); font-size: .9rem; margin: .5rem 0 0; }
+#video-status:empty { display: none; }
+#video-result:not(:empty) { margin-top: 1rem; }
+

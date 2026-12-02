@@ -44,6 +44,14 @@ python src/import_mp.py PATH_TO_EXPORTS 18 19
 
 Add any new shared Polish or English text to `src/english-polish.json` before building. The committed HTML contains the original equations, gallery credits and declarative widget models. The static reader interprets the supported model operations locally.
 
+## Education videos
+
+Add each published film to `src/videos.json` with its title and URL. Use a public X
+post URL, a direct HTTPS MP4 or WebM, or place a web-ready file in
+`src/video-media/` and reference it at `/aes/video-media/FILENAME`. Rebuild before
+deploying. The preview form accepts the same external link formats for a quick
+playback check.
+
 ## The export experiment
 
 The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. On the real Lesson 1, a second trace showed the viewer open on the DNA double-helix slide while the old code kept walking up the page in search of a publisher link. The fix scopes the search to the image viewer and makes the publisher link optional. The regression test now also covers a middle slide without a credit. The exact cause of the learner’s earlier, unlogged click cannot be established retrospectively. Export start, completion and exceptions are reported in the browser console.

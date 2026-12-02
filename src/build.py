@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 import shutil,json
 from diagrams import diagrams
+from exam_wording import exam_copy, exam_html
 from localize import localize, DICTIONARY
 translations=json.loads(DICTIONARY.read_text("utf8"))
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,8 +16,11 @@ def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
 matura_path = 'matura-2015/'
-matura_labels = ('Matura rozszerzona · Formuła 2015', 'Extended Exam · Formula 2015')
+matura_labels = ('Egzamin rozszerzony · Formuła 2015', 'Extended Exam · Formula 2015')
 matura_card = card(matura_path, *matura_labels)
+video_path = 'videos/'
+video_labels = ('Filmy', 'Videos')
+video_card = card(video_path, *video_labels)
 cell_path = 'biology-chemistry/cell/'
 cell_card = card(cell_path, 'Żywa komórka · model interaktywny', 'The Living Cell · interactive model')
 track_rows={'science/':ROWS}
@@ -28,10 +32,15 @@ for route,_,_ in tracks[1:]:
     track_rows[route]=json.loads((ROOT/'lessons'/route/'index.json').read_text('utf8'))
 
 def page(path,title,content,math=False):
+    if path == matura_path or path.startswith(('biology-chemistry/', 'math-physics/')):
+        title = exam_copy(title)
+        content = exam_html(content)
     p=OUT/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
     extras='<link rel="stylesheet" href="/aes/katex/katex.min.css"><script defer src="/aes/katex/katex.min.js"></script><script defer src="/aes/katex/auto-render.min.js"></script><script defer src="/aes/math.js"></script>' if math else ''
     current = ' aria-current="page"' if path == matura_path else ''
     links = [f'<a href="{href(matura_path)}"{current}>{bi(*matura_labels)}</a>']
+    video_current = ' aria-current="page"' if path == video_path else ''
+    links.append(f'<a href="{href(video_path)}"{video_current}>{bi(*video_labels)}</a>')
     for route, pl, en in tracks:
         current = ' aria-current="page"' if path == route else ''
         links.append(f'<a href="{href(route)}"{current}>{bi(pl,en)}</a>')
@@ -39,7 +48,7 @@ def page(path,title,content,math=False):
             for row in track_rows[route]:
                 entry = route + row['slug'] + '/'
                 current = ' aria-current="page"' if entry.rstrip('/') == path.rstrip('/') else ''
-                links.append(f'<a class="lesson-link" href="{href(entry)}"{current}>{bi(row["pl"],row["en"])}</a>')
+                links.append(f'<a class="lesson-link" href="{href(entry)}"{current}>{bi(exam_copy(row["pl"]),exam_copy(row["en"]))}</a>')
     p.write_text(f"""<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · Mervive AES</title><link rel="stylesheet" href="/aes/style.css">{extras}</head><body>
 <button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Menu"><span class="panel-icon" aria-hidden="true"></span></button>
 <button id="shade" hidden tabindex="-1" aria-label="Zamknij / Close"></button>
@@ -48,8 +57,13 @@ def page(path,title,content,math=False):
 <button class="prev" aria-label="Poprzednie zdjęcie / Previous image">←</button><button class="next" aria-label="Następne zdjęcie / Next image">→</button>
 <div class="credit"><output aria-live="polite"></output><a target="_blank" rel="noopener noreferrer"></a></div></dialog>
 <script src="/aes/reader.js"></script></body></html>""",'utf8')
-page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do matury rozszerzonej. Zacznij od programu czterech przedmiotów.','Choose a path for the Extended Exam. Start with the four-subject curriculum.')+'</p>'+matura_card+directories)
+page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do egzaminu rozszerzonego. Zacznij od programu czterech przedmiotów.','Choose a path for the Extended Exam. Start with the four-subject curriculum.')+'</p>'+matura_card+video_card+directories)
 page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('utf8'), math=True)
+page(video_path, 'Filmy / Videos', (ROOT/'src'/'videos.html').read_text('utf8'))
+for name in ['videos.css', 'videos.js', 'videos.json']:
+    shutil.copyfile(ROOT/'src'/name, OUT/name)
+shutil.copytree(ROOT/'src'/'video-media', OUT/'video-media', dirs_exist_ok=True)
+
 for path,pl,en in tracks:
     rows=track_rows[path]
     material=''.join(card(path+r['slug']+'/',r['pl'],r['en']) for r in rows)
