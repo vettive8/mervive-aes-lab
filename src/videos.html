@@ -1,4 +1,12 @@
 <link rel="stylesheet" href="/aes/videos.css">
 <h1><span class="pl">Filmy</span><span class="en">Videos</span></h1>
-<div id="video-list" class="video-list"></div>
+<section aria-labelledby="featured-film">
+  <h2 id="featured-film"><span class="pl">Żywa komórka</span><span class="en">The Living Cell</span></h2>
+  <div id="video-list" class="video-list video-featured" data-group="featured"></div>
+</section>
+<nav class="film-links" aria-label="Video catalogs">
+  <a class="card" href="/aes/videos/math-physics/"><span class="pl">Matematyka i fizyka</span><span class="en">Math &amp; Physics</span></a>
+  <a class="card" href="/aes/videos/biology-chemistry/"><span class="pl">Biologia i chemia</span><span class="en">Biology &amp; Chemistry</span></a>
+  <a class="card" href="/aes/videos/other/"><span class="pl">Pozostałe filmy</span><span class="en">Other films</span></a>
+</nav>
 <script defer src="/aes/videos.js"></script>

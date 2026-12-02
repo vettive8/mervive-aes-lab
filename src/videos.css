@@ -23,3 +23,12 @@
   cursor: pointer;
 }
 .video-entry p { color: var(--muted); font-size: .9rem; }
+
+.video-featured { grid-template-columns: minmax(0, 620px); }
+.film-links { margin-block: 1.5rem; }
+.film-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-block: 1rem; }
+.film-filter select {
+  max-width: 100%; min-width: 0; padding: .5rem; border: 1px solid var(--line);
+  border-radius: 6px; background: var(--paper); color: var(--fg); font: inherit;
+}
+[data-course-films] output { display: block; color: var(--muted); margin-block: .75rem; }

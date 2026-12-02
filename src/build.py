@@ -16,7 +16,7 @@ def card(p,pl,en):return f'<a class="card" href="{href(p)}">{bi(pl,en)}</a>'
 tracks=[('science/','Matematyka, fizyka, biologia i chemia','Math, physics, biology and chemistry'),('biology-chemistry/','Biologia i chemia','Biology and chemistry'),('math-physics/','Matematyka i fizyka','Math and physics')]
 directories=''.join(card(*t) for t in tracks)
 matura_path = 'matura-2015/'
-matura_labels = ('Egzamin rozszerzony · Formuła 2015', 'Extended Exam · Formula 2015')
+matura_labels = ('Egzamin rozszerzony', 'Extended Exam')
 matura_card = card(matura_path, *matura_labels)
 video_path = 'videos/'
 video_labels = ('Filmy', 'Videos')
@@ -60,7 +60,23 @@ def page(path,title,content,math=False):
 page('', 'AES 400', '<h1>AES 400</h1><p>'+bi('Wybierz ścieżkę nauki do egzaminu rozszerzonego. Zacznij od programu czterech przedmiotów.','Choose a path for the Extended Exam. Start with the four-subject curriculum.')+'</p>'+matura_card+video_card+directories)
 page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('utf8'), math=True)
 page(video_path, 'Filmy / Videos', (ROOT/'src'/'videos.html').read_text('utf8'))
-for name in ['videos.css', 'videos.js', 'videos.json']:
+video_styles = '<link rel="stylesheet" href="/aes/videos.css">'
+back_to_videos = card(video_path, '← Wszystkie filmy', '← All videos')
+page(video_path + 'other/', 'Filmy / Other films', video_styles + back_to_videos
+     + '<h1>' + bi('Pozostałe filmy', 'Other films') + '</h1>'
+     + '<div id="video-list" class="video-list" data-group="other"></div>'
+     + '<script defer src="/aes/videos.js"></script>')
+for course, polish, english in tracks[1:]:
+    names = {int(row['slug'].split('-')[1]): {'pl': row['pl'], 'en': row['en']}
+             for row in track_rows[course] if row['slug'].startswith('lesson-')}
+    course_id = course.rstrip('/')
+    page(video_path + course, english, video_styles + back_to_videos
+         + '<h1>' + bi(polish, english) + '</h1>'
+         + f'<div data-course-films="{course_id}" data-lesson-names="{escape(json.dumps(names))}">'
+         + '<div class="film-filter"><label for="film-lesson">' + bi('Lekcja', 'Lesson') + '</label>'
+         + '<select id="film-lesson" disabled></select></div><output aria-live="polite"></output>'
+         + '<div class="video-list"></div></div><script defer src="/aes/course-videos.js"></script>')
+for name in ['videos.css', 'videos.js', 'videos.json', 'course-videos.js']:
     shutil.copyfile(ROOT/'src'/name, OUT/name)
 shutil.copytree(ROOT/'src'/'video-media', OUT/'video-media', dirs_exist_ok=True)
 

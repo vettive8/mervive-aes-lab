@@ -1,16 +1,20 @@
 [
   {
-    "url": "https://x.com/vettive_/status/2128152793299218797"
+    "url": "https://x.com/vettive_/status/2128152793299218797",
+    "group": "featured"
   },
   {
-    "url": "https://x.com/vettive_/status/2127655443216617751"
+    "url": "https://x.com/vettive_/status/2127655443216617751",
+    "group": "other"
   },
   {
     "title": "How Much Outside Does a Cube Have?",
-    "url": "/aes/video-media/cube.mp4"
+    "url": "/aes/video-media/cube.mp4",
+    "group": "other"
   },
   {
     "title": "Borrowed Colour",
-    "url": "/aes/video-media/borrowed-colour.mp4"
+    "url": "/aes/video-media/borrowed-colour.mp4",
+    "group": "other"
   }
 ]

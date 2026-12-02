@@ -51,6 +51,20 @@ post URL, a direct HTTPS MP4 or WebM, or place a web-ready file in
 `src/video-media/` and reference it at `/aes/video-media/FILENAME`. Rebuild before
 deploying. X posts display inline with a link back to the original post.
 
+### Curriculum film catalogs
+
+The catalogs use one finished film per course segment. The existing copies in
+Mervive Learn are the source. Import them before deploying from a fresh checkout.
+
+```sh
+python src/build.py
+python src/import_course_films.py 7739ec1c71b32917fcc988f612c9bb6ba9a286ad
+```
+
+The import requires GitHub CLI access to Mervive Learn. FFmpeg prepares any film
+above the static asset size limit. The script writes the playable files and
+catalogs under the generated `dist/aes/course-films/` directory.
+
 ## The export experiment
 
 The two supplied copies contained three galleries of seven items and six galleries of 6, 6, 4, 6, 8 and 7 items. The regression fixture demonstrates a distinct failure: advancing the viewer to a new numbered slide with the same image URL could time out. The old implementation rejected the repeated URL regardless of its new source. The fix uses the displayed position as the slide identity. On the real Lesson 1, a second trace showed the viewer open on the DNA double-helix slide while the old code kept walking up the page in search of a publisher link. The fix scopes the search to the image viewer and makes the publisher link optional. The regression test now also covers a middle slide without a credit. The exact cause of the learner’s earlier, unlogged click cannot be established retrospectively. Export start, completion and exceptions are reported in the browser console.

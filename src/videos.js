@@ -111,6 +111,6 @@
       if (!response.ok) throw new Error('Catalog unavailable');
       return response.json();
     })
-    .then(videos => list.replaceChildren(...videos.map(video => entry(video.title, source(video.url)))))
+    .then(videos => list.replaceChildren(...videos.filter(video => video.group === list.dataset.group).map(video => entry(video.title, source(video.url)))))
     .catch(() => list.append(bilingual(document.createElement('p'), 'Nie udało się wczytać filmów.', 'Could not load the video library.')));
 })();
