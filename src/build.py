@@ -16,6 +16,8 @@ directories=''.join(card(*t) for t in tracks)
 matura_path = 'matura-2015/'
 matura_labels = ('Matura rozszerzona · Formuła 2015', 'Extended Matura · Formuła 2015')
 matura_card = card(matura_path, *matura_labels)
+cell_path = 'biology-chemistry/cell/'
+cell_card = card(cell_path, 'Żywa komórka · model interaktywny (EN)', 'The Living Cell · interactive model')
 track_rows={'science/':ROWS}
 motion_scripts = ['circular-motion.js', 'torque-lab.js', 'centre-of-mass.js']
 trig_scripts = ['trig-circle.js', 'trig-triangle.js', 'trig-models.js', 'trig-harmonic.js', 'trig-progress.js']
@@ -50,6 +52,8 @@ page(matura_path, matura_labels[0], (ROOT/'src'/'matura-2015.html').read_text('u
 for path,pl,en in tracks:
     rows=track_rows[path]
     material=''.join(card(path+r['slug']+'/',r['pl'],r['en']) for r in rows)
+    if path == 'biology-chemistry/':
+        material = cell_card + material
     if path == 'math-physics/':
         phases = [(1, 10, 'Podstawy matematyczne', 'Mathematical foundations'),
                   (11, 19, 'Mechanika i geometria', 'Mechanics and geometry'),
@@ -95,3 +99,7 @@ k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')
 print('Built',len(ROWS),'prompt-and-response pages across the AES directory.')
+
+cell_index = OUT / cell_path / 'index.html'
+cell_index.parent.mkdir(parents=True, exist_ok=True)
+shutil.copyfile(ROOT / 'src' / 'living-cell.html', cell_index)
