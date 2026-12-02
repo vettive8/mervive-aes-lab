@@ -3,14 +3,7 @@ const panel = document.querySelector("#sidebar");
 const menu = document.querySelector("#menu");
 const shade = document.querySelector("#shade");
 const mobile = matchMedia("(max-width: 760px)");
-const lang = document.querySelector("#lang");
-const theme = document.querySelector("#theme");
-
-function applyPreferences() {
-  root.lang = localStorage.getItem("aes-lang") || "pl";
-  root.dataset.theme = localStorage.getItem("aes-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  lang.textContent = root.lang === "pl" ? "EN" : "PL";
-  theme.textContent = root.dataset.theme === "dark" ? "☀" : "☾";
+function updateLanguage() {
   for (const element of document.querySelectorAll("[aria-label]")) {
     const label = element.dataset.languages || element.getAttribute("aria-label");
     if (!label.includes(" / ") || /^\d/.test(label)) continue;
@@ -59,17 +52,13 @@ function restoreReadingPosition(position) {
   window.scrollBy({top: targetTop - offset, behavior: "instant"});
 }
 
-lang.onclick = () => {
-  const position = readingPosition();
-  localStorage.setItem("aes-lang", root.lang === "pl" ? "en" : "pl");
-  applyPreferences();
-  restoreReadingPosition(position);
-};
-theme.onclick = () => {
-  localStorage.setItem("aes-theme", root.dataset.theme === "dark" ? "light" : "dark");
-  applyPreferences();
-};
-applyPreferences();
+aesPreferences.mount(panel.querySelector(".preferences"), {
+  updateLanguage,
+  preservePosition() {
+    const position = readingPosition();
+    return () => restoreReadingPosition(position);
+  },
+});
 
 function setPanel(open) {
   panel.hidden = !open;

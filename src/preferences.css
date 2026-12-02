@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f6f2; --fg: #18322d; --paper: #fafcf8; --line: #c4d2c8;
+  --accent: #156752; --active: #dbece1; --muted: #4c605d; --focus: #cc8a34;
+}
+html[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #101d1b; --fg: #eff5e9; --paper: #172823; --line: #455e52;
+  --accent: #a0e1c1; --active: #284d40; --muted: #b7cbc4; --focus: #f3be7b;
+}
+[hidden], html[lang=en] .pl, html[lang=pl] .en { display: none !important; }
+.preferences { display: flex; gap: 8px; }
+.preferences button {
+  min-width: 44px; height: 40px; font: 17px/1.65 "Segoe UI", sans-serif;
+  color: var(--fg); background: var(--paper); border: 1px solid var(--line);
+  border-radius: 9px; cursor: pointer;
+}
+.preferences button:hover { background: var(--active); }
+.preferences button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }

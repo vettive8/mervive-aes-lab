@@ -1,19 +1,16 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f4ee"><title>The Living Cell · Mervive AES</title>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f6f2"><title>The Living Cell · Mervive AES</title>
 <style>
-html{--aes-paper:#f6f4ee;--aes-ink:#172a2a;--aes-sub:#4c605d;--aes-rule:#cbd2c8;--aes-green:#00675d;--aes-focus:#bc772c;color-scheme:light}
-html[data-theme=dark]{--aes-paper:#12201f;--aes-ink:#edf5ee;--aes-sub:#b7cbc4;--aes-rule:#435d57;--aes-green:#83d6be;--aes-focus:#f3be7b;color-scheme:dark}
-body{margin:0;background:var(--aes-paper)}
-.aes-return{box-sizing:border-box;max-width:1220px;margin:auto;padding:14px clamp(15px,3vw,40px) 0;color:var(--aes-green);font:600 14px/1.4 Arial,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+/* AES preferences styles */
+body{margin:0;background:var(--bg)}
+.aes-return{box-sizing:border-box;max-width:1220px;margin:auto;padding:14px clamp(15px,3vw,40px) 0;color:var(--accent);font:600 14px/1.4 Arial,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
 .aes-return a{color:inherit;text-underline-offset:3px}
-.aes-controls,.aes-languages{display:flex;align-items:center;gap:6px}
-.aes-controls button{min-width:40px;min-height:40px;padding:5px 10px;border:1px solid var(--aes-rule);border-radius:4px;background:transparent;color:var(--aes-ink);font:inherit;cursor:pointer}
-.aes-controls button[aria-pressed=true]{color:var(--aes-paper);background:var(--aes-green);border-color:var(--aes-green)}
-.aes-return :focus-visible{outline:2px solid var(--aes-focus);outline-offset:3px}
+.aes-return a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
 @media(max-width:370px){.aes-return{padding-inline:10px}}
 </style>
 <script>
-const cellPreferences = (() => {
+/* AES preferences script */
+const cellCopy = (() => {
   const polish = {
     "The Living Cell · Mervive AES": "Żywa komórka · Mervive AES",
     "Mervive AES / Biology and chemistry": "Mervive AES / Biologia i chemia",
@@ -271,11 +268,6 @@ const cellPreferences = (() => {
     "Calcium enters near a primed granule": "Wapń napływa w pobliżu przygotowanej ziarnistości",
     "A primed granule fuses and releases cargo": "Przygotowana ziarnistość ulega fuzji i uwalnia białko",
     "Calcium pumps restore the cytosolic gradient": "Pompy wapniowe odtwarzają gradient w cytozolu",
-    "Display preferences": "Ustawienia widoku",
-    "Language": "Język",
-    "Polski": "Polski",
-    "English": "English",
-    "Dark theme": "Ciemny motyw",
     "Mitochondrion": "Mitochondrium",
     "Granules": "Ziarnistości",
     "Prediction": "Przewidywanie",
@@ -333,17 +325,6 @@ const cellPreferences = (() => {
     "Control group": "Próba kontrolna"
   };
   const page = document.documentElement;
-  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
-
-  function readPreference(key) {
-    try { return localStorage.getItem('aes-' + key); }
-    catch { return null; }
-  }
-
-  function savePreference(key, value) {
-    try { localStorage.setItem('aes-' + key, value); }
-    catch { /* The preference still applies for this visit. */ }
-  }
 
   function text(source, values = {}) {
     const phrase = page.lang === 'pl' && Object.hasOwn(polish, source) ? polish[source] : source;
@@ -381,47 +362,14 @@ const cellPreferences = (() => {
     collectCopy(root).forEach(update => update());
   }
 
-  const savedTheme = readPreference('theme');
-  let chosenTheme = ['dark', 'light'].includes(savedTheme) ? savedTheme : null;
-  let themeButton;
-
-  function applyTheme() {
-    const theme = chosenTheme ?? (systemTheme.matches ? 'dark' : 'light');
-    page.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#12201f' : '#f6f4ee';
-    themeButton?.setAttribute('aria-pressed', String(theme === 'dark'));
-  }
-
-  page.lang = readPreference('lang') === 'en' ? 'en' : 'pl';
-  applyTheme();
-  systemTheme.addEventListener('change', applyTheme);
-
   function mount() {
     const staticCopy = collectCopy(page, true);
-    const languageButtons = document.querySelectorAll('[data-cell-lang]');
-    themeButton = document.querySelector('[data-cell-theme]');
-
-    function applyLanguage() {
-      staticCopy.forEach(update => update());
-      languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.cellLang === page.lang)));
-      document.dispatchEvent(new Event('aes-cell-language'));
-    }
-
-    languageButtons.forEach(button => button.addEventListener('click', () => {
-      if (button.dataset.cellLang === page.lang) return;
-      page.lang = button.dataset.cellLang;
-      savePreference('lang', page.lang);
-      applyLanguage();
-    }));
-
-    themeButton.addEventListener('click', () => {
-      chosenTheme = page.dataset.theme === 'dark' ? 'light' : 'dark';
-      savePreference('theme', chosenTheme);
-      applyTheme();
+    aesPreferences.mount(page.querySelector('.aes-return .preferences'), {
+      updateLanguage() {
+        staticCopy.forEach(update => update());
+        document.dispatchEvent(new Event('aes-cell-language'));
+      },
     });
-
-    applyTheme();
-    applyLanguage();
   }
 
   return { text, translate, mount };
@@ -430,22 +378,16 @@ const cellPreferences = (() => {
 </head><body>
 <nav class="aes-return" aria-label="Mervive AES">
   <a href="https://mervive.com/aes/biology-chemistry/">Mervive AES / Biology and chemistry</a>
-  <div class="aes-controls" role="group" aria-label="Display preferences">
-    <div class="aes-languages" role="group" aria-label="Language">
-      <button type="button" lang="pl" aria-label="Polski" data-cell-lang="pl" aria-pressed="false">PL</button>
-      <button type="button" lang="en" aria-label="English" data-cell-lang="en" aria-pressed="true">EN</button>
-    </div>
-    <button type="button" data-cell-theme aria-pressed="false">Dark theme</button>
-  </div>
+  <!-- AES preferences controls -->
 </nav>
 <div id="cell-atlas-model">
 <style>
-#cell-atlas-model{--paper:var(--aes-paper);--ink:var(--aes-ink);--sub:var(--aes-sub);--rule:var(--aes-rule);--green:var(--aes-green);--sea:#7fd2bc;--deep:#0b1c22;--fine:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;--sans:'Instrument Sans','Inter',Arial,sans-serif;--serif:'Instrument Serif','Baskervville',Georgia,serif;background:var(--paper);color:var(--ink);font:16px/1.48 var(--sans);text-align:left;isolation:isolate;}
+#cell-atlas-model{--ink:var(--fg);--sub:var(--muted);--rule:var(--line);--green:var(--accent);--sea:#7fd2bc;--deep:#0b1c22;--fine:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;--sans:'Instrument Sans','Inter',Arial,sans-serif;--serif:'Instrument Serif','Baskervville',Georgia,serif;background:var(--bg);color:var(--ink);font:16px/1.48 var(--sans);text-align:left;isolation:isolate;}
 #cell-atlas-model *{box-sizing:border-box}
 #cell-atlas-model h1,#cell-atlas-model h2,#cell-atlas-model h3,#cell-atlas-model p,#cell-atlas-model figure{margin:0}
 #cell-atlas-model button,#cell-atlas-model select{font:inherit;color:inherit}
 #cell-atlas-model button{cursor:pointer}
-#cell-atlas-model button:focus-visible,#cell-atlas-model summary:focus-visible,#cell-atlas-model a:focus-visible,#cell-atlas-model select:focus-visible{outline:3px solid var(--aes-focus);outline-offset:3px}
+#cell-atlas-model button:focus-visible,#cell-atlas-model summary:focus-visible,#cell-atlas-model a:focus-visible,#cell-atlas-model select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 #cell-atlas-model button:disabled{opacity:.42;cursor:default}
 #cell-atlas-model [hidden]{display:none!important}
 #cell-atlas-model .cm-wrap{max-width:1220px;margin:auto;padding:clamp(16px,3vw,40px)}
@@ -534,7 +476,7 @@ const cellPreferences = (() => {
 #cell-atlas-model .cm-motion:hover{background:#19383b}
 @media(prefers-reduced-motion:reduce){#cell-atlas-model *{animation:none!important;transition:none!important}}
 html[data-theme=dark] #cell-atlas-model select{background:#1b302c;border-color:#58736a}
-html[data-theme=dark] #cell-atlas-model .cm-primary{color:var(--paper)}
+html[data-theme=dark] #cell-atlas-model .cm-primary{color:var(--bg)}
 html[data-theme=dark] #cell-atlas-model :is(.cm-plain,.cm-chips button,.cm-choice){border-color:#58736a}
 html[data-theme=dark] #cell-atlas-model .cm-choice{background:#1b302c}
 html[data-theme=dark] #cell-atlas-model :is(.cm-plain,.cm-choice):hover{background:#263e36}
@@ -674,7 +616,7 @@ html[data-theme=dark] #cell-atlas-model .cm-drawer a{color:var(--green)}
   const root = document.getElementById('flux-lab');
   if (!root || root.dataset.fluxReady) return;
   root.dataset.fluxReady = '1';
-  const t = cellPreferences.text;
+  const t = cellCopy.text;
   const byId = id => root.querySelector('#flux-' + id);
   const names = ['ER', 'Golgi', 'Granules', 'Outside'];
   const rows = names.map(name => {
@@ -1122,7 +1064,7 @@ window.lensSVG = (function () {
   'use strict';
   const root=document.getElementById('cell-atlas-model');
   const q=(s)=>root.querySelector(s);
-  const { text: t, translate } = cellPreferences;
+  const { text: t, translate } = cellCopy;
   const a=window.atlas, cases=window.experiments, ns='http://www.w3.org/2000/svg';
   const points={
     membrane:[618,353,'Plasma membrane',690,426,591,'end'],cytosol:[495,297,'Cytosol',694,398,614,'end'],
@@ -1278,6 +1220,6 @@ window.lensSVG = (function () {
   });
   mode('atlas');
 })();
-cellPreferences.mount();
+cellCopy.mount();
 </script>
 </body></html>

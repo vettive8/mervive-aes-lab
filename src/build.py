@@ -6,6 +6,7 @@ from diagrams import diagrams
 from localize import localize, DICTIONARY
 translations=json.loads(DICTIONARY.read_text("utf8"))
 ROOT=Path(__file__).resolve().parents[1]
+PREFERENCES_MARKUP = (ROOT / 'src/preferences.html').read_text('utf8').strip()
 OUT=ROOT/'dist/aes';OUT.mkdir(parents=True,exist_ok=True)
 ROWS=json.loads((ROOT/'lessons/index.json').read_text('utf-8-sig'))
 def bi(pl,en):return f'<span class="pl">{escape(pl)}</span><span class="en">{escape(en)}</span>'
@@ -42,7 +43,7 @@ def page(path,title,content,math=False):
     p.write_text(f"""<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · Mervive AES</title><link rel="stylesheet" href="/aes/style.css">{extras}</head><body>
 <button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Menu"><span class="panel-icon" aria-hidden="true"></span></button>
 <button id="shade" hidden tabindex="-1" aria-label="Zamknij / Close"></button>
-<aside id="sidebar" hidden><a class="brand" href="/aes/">Mervive <em>AES</em></a><div class="preferences"><button id="lang" aria-label="Polski / English">EN</button><button id="theme" aria-label="Motyw / Theme">☾</button></div><nav>{''.join(links)}</nav></aside><main>{content}</main>
+<aside id="sidebar" hidden><a class="brand" href="/aes/">Mervive <em>AES</em></a>{PREFERENCES_MARKUP}<nav>{''.join(links)}</nav></aside><main>{content}</main>
 <dialog aria-label="Galeria / Gallery"><button class="close" aria-label="Zamknij / Close" autofocus>×</button><div class="stage"><img referrerpolicy="no-referrer" alt=""></div>
 <button class="prev" aria-label="Poprzednie zdjęcie / Previous image">←</button><button class="next" aria-label="Następne zdjęcie / Next image">→</button>
 <div class="credit"><output aria-live="polite"></output><a target="_blank" rel="noopener noreferrer"></a></div></dialog>
@@ -94,7 +95,11 @@ for path,pl,en in tracks:
             prompt_html='<section class="prompt"><strong>'+bi('Twoje pytanie','Your prompt')+'</strong><p>'+escape(prompt)+'</p></section>'
         body=card(path,'Wszystkie lekcje','All lessons')+prompt_html+'<article>'+content+'</article><script defer src="/aes/number-lines.js"></script><footer>'+nav+'</footer>'
         page(path+slug,r['pl'],body,True)
-for name in ['style.css','reader.js','math.js','diagrams.js','number-lines.js','functions-lab.js','bc-labs.js','mp-widgets.css',*mp_widget_scripts,*motion_scripts,*trig_scripts,*alcohol_scripts]:shutil.copy(ROOT/'src'/name,OUT/name)
+for name in ['math.js','diagrams.js','number-lines.js','functions-lab.js','bc-labs.js','mp-widgets.css',*mp_widget_scripts,*motion_scripts,*trig_scripts,*alcohol_scripts]:shutil.copy(ROOT/'src'/name,OUT/name)
+preferences_css = (ROOT / 'src/preferences.css').read_text('utf8')
+preferences_js = (ROOT / 'src/preferences.js').read_text('utf8')
+(OUT / 'style.css').write_text(preferences_css + '\n' + (ROOT / 'src/style.css').read_text('utf8'), 'utf8')
+(OUT / 'reader.js').write_text(preferences_js + '\n' + (ROOT / 'src/reader.js').read_text('utf8'), 'utf8')
 k=ROOT/'node_modules/katex/dist';d=OUT/'katex';d.mkdir(exist_ok=True)
 for file in ['katex.min.js','katex.min.css','contrib/auto-render.min.js']:shutil.copy(k/file,d/Path(file).name)
 shutil.copytree(k/'fonts',d/'fonts',dirs_exist_ok=True);shutil.copy(ROOT/'node_modules/katex/LICENSE',d/'LICENSE.txt')
@@ -102,4 +107,9 @@ print('Built',len(ROWS),'prompt-and-response pages across the AES directory.')
 
 cell_index = OUT / cell_path / 'index.html'
 cell_index.parent.mkdir(parents=True, exist_ok=True)
-shutil.copyfile(ROOT / 'src' / 'living-cell.html', cell_index)
+cell_template = (ROOT / 'src/living-cell.html').read_text('utf8')
+cell_html = (cell_template
+    .replace('/* AES preferences styles */', preferences_css)
+    .replace('/* AES preferences script */', preferences_js)
+    .replace('<!-- AES preferences controls -->', PREFERENCES_MARKUP))
+cell_index.write_text(cell_html, 'utf8')
