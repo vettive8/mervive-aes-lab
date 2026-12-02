@@ -114,3 +114,4 @@ cell_html = (cell_template
     .replace('<!-- AES preferences controls -->', PREFERENCES_MARKUP))
 cell_index.write_text(cell_html, 'utf8')
 shutil.copyfile(ROOT / 'src' / 'living-cell-share.jpg', cell_index.with_name('share.jpg'))
+shutil.copyfile(ROOT / 'src' / 'living-cell-atlas.webp', cell_index.with_name('atlas.webp'))

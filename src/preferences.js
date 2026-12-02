@@ -14,10 +14,11 @@ const aesPreferences = (() => {
 
   const storedTheme = read("theme");
   let choice = ["dark", "light"].includes(storedTheme) ? storedTheme : null;
+  const defaultTheme = ["dark", "light"].includes(page.dataset.defaultTheme) ? page.dataset.defaultTheme : null;
   let themeButton;
 
   function applyTheme() {
-    const dark = (choice ?? (systemTheme.matches ? "dark" : "light")) === "dark";
+    const dark = (choice ?? defaultTheme ?? (systemTheme.matches ? "dark" : "light")) === "dark";
     page.dataset.theme = dark ? "dark" : "light";
     if (themeButton) {
       themeButton.textContent = dark ? "☀" : "☾";
@@ -29,7 +30,8 @@ const aesPreferences = (() => {
     if (meta) meta.content = getComputedStyle(page).getPropertyValue("--bg").trim();
   }
 
-  page.lang = read("lang") === "en" ? "en" : "pl";
+  const storedLanguage = read("lang");
+  page.lang = ["en", "pl"].includes(storedLanguage) ? storedLanguage : (page.dataset.defaultLang === "en" ? "en" : "pl");
   applyTheme();
   systemTheme.addEventListener("change", applyTheme);
 
