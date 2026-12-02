@@ -49,8 +49,7 @@ Add any new shared Polish or English text to `src/english-polish.json` before bu
 Add each published film to `src/videos.json` with its title and URL. Use a public X
 post URL, a direct HTTPS MP4 or WebM, or place a web-ready file in
 `src/video-media/` and reference it at `/aes/video-media/FILENAME`. Rebuild before
-deploying. The preview form accepts the same external link formats for a quick
-playback check.
+deploying. X posts display inline with a link back to the original post.
 
 ## The export experiment
 

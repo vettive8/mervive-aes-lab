@@ -1,8 +1,5 @@
 (() => {
   const list = document.querySelector('#video-list');
-  const form = document.querySelector('#video-preview');
-  const status = document.querySelector('#video-status');
-  const result = document.querySelector('#video-result');
   let widgets;
 
   function bilingual(parent, pl, en) {
@@ -30,7 +27,7 @@
     if (!widgets) {
       widgets = new Promise((resolve, reject) => {
         const script = document.createElement('script');
-        const timer = setTimeout(() => reject(new Error('X timed out')), 12000);
+        const timer = setTimeout(() => fail(), 12000);
         const fail = () => {
           clearTimeout(timer);
           script.remove();
@@ -88,6 +85,7 @@
         }
       });
       card.append(button, message, preview);
+      button.click();
     } else {
       const video = document.createElement('video');
       video.controls = true;
@@ -107,20 +105,6 @@
     card.append(link);
     return card;
   }
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    try {
-      const media = source(form.elements.namedItem('video-url').value.trim());
-      const preview = entry('', media);
-      result.replaceChildren(preview);
-      status.replaceChildren();
-      if (media.id) preview.querySelector('button').click();
-    } catch {
-      result.replaceChildren();
-      bilingual(status, 'Wklej link do posta na X lub pliku MP4 albo WebM.', 'Paste an X post URL or a direct MP4 or WebM link.');
-    }
-  });
 
   fetch('/aes/videos.json')
     .then(response => {
