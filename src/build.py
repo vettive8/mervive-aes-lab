@@ -110,13 +110,13 @@ cell_html = (cell_template
     .replace('/* AES preferences styles */', preferences_css)
     .replace('/* AES preferences script */', preferences_js)
     .replace('<!-- AES preferences controls -->', PREFERENCES_MARKUP))
-canonical_url = f'https://mervive.com{href(cell_path)}'
-for route in (cell_path, 'cell/'):
-    page_url = f'https://mervive.com{href(route)}'
-    output = OUT / route
-    output.mkdir(parents=True, exist_ok=True)
-    # Social metadata points to this share URL. Both copies keep the original canonical link.
-    html = cell_html.replace(f'content="{canonical_url}', f'content="{page_url}')
-    (output / 'index.html').write_text(html, 'utf8')
-    shutil.copyfile(ROOT / 'src/living-cell-share.jpg', output / 'share.jpg')
-    shutil.copyfile(ROOT / 'src/living-cell-atlas.webp', output / 'atlas.webp')
+cell_dir = OUT / cell_path
+cell_dir.mkdir(parents=True, exist_ok=True)
+(cell_dir / 'index.html').write_text(cell_html, 'utf8')
+shutil.copyfile(ROOT / 'src/living-cell-share.jpg', cell_dir / 'share.jpg')
+shutil.copyfile(ROOT / 'src/living-cell-atlas.webp', cell_dir / 'atlas.webp')
+
+share_dir = OUT / 'cell'
+share_dir.mkdir(exist_ok=True)
+shutil.copyfile(ROOT / 'src/living-cell-share.html', share_dir / 'index.html')
+shutil.copyfile(ROOT / 'src/living-cell-share.jpg', share_dir / 'share.jpg')
